@@ -2,7 +2,7 @@
 title: "#2013 — [BUG] Short segment is treated as PASSED (challenger pays a target that did nothing)"
 source: https://github.com/gonka-ai/gonka/issues/2013
 issue_number: 2013
-synced_at: 2026-11-28T12:00:23Z
+synced_at: 2026-11-28T20:19:13Z
 template: issues-main.html
 ---
 

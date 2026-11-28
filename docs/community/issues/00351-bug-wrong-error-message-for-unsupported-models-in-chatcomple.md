@@ -2,7 +2,7 @@
 title: "#351 — BUG: Wrong error message for unsupported models in /chat/completions"
 source: https://github.com/gonka-ai/gonka/issues/351
 issue_number: 351
-synced_at: 2026-11-28T12:02:17Z
+synced_at: 2026-11-28T20:20:46Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1691 — GLM 5.3 Flash: vLLM 0.28 image + PoC fix"
 source: https://github.com/gonka-ai/gonka/issues/1691
 issue_number: 1691
-synced_at: 2026-11-28T12:01:11Z
+synced_at: 2026-11-28T20:19:52Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1940 — [Security Chore]: Gateway signing-key protection"
 source: https://github.com/gonka-ai/gonka/issues/1940
 issue_number: 1940
-synced_at: 2026-11-28T12:00:28Z
+synced_at: 2026-11-28T20:19:17Z
 template: issues-main.html
 ---
 

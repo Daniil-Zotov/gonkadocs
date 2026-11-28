@@ -2,7 +2,7 @@
 title: "#565 — Reward settlement correctness; negative balance prevention"
 source: https://github.com/gonka-ai/gonka/issues/565
 issue_number: 565
-synced_at: 2026-11-28T12:03:55Z
+synced_at: 2026-11-28T20:22:03Z
 template: issues-main.html
 ---
 
