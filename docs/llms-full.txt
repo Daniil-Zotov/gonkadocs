@@ -31737,7 +31737,7 @@ HardCore Arena позволит протестировать модель на �
 
 121Total Proposals
 81Passed (67%)
-37Rejected (31%)
+39Rejected (32%)
 1Failed (1%)
 
 Funding / Grants53
@@ -31756,8 +31756,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
 
   
     #122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK
-    
-    Voting
+    Rejected
   
   
     Submitted 2026-11-26
@@ -31765,12 +31764,11 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   
   Funds two months of work by the Ancapex Team on the design of an alternative GNK tokenomics mechanism: a burn at settlement and emission tied to the work the network does, pricing beyond inference, te…
   Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (553,196) · Abstain 0.0% (0)200,000 GNK · Community Pool · $50,000 · Community Sale
-  ✓ Turnout 40.9% (553,196 / 1,354,053) · Quorum 25% (338,513)
+  ✓ Turnout 42.9% (553,196 / 1,290,066) · Quorum 25% (322,516)
 
   
     #121 – Ancapex: Decision Models for Modest Hardware
-    
-    Voting
+    Rejected
   
   
     Submitted 2026-11-26
@@ -31778,7 +31776,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   
   Funds two months of work by the Ancapex Team to bring decision models to Gonka: integration into confirmation PoC, validation and tokenomics, a choice of two open-weight base models, a pull request an…
   Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (553,196) · Abstain 0.0% (0)150,000 GNK · Community Pool · $40,000 · Community Sale
-  ✓ Turnout 40.9% (553,196 / 1,354,053) · Quorum 25% (338,513)
+  ✓ Turnout 42.9% (553,196 / 1,290,066) · Quorum 25% (322,516)
 
   
     #120 – Quorint: Bridge Relaunch Security Review + 6-Month Attack Registry, Economic Attack Simulator & Upgrade Audits (Roadmap Track 6 P3, Track 5 P1/P2)
@@ -33164,7 +33162,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-121 proposals across 6 quarters. Last updated: 2026-11-28 17:02 UTC
+121 proposals across 6 quarters. Last updated: 2026-11-28 21:18 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -82467,7 +82465,7 @@ Contract Details
 
 13Total Proposals
 9Passed (69%)
-2Rejected (15%)
+4Rejected (31%)
 
 Funding / Grants9
 Other2
@@ -82481,8 +82479,7 @@ Software Upgrade1
 
   
     #122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK
-    
-    Voting
+    Rejected
   
   
     Submitted 2026-11-26
@@ -82490,12 +82487,11 @@ Software Upgrade1
   
   Funds two months of work by the Ancapex Team on the design of an alternative GNK tokenomics mechanism: a burn at settlement and emission tied to the work the network does, pricing beyond inference, te…
   Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (553,196) · Abstain 0.0% (0)200,000 GNK · Community Pool · $50,000 · Community Sale
-  ✓ Turnout 40.9% (553,196 / 1,354,053) · Quorum 25% (338,513)
+  ✓ Turnout 42.9% (553,196 / 1,290,066) · Quorum 25% (322,516)
 
   
     #121 – Ancapex: Decision Models for Modest Hardware
-    
-    Voting
+    Rejected
   
   
     Submitted 2026-11-26
@@ -82503,7 +82499,7 @@ Software Upgrade1
   
   Funds two months of work by the Ancapex Team to bring decision models to Gonka: integration into confirmation PoC, validation and tokenomics, a choice of two open-weight base models, a pull request an…
   Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (553,196) · Abstain 0.0% (0)150,000 GNK · Community Pool · $40,000 · Community Sale
-  ✓ Turnout 40.9% (553,196 / 1,354,053) · Quorum 25% (338,513)
+  ✓ Turnout 42.9% (553,196 / 1,290,066) · Quorum 25% (322,516)
 
   
     #120 – Quorint: Bridge Relaunch Security Review + 6-Month Attack Registry, Economic Attack Simulator & Upgrade Audits (Roadmap Track 6 P3, Track 5 P1/P2)
@@ -85130,7 +85126,7 @@ Contract Details
 
 # #121 – Ancapex: Decision Models for Modest Hardware
 
-Voting
+Rejected
 
 **Proposal ID:** `121`
 
@@ -85143,6 +85139,8 @@ Voting
 **Proposer:** [`gonka12kq9vvlm658wjx8hmsh56w8u4w46mu44de6lmk`](https://gonka.gg/address/gonka12kq9vvlm658wjx8hmsh56w8u4w46mu44de6lmk){:target="_blank"}
 
 **Metadata:** [https://github.com/alancapex/gonka/blob/0f7926833be2de01a7dee092cfbfa75d2f99de75/proposals/decision-models/README.md](https://github.com/alancapex/gonka/blob/0f7926833be2de01a7dee092cfbfa75d2f99de75/proposals/decision-models/README.md)
+
+**Failed reason:** proposal did not get enough votes to pass
 
 150,000 GNK · Community Pool · $40,000 · Community Sale
 
@@ -85166,7 +85164,7 @@ Funds two months of work by the Ancapex Team to bring decision models to Gonka: 
     Veto 100.0% (553,196)
     Abstain 0.0% (0)
     Total 553,196 votes
-    ✓ Turnout 40.9% (553,196 / 1,354,053) · Quorum 25% (338,513)
+    ✓ Turnout 42.9% (553,196 / 1,290,066) · Quorum 25% (322,516)
   
 
 Voters
@@ -85226,7 +85224,7 @@ Contract Details
 
 # #122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK
 
-Voting
+Rejected
 
 **Proposal ID:** `122`
 
@@ -85239,6 +85237,8 @@ Voting
 **Proposer:** [`gonka12kq9vvlm658wjx8hmsh56w8u4w46mu44de6lmk`](https://gonka.gg/address/gonka12kq9vvlm658wjx8hmsh56w8u4w46mu44de6lmk){:target="_blank"}
 
 **Metadata:** [https://github.com/alancapex/gonka/blob/0c1ec638ba7a79827141b57e11ebaa6f3d635cf0/proposals/depin-tokenomics-mechanism/README.md](https://github.com/alancapex/gonka/blob/0c1ec638ba7a79827141b57e11ebaa6f3d635cf0/proposals/depin-tokenomics-mechanism/README.md)
+
+**Failed reason:** proposal did not get enough votes to pass
 
 200,000 GNK · Community Pool · $50,000 · Community Sale
 
@@ -85262,7 +85262,7 @@ Funds two months of work by the Ancapex Team on the design of an alternative GNK
     Veto 100.0% (553,196)
     Abstain 0.0% (0)
     Total 553,196 votes
-    ✓ Turnout 40.9% (553,196 / 1,354,053) · Quorum 25% (338,513)
+    ✓ Turnout 42.9% (553,196 / 1,290,066) · Quorum 25% (322,516)
   
 
 Voters
