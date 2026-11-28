@@ -8,7 +8,7 @@ template: proposals-proposals-main.html
 
 <div class="prop-detail-header" markdown="1">
 
-<div class="prop-badge-row"><span class="prop-badge prop-voting">Voting</span><span class="prop-vote-countdown prop-vote-countdown-detail" data-deadline="2026-11-28T17:39:10.476229810Z"></span></div>
+<span class="prop-badge prop-rejected">Rejected</span>
 
 **Proposal ID:** `122`
 
@@ -22,7 +22,9 @@ template: proposals-proposals-main.html
 
 **Metadata:** [https://github.com/alancapex/gonka/blob/0c1ec638ba7a79827141b57e11ebaa6f3d635cf0/proposals/depin-tokenomics-mechanism/README.md](https://github.com/alancapex/gonka/blob/0c1ec638ba7a79827141b57e11ebaa6f3d635cf0/proposals/depin-tokenomics-mechanism/README.md)
 
-<div class="prop-funding-line prop-funding-line-voting">200,000 GNK · Community Pool · $50,000 · Community Sale</div>
+**Failed reason:** proposal did not get enough votes to pass
+
+<div class="prop-funding-line prop-funding-line-rejected">200,000 GNK · Community Pool · $50,000 · Community Sale</div>
 
 
 [View on gonka.gg](https://gonka.gg/network/proposals/122){:target="_blank"}
@@ -40,7 +42,7 @@ Funds two months of work by the Ancapex Team on the design of an alternative GNK
   <div class="prop-tally-bar">
     <div class="prop-tally-yes" style="width:0.0%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
-    <div class="prop-tally-veto" style="width:40.9%"></div>
+    <div class="prop-tally-veto" style="width:42.9%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
@@ -49,7 +51,7 @@ Funds two months of work by the Ancapex Team on the design of an alternative GNK
     <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (553,196)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 553,196 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>40.9%</strong> (553,196 / 1,354,053) · Quorum <strong>25%</strong> (338,513)</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>42.9%</strong> (553,196 / 1,290,066) · Quorum <strong>25%</strong> (322,516)</span>
   </div>
 </div>
 
