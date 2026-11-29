@@ -2,7 +2,7 @@
 title: "#1812 — `devshard`: challenge create instance"
 source: https://github.com/gonka-ai/gonka/issues/1812
 issue_number: 1812
-synced_at: 2026-11-28T20:19:47Z
+synced_at: 2026-11-29T01:25:15Z
 template: issues-main.html
 ---
 

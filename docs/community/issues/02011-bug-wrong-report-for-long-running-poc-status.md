@@ -2,7 +2,7 @@
 title: "#2011 — [BUG] Wrong report for long running POC status"
 source: https://github.com/gonka-ai/gonka/issues/2011
 issue_number: 2011
-synced_at: 2026-11-28T20:19:12Z
+synced_at: 2026-11-29T01:24:44Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#700 — Alphabetical Bias in PoC Slot Allocation"
 source: https://github.com/gonka-ai/gonka/issues/700
 issue_number: 700
-synced_at: 2026-11-28T20:21:28Z
+synced_at: 2026-11-29T01:26:43Z
 template: issues-main.html
 ---
 

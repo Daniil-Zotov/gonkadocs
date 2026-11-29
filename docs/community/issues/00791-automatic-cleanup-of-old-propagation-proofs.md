@@ -2,7 +2,7 @@
 title: "#791 — Automatic cleanup of old propagation proofs"
 source: https://github.com/gonka-ai/gonka/issues/791
 issue_number: 791
-synced_at: 2026-11-28T20:20:53Z
+synced_at: 2026-11-29T01:26:12Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1395 — fix(inference): power cap zeros network when zero-weight participants are in settlement"
 source: https://github.com/gonka-ai/gonka/issues/1395
 issue_number: 1395
-synced_at: 2026-11-28T20:20:17Z
+synced_at: 2026-11-29T01:25:41Z
 template: issues-main.html
 ---
 
