@@ -17,7 +17,7 @@
       "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/122/"
     },
-    "ai_description": null
+    "ai_description": "The Gonka community calendar now lists a rejected proposal, #122, from the Ancapex Team, which sought funding for two months of work on an alternative GNK tokenomics design. Their idea involved a burn at settlement and emissions tied to network work, aiming to price value beyond just inference tasks. The rejection means this particular mechanism won't move forward, but the discussion highlights ongoing community interest in evolving how GNK is valued and distributed."
   },
   {
     "id": "evt_20261129023101_2e882055",
@@ -37,7 +37,7 @@
       "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/121/"
     },
-    "ai_description": null
+    "ai_description": "New calendar entry: proposal #121 from the Ancapex Team was rejected, though it aimed to fund two months of work on decision models for modest hardware, including integration into the confirmation PoC and validation. The rejection means the community voted against allocating resources to this initiative, so no funding will be provided for the proposed pull request and related tasks."
   },
   {
     "id": "evt_20261128040811_01a9e03f",
