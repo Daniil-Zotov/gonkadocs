@@ -2,7 +2,7 @@
 title: "#1677 — [BUG] Gateway/mlnode: agent-sized prefill hangs or fails with no usable error"
 source: https://github.com/gonka-ai/gonka/issues/1677
 issue_number: 1677
-synced_at: 2026-11-29T08:55:13Z
+synced_at: 2026-11-29T18:00:36Z
 template: issues-main.html
 ---
 

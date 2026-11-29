@@ -2,7 +2,7 @@
 title: "#2078 — devshard v7: a context-length refusal at the governance --max-model-len should never cost the host a miss or an invalidation"
 source: https://github.com/gonka-ai/gonka/issues/2078
 issue_number: 2078
-synced_at: 2026-11-29T08:54:27Z
+synced_at: 2026-11-29T17:59:19Z
 template: issues-main.html
 ---
 

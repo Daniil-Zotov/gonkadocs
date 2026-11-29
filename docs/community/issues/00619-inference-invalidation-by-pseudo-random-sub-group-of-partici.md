@@ -2,7 +2,7 @@
 title: "#619 — Inference invalidation by pseudo random sub-group of participant (to decrease amount of `MsgValidation`)"
 source: https://github.com/gonka-ai/gonka/issues/619
 issue_number: 619
-synced_at: 2026-11-29T08:56:15Z
+synced_at: 2026-11-29T18:02:41Z
 template: issues-main.html
 ---
 

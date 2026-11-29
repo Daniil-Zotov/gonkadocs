@@ -2,7 +2,7 @@
 title: "#620 — Speed up PoC validation by sample validators"
 source: https://github.com/gonka-ai/gonka/issues/620
 issue_number: 620
-synced_at: 2026-11-29T08:56:33Z
+synced_at: 2026-11-29T18:03:14Z
 template: issues-main.html
 ---
 

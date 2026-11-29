@@ -2,7 +2,7 @@
 title: "#2219 — [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains "/""
 source: https://github.com/gonka-ai/gonka/issues/2219
 issue_number: 2219
-synced_at: 2026-11-29T08:54:01Z
+synced_at: 2026-11-29T17:58:35Z
 template: issues-main.html
 ---
 
