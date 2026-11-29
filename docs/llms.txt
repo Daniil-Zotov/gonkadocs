@@ -20,8 +20,7 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 ## Community Calendar
 
 - [All Calendar Events](/community/calendar/events/): Every event (AMAs, committee calls, proposal milestones, network updates) — machine-readable page, also indexed by search
-- 2026-11-28 17:38 UTC — Rejected: #121 – Ancapex: Decision Models for Modest Hardware: https://gonkadocs.com/proposals/proposals/2026-q4/121/
-- 2026-11-28 17:39 UTC — Rejected: #122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK: https://gonkadocs.com/proposals/proposals/2026-q4/122/
+- No upcoming events scheduled.
 
 ## Protocol Documentation
 
