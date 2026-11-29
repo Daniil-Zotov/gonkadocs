@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261129111851_ff4d90fc",
+    "timestamp": "2026-11-29T11:18:51.387088+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Set up a Gonka host",
+      "url": "/gonka/docs/host/quickstart/",
+      "file": "host/quickstart.md"
+    },
+    "details": {
+      "content_before": "# Setting up your chain \n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containe",
+      "content_after": "# Set up a Gonka host\n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containers."
+    },
+    "ai_description": "The Gonka host setup guide has been refreshed with a clearer title, \"Set up a Gonka host,\" making it easier to find for hardware providers. The content itself remains accurate, covering the two required services and the Docker deployment scenario. This small polish improves navigation for anyone looking to join the network as a host."
+  },
+  {
     "id": "evt_20261129023101_dd79a795",
     "timestamp": "2026-11-29T02:31:01.204498+00:00",
     "section": "calendar",
@@ -8253,21 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request to be added as a Gonka broker\n    <span class=\"issues-number\">#1262</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/anikiyevichm\">@anikiyevichm</a> opened 2026-05-27 16:11 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p"
     },
     "ai_description": "New broker application #1262 from @anikiyevichm has been closed after receiving 5 comments from the community. The request to join the Gonka broker network was reviewed and resolved, so no further action is needed on this proposal. Thanks to everyone who weighed in on the discussion.New broker application #1262 from @anikiyevichm has been closed after receiving 5 comments from the community. The request to join the Gonka broker network was reviewed and resolved, so no further action is needed on this proposal. Thanks to everyone who weighed in on the discussion."
-  },
-  {
-    "id": "evt_20261022192049_aacaece0",
-    "timestamp": "2026-10-22T19:20:49.448987+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1264 — logprobs, top_logprobs conditional stripping",
-      "url": "/community/issues/01264-logprobs-top-logprobs-conditional-stripping/",
-      "file": "01264-logprobs-top-logprobs-conditional-stripping.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    logprobs, top_logprobs conditional stripping\n    <span class=\"issues-number\">#1264</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-05-27 17:29 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;"
-    },
-    "ai_description": "Issue #1264 has been closed: it proposes conditional stripping of logprobs and top_logprobs parameters from inference requests. This matters because it would reduce unnecessary data transfer and improve efficiency on the Gonka network, so keep an eye out for related updates. The issue was opened by @a-kuprin and gathered one comment before being resolved."
   }
 ]

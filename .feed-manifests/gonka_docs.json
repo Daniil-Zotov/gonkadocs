@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-11-29T02:53:37.476686+00:00",
+  "snapshot_time": "2026-11-29T11:19:37.936164+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -303,10 +303,10 @@
       "checksum": "d468673a47e441bcc1f51650227fbc0bc05da2809eb2b2dbdc46eca1ecb3e8c3"
     },
     "host/quickstart.md": {
-      "title": "Setting up your chain",
+      "title": "Set up a Gonka host",
       "status": null,
-      "content_preview": "# Setting up your chain \n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containe",
-      "checksum": "a2878188e9430710df200fe41a367d9b0b0b2fe30bc61cba54c32fc4977d0d5e"
+      "content_preview": "# Set up a Gonka host\n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containers.",
+      "checksum": "8cc89ddd4dd09e8fc09558615ffce49f9b966e888867cfb776d0d9743c0c3fce"
     },
     "introduction.md": {
       "title": "introduction",

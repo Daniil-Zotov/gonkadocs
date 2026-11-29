@@ -17202,9 +17202,9 @@ For on-chain governance steps and full tally formulas, see [the detailed guide](
 
 ---
 
-## Setting up your chain
+## Set up a Gonka host
 
-# Setting up your chain 
+# Set up a Gonka host
 
 **Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.
 
@@ -33162,7 +33162,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-121 proposals across 6 quarters. Last updated: 2026-11-29 07:21 UTC
+121 proposals across 6 quarters. Last updated: 2026-11-29 11:01 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
