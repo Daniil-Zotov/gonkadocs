@@ -2,7 +2,7 @@
 title: "#849 — Bug: DKG permanent failure — dealer consensus uses unweighted participant votes but quorum uses slot weights"
 source: https://github.com/gonka-ai/gonka/issues/849
 issue_number: 849
-synced_at: 2026-11-29T01:26:35Z
+synced_at: 2026-11-29T08:56:21Z
 template: issues-main.html
 ---
 
