@@ -2,7 +2,7 @@
 title: "#326 — [P2] Improve onboarding experience"
 source: https://github.com/gonka-ai/gonka/issues/326
 issue_number: 326
-synced_at: 2026-11-30T00:27:28Z
+synced_at: 2026-11-30T09:58:30Z
 template: issues-main.html
 ---
 

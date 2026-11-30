@@ -2,7 +2,7 @@
 title: "#1439 — External Visibility"
 source: https://github.com/gonka-ai/gonka/issues/1439
 issue_number: 1439
-synced_at: 2026-11-30T00:28:48Z
+synced_at: 2026-11-30T10:00:38Z
 template: issues-main.html
 ---
 
