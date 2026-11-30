@@ -2,7 +2,7 @@
 title: "#2107 — devshard: during confirmation PoC generation a session's whole stream lands on its preserved slots, whatever their size"
 source: https://github.com/gonka-ai/gonka/issues/2107
 issue_number: 2107
-synced_at: 2026-11-30T09:59:06Z
+synced_at: 2026-11-30T23:28:20Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/redstartechno">@redstartechno</a> opened 2026-10-23 13:03 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-10-23 13:03 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-11-30 11:08 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -99,6 +99,22 @@ Nothing in the host's configuration could have avoided this: a host cannot opt o
   to move the PR onto that line.
 - Discussion #1384 (cPoC skip protocol), #1348 (serve inference during PoC validation).
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/redstartechno">@redstartechno</a></span>
+    <span class="issues-meta-item">commented 2026-11-30 11:08 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Update: #2108 is closed. It patched <code>devshardctl</code>, which #2339 removed from <code>devshard/v7</code>.</p>
+<p>The new gateway (<code>devshard/cmd/gateway</code>) sizes each host's congestion windows from its chain weight and narrows them on overload and missed deadlines (<code>docs/capacity.md</code>, "What a host's weight buys"), so the case described here, a preserved host receiving a fixed slot count regardless of its weight during PoC generation, should not occur there in the same form. I have only read the code at <code>45e7b1dc5</code>, not measured it on a live gateway.</p>
+<p>I am leaving this issue open: the measurements above are from the <code>devshardctl</code> gateway and stand for it until the new gateway replaces it in production.</p>
+  </div>
 </div>
 
 ---

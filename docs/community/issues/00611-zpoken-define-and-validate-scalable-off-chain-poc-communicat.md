@@ -2,7 +2,7 @@
 title: "#611 — [zpoken] Define and validate scalable off-chain PoC communication beyond Merkle-based commits"
 source: https://github.com/gonka-ai/gonka/issues/611
 issue_number: 611
-synced_at: 2026-11-30T10:01:29Z
+synced_at: 2026-11-30T23:30:44Z
 template: issues-main.html
 ---
 

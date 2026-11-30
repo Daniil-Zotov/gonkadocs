@@ -2,7 +2,7 @@
 title: "#1510 — Gateway allowlist request - Bagtyyar Kovusov"
 source: https://github.com/gonka-ai/gonka/issues/1510
 issue_number: 1510
-synced_at: 2026-11-30T10:00:18Z
+synced_at: 2026-11-30T23:29:55Z
 template: issues-main.html
 ---
 

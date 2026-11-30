@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261130233227_57e00b7b",
+    "timestamp": "2026-11-30T23:32:27.744553+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2107 — devshard: during confirmation PoC generation a session's whole stream lands on its preserved slots, whatever their size",
+      "url": "/community/issues/02107-devshard-during-confirmation-poc-generation-a-sessions-whole/",
+      "file": "02107-devshard-during-confirmation-poc-generation-a-sessions-whole.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: during confirmation PoC generation a session's whole stream lands on its preserved slots, whatever their size\n    <span class=\"issues-number\">#2107</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-10-23 13:03 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: during confirmation PoC generation a session's whole stream lands on its preserved slots, whatever their size\n    <span class=\"issues-number\">#2107</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-10-23 13:03 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>"
+    },
+    "ai_description": "Issue #2107 on devshard now has its first comment, adding a new perspective on the reported problem where a session's entire stream gets placed onto its preserved slots during confirmation PoC generation, regardless of slot size. This discussion is important for refining how data is allocated in the inference network, so check it out and share your thoughts if you've hit similar issues."
+  },
+  {
+    "id": "evt_20261130233227_4072ece6",
+    "timestamp": "2026-11-30T23:32:27.744611+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2268 — Gateway allowlist request — private gateway for personal projects",
+      "url": "/community/issues/02268-gateway-allowlist-request-private-gateway-for-personal-proje/",
+      "file": "02268-gateway-allowlist-request-private-gateway-for-personal-proje.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gateway allowlist request — private gateway for personal projects\n    <span class=\"issues-number\">#2268</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vadsonvads\">@vadsonvads</a> opened 2026-11-14 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gateway allowlist request — private gateway for personal projects\n    <span class=\"issues-number\">#2268</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vadsonvads\">@vadsonvads</a> opened 2026-11-14 17:28 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div"
+    },
+    "ai_description": "Issue #2268 on the gateway allowlist request now has a new comment from the community. The request, opened by @vadsonvads for a private gateway for personal projects, is still open and under discussion, so head over to share your thoughts if you have input on this use case."
+  },
+  {
     "id": "evt_20261129111851_ff4d90fc",
     "timestamp": "2026-11-29T11:18:51.387088+00:00",
     "section": "gonka_docs",
@@ -8237,37 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request to be added as a Gonka broker\n    <span class=\"issues-number\">#1247</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/olkwwuah\">@olkwwuah</a> opened 2026-05-26 07:27 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div"
     },
     "ai_description": "Issue #1247 requesting broker status for @olkwwuah has been closed. The request was not approved, so the community's broker network remains unchanged for now. Thanks to everyone who weighed in on the discussion. New applications are always welcome for review.Issue #1247 requesting broker status for @olkwwuah has been closed. The request was not approved, so the community's broker network remains unchanged for now. Thanks to everyone who weighed in on the discussion. New applications are always welcome for review."
-  },
-  {
-    "id": "evt_20261022192049_c45cfcec",
-    "timestamp": "2026-10-22T19:20:49.448962+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1257 — Request to be added as a Gonka broker",
-      "url": "/community/issues/01257-request-to-be-added-as-a-gonka-broker/",
-      "file": "01257-request-to-be-added-as-a-gonka-broker.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request to be added as a Gonka broker\n    <span class=\"issues-number\">#1257</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/len5ky\">@len5ky</a> opened 2026-05-26 15:37 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</"
-    },
-    "ai_description": "A new closed issue #1257 from @len5ky requested broker status on Gonka. The issue is now closed with one comment, meaning the request has been resolved. Brokers play a key role in the network, so this closure likely signals a decision was made on onboarding. Community members can check the thread for the outcome."
-  },
-  {
-    "id": "evt_20261022192049_4ab4e0e1",
-    "timestamp": "2026-10-22T19:20:49.448974+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1262 — Request to be added as a Gonka broker",
-      "url": "/community/issues/01262-request-to-be-added-as-a-gonka-broker/",
-      "file": "01262-request-to-be-added-as-a-gonka-broker.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request to be added as a Gonka broker\n    <span class=\"issues-number\">#1262</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/anikiyevichm\">@anikiyevichm</a> opened 2026-05-27 16:11 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p"
-    },
-    "ai_description": "New broker application #1262 from @anikiyevichm has been closed after receiving 5 comments from the community. The request to join the Gonka broker network was reviewed and resolved, so no further action is needed on this proposal. Thanks to everyone who weighed in on the discussion.New broker application #1262 from @anikiyevichm has been closed after receiving 5 comments from the community. The request to join the Gonka broker network was reviewed and resolved, so no further action is needed on this proposal. Thanks to everyone who weighed in on the discussion."
   }
 ]
