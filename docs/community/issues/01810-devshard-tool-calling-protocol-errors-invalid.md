@@ -2,7 +2,7 @@
 title: "#1810 — `devshard`: Tool-calling / protocol errors → INVALID"
 source: https://github.com/gonka-ai/gonka/issues/1810
 issue_number: 1810
-synced_at: 2026-11-29T17:59:28Z
+synced_at: 2026-11-30T00:27:51Z
 template: issues-main.html
 ---
 

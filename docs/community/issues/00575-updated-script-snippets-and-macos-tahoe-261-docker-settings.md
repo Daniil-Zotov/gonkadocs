@@ -2,7 +2,7 @@
 title: "#575 — Updated script snippets and MacOS Tahoe 26.1 Docker settings"
 source: https://github.com/gonka-ai/gonka/issues/575
 issue_number: 575
-synced_at: 2026-11-29T18:03:55Z
+synced_at: 2026-11-30T00:30:24Z
 template: issues-main.html
 ---
 

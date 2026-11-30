@@ -2,7 +2,7 @@
 title: "#615 — IBC support, IBC pool"
 source: https://github.com/gonka-ai/gonka/issues/615
 issue_number: 615
-synced_at: 2026-11-29T18:02:49Z
+synced_at: 2026-11-30T00:29:43Z
 template: issues-main.html
 ---
 

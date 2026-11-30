@@ -2,7 +2,7 @@
 title: "#558 — [P2] URLs with `/chat/completions` and `/completions` for Open Router"
 source: https://github.com/gonka-ai/gonka/issues/558
 issue_number: 558
-synced_at: 2026-11-29T18:02:24Z
+synced_at: 2026-11-30T00:29:29Z
 template: issues-main.html
 ---
 
