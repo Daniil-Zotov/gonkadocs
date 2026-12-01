@@ -213,9 +213,9 @@ theme:
   language: en
   logo: images/01-favicon.png      # логотип в шапке (опционально)
   favicon: images/01-favicon.png   # ← это favicon
-  font:
-    text: -apple-system
-    code: ui-monospace
+  # Google Fonts отключены: Geist и DM Mono самостоятся через
+  # @font-face в docs/stylesheets/gonka.css (docs/fonts/*.woff2)
+  font: false
   features:
     - navigation.tabs
     - navigation.sections
@@ -232,21 +232,26 @@ theme:
     - content.tabs.link
     - content.action.edit
     - content.comments
+  # Тёмная схема (gonka.ai) — по умолчанию; светлая — производная.
+  # ВАЖНО: Material JS берёт первый input, чей media совпадает (matchMedia):
+  #   • "(prefers-color-scheme)" в boolean-контексте ЛОЖНО на светлых системах;
+  #   • запись без media партиал превращает в невалидный "(prefers-color-scheme: slate)".
+  # "screen" совпадает всегда → тёмная тема стартует у всех до переключения.
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: white
-      accent: blue
-      toggle:
-        icon: octicons/moon-16
-        name: Switch to dark theme
-    - media: "(prefers-color-scheme: dark)"
+    - media: "screen"
       scheme: slate
       primary: black
-      accent: blue
+      accent: orange
       toggle:
         icon: octicons/sun-16
         name: Switch to light theme
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: orange
+      toggle:
+        icon: octicons/moon-16
+        name: Switch to dark theme
   icon:
     repo: fontawesome/brands/github
     edit: octicons/pencil-16
@@ -281,6 +286,7 @@ extra_css:
   - stylesheets/proposals.css
   - stylesheets/calendar.css
   - stylesheets/activity.css
+  - stylesheets/gonka.css   # стилистика gonka.ai — грузится последним
 
 extra_javascript:
   - scripts/proposals-countdown.js

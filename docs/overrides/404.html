@@ -9,16 +9,29 @@
     margin: 0 auto;
   }
   .error-page h1 {
-    font-size: 4rem;
-    font-weight: 800;
-    margin: 0 0 8px;
+    font-size: 4.5rem;
+    font-weight: 600;
+    margin: 0 0 10px;
     color: var(--md-default-fg-color);
-    letter-spacing: -0.03em;
+    letter-spacing: -0.04em;
+    line-height: 1;
   }
   .error-page .sub {
-    font-size: 1.2rem;
-    color: var(--md-default-fg-color--light);
+    font-family: var(--md-code-font-family);
+    font-size: 0.72rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gk-muted);
     margin: 0 0 32px;
+  }
+  .error-page .sub::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 1px;
+    background: var(--gk-warm);
+    margin: 24px auto 0;
   }
   .error-page p {
     color: var(--md-default-fg-color--light);
@@ -27,15 +40,22 @@
   }
   .error-page .btn {
     display: inline-block;
-    padding: 12px 28px;
-    border-radius: 8px;
-    background: var(--md-primary-fg-color);
-    color: #fff;
-    font-weight: 600;
+    padding: 11px 26px;
+    border: 1px solid var(--gk-line);
+    background: transparent;
+    color: var(--gk-text);
+    font-family: var(--md-code-font-family);
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
     text-decoration: none;
-    transition: opacity 0.2s;
+    transition: border-color 0.2s var(--gk-ease), color 0.2s var(--gk-ease);
   }
-  .error-page .btn:hover { opacity: 0.85; }
+  .error-page .btn:hover {
+    border-color: var(--gk-warm);
+    color: var(--gk-warm);
+  }
 </style>
 
 <div class="error-page">

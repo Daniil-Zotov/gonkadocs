@@ -40,10 +40,10 @@
     display: inline-block;
     width: 9px;
     height: 9px;
-    border-radius: 2px;
+    border-radius: 0;
   }
-  .dot--upcoming  { background: #9ec7f7; }
-  .dot--past      { background: #2f6fd6; }
+  .dot--upcoming  { background: #bbbfff; }
+  .dot--past      { background: #3e405d; }
   .dot--expected  { background: #c6c6c8; }
   .dot--published { background: #2ea043; }
   .dot--overdue   { background: #d1242f; }
@@ -114,7 +114,7 @@
   }
 
   .rpt-cell {
-    border: 1px solid #c8c8c8;
+    border: 1px solid var(--gk-line);
     min-height: 92px;
     padding: 4px;
     display: flex;
@@ -124,9 +124,9 @@
   }
 
   .rpt-cell--today {
-    background: rgba(9, 105, 218, 0.05);
+    background: rgba(255, 112, 41, 0.08);
   }
-  .rpt-cell--today .rpt-daynum { color: #cf222e; font-weight: 800; }
+  .rpt-cell--today .rpt-daynum { color: var(--gk-warm); font-weight: 800; }
 
   .rpt-daynum {
     font-size: 0.68rem;
@@ -142,7 +142,7 @@
     font-size: 0.6rem;
     line-height: 1.25;
     padding: 2px 4px;
-    border-radius: 3px;
+    border-radius: 0;
     text-decoration: none;
     color: var(--md-default-fg-color);
     overflow: hidden;
@@ -153,8 +153,8 @@
   .rpt-ev .ev-title { display: block; }
   .rpt-ev .ev-time { color: inherit; opacity: 0.7; font-size: 0.55rem; }
 
-  .rpt-ev--upcoming  { background: #9ec7f7; color: #14406b; }
-  .rpt-ev--past      { background: #2b6fd6cc; color: #ffffff; }
+  .rpt-ev--upcoming  { background: #bbbfff; color: #0c0c0c; }
+  .rpt-ev--past      { background: #3e405dcc; color: #dedff2; }
   .rpt-ev--expected  { background: #e7e7e8; color: #6b6b6d; }
   .rpt-ev--published { background: #2ea043cc; color: #ffffff; }
   .rpt-ev--overdue   { background: #d1242fcc; color: #ffffff; }

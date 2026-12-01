@@ -67,42 +67,71 @@
   'network_upgrade':  'Upgrade',
   'network_event':    'Event'
 } %}
-{% set cal_cats = {
-  'governance': '#0969da',
-  'community':  '#1a7f37',
-  'committee':  '#8250df',
-  'network':    '#9a6700'
-} %}
-
+{# цвета категорий задаются CSS-классами gk-cat-* (см. <style> ниже) #}
 <style>
+  /* ── hero в стилистике gonka.ai ─────────────────────── */
+
   .hero {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 80px 20px 40px;
+    padding: 80px 20px 48px;
     text-align: center;
     background: var(--md-default-bg-color);
   }
 
   .hero img {
-    width: 80px;
+    width: 72px;
     margin-bottom: 24px;
   }
 
+  /* моно-uppercase eyebrow, как лейблы gonka.ai */
+  .gk-eyebrow {
+    font-family: var(--md-code-font-family);
+    font-size: 0.66rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--gk-warm);
+    margin: 0 0 14px;
+  }
+
   .hero h1 {
-    font-size: 2.8rem;
-    font-weight: 700;
+    font-size: 2.9rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
     margin: 0 0 16px;
     color: var(--md-default-fg-color);
   }
 
   .hero p {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     color: var(--md-default-fg-color--light);
     max-width: 560px;
     margin: 0 0 40px;
     line-height: 1.6;
+  }
+
+  /* прорисовка волосяной линии — фирменная анимация gonka.ai */
+  .hero::after {
+    content: "";
+    display: block;
+    width: 72px;
+    height: 1px;
+    background: var(--gk-warm);
+    margin-top: 8px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero::after {
+      animation: gk-draw 1.4s var(--gk-ease) 0.2s both;
+    }
+  }
+
+  @keyframes gk-draw {
+    from { width: 0; }
+    to   { width: 72px; }
   }
 
   [data-md-color-scheme="slate"] .hero > img {
@@ -137,13 +166,18 @@
   }
 
   .home-section-link {
-    font-size: 0.82rem;
+    font-family: var(--md-code-font-family);
+    font-size: 0.66rem;
     font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
     text-decoration: none;
     white-space: nowrap;
+    transition: color 0.2s var(--gk-ease);
   }
 
   .home-section-link:hover {
+    color: var(--gk-warm);
     text-decoration: underline;
   }
 
@@ -158,7 +192,7 @@
 
   .home-cal {
     border: 1px solid var(--md-default-fg-color--lightest);
-    border-radius: 8px;
+    border-radius: 0;
     background: var(--md-code-bg-color);
     overflow: hidden;
   }
@@ -172,6 +206,7 @@
   }
 
   .home-cal-day {
+    font-family: var(--md-code-font-family);
     font-size: 0.62rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -200,11 +235,18 @@
   }
 
   .home-cal-event-type {
+    font-family: var(--md-code-font-family);
     font-size: 0.5rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
   }
+
+  /* категории событий — через --gk-* токены (адаптируются к схеме) */
+  .gk-cat-governance { color: var(--gk-cool); }
+  .gk-cat-community  { color: var(--gk-warm); }
+  .gk-cat-committee  { color: var(--gk-violet); }
+  .gk-cat-network    { color: var(--gk-amber); }
 
   .home-cal-event-cat {
     font-size: 0.48rem;
@@ -253,7 +295,7 @@
     display: inline-block;
     padding: 0.05em 0.35em;
     border: 1px solid var(--md-default-fg-color--lightest);
-    border-radius: 3px;
+    border-radius: 0;
     font-size: 0.48rem;
     font-weight: 600;
     text-transform: uppercase;
@@ -275,10 +317,10 @@
     gap: 3px;
     padding: 6px 12px;
     border: 1px solid var(--md-default-fg-color--lightest);
-    border-radius: 8px;
+    border-radius: 0;
     background: var(--md-code-bg-color);
     text-decoration: none;
-    transition: border-color 0.15s;
+    transition: border-color 0.2s var(--gk-ease);
   }
 
   a.home-card:hover {
@@ -315,7 +357,7 @@
   .home-chip .dot {
     width: 8px;
     height: 8px;
-    border-radius: 50%;
+    border-radius: 0;
     display: inline-block;
   }
 
@@ -323,7 +365,7 @@
 
   .home-pool-list {
     border: 1px solid var(--md-default-fg-color--lightest);
-    border-radius: 8px;
+    border-radius: 0;
     background: var(--md-code-bg-color);
     overflow: hidden;
   }
@@ -356,9 +398,10 @@
   }
 
   .home-pool-bal {
+    font-family: var(--md-code-font-family);
     font-size: 0.82rem;
     font-weight: 600;
-    color: var(--md-accent-fg-color, #5468ff);
+    color: var(--md-accent-fg-color);
     white-space: nowrap;
     text-align: right;
   }
@@ -416,14 +459,14 @@
     font-family: var(--md-code-font-family);
     background: var(--md-code-bg-color);
     padding: 0.12em 0.35em;
-    border-radius: 3px;
+    border-radius: 0;
     font-size: 0.78em;
   }
 
   .home-readme pre {
     background: var(--md-code-bg-color);
     border: 1px solid var(--md-default-fg-color--lightest);
-    border-radius: 8px;
+    border-radius: 0;
     padding: 0.75rem 1rem;
     overflow-x: auto;
     margin: 0.6em 0;
@@ -460,7 +503,7 @@
   .home-readme blockquote {
     margin: 0.6em 0;
     padding: 0.1em 0.9em;
-    border-left: 3px solid var(--md-default-fg-color--lightest);
+    border-left: 2px solid var(--gk-warm);
     color: var(--md-default-fg-color--light);
   }
 
@@ -483,6 +526,7 @@
 
 <section class="hero">
   <img src="{{ config.site_url }}images/01-favicon.png" alt="Gonka logo">
+  <div class="gk-eyebrow">Decentralized AI Inference Network</div>
   <h1>Gonka Docs</h1>
   <p>Gonka.ai &amp; Community documentations</p>
   <img src="{{ config.site_url }}images/ai-freandly.png" alt="AI Friendly Documentation" style="max-width: 680px; width: 100%; margin: 32px 0 48px;">
@@ -507,10 +551,9 @@
               <div class="home-cal-day">{{ e._when }}</div>
           {% endif %}
           {% set ttype = cal_types.get(e.type, e.type|replace('_', ' ')|title) %}
-            {% set ccat = cal_cats.get(e.category, '#24292f') %}
             <div class="home-cal-event">
               <div class="home-cal-event-header">
-                <span class="home-cal-event-type" style="color:{{ ccat }}">{{ ttype }}</span>
+                <span class="home-cal-event-type gk-cat-{{ e.category }}">{{ ttype }}</span>
                 <span class="home-cal-event-cat">{{ e.category }}</span>
                 {% if e.time %}<span class="home-cal-event-time">{{ e.time }}</span>{% endif %}
               </div>

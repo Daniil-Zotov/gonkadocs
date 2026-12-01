@@ -1,0 +1,411 @@
+/* =====================================================================
+   GONKA DESIGN SYSTEM — стилистика gonka.ai
+   ---------------------------------------------------------------------
+   Слой эстетики поверх токенов (github.css). Подключается ПОСЛЕДНИМ
+   в extra_css, поэтому выигрывает каскад у остальных файлов.
+
+   Ключевые признаки стилистики gonka.ai:
+     • тёмная тема #0c0c0c / #1e1e24, поверхности #2b2d42
+     • акценты: тёплый #ff7029 и холодный #bbbfff
+     • волосяные линии 1px #3e405d вместо теней и градиентов
+     • border-radius: 0 у всех компонентов
+     • заголовки PP Mori → здесь Geist (open-source фолбэк gonka.ai)
+     • моно-лейблы uppercase +0.04em (DM Mono — второй фолбэк gonka.ai)
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   1. ШРИФТЫ — self-hosted (SIL OFL). Geist и DM Mono — родные фолбэки
+      gonka.ai (PP Mori и ABC Monument Grotesk Mono — коммерческие).
+   --------------------------------------------------------------------- */
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-var-latin-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-var-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-italic-var-latin-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("../fonts/geist-italic-var-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("../fonts/dmmono-400-latin-ext.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("../fonts/dmmono-400-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("../fonts/dmmono-500-latin-ext.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("../fonts/dmmono-500-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------------------------------------------------------------------
+   2. ТОКЕНЫ — тёмная палитра gonka.ai как значения по умолчанию
+   --------------------------------------------------------------------- */
+:root {
+  --gk-bg: #0c0c0c;          /* --b-primary  */
+  --gk-bg-2: #1e1e24;        /* --b-secondary */
+  --gk-surface: #2b2d42;     /* --b-surface  */
+  --gk-surface-alt: #24253a; /* --b-surface-alt */
+  --gk-line: #3e405d;        /* --s-subtle: волосяные линии */
+  --gk-text: #dedff2;        /* --t-primary */
+  --gk-muted: #b0b2cc;       /* --t-muted   */
+  --gk-warm: #ff7029;        /* --warm      */
+  --gk-warm-fill: #ff7029;   /* заливка кнопок (с тёмным текстом) */
+  --gk-warm-dark: #731700;   /* --warm-dark */
+  --gk-cool: #bbbfff;        /* --cool      */
+  --gk-amber: #d9a13b;       /* функциональный: warning */
+  --gk-red: #e5534b;         /* функциональный: danger  */
+  --gk-violet: #b9a8ff;      /* функциональный: example */
+  --gk-deco: rgba(222, 223, 242, 0.35); /* подчёркивание ссылок 40% */
+  --gk-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Светлая схема — производная: фон-«бумага», чернила #2b2d42 (--t-dark) */
+[data-md-color-scheme="default"] {
+  --gk-bg: #ffffff;
+  --gk-bg-2: #f4f5fa;
+  --gk-surface: #eceef6;
+  --gk-surface-alt: #e9ebf5;
+  --gk-line: #d9dbe8;
+  --gk-text: #2b2d42;
+  --gk-muted: #5f6280;
+  --gk-warm: #c2410c;        /* затемнённый для контраста на белом */
+  --gk-warm-fill: #ff7029;
+  --gk-cool: #464bc4;
+  --gk-amber: #9a6700;
+  --gk-red: #cf222e;
+  --gk-violet: #8250df;
+  --gk-deco: rgba(43, 45, 66, 0.35);
+}
+
+/* ---------------------------------------------------------------------
+   3. ГЕОМЕТРИЯ — border-radius: 0 у всего (фирменный признак gonka.ai)
+   --------------------------------------------------------------------- */
+.md-typeset code,
+.md-typeset pre,
+.md-typeset pre > code,
+.md-typeset .highlight pre,
+.md-typeset kbd,
+.md-typeset .md-button,
+.md-typeset .card,
+.md-typeset .grid > .card,
+.md-typeset .grid.cards > :is(ul, ol) > li,
+.md-typeset .admonition,
+.md-typeset details,
+.md-typeset table:not([class]),
+.md-typeset .md-tag,
+.md-typeset .tabbed-content,
+.md-clipboard,
+.md-code__button,
+.md-search__form,
+.md-search__output,
+.md-search__scrollwrap,
+.md-search-result article,
+.md-select__inner,
+.md-select__list,
+.md-version__list,
+.md-tooltip,
+.md-dialog,
+.md-banner,
+.md-top {
+  border-radius: 0 !important;
+}
+
+/* ---------------------------------------------------------------------
+   4. ВЫДЕЛЕНИЕ ТЕКСТА — тёплый акцент
+   --------------------------------------------------------------------- */
+::selection {
+  background: var(--gk-warm-fill);
+  color: #0c0c0c;
+}
+
+/* ---------------------------------------------------------------------
+   5. ССЫЛКИ — тонкое подчёркивание 40% (как на gonka.ai)
+   --------------------------------------------------------------------- */
+.md-typeset a:not(.md-button):not(.md-icon) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--gk-deco);
+  transition: text-decoration-color 0.2s var(--gk-ease);
+}
+.md-typeset a:not(.md-button):not(.md-icon):hover {
+  text-decoration-color: currentColor;
+}
+
+/* ---------------------------------------------------------------------
+   6. ЗАГОЛОВКИ — плотный трекинг PP Mori / Geist
+   --------------------------------------------------------------------- */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-family: var(--md-text-font-family);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.md-typeset h1 { letter-spacing: -0.02em; }
+
+/* ---------------------------------------------------------------------
+   7. ШАПКА И ТАБЫ — моно-uppercase, компактная шапка 3rem
+   --------------------------------------------------------------------- */
+.md-header__title {
+  font-family: var(--md-text-font-family);
+  letter-spacing: -0.01em;
+}
+.md-header__button:hover,
+.md-header__button:focus-visible {
+  color: var(--gk-warm);
+  opacity: 1;
+}
+.md-tabs__link {
+  font-family: var(--md-code-font-family);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.md-tabs__link:hover,
+.md-tabs__link--active {
+  color: var(--gk-warm);
+}
+
+/* ---------------------------------------------------------------------
+   8. САЙДБАР — заголовки секций как моно-лейблы gonka.ai
+   --------------------------------------------------------------------- */
+.md-sidebar--primary .md-nav__title,
+.md-sidebar--primary .md-nav__item--section > .md-nav__link {
+  font-family: var(--md-code-font-family);
+  font-size: 0.58rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gk-muted);
+}
+
+/* ---------------------------------------------------------------------
+   9. КОД — тёмная поверхность #1e1e24 + волосяная рамка
+   --------------------------------------------------------------------- */
+.md-typeset code {
+  border: 1px solid var(--gk-line);
+  padding: 0.08em 0.3em;
+}
+.md-typeset pre > code {
+  border: 0; /* рамка на самом блоке pre */
+}
+.md-typeset pre,
+.md-typeset .highlight pre {
+  border: 1px solid var(--gk-line);
+}
+.md-code__button:hover,
+.md-clipboard:hover {
+  color: var(--gk-warm);
+}
+
+/* ---------------------------------------------------------------------
+   10. ТАБЛИЦЫ — моно-uppercase шапка
+   --------------------------------------------------------------------- */
+.md-typeset table:not([class]) th {
+  font-family: var(--md-code-font-family);
+  font-size: 0.66em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gk-muted);
+}
+
+/* ---------------------------------------------------------------------
+   11. ADMONITIONS — волосяная рамка + функциональный цвет слева
+   --------------------------------------------------------------------- */
+.md-typeset .admonition,
+.md-typeset details {
+  border: 1px solid var(--gk-line);
+  border-left: 2px solid var(--gk-warm);
+  background: var(--gk-bg-2);
+  box-shadow: none;
+}
+.md-typeset .admonition.note,
+.md-typeset details.note,
+.md-typeset .admonition.info,
+.md-typeset details.info,
+.md-typeset .admonition.abstract,
+.md-typeset details.abstract { border-left-color: var(--gk-cool); }
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip,
+.md-typeset .admonition.success,
+.md-typeset details.success { border-left-color: var(--gk-warm); }
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning,
+.md-typeset .admonition.attention,
+.md-typeset details.attention { border-left-color: var(--gk-amber); }
+
+.md-typeset .admonition.danger,
+.md-typeset details.danger,
+.md-typeset .admonition.failure,
+.md-typeset details.failure,
+.md-typeset .admonition.bug,
+.md-typeset details.bug { border-left-color: var(--gk-red); }
+
+.md-typeset .admonition.example,
+.md-typeset details.example { border-left-color: var(--gk-violet); }
+
+.md-typeset .admonition.quote,
+.md-typeset details.quote { border-left-color: var(--gk-muted); }
+
+/* ---------------------------------------------------------------------
+   12. CONTENT-TABS — моно-uppercase подписи
+   --------------------------------------------------------------------- */
+.md-typeset .tabbed-labels > label {
+  font-family: var(--md-code-font-family);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.md-typeset .tabbed-labels > label:hover {
+  color: var(--gk-warm);
+}
+
+/* ---------------------------------------------------------------------
+   13. КНОПКИ — квадратные, моно, hairline; primary — тёплая заливка
+   --------------------------------------------------------------------- */
+.md-typeset .md-button {
+  font-family: var(--md-code-font-family);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--gk-line);
+  background: transparent;
+  color: var(--gk-text);
+  text-decoration: none;
+  transition: border-color 0.2s var(--gk-ease), color 0.2s var(--gk-ease),
+    background-color 0.2s var(--gk-ease);
+}
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus-visible {
+  background: transparent;
+  color: var(--gk-warm);
+  border-color: var(--gk-warm);
+}
+.md-typeset .md-button--primary {
+  background: var(--gk-warm-fill);
+  border-color: var(--gk-warm-fill);
+  color: #0c0c0c;
+}
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus-visible {
+  background: #e05a15;
+  border-color: #e05a15;
+  color: #0c0c0c;
+}
+
+/* ---------------------------------------------------------------------
+   14. ПРОЧЕЕ — kbd, теги, banner, кнопка «наверх», поиск, grid-cards
+   --------------------------------------------------------------------- */
+.md-typeset kbd {
+  border: 1px solid var(--gk-line);
+  background: var(--gk-bg-2);
+  box-shadow: none;
+}
+.md-typeset .md-tag {
+  font-family: var(--md-code-font-family);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--gk-line);
+  background: transparent;
+}
+.md-banner {
+  border-bottom: 1px solid var(--gk-line);
+  background: var(--gk-bg-2);
+}
+.md-top {
+  border: 1px solid var(--gk-line);
+  background: var(--gk-bg-2);
+  box-shadow: none;
+}
+.md-top:hover {
+  background: var(--gk-surface);
+  color: var(--gk-warm);
+}
+.md-search__output {
+  border-top: 1px solid var(--gk-line);
+}
+.md-search-result article:hover {
+  background: var(--gk-surface-alt);
+}
+.md-typeset .grid > .card,
+.md-typeset .grid.cards > :is(ul, ol) > li {
+  border: 1px solid var(--gk-line);
+  background: var(--gk-bg-2);
+  transition: border-color 0.2s var(--gk-ease);
+}
+.md-typeset .grid > .card:hover,
+.md-typeset .grid.cards > :is(ul, ol) > li:hover {
+  border-color: var(--gk-warm);
+}
+
+/* Фокус — тёплая квадратная рамка */
+.md-typeset a:focus-visible,
+.md-typeset .md-button:focus-visible,
+.md-header__button:focus-visible,
+.md-tabs__link:focus-visible,
+.md-nav__link:focus-visible {
+  outline: 1px solid var(--gk-warm);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------------
+   15. REDUCED MOTION — глобальный предохранитель
+   --------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

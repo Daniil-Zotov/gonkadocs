@@ -117,13 +117,13 @@
 }
 
 .issues-label--default {
-  background-color: #d0d7de;
-  color: #24292f;
+  background-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color);
 }
 
 [data-md-color-scheme="slate"] .issues-label--default {
-  background-color: #3d444d;
-  color: #c9d1d9;
+  background-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
   border-color: rgba(240, 246, 252, 0.1);
 }
 
@@ -264,13 +264,13 @@
 .issues-label[data-color="1d76db"]  { background: #1d76db; color: #fff; }
 .issues-label[data-color="0052cc"]  { background: #0052cc; color: #fff; }
 .issues-label[data-color="5319e7"]  { background: #5319e7; color: #fff; }
-.issues-label[data-color="e4e669"]  { background: #e4e669; color: #24292f; }
-.issues-label[data-color="fbca04"]  { background: #fbca04; color: #24292f; }
-.issues-label[data-color="c5def5"]  { background: #c5def5; color: #24292f; }
-.issues-label[data-color="bfdadc"]  { background: #bfdadc; color: #24292f; }
-.issues-label[data-color="d4c5f9"]  { background: #d4c5f9; color: #24292f; }
-.issues-label[data-color="f9d0c4"]  { background: #f9d0c4; color: #24292f; }
-.issues-label[data-color="ededed"]  { background: #ededed; color: #24292f; }
+.issues-label[data-color="e4e669"]  { background: #e4e669; color: var(--md-default-fg-color); }
+.issues-label[data-color="fbca04"]  { background: #fbca04; color: var(--md-default-fg-color); }
+.issues-label[data-color="c5def5"]  { background: #c5def5; color: var(--md-default-fg-color); }
+.issues-label[data-color="bfdadc"]  { background: #bfdadc; color: var(--md-default-fg-color); }
+.issues-label[data-color="d4c5f9"]  { background: #d4c5f9; color: var(--md-default-fg-color); }
+.issues-label[data-color="f9d0c4"]  { background: #f9d0c4; color: var(--md-default-fg-color); }
+.issues-label[data-color="ededed"]  { background: #ededed; color: var(--md-default-fg-color); }
 
 /* == 9. Sidebar labels ======================================= */
 .md-nav--primary .issues-label-nav {

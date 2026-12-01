@@ -36,12 +36,12 @@
 
 .prop-voting {
   background: #ddf4ff;
-  color: #0969da;
+  color: var(--gk-cool);
 }
 
 [data-md-color-scheme="slate"] .prop-voting {
   background: #0a2a3a;
-  color: #58a6ff;
+  color: var(--gk-cool);
 }
 
 .prop-deposit {
@@ -51,7 +51,7 @@
 
 [data-md-color-scheme="slate"] .prop-deposit {
   background: #2a2a0a;
-  color: #d29922;
+  color: var(--gk-amber);
 }
 
 /* ── Filter bar ────────────────────────────────────────────── */
@@ -286,7 +286,7 @@
 
 [data-md-color-scheme="slate"] .prop-tally-yes { background: #3fb950; }
 [data-md-color-scheme="slate"] .prop-tally-no { background: #f85149; }
-[data-md-color-scheme="slate"] .prop-tally-veto { background: #d29922; }
+[data-md-color-scheme="slate"] .prop-tally-veto { background: var(--gk-amber); }
 [data-md-color-scheme="slate"] .prop-tally-abstain { background: #6e6e6e; }
 
 .prop-tally-stats {
@@ -304,7 +304,7 @@
 
 [data-md-color-scheme="slate"] .prop-tally-yes-text { color: #3fb950; }
 [data-md-color-scheme="slate"] .prop-tally-no-text { color: #f85149; }
-[data-md-color-scheme="slate"] .prop-tally-veto-text { color: #d29922; }
+[data-md-color-scheme="slate"] .prop-tally-veto-text { color: var(--gk-amber); }
 [data-md-color-scheme="slate"] .prop-tally-abstain-text { color: #8b949e; }
 
 .prop-tally-total-text { color: var(--md-default-fg-color--light); font-size: 0.9em; }
@@ -523,11 +523,11 @@
 
 .qs-stat.passed .qs-num { color: #1a7f37; }
 .qs-stat.rejected .qs-num { color: #cf222e; }
-.qs-stat.failed .qs-num { color: #9a6700; }
+.qs-stat.failed .qs-num { color: var(--gk-amber); }
 
 [data-md-color-scheme="slate"] .qs-stat.passed .qs-num { color: #3fb950; }
 [data-md-color-scheme="slate"] .qs-stat.rejected .qs-num { color: #f85149; }
-[data-md-color-scheme="slate"] .qs-stat.failed .qs-num { color: #d29922; }
+[data-md-color-scheme="slate"] .qs-stat.failed .qs-num { color: var(--gk-amber); }
 
 /* Categories — very compact */
 .qs-categories {
@@ -629,12 +629,12 @@ h2#full-proposal {
   font-size: 11px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: #0969da;
+  color: var(--gk-cool);
   line-height: 1.4;
 }
 
 [data-md-color-scheme="slate"] .prop-vote-countdown {
-  color: #58a6ff;
+  color: var(--gk-cool);
 }
 
 .prop-vote-countdown.ended {
@@ -741,7 +741,7 @@ h2#full-proposal {
 
 [data-md-color-scheme="slate"] .prop-voter-option.prop-vote-veto {
   background: #2a2a0a;
-  color: #d29922;
+  color: var(--gk-amber);
 }
 
 [data-md-color-scheme="slate"] .prop-voter-option.prop-vote-abstain {

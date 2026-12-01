@@ -32,7 +32,7 @@
           {% set accent  = item.accent | d("indigo", true) %}
           {% set media   = item.media | d("(prefers-color-scheme: " ~ scheme ~ ")", true) %}
           {% set label   = item.toggle.name | d(scheme, true) %}
-      <input class="md-option" data-md-color-media="{{ media }}" data-md-color-scheme="{{ scheme | replace(' ', '-') }}" data-md-color-primary="{{ primary | replace(' ', '-') }}" data-md-color-accent="{{ accent | replace(' ', '-') }}" aria-label="{{ label }}" type="radio" name="__palette" id="__palette_{{ loop.index0 }}">
+      <input class="md-option" data-md-color-media="{{ media }}" data-md-color-scheme="{{ scheme | replace(' ', '-') }}" data-md-color-primary="{{ primary | replace(' ', '-') }}" data-md-color-accent="{{ accent | replace(' ', '-') }}" aria-label="{{ label }}" type="radio" name="__palette" id="__palette_{{ loop.index0 }}" {% if loop.first %}checked{% endif %}>
           {% if item.toggle %}
       <label class="md-header__button md-icon" title="{{ label }}" for="__palette_{{ (loop.index0 + 1) % (palette | length) }}" hidden>
         {% include ".icons/" ~ item.toggle.icon ~ ".svg" %}

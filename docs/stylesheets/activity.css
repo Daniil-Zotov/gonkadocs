@@ -109,15 +109,15 @@
 
 .af-event-dot.new             { background: #1a7f37; }
 .af-event-dot.deleted         { background: #cf222e; }
-.af-event-dot.updated         { background: #0969da; }
-.af-event-dot.status_changed  { background: #9a6700; }
-.af-event-dot.quorum_reached  { background: #8250df; }
+.af-event-dot.updated         { background: var(--gk-cool); }
+.af-event-dot.status_changed  { background: var(--gk-amber); }
+.af-event-dot.quorum_reached  { background: var(--gk-violet); }
 
 [data-md-color-scheme="slate"] .af-event-dot.new             { background: #3fb950; }
 [data-md-color-scheme="slate"] .af-event-dot.deleted         { background: #f85149; }
-[data-md-color-scheme="slate"] .af-event-dot.updated         { background: #58a6ff; }
-[data-md-color-scheme="slate"] .af-event-dot.status_changed  { background: #d29922; }
-[data-md-color-scheme="slate"] .af-event-dot.quorum_reached  { background: #bc8cff; }
+[data-md-color-scheme="slate"] .af-event-dot.updated         { background: var(--gk-cool); }
+[data-md-color-scheme="slate"] .af-event-dot.status_changed  { background: var(--gk-amber); }
+[data-md-color-scheme="slate"] .af-event-dot.quorum_reached  { background: var(--gk-violet); }
 
 .af-event-card {
   font-size: 0.6rem;
@@ -141,15 +141,15 @@
 
 .af-event-action.new             { color: #1a7f37; }
 .af-event-action.deleted         { color: #cf222e; }
-.af-event-action.updated         { color: #0969da; }
-.af-event-action.status_changed  { color: #9a6700; }
-.af-event-action.quorum_reached  { color: #8250df; }
+.af-event-action.updated         { color: var(--gk-cool); }
+.af-event-action.status_changed  { color: var(--gk-amber); }
+.af-event-action.quorum_reached  { color: var(--gk-violet); }
 
 [data-md-color-scheme="slate"] .af-event-action.new             { color: #3fb950; }
 [data-md-color-scheme="slate"] .af-event-action.deleted         { color: #f85149; }
-[data-md-color-scheme="slate"] .af-event-action.updated         { color: #58a6ff; }
-[data-md-color-scheme="slate"] .af-event-action.status_changed  { color: #d29922; }
-[data-md-color-scheme="slate"] .af-event-action.quorum_reached  { color: #bc8cff; }
+[data-md-color-scheme="slate"] .af-event-action.updated         { color: var(--gk-cool); }
+[data-md-color-scheme="slate"] .af-event-action.status_changed  { color: var(--gk-amber); }
+[data-md-color-scheme="slate"] .af-event-action.quorum_reached  { color: var(--gk-violet); }
 
 .af-event-section {
   font-size: 0.55rem;
@@ -195,8 +195,8 @@
 .af-status-badge.passed    { border-color: #1a7f37; color: #1a7f37; }
 .af-status-badge.rejected  { border-color: #cf222e; color: #cf222e; }
 .af-status-badge.failed    { border-color: #cf222e; color: #cf222e; }
-.af-status-badge.voting    { border-color: #9a6700; color: #9a6700; }
-.af-status-badge.deposit   { border-color: #0969da; color: #0969da; }
+.af-status-badge.voting    { border-color: var(--gk-amber); color: var(--gk-amber); }
+.af-status-badge.deposit   { border-color: var(--gk-cool); color: var(--gk-cool); }
 .af-status-badge.active    { border-color: #1a7f37; color: #1a7f37; }
 .af-status-badge.expired   { border-color: var(--md-default-fg-color--light); color: var(--md-default-fg-color--light); }
 .af-status-badge.open      { border-color: #1a7f37; color: #1a7f37; }
@@ -205,8 +205,8 @@
 [data-md-color-scheme="slate"] .af-status-badge.passed    { border-color: #3fb950; color: #3fb950; }
 [data-md-color-scheme="slate"] .af-status-badge.rejected  { border-color: #f85149; color: #f85149; }
 [data-md-color-scheme="slate"] .af-status-badge.failed    { border-color: #f85149; color: #f85149; }
-[data-md-color-scheme="slate"] .af-status-badge.voting    { border-color: #d29922; color: #d29922; }
-[data-md-color-scheme="slate"] .af-status-badge.deposit   { border-color: #58a6ff; color: #58a6ff; }
+[data-md-color-scheme="slate"] .af-status-badge.voting    { border-color: var(--gk-amber); color: var(--gk-amber); }
+[data-md-color-scheme="slate"] .af-status-badge.deposit   { border-color: var(--gk-cool); color: var(--gk-cool); }
 [data-md-color-scheme="slate"] .af-status-badge.active    { border-color: #3fb950; color: #3fb950; }
 [data-md-color-scheme="slate"] .af-status-badge.open      { border-color: #3fb950; color: #3fb950; }
 

@@ -75,11 +75,11 @@
   var CALENDAR_DIR = BASE + '/community/calendar/';
 
   var CATEGORY_COLORS = {
-    governance:      '#0969da',
+    governance:      'var(--gk-cool)',
     community:       '#1a7f37',
-    committee:       '#8250df',
-    network:         '#9a6700',
-    network_updates: '#bc4c00',
+    committee:       'var(--gk-violet)',
+    network:         'var(--gk-amber)',
+    network_updates: 'var(--gk-warm)',
   };
 
   var MONTHS = [
@@ -342,7 +342,7 @@
   }
 
   function eventHTML(e) {
-    var color = CATEGORY_COLORS[e.category] || '#24292f';
+    var color = CATEGORY_COLORS[e.category] || 'var(--gk-muted)';
     var tLabel = typeLabel(e.type);
     var timeStr = fmtLocalTime(e.time);
     var s = '';

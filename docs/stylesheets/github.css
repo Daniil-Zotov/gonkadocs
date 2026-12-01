@@ -1,102 +1,124 @@
 /* =====================================================================
-   GitHub Primer Theme for MkDocs Material — Compact Edition
-   Палитра: https://primer.style/foundations/color
+   TOKEN LAYER — палитра gonka.ai для MkDocs Material
+   ---------------------------------------------------------------------
+   Тёмная схема (slate) = точные токены gonka.ai:
+     фон #0c0c0c / #1e1e24, поверхности #2b2d42, линии #3e405d,
+     текст #dedff2 / #b0b2cc, акценты #ff7029 (warm) и #bbbfff (cool).
+   Светлая схема (default) — производная: фон-«бумага», чернила #2b2d42.
+
+   Геометрия (radius:0), типографика и компоненты — в gonka.css.
    ===================================================================== */
 
 /* ---------- ШРИФТЫ ---------- */
 :root {
   --md-text-font-family:
-    -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial,
-    sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    "Geist", "PP Mori", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji";
   --md-code-font-family:
-    ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono",
-    monospace;
-  --md-sidebar-width: 18rem;   /* ← добавить (дефолт ~12.1rem) */
-
+    "DM Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+  --md-sidebar-width: 18rem;
 }
 
 /* =====================================================================
-   СВЕТЛАЯ ТЕМА — Primer Light
+   ТЁМНАЯ СХЕМА — по умолчанию (gonka.ai тёмный)
+   ===================================================================== */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #0c0c0c;
+  --md-default-bg-color--light: #1e1e24;
+  --md-default-bg-color--lighter: #24253a;
+  --md-default-bg-color--lightest: #2b2d42;
+
+  --md-default-fg-color: #dedff2;
+  --md-default-fg-color--light: #b0b2cc;
+  --md-default-fg-color--lighter: #8b8eae;
+  --md-default-fg-color--lightest: #3e405d;
+
+  --md-primary-fg-color: #0c0c0c;
+  --md-primary-fg-color--light: #1e1e24;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: #dedff2;
+  --md-primary-bg-color--light: #b0b2cc;
+
+  --md-accent-fg-color: #ff7029;
+  --md-accent-fg-color--transparent: rgba(255, 112, 41, 0.12);
+  --md-accent-bg-color: #0c0c0c;
+
+  --md-typeset-a-color: #bbbfff;
+
+  --md-code-bg-color: #1e1e24;
+  --md-code-fg-color: #dedff2;
+  --md-code-hl-color: rgba(255, 112, 41, 0.14);
+  --md-code-hl-number-color: #ffab7e;
+  --md-code-hl-special-color: #bbbfff;
+  --md-code-hl-function-color: #dedff2;
+  --md-code-hl-constant-color: #ffab7e;
+  --md-code-hl-keyword-color: #bbbfff;
+  --md-code-hl-string-color: #ff9d63;
+  --md-code-hl-name-color: #dedff2;
+  --md-code-hl-operator-color: #b0b2cc;
+  --md-code-hl-punctuation-color: #8b8eae;
+  --md-code-hl-comment-color: #6f7290;
+  --md-code-hl-generic-color: #b0b2cc;
+  --md-code-hl-variable-color: #dedff2;
+
+  --md-footer-bg-color: #0c0c0c;
+  --md-footer-fg-color: #b0b2cc;
+  --md-footer-fg-color--light: #dedff2;
+  --md-footer-fg-color--lighter: #8b8eae;
+}
+
+/* =====================================================================
+   СВЕТЛАЯ СХЕМА — производная палитра
    ===================================================================== */
 [data-md-color-scheme="default"] {
   --md-default-bg-color: #ffffff;
-  --md-default-bg-color--light: #f6f8fa;
-  --md-default-fg-color: #1f2328;
-  --md-default-fg-color--light: #59636e;
-  --md-default-fg-color--lighter: #818b98;
-  --md-default-fg-color--lightest: #d1d9e0;
+  --md-default-bg-color--light: #f4f5fa;
+  --md-default-bg-color--lighter: #eceef6;
+  --md-default-bg-color--lightest: #e2e4ef;
+
+  --md-default-fg-color: #2b2d42;
+  --md-default-fg-color--light: #5f6280;
+  --md-default-fg-color--lighter: #8a8dab;
+  --md-default-fg-color--lightest: #d9dbe8;
 
   --md-primary-fg-color: #ffffff;
-  --md-primary-fg-color--light: #f6f8fa;
-  --md-primary-fg-color--dark: #d1d9e0;
-  --md-primary-bg-color: #1f2328;
-  --md-primary-bg-color--light: #59636e;
+  --md-primary-fg-color--light: #f4f5fa;
+  --md-primary-fg-color--dark: #e2e4ef;
+  --md-primary-bg-color: #2b2d42;
+  --md-primary-bg-color--light: #5f6280;
 
-  --md-accent-fg-color: #0969da;
-  --md-accent-fg-color--transparent: rgba(9, 105, 218, 0.1);
+  --md-accent-fg-color: #c2410c;
+  --md-accent-fg-color--transparent: rgba(194, 65, 12, 0.1);
   --md-accent-bg-color: #ffffff;
 
-  --md-typeset-a-color: #0969da;
+  --md-typeset-a-color: #464bc4;
 
-  --md-code-bg-color: #f6f8fa;
-  --md-code-fg-color: #1f2328;
-  --md-code-hl-color: rgba(234, 179, 8, 0.15);
-  --md-code-hl-number-color: #0550ae;
-  --md-code-hl-special-color: #8250df;
-  --md-code-hl-function-color: #8250df;
-  --md-code-hl-constant-color: #0550ae;
-  --md-code-hl-keyword-color: #cf222e;
-  --md-code-hl-string-color: #0a3069;
-  --md-code-hl-name-color: #1f2328;
-  --md-code-hl-operator-color: #cf222e;
-  --md-code-hl-punctuation-color: #59636e;
-  --md-code-hl-comment-color: #6e7781;
-  --md-code-hl-generic-color: #1f2328;
-  --md-code-hl-variable-color: #953800;
+  --md-code-bg-color: #f4f5fa;
+  --md-code-fg-color: #2b2d42;
+  --md-code-hl-color: rgba(194, 65, 12, 0.1);
+  --md-code-hl-number-color: #b83d0b;
+  --md-code-hl-special-color: #464bc4;
+  --md-code-hl-function-color: #2b2d42;
+  --md-code-hl-constant-color: #b83d0b;
+  --md-code-hl-keyword-color: #464bc4;
+  --md-code-hl-string-color: #c2410c;
+  --md-code-hl-name-color: #2b2d42;
+  --md-code-hl-operator-color: #5f6280;
+  --md-code-hl-punctuation-color: #8a8dab;
+  --md-code-hl-comment-color: #8a8dab;
+  --md-code-hl-generic-color: #5f6280;
+  --md-code-hl-variable-color: #2b2d42;
+
+  --md-footer-bg-color: #f4f5fa;
+  --md-footer-fg-color: #2b2d42;
+  --md-footer-fg-color--light: #5f6280;
+  --md-footer-fg-color--lighter: #8a8dab;
 }
 
 /* =====================================================================
-   ТЁМНАЯ ТЕМА — Primer Dark
-   ===================================================================== */
-[data-md-color-scheme="slate"] {
-  --md-default-bg-color: #0d1117;
-  --md-default-bg-color--light: #151b23;
-  --md-default-fg-color: #f0f6fc;
-  --md-default-fg-color--light: #9198a1;
-  --md-default-fg-color--lighter: #7d8590;
-  --md-default-fg-color--lightest: #3d444d;
-
-  --md-primary-fg-color: #0d1117;
-  --md-primary-fg-color--light: #151b23;
-  --md-primary-fg-color--dark: #010409;
-  --md-primary-bg-color: #f0f6fc;
-  --md-primary-bg-color--light: #9198a1;
-
-  --md-accent-fg-color: #4493f8;
-  --md-accent-fg-color--transparent: rgba(56, 139, 253, 0.15);
-  --md-accent-bg-color: #0d1117;
-
-  --md-typeset-a-color: #4493f8;
-
-  --md-code-bg-color: #151b23;
-  --md-code-fg-color: #f0f6fc;
-  --md-code-hl-color: rgba(187, 128, 9, 0.15);
-  --md-code-hl-number-color: #79c0ff;
-  --md-code-hl-special-color: #d2a8ff;
-  --md-code-hl-function-color: #d2a8ff;
-  --md-code-hl-constant-color: #79c0ff;
-  --md-code-hl-keyword-color: #ff7b72;
-  --md-code-hl-string-color: #a5d6ff;
-  --md-code-hl-name-color: #f0f6fc;
-  --md-code-hl-operator-color: #ff7b72;
-  --md-code-hl-punctuation-color: #9198a1;
-  --md-code-hl-comment-color: #8b949e;
-  --md-code-hl-generic-color: #f0f6fc;
-  --md-code-hl-variable-color: #ffa657;
-}
-
-/* =====================================================================
-   ТИПОГРАФИКА — компактная плотность
+   ТИПОГРАФИКА — компактная плотность (сохранена прежняя плотность)
    ===================================================================== */
 
 /* Базовый размер — мельче: 13px вместо 14px */
@@ -110,7 +132,7 @@
   margin: 0 0 12px;
 }
 
-/* Заголовки — плотнее и мельче */
+/* Заголовки — плотнее и мельче; подчёркивание = волосяная линия gonka */
 .md-typeset h1 {
   font-weight: 600;
   font-size: 1.7em;
@@ -219,17 +241,15 @@
 }
 
 /* =====================================================================
-   ССЫЛКИ
+   ССЫЛКИ — базовый цвет задаётся токенами; подчёркивание рисует gonka.css
    ===================================================================== */
 
 .md-typeset a {
   color: var(--md-typeset-a-color);
-  text-decoration: none;
 }
-.md-typeset a:hover { text-decoration: underline; }
 
 /* =====================================================================
-   КОД
+   КОД — поверхность #1e1e24 + волосяная рамка (радиусы — в gonka.css)
    ===================================================================== */
 
 /* Инлайн-код */
@@ -237,7 +257,6 @@
   background-color: var(--md-code-bg-color);
   padding: .15em .35em;
   font-size: 0.85em;
-  border-radius: 6px;
   border: 0;
 }
 
@@ -246,13 +265,13 @@
   font-size: 0.8em;
   padding: 12px 14px;
   line-height: 1.45;
-  border-radius: 6px;
+  border-radius: 0;
   border: 1px solid var(--md-default-fg-color--lightest);
 }
 
 .md-typeset .highlight pre,
 .md-typeset pre {
-  border-radius: 6px;
+  border-radius: 0;
 }
 
 /* =====================================================================
@@ -267,12 +286,12 @@
 }
 
 /* =====================================================================
-   ТАБЛИЦЫ — компактные
+   ТАБЛИЦЫ — компактные, волосяные линии
    ===================================================================== */
 
 .md-typeset table:not([class]) {
   border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 6px;
+  border-radius: 0;
   font-size: .82em;
   border-collapse: separate;
   border-spacing: 0;
@@ -295,14 +314,14 @@
 }
 
 /* =====================================================================
-   ADMONITIONS — GitHub Alerts стиль, компактнее
+   ADMONITIONS — компактные; цвета типов задаёт gonka.css
    ===================================================================== */
 
 .md-typeset .admonition,
 .md-typeset details {
   border: 1px solid var(--md-default-fg-color--lightest);
   border-left: .25em solid var(--md-accent-fg-color);
-  border-radius: 6px;
+  border-radius: 0;
   box-shadow: none;
   font-size: .82em;
   padding: 0 .9em;
@@ -317,14 +336,6 @@
   padding: .5em .5em .5em 2em !important;
 }
 
-.md-typeset .admonition.note,    .md-typeset details.note    { border-left-color: #0969da; }
-.md-typeset .admonition.tip,     .md-typeset details.tip     { border-left-color: #1a7f37; }
-.md-typeset .admonition.warning, .md-typeset details.warning { border-left-color: #9a6700; }
-.md-typeset .admonition.danger,  .md-typeset details.danger,
-.md-typeset .admonition.failure, .md-typeset details.failure { border-left-color: #cf222e; }
-.md-typeset .admonition.success, .md-typeset details.success { border-left-color: #1a7f37; }
-.md-typeset .admonition.info,    .md-typeset details.info    { border-left-color: #0969da; }
-
 /* =====================================================================
    ПОИСК
    ===================================================================== */
@@ -332,7 +343,7 @@
 .md-search__form {
   background-color: var(--md-default-bg-color--light);
   border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 6px;
+  border-radius: 0;
   height: 1.7rem;
 }
 .md-search__input {
@@ -356,13 +367,13 @@
 }
 
 .md-footer {
-  background-color: var(--md-default-bg-color--light);
-  color: var(--md-default-fg-color--light);
+  background-color: var(--md-footer-bg-color);
+  color: var(--md-footer-fg-color);
   border-top: 1px solid var(--md-default-fg-color--lightest);
   font-size: .75rem;
 }
 .md-footer-meta {
-  background-color: var(--md-default-bg-color--light);
+  background-color: var(--md-footer-bg-color);
   font-size: .72rem;
 }
 .md-footer__link:hover {
@@ -384,14 +395,14 @@
 }
 
 /* =====================================================================
-   СКРОЛЛБАР
+   СКРОЛЛБАР — квадратный, волосяной
    ===================================================================== */
 
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-track { background: var(--md-default-bg-color); }
 ::-webkit-scrollbar-thumb {
   background: var(--md-default-fg-color--lightest);
-  border-radius: 5px;
+  border-radius: 0;
   border: 2px solid var(--md-default-bg-color);
 }
 ::-webkit-scrollbar-thumb:hover {
@@ -425,5 +436,3 @@
     padding-right: 0;
   }
 }
-
-

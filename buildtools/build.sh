@@ -91,6 +91,16 @@ cp -r "$ROOT/buildtools/gonka-overrides/"* "$OVR_DIR/"
 # Shared header: copy from main site's overrides so both builds use the same <header>
 cp "$ROOT/docs/overrides/partials/header.html" "$OVR_DIR/partials/header.html"
 
+# Gonka design system (stylesheets/gonka.css) и шрифты для подсборки.
+# Файлы custom_dir копируются mkdocs в корень этой сборки →
+# /gonka/docs/stylesheets/gonka.css и /gonka/docs/fonts/*.woff2;
+# ссылки {{ base_url }}/stylesheets/gonka.css в gonka-overrides/main.html
+# работают для страниц любой глубины, а url("../fonts/…") внутри CSS
+# остаётся валидным и для основной сборки, и для этой.
+mkdir -p "$OVR_DIR/stylesheets" "$OVR_DIR/fonts"
+cp "$ROOT/docs/stylesheets/gonka.css" "$OVR_DIR/stylesheets/gonka.css"
+cp "$ROOT"/docs/fonts/*.woff2 "$OVR_DIR/fonts/"
+
 cp mkdocs.yml "$BUILD_CFG"
 
 # Исправляем ключи через Python (точнее sed, т.к. YAML может иметь отступы)
@@ -156,6 +166,66 @@ content = re.sub(
 with open('$BUILD_CFG', 'w') as f:
     f.write(content)
 "
+
+# Gonka.ai стиль: тёмная схема подсборки — по умолчанию (как на основном
+# сайте), Google Fonts upstream (Inter) отключены — используем self-hosted
+# Geist/DM Mono из stylesheets/gonka.css. Блоки ищем дословно: при дрейфе
+# upstream-конфига печатаем WARN и не ломаем сборку.
+python3 - <<'CFGEOF'
+path = ".mkdocs.yml.build"
+src = open(path).read()
+
+old_palette = """  palette:
+    # Light mode
+    # media: "(prefers-color-scheme: light)"
+    - scheme: default
+      primary: white
+      accent: teal
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode"""
+
+new_palette = """  palette:
+    # Dark mode — по умолчанию (стилистика gonka.ai); "screen" совпадает всегда
+    - media: "screen"
+      scheme: slate
+      primary: black
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode
+    # Light mode — только через переключатель
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: teal
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode"""
+
+if old_palette in src:
+    src = src.replace(old_palette, new_palette)
+    print("  palette: slate (тёмная) сделана схемой по умолчанию")
+else:
+    print("  WARN: блок palette upstream не найден — подсборка осталась со светлой темой по умолчанию")
+
+old_font = """  font:
+    text: Inter
+    code: Inter"""
+if old_font in src:
+    src = src.replace(old_font, "  font: false")
+    print("  font: Google Fonts (Inter) отключены — self-hosted Geist/DM Mono")
+else:
+    print("  WARN: блок font upstream (Inter) не найден — пропускаю")
+
+open(path, "w").write(src)
+CFGEOF
 
 python3 -m mkdocs build --config-file "$BUILD_CFG" --site-dir "$SITE_DIR/gonka/docs"
 rm -rf "$BUILD_CFG" "$OVR_DIR" "$DOCS_TMP"

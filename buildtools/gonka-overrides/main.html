@@ -79,6 +79,10 @@
     }
     </script>
 {% endif %}
+{#- Gonka design system: тот же stylesheets/gonka.css, что и на основном
+    сайте (попадает в сборку через .docs.tmp-копию docs/). Путь {{ base_url }}
+    корректен для страниц любой глубины; грузится после стилей upstream. -#}
+<link rel="stylesheet" href="{{ base_url }}/stylesheets/gonka.css">
 {% endblock %}
 
 {% block scripts %}
