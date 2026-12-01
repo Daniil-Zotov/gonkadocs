@@ -2,7 +2,7 @@
 title: "#332 — [P1] Merge Bridge"
 source: https://github.com/gonka-ai/gonka/issues/332
 issue_number: 332
-synced_at: 2026-11-30T23:31:49Z
+synced_at: 2026-12-01T16:22:21Z
 template: issues-main.html
 ---
 

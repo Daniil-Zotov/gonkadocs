@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: enhancement
 
 Issues with label **enhancement**. Total: **27**.
-Updated: `2026-11-30 23:32 UTC`.
+Updated: `2026-12-01 16:23 UTC`.
 
 [← All Issues](../../index.md)
 

@@ -2,7 +2,7 @@
 title: "#2079 — Issue: hosts behind at finalize must pull the missing diffs"
 source: https://github.com/gonka-ai/gonka/issues/2079
 issue_number: 2079
-synced_at: 2026-11-30T23:28:53Z
+synced_at: 2026-12-01T16:17:01Z
 template: issues-main.html
 ---
 

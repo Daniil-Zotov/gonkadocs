@@ -2,7 +2,7 @@
 title: "#583 — Ante Handler to filter PoC transactions"
 source: https://github.com/gonka-ai/gonka/issues/583
 issue_number: 583
-synced_at: 2026-11-30T23:32:05Z
+synced_at: 2026-12-01T16:22:50Z
 template: issues-main.html
 ---
 

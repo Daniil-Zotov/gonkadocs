@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-11-30T23:32:37.051098+00:00",
+  "snapshot_time": "2026-12-01T16:23:37.134705+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4936,6 +4936,14 @@
         "@gafrustam Thanks for the detailed analysis! This behaviour is intended. Devshard settlements count toward an epoch's stats only while that epoch is current (#1069), and settlements that land later are deliberately kept out of it (#1087). When an escrow of epoch N is settled is up to the gateway operator; whatever is not settled in time is settled in the next epoch or pruned, so nothing is lost, i"
       ],
       "checksum": "61e3005d201c39c212eb7d3f285db96e11e269369af95e0e6b2205b8a9fbda8e"
+    },
+    "02349-devshard-v6-host-without-a-session-denies-peer-attaches-warm.md": {
+      "title": "#2349 — devshard v6: host without a session denies peer attaches (warm key checked against cold slot list); peers retry until session pruning (up to ~3 days on mainnet)",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard v6: host without a session denies peer attaches (warm key checked against cold slot list); peers retry until session pruning (up to ~3 days on mainnet)\n    <span class=\"issues-number\">#2349</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-01 11:56 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span c",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "cd1ad22a8b3f209704217acf47d77702b340b3cf6e3fca10698642da7cc1f973"
     }
   }
 }
