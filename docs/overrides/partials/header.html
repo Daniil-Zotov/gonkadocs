@@ -32,7 +32,11 @@
           {% set accent  = item.accent | d("indigo", true) %}
           {% set media   = item.media | d("(prefers-color-scheme: " ~ scheme ~ ")", true) %}
           {% set label   = item.toggle.name | d(scheme, true) %}
-      <input class="md-option" data-md-color-media="{{ media }}" data-md-color-scheme="{{ scheme | replace(' ', '-') }}" data-md-color-primary="{{ primary | replace(' ', '-') }}" data-md-color-accent="{{ accent | replace(' ', '-') }}" aria-label="{{ label }}" type="radio" name="__palette" id="__palette_{{ loop.index0 }}" {% if loop.first %}checked{% endif %}>
+      {# ВАЖНО: без checked — как в родном partials/palette.html Material.
+         Заранее чекнутый first input ломает переключение: если JS применил
+         вторую схему (сохранённый выбор или светлая система), клик по лейблу
+         попадает в УЖЕ ЧЕКНУТОЕ радио, change не возникает, тема застревает. #}
+      <input class="md-option" data-md-color-media="{{ media }}" data-md-color-scheme="{{ scheme | replace(' ', '-') }}" data-md-color-primary="{{ primary | replace(' ', '-') }}" data-md-color-accent="{{ accent | replace(' ', '-') }}" aria-label="{{ label }}" type="radio" name="__palette" id="__palette_{{ loop.index0 }}">
           {% if item.toggle %}
       <label class="md-header__button md-icon" title="{{ label }}" for="__palette_{{ (loop.index0 + 1) % (palette | length) }}" hidden>
         {% include ".icons/" ~ item.toggle.icon ~ ".svg" %}
