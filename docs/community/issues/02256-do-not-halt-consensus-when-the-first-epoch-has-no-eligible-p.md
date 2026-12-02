@@ -2,7 +2,7 @@
 title: "#2256 — Do not halt consensus when the first epoch has no eligible PoC participants"
 source: https://github.com/gonka-ai/gonka/issues/2256
 issue_number: 2256
-synced_at: 2026-12-01T16:16:29Z
+synced_at: 2026-12-02T13:58:13Z
 template: issues-main.html
 ---
 

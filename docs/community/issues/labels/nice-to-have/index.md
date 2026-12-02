@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: nice-to-have
 
 Issues with label **nice-to-have**. Total: **1**.
-Updated: `2026-12-01 16:23 UTC`.
+Updated: `2026-12-02 14:02 UTC`.
 
 [← All Issues](../../index.md)
 

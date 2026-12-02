@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261202140259_6bfd3fd7",
+    "timestamp": "2026-12-02T14:02:59.788676+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2354 — # Settlement skip for revoked warm keys — review follow-up",
+      "url": "/community/issues/02354-settlement-skip-for-revoked-warm-keys-review-follow-up/",
+      "file": "02354-settlement-skip-for-revoked-warm-keys-review-follow-up.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    # Settlement skip for revoked warm keys — review follow-up\n    <span class=\"issues-number\">#2354</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-02 08:04 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"is"
+    },
+    "ai_description": "New issue #2354 is open, proposing a settlement skip for revoked warm keys as a follow-up to earlier review feedback. This matters because it aims to prevent unnecessary settlement attempts on keys that have already been revoked, tightening protocol efficiency. Check it out if you're tracking key lifecycle edge cases."
+  },
+  {
+    "id": "evt_20261202140259_03e65dbf",
+    "timestamp": "2026-12-02T14:02:59.788709+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2355 — # Host-proposed tx bounds — review follow-up",
+      "url": "/community/issues/02355-host-proposed-tx-bounds-review-follow-up/",
+      "file": "02355-host-proposed-tx-bounds-review-follow-up.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    # Host-proposed tx bounds — review follow-up\n    <span class=\"issues-number\">#2355</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-02 08:12 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"is"
+    },
+    "ai_description": "A new issue #2355 has been opened by @a-kuprin as a review follow-up on host-proposed transaction bounds. It's now open for community discussion, so check it out if you're tracking transaction protocol limits."
+  },
+  {
     "id": "evt_20261202120730_fe919a7e",
     "timestamp": "2026-12-02T12:07:30.297651+00:00",
     "section": "gonka_docs",
@@ -8237,37 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request for phased DevShards creator allowlist access for local gateway MVP validation\n    <span class=\"issues-number\">#1229</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/sspotanin\">@sspotanin</a> opened 2026-05-22 16:08 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
     },
     "ai_description": "New issue #1229 from @sspotanin requests phased DevShards creator allowlist access to validate a local gateway MVP. The proposal has been closed, meaning the community has wrapped up discussion on this scoped testing approach. This matters as it explores how creator access can be staged safely for early gateway experiments. Check the issue thread for the outcome and next steps."
-  },
-  {
-    "id": "evt_20261022192049_3a71557a",
-    "timestamp": "2026-10-22T19:20:49.448909+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1237 — Request to be added as a Gonka broker",
-      "url": "/community/issues/01237-request-to-be-added-as-a-gonka-broker/",
-      "file": "01237-request-to-be-added-as-a-gonka-broker.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request to be added as a Gonka broker\n    <span class=\"issues-number\">#1237</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/piterberkut\">@piterberkut</a> opened 2026-05-23 13:54 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;"
-    },
-    "ai_description": "Issue #1237 has been closed after @piterberkut requested broker status on Gonka. The community reviewed the application and the request is now resolved, keeping our broker network vetted and trustworthy. Thanks to everyone who weighed in on this one.Issue #1237, a request to be added as a Gonka broker, has been closed. The community reviewed the application, and the resolution helps keep our broker network vetted and trustworthy. Thanks to everyone who participated in the discussion."
-  },
-  {
-    "id": "evt_20261022192049_4fc36514",
-    "timestamp": "2026-10-22T19:20:49.448924+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1241 — Request to be added as a Gonka broker",
-      "url": "/community/issues/01241-request-to-be-added-as-a-gonka-broker/",
-      "file": "01241-request-to-be-added-as-a-gonka-broker.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Request to be added as a Gonka broker\n    <span class=\"issues-number\">#1241</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/olkwwuah\">@olkwwuah</a> opened 2026-05-24 17:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
-    },
-    "ai_description": "A new issue #1241 has been filed by @olkwwuah to be added as a Gonka broker, and it has already been closed without comments. This means the request was reviewed and resolved, but the community may want to know the outcome. If you have details on why it was closed, please share them so we can keep the network transparent."
   }
 ]
