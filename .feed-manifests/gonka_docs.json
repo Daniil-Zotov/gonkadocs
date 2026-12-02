@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-01T13:29:30.516548+00:00",
+  "snapshot_time": "2026-12-02T12:07:33.991290+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -12,7 +12,7 @@
       "title": "FAQ",
       "status": null,
       "content_preview": "# FAQ\n\n## Overview\n\n### What is Gonka?\nGonka is a decentralized network for high‑efficiency AI compute — run by those who run it. It functions as a cost-effective and efficient alternative to centralized cloud services for AI model training and inference. As a protocol, it's not a company or a start-up.\n\n- In terms of Blockchain, Gonka is the foundational ledger and coordination layer (L1) of the decentralized AI network. It records balances, transactions and cryptographic artifacts that prove Hosts have correctly performed AI work, while all actual computations (such as inference and training) happen off-chain.\n- In terms of Network, Gonka is a comprehensive ecosystem of participants, including Hosts and Developers that interact through a decentralized infrastructure. Powered by the Gonka",
-      "checksum": "4a534f7b24141a45ecb57073678a831345925524f62566e8b0e65ae40c921da2"
+      "checksum": "74425ad808770d9a6c0f7dadc054866683a951fa8296fc4694203bdbb12802da"
     },
     "architecture.md": {
       "title": "Architecture",
@@ -206,6 +206,12 @@
       "content_preview": "# Collateral\n\nCollateral mechanism allows participants to lock GNK coins in order to activate a portion of their already earned Proof of Compute (PoC) weight.\n\nVoting power is never derived solely from holding coins. GNK coins serve as economic collateral, not as a source of influence. Influence is earned through continuous computational contribution, while locking GNK collateral is required to secure participation in governance and enforce accountability.\n\n## Key Concepts\n\n- For the first 180 epochs (Grace Period), no collateral is required. All participants receive 100% of their potential weight unconditionally.\n- After the grace period, a portion of a participant's weight (default 20%) is granted unconditionally as Base Weight.\n- The remaining weight (default 80%) is Collateral-Eligible",
       "checksum": "7e2dd166737967dc3748fdf47535c46b34c72920d009951e4037d7ccde41f691"
     },
+    "host/ddos-protection.md": {
+      "title": "Gonka host protection guide (DDoS)",
+      "status": null,
+      "content_preview": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the recommended baseline, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Baseline protection\n\nRecommended for every host. Setup takes about 15 minutes and does not change how the network reaches your node.\n\n1. **Firewall.** In your provider's firewall, open ports 5000 and 8000 to everyone, 9100 only to your own ML nodes, and 22 only to your own IPs. Close the rest. Use the provider's firewall: host firewalls such as UFW do not apply to ports published by Docker. If you changed the default ports, use your own.\n2. **Limit new connections per address.** Run on the node, and save the rule so it survives a reboot (f",
+      "checksum": "9b330ccc46c37137ea8fc16eaeacba74d3efe50a58fbee459beb27ff36f6bcf8"
+    },
     "host/deepseek-bootstrap.md": {
       "title": "DeepSeek V4 Flash Bootstrap",
       "status": null,
@@ -306,7 +312,7 @@
       "title": "Set up a Gonka host",
       "status": null,
       "content_preview": "# Set up a Gonka host\n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containers.",
-      "checksum": "8cc89ddd4dd09e8fc09558615ffce49f9b966e888867cfb776d0d9743c0c3fce"
+      "checksum": "bb9ab991f031cf0c723aceb09c567ab84dd14d17fa4268e3fdb5bbf7d48adbb2"
     },
     "introduction.md": {
       "title": "introduction",
