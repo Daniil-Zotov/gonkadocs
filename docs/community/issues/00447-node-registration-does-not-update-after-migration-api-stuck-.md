@@ -2,7 +2,7 @@
 title: "#447 — Node Registration Does Not Update After Migration (API stuck using old on-chain config)"
 source: https://github.com/gonka-ai/gonka/issues/447
 issue_number: 447
-synced_at: 2026-12-02T14:00:24Z
+synced_at: 2026-12-03T16:42:54Z
 template: issues-main.html
 ---
 

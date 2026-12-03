@@ -2,7 +2,7 @@
 title: "#360 — [P0]: AI Developer onboarding: T-link integration"
 source: https://github.com/gonka-ai/gonka/issues/360
 issue_number: 360
-synced_at: 2026-12-02T14:02:59Z
+synced_at: 2026-12-03T16:45:09Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2223 — authz cache holds the global lock across signer queries (#1430 fix never landed)"
 source: https://github.com/gonka-ai/gonka/issues/2223
 issue_number: 2223
-synced_at: 2026-12-02T13:58:22Z
+synced_at: 2026-12-03T16:41:01Z
 template: issues-main.html
 ---
 

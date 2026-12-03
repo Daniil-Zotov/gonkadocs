@@ -2,7 +2,7 @@
 title: "#521 — Create a proxy endpoint that aggregates multiple internal RPC nodes behind a single public-facing address (for crypto wallets)"
 source: https://github.com/gonka-ai/gonka/issues/521
 issue_number: 521
-synced_at: 2026-12-02T14:00:27Z
+synced_at: 2026-12-03T16:42:57Z
 template: issues-main.html
 ---
 

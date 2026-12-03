@@ -2,7 +2,7 @@
 title: "#564 — Eliminate chain panics and hard-fail paths in consensus and accounting"
 source: https://github.com/gonka-ai/gonka/issues/564
 issue_number: 564
-synced_at: 2026-12-02T14:02:15Z
+synced_at: 2026-12-03T16:44:31Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#569 — Switch to bytes for storage"
 source: https://github.com/gonka-ai/gonka/issues/569
 issue_number: 569
-synced_at: 2026-12-02T14:02:36Z
+synced_at: 2026-12-03T16:44:48Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#518 — "Request timestamp is in the future" leads to missed inferences for hosts"
 source: https://github.com/gonka-ai/gonka/issues/518
 issue_number: 518
-synced_at: 2026-12-02T14:02:15Z
+synced_at: 2026-12-03T16:44:31Z
 template: issues-main.html
 ---
 
