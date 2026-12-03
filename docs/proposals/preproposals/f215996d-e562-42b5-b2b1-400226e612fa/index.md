@@ -14,7 +14,7 @@ template: proposals-main.html
 **Closes:** 2026-07-10 11:28 UTC
 **Language:** EN
 **Votes:** 2
-**Avg. Bid:** 73.1K GNK
+**Avg. Bid:** 67.0K GNK
 
 </div>
 
