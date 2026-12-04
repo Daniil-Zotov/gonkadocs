@@ -2,7 +2,7 @@
 title: "#387 — Bug: fatal error: too many concurrent timer firings"
 source: https://github.com/gonka-ai/gonka/issues/387
 issue_number: 387
-synced_at: 2026-12-04T09:16:49Z
+synced_at: 2026-12-04T18:14:07Z
 template: issues-main.html
 ---
 

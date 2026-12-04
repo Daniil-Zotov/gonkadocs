@@ -2,7 +2,7 @@
 title: "#1695 — Proxy rate limiting: no exemption path for trusted high-volume clients, and the tuning variables are not passed through in compose"
 source: https://github.com/gonka-ai/gonka/issues/1695
 issue_number: 1695
-synced_at: 2026-12-04T09:13:54Z
+synced_at: 2026-12-04T18:10:04Z
 template: issues-main.html
 ---
 

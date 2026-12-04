@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261204181437_39f82804",
+    "timestamp": "2026-12-04T18:14:37.406052+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
+      "url": "/community/issues/02374-verify-new-joiner-path-for-217-and-update-instruction/",
+      "file": "02374-verify-new-joiner-path-for-217-and-update-instruction.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class="
+    },
+    "ai_description": "A new issue #2374 has been opened by @maria-mitina to verify the new joiner onboarding path for version 2.17 and update the setup instructions. This is a housekeeping task that ensures newcomers have a smooth, accurate experience with the latest release. If you've recently onboarded or tested the 2.17 flow, your input would help validate the steps."
+  },
+  {
+    "id": "evt_20261204181437_b9f6e1ee",
+    "timestamp": "2026-12-04T18:14:37.406075+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)",
+      "url": "/community/issues/02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev/",
+      "file": "02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)\n    <span class=\"issues-number\">#2382</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 17:58 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\""
+    },
+    "ai_description": "New issue #2382 is open, reporting that in v0.2.17 the group key validation signature runs out of gas, preventing DKG from reaching the SIGNED state and blocking bridge signing entirely. This is a critical blocker for the bridge — please weigh in with your experience or potential fixes."
+  },
+  {
     "id": "evt_20261204091711_f69a2475",
     "timestamp": "2026-12-04T09:17:11.600658+00:00",
     "section": "issues",
@@ -8237,37 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Off-chain / devshard implementation track\n    <span class=\"issues-number\">#1220</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:00 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-lab"
     },
     "ai_description": "New P0 issue #1220 has been opened by @tcharchian to track the off-chain and devshard implementation, marking it as a top priority for the network. This is a critical piece of the roadmap that will shape how devshards operate outside the main chain, so the community should keep a close eye on the discussion. With two comments already, the conversation is starting early."
-  },
-  {
-    "id": "evt_20261022192049_67506c8c",
-    "timestamp": "2026-10-22T19:20:49.448858+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1222 — [P1] Int overflow",
-      "url": "/community/issues/01222-p1-int-overflow/",
-      "file": "01222-p1-int-overflow.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P1] Int overflow\n    <span class=\"issues-number\">#1222</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:30 UTC</span>\n    <span class=\"issues-meta-item\">8 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-color: "
-    },
-    "ai_description": "New issue #1222 has been opened by @tcharchian flagging a P1 integer overflow vulnerability in the codebase. This is a high-priority concern that needs immediate attention from the community to prevent potential data corruption or unexpected behavior. Head over to the issue to review the details and contribute your insights."
-  },
-  {
-    "id": "evt_20261022192049_f672d9f5",
-    "timestamp": "2026-10-22T19:20:49.448871+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1223 — [P1] Clean up the state",
-      "url": "/community/issues/01223-p1-clean-up-the-state/",
-      "file": "01223-p1-clean-up-the-state.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P1] Clean up the state\n    <span class=\"issues-number\">#1223</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:34 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-c"
-    },
-    "ai_description": "New issue #1223 has been opened by @tcharchian with a P1 priority, calling for a cleanup of the state management in the network. This is a high-priority task, so expect it to get quick attention from the team. Head over to the issue to weigh in on the scope of the cleanup."
   }
 ]

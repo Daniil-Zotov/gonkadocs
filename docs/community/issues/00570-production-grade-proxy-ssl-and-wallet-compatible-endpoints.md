@@ -2,7 +2,7 @@
 title: "#570 — Production-grade proxy, SSL, and wallet-compatible endpoints"
 source: https://github.com/gonka-ai/gonka/issues/570
 issue_number: 570
-synced_at: 2026-12-04T09:16:30Z
+synced_at: 2026-12-04T18:13:40Z
 template: issues-main.html
 ---
 

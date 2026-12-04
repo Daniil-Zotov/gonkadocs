@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-04T09:17:21.743921+00:00",
+  "snapshot_time": "2026-12-04T18:14:46.733701+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4964,6 +4964,26 @@
         "A note on F-1, from Tessel Works: on devshard/v7 at 01d607a6 it looks already closed by #2348 / #2289 (both merged 12-02). decodeQueriedMempool / chargeMempoolMessages are gone; both GetMempool paths (HTTP and RPC) now go through readMempoolPages -&gt; DevshardTxsFromBytes, which: runs types.CheckDevshardTx on every entry before any proto.Unmarshal; countEntry caps votes per MsgTimeoutInference / "
       ],
       "checksum": "3ddc713346b3427e837deac1d984873f3223e6061fed485116b46ad0e0964937"
+    },
+    "02374-verify-new-joiner-path-for-217-and-update-instruction.md": {
+      "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=",
+      "comment_checksum": "cb2328c562c8a3cd949ebf4ab04fe28e9216ea485806334ca000a33451481183",
+      "comment_bodies": [
+        "Happy to take this up"
+      ],
+      "checksum": "7f6463bdf3761276ea833c03804124ad841f35632a5fceab19e451d5560f33ae"
+    },
+    "02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev.md": {
+      "title": "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)\n    <span class=\"issues-number\">#2382</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 17:58 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"",
+      "comment_checksum": "6ba26169e3141432cf4e93768aaa8d8544255cf3172ea5498913b96b6d1ed34e",
+      "comment_bodies": [
+        "@tcharchian fyi"
+      ],
+      "checksum": "8e32a211c61258d537ef2c8267d3ad4a01a2dbd5e562c6c734b91da0e1d7d425"
     }
   }
 }

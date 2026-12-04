@@ -2,7 +2,7 @@
 title: "#394 — [P0] Invalid participants in the `ActiveParticipant` list"
 source: https://github.com/gonka-ai/gonka/issues/394
 issue_number: 394
-synced_at: 2026-12-04T09:17:02Z
+synced_at: 2026-12-04T18:14:25Z
 template: issues-main.html
 ---
 
