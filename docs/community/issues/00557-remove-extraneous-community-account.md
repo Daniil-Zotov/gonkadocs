@@ -2,7 +2,7 @@
 title: "#557 — Remove extraneous community account"
 source: https://github.com/gonka-ai/gonka/issues/557
 issue_number: 557
-synced_at: 2026-12-03T16:44:56Z
+synced_at: 2026-12-04T09:16:58Z
 template: issues-main.html
 ---
 

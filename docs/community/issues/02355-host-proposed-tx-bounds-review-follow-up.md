@@ -2,7 +2,7 @@
 title: "#2355 — # Host-proposed tx bounds — review follow-up"
 source: https://github.com/gonka-ai/gonka/issues/2355
 issue_number: 2355
-synced_at: 2026-12-03T16:40:35Z
+synced_at: 2026-12-04T09:12:24Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/a-kuprin">@a-kuprin</a> opened 2026-12-02 08:12 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-02 08:13 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-04 02:22 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -230,6 +230,34 @@ case), so it is not deleted, only removed from the
 - The `admissibleHostMempool` callers that pass a pre-decoded
   `*DevshardTx` are unchanged.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tesselworksHQ">@tesselworksHQ</a></span>
+    <span class="issues-meta-item">commented 2026-12-04 02:22 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>A note on F-1, from Tessel Works: on <code>devshard/v7</code> at <code>01d607a6</code> it looks already closed by #2348 / #2289 (both merged 12-02). <code>decodeQueriedMempool</code> / <code>chargeMempoolMessages</code> are gone; both <code>GetMempool</code> paths (HTTP and RPC) now go through <code>readMempoolPages</code> -&gt; <code>DevshardTxsFromBytes</code>, which:</p>
+<ul>
+<li>runs <code>types.CheckDevshardTx</code> on every entry before any <code>proto.Unmarshal</code>; <code>countEntry</code> caps <code>votes</code> per <code>MsgTimeoutInference</code> / <code>MsgErrorMiss</code> (and <code>sync_vector</code> per heartbeat) at <code>MaxGroupSize</code> = 128, which is the per-entry vote cap proposed above;</li>
+<li>decodes with <code>types.UnmarshalHostTx</code> (<code>DiscardUnknown</code>);</li>
+<li>takes at most <code>MaxTxListSize</code> = 128 entries per page, and 32 MiB per snapshot.</li>
+</ul>
+<p>I checked the acceptance case with a small test in <code>devshard/types</code> (Go 1.25.14, local): a <code>timeout_inference</code> entry with 1020 empty votes (2045 bytes, so just under the 2 KiB entry cap) gets <code>ErrDecodeLimit</code> from the preflight, and so does 129 votes; 128 still passes.</p>
+<pre><code class="language-go">func TestTW2355_PreflightVoteCap(t *testing.T) {
+    if err := CheckDevshardTx(tw2355Timeout(t, MaxGroupSize)); err != nil { t.Fatal(err) }
+    if err := CheckDevshardTx(tw2355Timeout(t, 1020)); !errors.Is(err, ErrDecodeLimit) { t.Fatal(err) }
+    if err := CheckDevshardTx(tw2355Timeout(t, MaxGroupSize+1)); !errors.Is(err, ErrDecodeLimit) { t.Fatal(err) }
+}
+// tw2355Timeout marshals DevshardTx{TimeoutInference{InferenceId: 1, Votes: n x &amp;TimeoutVote{}}}
+</code></pre>
+<p>F-2 still applies on this head: <code>processResponseWithSyncCap</code> (<code>devshard/user/session.go:1232</code>) still calls <code>admissibleHostMempool</code> on every response. So this issue could be narrowed to F-2.</p>
+  </div>
 </div>
 
 ---

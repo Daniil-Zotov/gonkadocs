@@ -2,7 +2,7 @@
 title: "#876 — Signed /v1/chat/completions still panics on all three documented mainnet transfer-agent endpoints"
 source: https://github.com/gonka-ai/gonka/issues/876
 issue_number: 876
-synced_at: 2026-12-03T16:42:57Z
+synced_at: 2026-12-04T09:14:50Z
 template: issues-main.html
 ---
 

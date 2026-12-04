@@ -2,7 +2,7 @@
 title: "#929 — Inference validation optimization"
 source: https://github.com/gonka-ai/gonka/issues/929
 issue_number: 929
-synced_at: 2026-12-03T16:43:35Z
+synced_at: 2026-12-04T09:15:31Z
 template: issues-main.html
 ---
 

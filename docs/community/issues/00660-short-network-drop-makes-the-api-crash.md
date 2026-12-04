@@ -2,7 +2,7 @@
 title: "#660 — Short network drop makes the api crash"
 source: https://github.com/gonka-ai/gonka/issues/660
 issue_number: 660
-synced_at: 2026-12-03T16:44:10Z
+synced_at: 2026-12-04T09:16:09Z
 template: issues-main.html
 ---
 

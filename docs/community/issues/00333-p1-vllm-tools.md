@@ -2,7 +2,7 @@
 title: "#333 — [P1] vLLM tools"
 source: https://github.com/gonka-ai/gonka/issues/333
 issue_number: 333
-synced_at: 2026-12-03T16:45:03Z
+synced_at: 2026-12-04T09:17:05Z
 template: issues-main.html
 ---
 

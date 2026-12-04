@@ -2,7 +2,7 @@
 title: "#1770 — Make height-sync heartbeat and cadence safe against DoS, partial persistence, and nonce exhaustion"
 source: https://github.com/gonka-ai/gonka/issues/1770
 issue_number: 1770
-synced_at: 2026-12-03T16:42:09Z
+synced_at: 2026-12-04T09:13:59Z
 template: issues-main.html
 ---
 

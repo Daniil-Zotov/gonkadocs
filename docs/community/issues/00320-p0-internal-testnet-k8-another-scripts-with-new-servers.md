@@ -2,7 +2,7 @@
 title: "#320 — [P0] Internal TestNet: k8 / another scripts with new servers"
 source: https://github.com/gonka-ai/gonka/issues/320
 issue_number: 320
-synced_at: 2026-12-03T16:45:07Z
+synced_at: 2026-12-04T09:17:09Z
 template: issues-main.html
 ---
 

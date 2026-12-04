@@ -2,7 +2,7 @@
 title: "#1954 — Keplr transaction issues after Gonka chain upgrade v0.2.16"
 source: https://github.com/gonka-ai/gonka/issues/1954
 issue_number: 1954
-synced_at: 2026-12-03T16:41:53Z
+synced_at: 2026-12-04T09:13:43Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#848 — Security: BLS group key validation falls back to self-validation when previous epoch data is missing"
 source: https://github.com/gonka-ai/gonka/issues/848
 issue_number: 848
-synced_at: 2026-12-03T16:43:46Z
+synced_at: 2026-12-04T09:15:43Z
 template: issues-main.html
 ---
 

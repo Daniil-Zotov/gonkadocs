@@ -2,7 +2,7 @@
 title: "#435 — Bug Report: api container sends abci_query with height: 0 despite being synced"
 source: https://github.com/gonka-ai/gonka/issues/435
 issue_number: 435
-synced_at: 2026-12-03T16:42:29Z
+synced_at: 2026-12-04T09:14:20Z
 template: issues-main.html
 ---
 

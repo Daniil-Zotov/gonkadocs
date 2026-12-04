@@ -2,7 +2,7 @@
 title: "#588 — Broken payload shouldn't lead to missed inferences"
 source: https://github.com/gonka-ai/gonka/issues/588
 issue_number: 588
-synced_at: 2026-12-03T16:44:42Z
+synced_at: 2026-12-04T09:16:42Z
 template: issues-main.html
 ---
 
