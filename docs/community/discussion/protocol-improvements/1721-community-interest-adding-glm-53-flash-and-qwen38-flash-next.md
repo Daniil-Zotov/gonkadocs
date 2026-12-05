@@ -3,7 +3,7 @@ title: "#1721 — Community interest: adding GLM-5.3-Flash and Qwen3.8-Flash-Nex
 source: https://github.com/gonka-ai/gonka/discussions/1721
 discussion_number: 1721
 category: protocol-improvements
-synced_at: 2026-12-04T23:49:48Z
+synced_at: 2026-12-05T07:29:34Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1721](https://github.com/gonka-ai/gonka/discussions/1721) every hour. 
