@@ -2,21 +2,21 @@
 title: "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)"
 source: https://github.com/gonka-ai/gonka/issues/2382
 issue_number: 2382
-synced_at: 2026-12-05T09:13:07Z
+synced_at: 2026-12-05T18:09:47Z
 template: issues-main.html
 ---
 
 <div class="issues-detail-header">
   <h1 class="issues-detail-title">
-    <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+    <span class="issues-status issues-status-closed"><svg viewBox="0 0 16 16"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg></span>
     v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)
     <span class="issues-number">#2382</span>
   </h1>
   <div class="issues-detail-meta">
-    <span class="issues-meta-item">Open</span>
+    <span class="issues-meta-item">Closed</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-12-04 17:58 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-04 18:53 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-05 16:06 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #f86c7a; color: #24292f; border-color: #f86c7a;">Priority: High</span></div>
 </div>
@@ -109,7 +109,7 @@ The rest of the DKG is fine: dealer parts carry 51 commitments + 51 `commitment_
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -118,6 +118,15 @@ The rest of the DKG is fine: dealer parts carry 51 commitments + 51 `commitment_
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian fyi</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/maria-mitina">@maria-mitina</a></span>
+    <span class="issues-meta-item">commented 2026-12-05 16:06 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>closed in https://github.com/gonka-ai/gonka/commit/9aaf3375bd91bb29d9c4d51e444a347c06ff6e05</p>
   </div>
 </div>
 

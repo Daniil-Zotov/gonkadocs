@@ -2,7 +2,7 @@
 title: "#567 — Missed validations recovery system"
 source: https://github.com/gonka-ai/gonka/issues/567
 issue_number: 567
-synced_at: 2026-12-05T09:16:42Z
+synced_at: 2026-12-05T18:14:50Z
 template: issues-main.html
 ---
 

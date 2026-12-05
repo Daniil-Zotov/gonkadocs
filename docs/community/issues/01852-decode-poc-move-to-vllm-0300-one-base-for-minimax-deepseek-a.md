@@ -2,7 +2,7 @@
 title: "#1852 — Decode PoC: move to vLLM 0.30.0 — one base for MiniMax, DeepSeek and GLM"
 source: https://github.com/gonka-ai/gonka/issues/1852
 issue_number: 1852
-synced_at: 2026-12-05T09:14:11Z
+synced_at: 2026-12-05T18:11:18Z
 template: issues-main.html
 ---
 

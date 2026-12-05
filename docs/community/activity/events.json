@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261205181504_7a7f4662",
+    "timestamp": "2026-12-05T18:15:04.003167+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2016 — devshard: GATEWAY_LOGPROBS_OPTIMIZATION_OVERRIDE is ignored after the gateway's first start",
+      "url": "/community/issues/02016-devshard-gateway-logprobs-optimization-override-is-ignored-a/",
+      "file": "02016-devshard-gateway-logprobs-optimization-override-is-ignored-a.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: GATEWAY_LOGPROBS_OPTIMIZATION_OVERRIDE is ignored after the gateway's first start\n    <span class=\"issues-number\">#2016</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-10-15 10:51 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    devshard: GATEWAY_LOGPROBS_OPTIMIZATION_OVERRIDE is ignored after the gateway's first start\n    <span class=\"issues-number\">#2016</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-10-15 10:51 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div"
+    },
+    "ai_description": "Issue #2016 on the GATEWAY_LOGPROBS_OPTIMIZATION_OVERRIDE bug has been closed after gaining an additional comment, bringing the total to three. The issue, which reported that the override is ignored after the gateway's first start, is now resolved, so the community can expect consistent log probability behavior across restarts."
+  },
+  {
+    "id": "evt_20261205181504_65df2128",
+    "timestamp": "2026-12-05T18:15:04.003237+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)",
+      "url": "/community/issues/02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev/",
+      "file": "02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)\n    <span class=\"issues-number\">#2382</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 17:58 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)\n    <span class=\"issues-number\">#2382</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 17:58 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item"
+    },
+    "ai_description": "Issue #2382 on the group key validation gas failure has been closed after resolving the root cause that was blocking DKG from reaching the SIGNED state and stalling bridge signing. The fix ensures the validation signature no longer exhausts gas, so the distributed key generation protocol can complete as expected. Thanks to everyone who contributed to diagnosing and patching this critical blocker."
+  },
+  {
     "id": "evt_20261205011018_19096dc2",
     "timestamp": "2026-12-05T01:10:18.749606+00:00",
     "section": "issues",
@@ -8237,37 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Training on Gonka\n    <span class=\"issues-number\">#1201</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:46 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-co"
     },
     "ai_description": "New issue #1201 [P0] Training on Gonka is now open, filed by @tcharchian with two comments already. This priority-zero flag signals a critical blocker that needs immediate community attention and triage. Head over to the issue tracker to review the details and weigh in.A new priority-zero issue #1201 has been opened by @tcharchian, flagging a critical training problem on the Gonka network. With two comments already, this needs immediate community attention to assess the severity and coordinate a fix. Head over to the issue tracker to review the details and contribute your input."
-  },
-  {
-    "id": "evt_20261022192049_fcdddef3",
-    "timestamp": "2026-10-22T19:20:49.448806+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1205 — chain-halt: `markValidatorForDeletion` jailed branch races CometBFT validator-update lag → slashing fails with ErrNoValidatorFound",
-      "url": "/community/issues/01205-chain-halt-markvalidatorfordeletion-jailed-branch-races-come/",
-      "file": "01205-chain-halt-markvalidatorfordeletion-jailed-branch-races-come.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    chain-halt: `markValidatorForDeletion` jailed branch races CometBFT validator-update lag → slashing fails with ErrNoValidatorFound\n    <span class=\"issues-number\">#1205</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-05-20 02:36 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n"
-    },
-    "ai_description": "A new issue has been opened by @vitaly-andr describing a race condition where markValidatorForDeletion on a jailed validator can cause slashing to fail due to CometBFT's validator-update lag. This is a important chain-halt scenario that the community should review closely. The issue is currently open with 4 comments for discussion."
-  },
-  {
-    "id": "evt_20261022192049_a61af916",
-    "timestamp": "2026-10-22T19:20:49.448819+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1219 — [P0] Basic primitives for training",
-      "url": "/community/issues/01219-p0-basic-primitives-for-training/",
-      "file": "01219-p0-basic-primitives-for-training.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Basic primitives for training\n    <span class=\"issues-number\">#1219</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 21:56 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"b"
-    },
-    "ai_description": "A new P0 issue has been opened by @tcharchian to define the basic primitives needed for training on the Gonka network. This is a critical priority item, so community input on the proposed primitives will be essential to shape the implementation. Head over to the issue to share your thoughts. #1219"
   }
 ]
