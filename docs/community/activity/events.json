@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261205231215_d39926fa",
+    "timestamp": "2026-12-05T23:12:15.140837+00:00",
+    "section": "discussions",
+    "action": "new",
+    "item": {
+      "title": "#2387 — Independent Protocol & Infrastructure Testing | FinTech Association × Gonka",
+      "url": "/community/discussion/protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat/",
+      "file": "protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md"
+    },
+    "details": {
+      "status": null,
+      "content": "> 🔄 **Auto-sync:** from [Discussion #2387](https://github.com/gonka-ai/gonka/discussions/2387) every hour. \n\n# Independent Protocol & Infrastructure Testing | FinTech Association × Gonka\n\n**Автор:** [@Kwaskoff](https://github.com/Kwaskoff) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-05 17:12 UTC · \n\n---\n\n## 📝 Описание\n\nI would like to propose a collaboration between the Gonka community and FinTech Association to provide independent protocol and infrastructure testing, building upon the experience of Proposal [#82](https://github.com/gonka-ai/gonka/discussions/1388) External Test Lab & Community DevNet.\n\nThe preliminary operating budget is estimated at 15,000–18,000 USDT per month. No funding is requested at this stage. I would first like to explore community intere"
+    },
+    "ai_description": "A new discussion proposes a collaboration between the Gonka community and the FinTech Association for independent protocol and infrastructure testing, building on the experience of Proposal #82. The estimated operating budget is 15,000-18,000 USDT per month, though no funding is requested at this stage. Join the conversation to share your thoughts on this initiative."
+  },
+  {
     "id": "evt_20261205181504_7a7f4662",
     "timestamp": "2026-12-05T18:15:04.003167+00:00",
     "section": "issues",
@@ -8253,21 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Independent review of PoC-decode results\n    <span class=\"issues-number\">#1200</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:36 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" st"
     },
     "ai_description": "New issue #1200 from @tcharchian proposes an independent review of PoC-decode results to ensure the integrity of proof verification. This matters for trust in the network, as third-party validation helps catch bugs or biases in our decoding pipeline. Check it out and weigh in with your perspective. https://github.com/tcharchian"
-  },
-  {
-    "id": "evt_20261022192049_0f5d4065",
-    "timestamp": "2026-10-22T19:20:49.448793+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1201 — [P0] Training on Gonka",
-      "url": "/community/issues/01201-p0-training-on-gonka/",
-      "file": "01201-p0-training-on-gonka.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Training on Gonka\n    <span class=\"issues-number\">#1201</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:46 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-co"
-    },
-    "ai_description": "New issue #1201 [P0] Training on Gonka is now open, filed by @tcharchian with two comments already. This priority-zero flag signals a critical blocker that needs immediate community attention and triage. Head over to the issue tracker to review the details and weigh in.A new priority-zero issue #1201 has been opened by @tcharchian, flagging a critical training problem on the Gonka network. With two comments already, this needs immediate community attention to assess the severity and coordinate a fix. Head over to the issue tracker to review the details and contribute your input."
   }
 ]

@@ -4,12 +4,13 @@ title: ":gear: Protocol Improvements"
 
 # :gear: Protocol Improvements
 
-Дискуссии в категории **:gear: Protocol Improvements**. Всего: **54**. Обновлено: `2026-12-05 17:05 UTC`.
+Дискуссии в категории **:gear: Protocol Improvements**. Всего: **55**. Обновлено: `2026-12-05 23:12 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
+| [2387](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |
 | [2322](2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [Proposal #120 (Quorint): Independent Security Review for the Bridge Relaunch, plus Attack Registry, Economic Attack Simulator and Upgrade Audits](2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [@quorint](https://github.com/quorint) | 2026-11-24 |
 | [2308](2308-proposal-from-ancapex-decision-models-for-modest-hardware.md) | [Proposal from Ancapex: Decision Models for Modest Hardware](2308-proposal-from-ancapex-decision-models-for-modest-hardware.md) | [@alancapex](https://github.com/alancapex) | 2026-11-27 |
 | [2307](2307-proposal-from-ancapex-alternative-tokenomics.md) | [Proposal from Ancapex: Alternative Tokenomics](2307-proposal-from-ancapex-alternative-tokenomics.md) | [@alancapex](https://github.com/alancapex) | 2026-11-27 |
