@@ -2,7 +2,7 @@
 title: "#2034 — [BUG] devshardctl: one escrow's runtime build error at startup stops the whole gateway"
 source: https://github.com/gonka-ai/gonka/issues/2034
 issue_number: 2034
-synced_at: 2026-12-04T18:09:21Z
+synced_at: 2026-12-05T01:05:23Z
 template: issues-main.html
 ---
 

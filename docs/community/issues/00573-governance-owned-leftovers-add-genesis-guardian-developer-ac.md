@@ -2,7 +2,7 @@
 title: "#573 — Governance-owned leftovers; add genesis guardian + developer access param groups"
 source: https://github.com/gonka-ai/gonka/issues/573
 issue_number: 573
-synced_at: 2026-12-04T18:14:09Z
+synced_at: 2026-12-05T01:09:52Z
 template: issues-main.html
 ---
 

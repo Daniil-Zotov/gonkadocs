@@ -2,7 +2,7 @@
 title: "#1264 — logprobs, top_logprobs conditional stripping"
 source: https://github.com/gonka-ai/gonka/issues/1264
 issue_number: 1264
-synced_at: 2026-12-04T18:10:46Z
+synced_at: 2026-12-05T01:06:43Z
 template: issues-main.html
 ---
 

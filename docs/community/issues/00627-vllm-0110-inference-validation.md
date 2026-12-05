@@ -2,7 +2,7 @@
 title: "#627 — vLLM 0.11.0 — Inference validation"
 source: https://github.com/gonka-ai/gonka/issues/627
 issue_number: 627
-synced_at: 2026-12-04T18:13:15Z
+synced_at: 2026-12-05T01:09:02Z
 template: issues-main.html
 ---
 

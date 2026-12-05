@@ -2,7 +2,7 @@
 title: "#2374 — Verify New Joiner Path for 2.17 and update instruction"
 source: https://github.com/gonka-ai/gonka/issues/2374
 issue_number: 2374
-synced_at: 2026-12-04T18:07:56Z
+synced_at: 2026-12-05T01:04:04Z
 template: issues-main.html
 ---
 

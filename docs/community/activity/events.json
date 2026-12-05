@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261205011018_19096dc2",
+    "timestamp": "2026-12-05T01:10:18.749606+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2219 — [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains \"/\"",
+      "url": "/community/issues/02219-bug-decentralized-api-admin-api-cannot-disable-enable-or-del/",
+      "file": "02219-bug-decentralized-api-admin-api-cannot-disable-enable-or-del.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains \"/\"\n    <span class=\"issues-number\">#2219</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-11-05 10:40 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains \"/\"\n    <span class=\"issues-number\">#2219</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-11-05 10:40 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
+    },
+    "ai_description": "Issue #2219 on the decentralized-api has received a new comment, bringing the total to three. The bug report covers how the admin API fails to disable, enable, or delete nodes with a slash in their ID, which can disrupt node management in the network. Check the thread for the latest input on this edge case."
+  },
+  {
     "id": "evt_20261204181437_39f82804",
     "timestamp": "2026-12-04T18:14:37.406052+00:00",
     "section": "issues",
@@ -8253,21 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Basic primitives for training\n    <span class=\"issues-number\">#1219</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 21:56 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"b"
     },
     "ai_description": "A new P0 issue has been opened by @tcharchian to define the basic primitives needed for training on the Gonka network. This is a critical priority item, so community input on the proposed primitives will be essential to shape the implementation. Head over to the issue to share your thoughts. #1219"
-  },
-  {
-    "id": "evt_20261022192049_8bc7168a",
-    "timestamp": "2026-10-22T19:20:49.448836+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1220 — [P0] Off-chain / devshard implementation track",
-      "url": "/community/issues/01220-p0-off-chain-devshard-implementation-track/",
-      "file": "01220-p0-off-chain-devshard-implementation-track.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Off-chain / devshard implementation track\n    <span class=\"issues-number\">#1220</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:00 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-lab"
-    },
-    "ai_description": "New P0 issue #1220 has been opened by @tcharchian to track the off-chain and devshard implementation, marking it as a top priority for the network. This is a critical piece of the roadmap that will shape how devshards operate outside the main chain, so the community should keep a close eye on the discussion. With two comments already, the conversation is starting early."
   }
 ]

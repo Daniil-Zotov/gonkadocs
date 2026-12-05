@@ -2,7 +2,7 @@
 title: "#598 — Epoch performance additional query"
 source: https://github.com/gonka-ai/gonka/issues/598
 issue_number: 598
-synced_at: 2026-12-04T18:13:50Z
+synced_at: 2026-12-05T01:09:34Z
 template: issues-main.html
 ---
 

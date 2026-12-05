@@ -2,7 +2,7 @@
 title: "#803 — Punish TA on signature/component mismatch"
 source: https://github.com/gonka-ai/gonka/issues/803
 issue_number: 803
-synced_at: 2026-12-04T18:11:26Z
+synced_at: 2026-12-05T01:07:20Z
 template: issues-main.html
 ---
 
