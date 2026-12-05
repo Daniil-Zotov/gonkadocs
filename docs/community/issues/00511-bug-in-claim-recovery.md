@@ -2,7 +2,7 @@
 title: "#511 — Bug in claim recovery"
 source: https://github.com/gonka-ai/gonka/issues/511
 issue_number: 511
-synced_at: 2026-12-05T01:10:00Z
+synced_at: 2026-12-05T09:16:41Z
 template: issues-main.html
 ---
 

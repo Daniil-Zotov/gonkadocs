@@ -2,7 +2,7 @@
 title: "#1371 — Request for DevShards creator allowlist access"
 source: https://github.com/gonka-ai/gonka/issues/1371
 issue_number: 1371
-synced_at: 2026-12-05T01:07:00Z
+synced_at: 2026-12-05T09:14:53Z
 template: issues-main.html
 ---
 
