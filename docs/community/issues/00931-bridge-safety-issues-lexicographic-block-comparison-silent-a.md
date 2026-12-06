@@ -2,7 +2,7 @@
 title: "#931 — Bridge safety issues: lexicographic block comparison, silent address validation failure, inconsistent chain ID mapping"
 source: https://github.com/gonka-ai/gonka/issues/931
 issue_number: 931
-synced_at: 2026-12-06T00:16:58Z
+synced_at: 2026-12-06T07:51:31Z
 template: issues-main.html
 ---
 

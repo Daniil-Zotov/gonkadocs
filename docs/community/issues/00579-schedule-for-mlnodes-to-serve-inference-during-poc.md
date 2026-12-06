@@ -2,7 +2,7 @@
 title: "#579 — Schedule for MLNodes to serve inference during PoC"
 source: https://github.com/gonka-ai/gonka/issues/579
 issue_number: 579
-synced_at: 2026-12-06T00:18:01Z
+synced_at: 2026-12-06T07:52:46Z
 template: issues-main.html
 ---
 

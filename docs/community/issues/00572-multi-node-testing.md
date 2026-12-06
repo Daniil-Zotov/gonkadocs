@@ -2,7 +2,7 @@
 title: "#572 — Multi-node testing"
 source: https://github.com/gonka-ai/gonka/issues/572
 issue_number: 572
-synced_at: 2026-12-06T00:18:03Z
+synced_at: 2026-12-06T07:52:49Z
 template: issues-main.html
 ---
 
