@@ -2,7 +2,7 @@
 title: "#1624 — Personal / Solo-use Inference Gateway — Allowlist Request"
 source: https://github.com/gonka-ai/gonka/issues/1624
 issue_number: 1624
-synced_at: 2026-12-06T07:50:15Z
+synced_at: 2026-12-06T17:17:10Z
 template: issues-main.html
 ---
 

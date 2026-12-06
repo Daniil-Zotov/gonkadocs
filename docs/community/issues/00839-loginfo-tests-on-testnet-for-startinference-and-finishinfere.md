@@ -2,7 +2,7 @@
 title: "#839 — LogInfo tests on testnet for StartInference and FinishInference"
 source: https://github.com/gonka-ai/gonka/issues/839
 issue_number: 839
-synced_at: 2026-12-06T07:51:34Z
+synced_at: 2026-12-06T17:18:21Z
 template: issues-main.html
 ---
 

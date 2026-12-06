@@ -2,7 +2,7 @@
 title: "#1545 — [BUG] POST /v1/participants returns unclear error for malformed JSON"
 source: https://github.com/gonka-ai/gonka/issues/1545
 issue_number: 1545
-synced_at: 2026-12-06T07:49:55Z
+synced_at: 2026-12-06T17:16:53Z
 template: issues-main.html
 ---
 

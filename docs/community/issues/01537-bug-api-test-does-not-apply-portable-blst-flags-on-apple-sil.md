@@ -2,7 +2,7 @@
 title: "#1537 — [BUG] api-test does not apply portable BLST flags on Apple Silicon"
 source: https://github.com/gonka-ai/gonka/issues/1537
 issue_number: 1537
-synced_at: 2026-12-06T07:50:20Z
+synced_at: 2026-12-06T17:17:14Z
 template: issues-main.html
 ---
 
