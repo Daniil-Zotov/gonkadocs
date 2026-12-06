@@ -2,7 +2,7 @@
 title: "#2243 — Discussion idea: automatically create an intent when launching a node"
 source: https://github.com/gonka-ai/gonka/issues/2243
 issue_number: 2243
-synced_at: 2026-12-05T18:10:17Z
+synced_at: 2026-12-06T00:14:46Z
 template: issues-main.html
 ---
 

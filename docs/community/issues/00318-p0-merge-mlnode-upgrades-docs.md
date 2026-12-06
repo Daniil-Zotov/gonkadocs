@@ -2,7 +2,7 @@
 title: "#318 — [P0] Merge MLNode upgrades + docs"
 source: https://github.com/gonka-ai/gonka/issues/318
 issue_number: 318
-synced_at: 2026-12-05T18:14:37Z
+synced_at: 2026-12-06T00:17:54Z
 template: issues-main.html
 ---
 

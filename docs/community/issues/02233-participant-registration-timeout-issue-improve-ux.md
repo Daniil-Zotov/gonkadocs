@@ -2,7 +2,7 @@
 title: "#2233 — Participant registration timeout issue (improve UX)"
 source: https://github.com/gonka-ai/gonka/issues/2233
 issue_number: 2233
-synced_at: 2026-12-05T18:10:22Z
+synced_at: 2026-12-06T00:14:50Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1823 — Under PoC challenge load the host accepts inference and returns an empty stream instead of rejecting it"
 source: https://github.com/gonka-ai/gonka/issues/1823
 issue_number: 1823
-synced_at: 2026-12-05T18:11:03Z
+synced_at: 2026-12-06T00:15:20Z
 template: issues-main.html
 ---
 

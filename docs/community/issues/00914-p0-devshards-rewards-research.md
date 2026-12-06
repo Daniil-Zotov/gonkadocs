@@ -2,7 +2,7 @@
 title: "#914 — [P0] `devshards` rewards (research)"
 source: https://github.com/gonka-ai/gonka/issues/914
 issue_number: 914
-synced_at: 2026-12-05T18:13:10Z
+synced_at: 2026-12-06T00:16:52Z
 template: issues-main.html
 ---
 
