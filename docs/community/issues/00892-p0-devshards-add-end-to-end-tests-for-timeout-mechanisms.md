@@ -2,7 +2,7 @@
 title: "#892 — [P0] `devshards`: add end-to-end tests for timeout mechanisms"
 source: https://github.com/gonka-ai/gonka/issues/892
 issue_number: 892
-synced_at: 2026-12-06T17:17:19Z
+synced_at: 2026-12-06T23:29:55Z
 template: issues-main.html
 ---
 

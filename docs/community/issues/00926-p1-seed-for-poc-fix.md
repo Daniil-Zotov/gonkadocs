@@ -2,7 +2,7 @@
 title: "#926 — [P1] Seed for POC fix"
 source: https://github.com/gonka-ai/gonka/issues/926
 issue_number: 926
-synced_at: 2026-12-06T17:18:02Z
+synced_at: 2026-12-06T23:31:05Z
 template: issues-main.html
 ---
 

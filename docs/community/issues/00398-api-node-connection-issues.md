@@ -2,7 +2,7 @@
 title: "#398 — API -> Node Connection Issues"
 source: https://github.com/gonka-ai/gonka/issues/398
 issue_number: 398
-synced_at: 2026-12-06T17:18:49Z
+synced_at: 2026-12-06T23:32:23Z
 template: issues-main.html
 ---
 
