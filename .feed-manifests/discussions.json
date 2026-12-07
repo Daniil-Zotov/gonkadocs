@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-06T23:15:49.191177+00:00",
+  "snapshot_time": "2026-12-07T07:52:10.886824+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -235,6 +235,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2304](https://github.com/gonka-ai/gonka/discussions/2304) every hour. \n\n# Proposal #74: Gonka Labs - Monthly Report No.5\n\n**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-11-21 00:08 UTC · \n\n---\n\n## 📝 Описание\n\n![](https://resource.inkdown.me/assets/11g/tk4ZX4b2sHaSu/P7BhXdoyNXBAYj2.png)\n\nHey! Gonka Labs here.\n\n  \nLast updates: [Report No.1](https://github.com/gonka-ai/gonka/discussions/1477) (Jul 18), [Report No.2](https://github.com/gonka-ai/gonka/discussions/1612) (Aug 18), [Report No.3](https://github.com/gonka-ai/gonka/discussions/1815) (Sep 19), and [Report No.4](https://github.com/gonka-ai/gonka/discussions/2059) (Oct 19).\n\n  \nOn June 12 the community passed [Pr",
       "checksum": "ed2a616ac5caeaa5c9d57242bb2f35a1739a86a896f402830326971471424771"
+    },
+    "governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md": {
+      "title": "#2394 — Proposal #77: INPUT Global - Monthly Report || November",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2394](https://github.com/gonka-ai/gonka/discussions/2394) every hour. \n\n# Proposal #77: INPUT Global - Monthly Report || November\n\n**Автор:** [@apakhtina](https://github.com/apakhtina) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-07 04:47 UTC · \n\n---\n\n## 📝 Описание\n\n### November 2026 Monthly Report\n<img width=\"3840\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b57fe661-7669-458b-9189-0db7fa156b94\" />\n\nHi Team, happy to share our November 2026 Monthly Report for Gonka! You can find a detailed breakdown of our results in the report here: https://www.figma.com/deck/nPmxXlHrrzMjGWKuAllWQQ\n\nThis month we delivered **13 unique pieces** across global business, developer, technical and regional",
+      "checksum": "4512163535019466fd9e0a9f1a8c39de0a04e668c00bbb854f045f788485f357"
     },
     "protocol-improvements/0795-welcome-to-proposals.md": {
       "title": "#795 — Welcome to Proposals 👋",

@@ -4,12 +4,13 @@ title: ":bookmark_tabs: Governance Proposal Reports"
 
 # :bookmark_tabs: Governance Proposal Reports
 
-Дискуссии в категории **:bookmark_tabs: Governance Proposal Reports**. Всего: **17**. Обновлено: `2026-12-06 23:15 UTC`.
+Дискуссии в категории **:bookmark_tabs: Governance Proposal Reports**. Всего: **18**. Обновлено: `2026-12-07 07:52 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
+| [2394](2394-proposal-77-input-global-monthly-report-november.md) | [Proposal #77: INPUT Global - Monthly Report \|\| November](2394-proposal-77-input-global-monthly-report-november.md) | [@apakhtina](https://github.com/apakhtina) | 2026-12-07 |
 | [2304](2304-proposal-74-gonka-labs-monthly-report-no5.md) | [Proposal #74: Gonka Labs - Monthly Report No.5](2304-proposal-74-gonka-labs-monthly-report-no5.md) | [@gonkalabs](https://github.com/gonkalabs) | 2026-11-21 |
 | [2216](2216-proposal-77-input-global-monthly-report-october.md) | [Proposal #77: INPUT Global - Monthly Report \|\| October](2216-proposal-77-input-global-monthly-report-october.md) | [@apakhtina](https://github.com/apakhtina) | 2026-11-04 |
 | [2062](2062-external-test-lab-community-devnet-m3-report.md) | [External Test Lab & Community DevNet — M3 Report](2062-external-test-lab-community-devnet-m3-report.md) | [@paranjko](https://github.com/paranjko) | 2026-10-20 |

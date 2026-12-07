@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **125**. Обновлено: `2026-12-06 23:15 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-07 07:52 UTC`.
 
 ## 📂 Категории
 
@@ -13,7 +13,7 @@ title: "GitHub Discussions"
 | [:mega: Announcements](announcements/index.md) | 1 |
 | [:jigsaw: Ecosystem](ecosystem/index.md) | 13 |
 | [:speech_balloon: General](general/index.md) | 8 |
-| [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 17 |
+| [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 18 |
 | [:gear: Protocol Improvements](protocol-improvements/index.md) | 55 |
 | [:interrobang: Q&A](q-a/index.md) | 5 |
 | [:raised_hands: Show and Tell](show-and-tell/index.md) | 26 |
@@ -22,6 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2394](governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md) | [Proposal #77: INPUT Global - Monthly Report \|\| November](governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md) | :bookmark_tabs: Governance Proposal Reports | [@apakhtina](https://github.com/apakhtina) | 2026-12-07 |
 | [2387](protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md) | :gear: Protocol Improvements | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |
 | [2307](protocol-improvements/2307-proposal-from-ancapex-alternative-tokenomics.md) | [Proposal from Ancapex: Alternative Tokenomics](protocol-improvements/2307-proposal-from-ancapex-alternative-tokenomics.md) | :gear: Protocol Improvements | [@alancapex](https://github.com/alancapex) | 2026-11-27 |
 | [2308](protocol-improvements/2308-proposal-from-ancapex-decision-models-for-modest-hardware.md) | [Proposal from Ancapex: Decision Models for Modest Hardware](protocol-improvements/2308-proposal-from-ancapex-decision-models-for-modest-hardware.md) | :gear: Protocol Improvements | [@alancapex](https://github.com/alancapex) | 2026-11-27 |
@@ -41,4 +42,3 @@ title: "GitHub Discussions"
 | [1304](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | [APS for delegated wallets and agent accounts (Track 2, Project 3)](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | :speech_balloon: General | [@aeoess](https://github.com/aeoess) | 2026-10-20 |
 | [670](general/0670-kimi-k25.md) | [Kimi K2.5](general/0670-kimi-k25.md) | :speech_balloon: General | [@Yockium](https://github.com/Yockium) | 2026-10-20 |
 | [801](protocol-improvements/0801-inference-scaling.md) | [Inference Scaling](protocol-improvements/0801-inference-scaling.md) | :gear: Protocol Improvements | [@gmorgachev](https://github.com/gmorgachev) | 2026-10-20 |
-| [837](protocol-improvements/0837-high-availability-fault-tolerance-setup.md) | [High-availability / Fault-tolerance Setup](protocol-improvements/0837-high-availability-fault-tolerance-setup.md) | :gear: Protocol Improvements | [@blizko](https://github.com/blizko) | 2026-10-20 |
