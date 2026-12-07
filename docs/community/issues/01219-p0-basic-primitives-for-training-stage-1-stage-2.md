@@ -2,7 +2,7 @@
 title: "#1219 — [P0] Basic primitives for training: stage 1 + stage 2"
 source: https://github.com/gonka-ai/gonka/issues/1219
 issue_number: 1219
-synced_at: 2026-12-07T08:33:36Z
+synced_at: 2026-12-07T23:01:45Z
 template: issues-main.html
 ---
 

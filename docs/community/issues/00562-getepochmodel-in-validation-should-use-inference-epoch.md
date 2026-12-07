@@ -2,7 +2,7 @@
 title: "#562 — GetEpochModel in validation should use inference epoch"
 source: https://github.com/gonka-ai/gonka/issues/562
 issue_number: 562
-synced_at: 2026-12-07T08:36:37Z
+synced_at: 2026-12-07T23:05:58Z
 template: issues-main.html
 ---
 

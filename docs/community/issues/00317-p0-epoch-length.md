@@ -2,7 +2,7 @@
 title: "#317 — [P0] Epoch length"
 source: https://github.com/gonka-ai/gonka/issues/317
 issue_number: 317
-synced_at: 2026-12-07T08:36:31Z
+synced_at: 2026-12-07T23:05:50Z
 template: issues-main.html
 ---
 

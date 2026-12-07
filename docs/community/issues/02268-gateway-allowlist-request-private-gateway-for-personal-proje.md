@@ -2,7 +2,7 @@
 title: "#2268 — Gateway allowlist request — private gateway for personal projects"
 source: https://github.com/gonka-ai/gonka/issues/2268
 issue_number: 2268
-synced_at: 2026-12-07T08:33:21Z
+synced_at: 2026-12-07T23:01:24Z
 template: issues-main.html
 ---
 

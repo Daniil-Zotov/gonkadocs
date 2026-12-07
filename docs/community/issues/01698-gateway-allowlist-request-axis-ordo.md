@@ -2,7 +2,7 @@
 title: "#1698 — Gateway allowlist request: Axis Ordo"
 source: https://github.com/gonka-ai/gonka/issues/1698
 issue_number: 1698
-synced_at: 2026-12-07T08:34:42Z
+synced_at: 2026-12-07T23:03:18Z
 template: issues-main.html
 ---
 

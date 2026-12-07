@@ -1,5 +1,53 @@
 [
   {
+    "id": "evt_20261207230712_5b73dedd",
+    "timestamp": "2026-12-07T23:07:12.404787+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2397 — Testnet4 setup",
+      "url": "/community/issues/02397-testnet4-setup/",
+      "file": "02397-testnet4-setup.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Testnet4 setup\n    <span class=\"issues-number\">#2397</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 10:56 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issues-content\" markdown="
+    },
+    "ai_description": "A new issue #2397 has been opened by @maria-mitina to set up Testnet4, giving the community a fresh environment to test the network ahead of mainnet changes. This setup is key for validating new features and ensuring stability before wider deployment. Head over to the issue to share your input or track progress."
+  },
+  {
+    "id": "evt_20261207230712_482a6f5b",
+    "timestamp": "2026-12-07T23:07:12.404816+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2399 — Test IBC transfers between testnet and INJ testnet",
+      "url": "/community/issues/02399-test-ibc-transfers-between-testnet-and-inj-testnet/",
+      "file": "02399-test-ibc-transfers-between-testnet-and-inj-testnet.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"is"
+    },
+    "ai_description": "New issue #2399 is now open, filed by @maria-mitina, to test IBC transfers between our testnet and the INJ testnet. This is a key interoperability check that ensures cross-chain asset movement works smoothly before any mainnet integration. The community is encouraged to weigh in with feedback or testing results."
+  },
+  {
+    "id": "evt_20261207230712_03c3d9f0",
+    "timestamp": "2026-12-07T23:07:12.405065+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
+      "url": "/community/issues/02374-verify-new-joiner-path-for-217-and-update-instruction/",
+      "file": "02374-verify-new-joiner-path-for-217-and-update-instruction.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class"
+    },
+    "ai_description": "Issue #2374 on verifying the new joiner path for version 2.17 has picked up two additional comments, bringing the total to three. The discussion is expanding, so it is worth checking in to see what feedback has been added and whether the update instructions need revision."
+  },
+  {
     "id": "evt_20261207075209_4bb0539d",
     "timestamp": "2026-12-07T07:52:09.656913+00:00",
     "section": "discussions",
@@ -8221,53 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    TEE Implementation\n    <span class=\"issues-number\">#1173</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-16 06:45 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-color:"
     },
     "ai_description": "New issue #1173 on TEE Implementation has been opened by @tcharchian, with 4 comments already. This is a key topic for the network, as Trusted Execution Environments could strengthen the security guarantees of our inference nodes. Head over to the issue to share your perspective on the proposed approach.New issue #1173 on TEE Implementation has been opened by @tcharchian, already gathering 4 comments from the community. This is a significant step for the network, as integrating Trusted Execution Environments would strengthen the integrity and confidentiality of inference workloads. Jump in and share your thoughts on the approach."
-  },
-  {
-    "id": "evt_20261022192049_9cf34189",
-    "timestamp": "2026-10-22T19:20:49.448706+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1178 — No available public Kimi-K2.6 inference gateways",
-      "url": "/community/issues/01178-no-available-public-kimi-k26-inference-gateways/",
-      "file": "01178-no-available-public-kimi-k26-inference-gateways.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    No available public Kimi-K2.6 inference gateways\n    <span class=\"issues-number\">#1178</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/sspotanin\">@sspotanin</a> opened 2026-05-17 06:11 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top"
-    },
-    "ai_description": "Issue #1178 has been closed after reporting that no public Kimi-K2.6 inference gateways are currently available, which matters for anyone relying on this model for their workloads. The issue was opened by @sspotanin and resolved with one comment, so check the thread for details on any workarounds or updates if you depend on this gateway."
-  },
-  {
-    "id": "evt_20261022192049_7e9f82cd",
-    "timestamp": "2026-10-22T19:20:49.448719+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1198 — Re-validate VLM inference and validation results from #1026",
-      "url": "/community/issues/01198-re-validate-vlm-inference-and-validation-results-from-1026/",
-      "file": "01198-re-validate-vlm-inference-and-validation-results-from-1026.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Re-validate VLM inference and validation results from #1026\n    <span class=\"issues-number\">#1198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:03 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span clas"
-    },
-    "ai_description": "A new issue #1198 has been opened by @tcharchian to re-validate the VLM inference and validation results originally reported in #1026. This is a key step to ensure the accuracy and reliability of those earlier findings before they are relied upon by the community. Jump in with your comments if you have relevant data or insights on this verification effort."
-  },
-  {
-    "id": "evt_20261022192049_923dea34",
-    "timestamp": "2026-10-22T19:20:49.448762+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1199 — Reproducible sampling for inference validation",
-      "url": "/community/issues/01199-reproducible-sampling-for-inference-validation/",
-      "file": "01199-reproducible-sampling-for-inference-validation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Reproducible sampling for inference validation\n    <span class=\"issues-number\">#1199</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:17 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-lab"
-    },
-    "ai_description": "New issue #1199 by @tcharchian proposes adding reproducible sampling to inference validation, which would let the community reliably verify that model outputs are consistent across runs. This matters because it strengthens trust in network results and makes it easier to catch subtle errors in inference quality. Check it out and join the discussion if you have thoughts on implementation."
   }
 ]
