@@ -2,7 +2,7 @@
 title: "#2085 — [BUG: minor] devshard-gateway healthcheck uses curl, which the image does not contain → container permanently unhealthy"
 source: https://github.com/gonka-ai/gonka/issues/2085
 issue_number: 2085
-synced_at: 2026-12-06T23:27:21Z
+synced_at: 2026-12-07T08:33:26Z
 template: issues-main.html
 ---
 

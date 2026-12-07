@@ -2,7 +2,7 @@
 title: "#1450 — Dynamic pricing: price pinned at min by integer truncation; capacity proxy miscalibrated per model"
 source: https://github.com/gonka-ai/gonka/issues/1450
 issue_number: 1450
-synced_at: 2026-12-06T23:29:50Z
+synced_at: 2026-12-07T08:35:02Z
 template: issues-main.html
 ---
 

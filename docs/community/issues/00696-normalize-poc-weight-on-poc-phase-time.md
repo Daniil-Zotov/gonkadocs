@@ -2,7 +2,7 @@
 title: "#696 — Normalize POC weight on POC phase time"
 source: https://github.com/gonka-ai/gonka/issues/696
 issue_number: 696
-synced_at: 2026-12-06T23:32:07Z
+synced_at: 2026-12-07T08:36:28Z
 template: issues-main.html
 ---
 

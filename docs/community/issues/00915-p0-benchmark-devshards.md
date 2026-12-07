@@ -2,7 +2,7 @@
 title: "#915 — [P0] Benchmark `devshards`"
 source: https://github.com/gonka-ai/gonka/issues/915
 issue_number: 915
-synced_at: 2026-12-06T23:29:53Z
+synced_at: 2026-12-07T08:35:04Z
 template: issues-main.html
 ---
 

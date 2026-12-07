@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: help wanted
 
 Issues with label **help wanted**. Total: **7**.
-Updated: `2026-12-06 23:33 UTC`.
+Updated: `2026-12-07 08:37 UTC`.
 
 [← All Issues](../../index.md)
 

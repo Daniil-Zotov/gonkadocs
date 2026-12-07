@@ -2,7 +2,7 @@
 title: "#2249 — DevShard mempool: decoded-message limits and late gossip retention"
 source: https://github.com/gonka-ai/gonka/issues/2249
 issue_number: 2249
-synced_at: 2026-12-06T23:27:30Z
+synced_at: 2026-12-07T08:33:32Z
 template: issues-main.html
 ---
 
