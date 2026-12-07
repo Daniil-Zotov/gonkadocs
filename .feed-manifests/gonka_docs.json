@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-07T03:56:17.074942+00:00",
+  "snapshot_time": "2026-12-07T14:35:51.536725+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -234,7 +234,7 @@
       "title": "GLM-5.3-Flash Bootstrap",
       "status": null,
       "content_preview": "# GLM-5.3-Flash Bootstrap\n\n!!! note \"v0.2.16\"\n    The coefficients on this page are the scales at registration. From v0.2.16, `poc_params.models[].weight_scale_factor` is empty. The live reward coefficient is `effective_coefficient`. See [Multi-Model PoC](./multi_model_poc.md).\n\n`zai-org/GLM-5.3-Flash` has **passed bootstrap** and is **active** in Proof of Compute on Gonka mainnet as of chain epoch 395 ([proposal 101](../network-updates.md#proposal-101)). Its `penalty_start_epoch` is **394**. It is in `confirmation_weight_scales`, so it produces consensus weight. Its registration `weight_scale_factor` was 0.62; the live coefficient is dynamic and is read from `effective_coefficient`. The timeline and transaction examples below remain useful for understanding how activation worked and for o",
-      "checksum": "d1b8c6f3b781ea4317381f41835e659c734b9774a9a40c2528f7b49125f20b50"
+      "checksum": "effba263376cf9034dd22d7236ad0d9c9dbec02840706d511cd0bb673ae2c820"
     },
     "host/hardware-specifications.md": {
       "title": "Hardware Specifications",
@@ -276,7 +276,7 @@
       "title": "Validate ML Node Deployment",
       "status": null,
       "content_preview": "# Validate ML Node Deployment\n\nThe [`gonka` repo](https://github.com/gonka-ai/gonka) ships an agent skill called `mlnode-validate` that validates a deployed ML Node against pre-computed honest PoC vectors for a specific model. The skill is self-contained inside the repo (no external code, no callback receiver).\n\nThe skill is the contract; this page is a pointer. The single source of truth is [`skills/mlnode-validate/SKILL.md`](https://github.com/gonka-ai/gonka/blob/main/skills/mlnode-validate/SKILL.md) — required / optional inputs, deploy-config rules, golden-reference list, pass criteria, failure modes, and the report template.\n\nThe skill is implemented by two Python scripts under `mlnode/packages/benchmarks/scripts/poc_validation/`:\n\n- `validate.py` — the main entry point (download → dep",
-      "checksum": "f94c557a9412e8f09b67bcf76eba19be36eef2e00ad3ebf3d09a5d8d5ad9f1e6"
+      "checksum": "74fd522cb288776e600c1061b8c2bb875eb9a89e81cc04096c7775a632705656"
     },
     "host/multi_model_poc.md": {
       "title": "Multi-Model PoC — Host Operations Guide",
@@ -288,7 +288,7 @@
       "title": "Multiple nodes",
       "status": null,
       "content_preview": "# Multiple nodes\n\nIn this setup, you deploy the network node and one or more inference (ML) nodes across multiple servers. To join the network, you need to deploy two services:\n\n- **Network node** – a service consisting of two nodes: a **chain node** and an **API node**. This service handles all communication. The **chain node** connects to the blockchain, while the **API node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML node** to join the network.\n\nThe guide provides instructions for deploying both services on the same machine as well as on different machines. Services are deployed as Docker containers.\n\n## Starting the network and inference node\nThis section describes how to de",
-      "checksum": "c5fc4510dd98fef7c159205943dfbec2a9e09d69e0b198854f40996f75f6c8bf"
+      "checksum": "f9a778edc7f68675af303c776dfcfdb82937f5e85e381ad19dfa6f0114f8a078"
     },
     "host/network-node-api.md": {
       "title": "Network Node API",
@@ -312,7 +312,7 @@
       "title": "Set up a Gonka host",
       "status": null,
       "content_preview": "# Set up a Gonka host\n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containers.",
-      "checksum": "bb9ab991f031cf0c723aceb09c567ab84dd14d17fa4268e3fdb5bbf7d48adbb2"
+      "checksum": "3e623c5df9dfe997141c7d2b20cfe296f48a64a3c5c64f15ade6cbbe7f8e703a"
     },
     "introduction.md": {
       "title": "introduction",
