@@ -3,7 +3,7 @@ title: "#2322 — Proposal #120 (Quorint): Independent Security Review for the B
 source: https://github.com/gonka-ai/gonka/discussions/2322
 discussion_number: 2322
 category: protocol-improvements
-synced_at: 2026-12-08T07:35:15Z
+synced_at: 2026-12-08T20:16:42Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2322](https://github.com/gonka-ai/gonka/discussions/2322) every hour. 
