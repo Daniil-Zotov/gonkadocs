@@ -2,7 +2,7 @@
 title: "#1939 — Route `StateSignatureContent` through `CanonicalSignedBytes`"
 source: https://github.com/gonka-ai/gonka/issues/1939
 issue_number: 1939
-synced_at: 2026-12-07T23:03:02Z
+synced_at: 2026-12-08T08:20:02Z
 template: issues-main.html
 ---
 

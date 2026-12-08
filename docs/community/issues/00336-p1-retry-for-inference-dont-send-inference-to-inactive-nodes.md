@@ -2,7 +2,7 @@
 title: "#336 — [P1] Retry for inference + don’t send inference to inactive nodes"
 source: https://github.com/gonka-ai/gonka/issues/336
 issue_number: 336
-synced_at: 2026-12-07T23:06:52Z
+synced_at: 2026-12-08T08:23:00Z
 template: issues-main.html
 ---
 

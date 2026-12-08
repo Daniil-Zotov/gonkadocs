@@ -2,7 +2,7 @@
 title: "#2105 — devshardctl: speed-up hedging on a mixed-latency escrow group doubles GPU work — remote primaries lose 67–82 % of races and finish as suppressed losers"
 source: https://github.com/gonka-ai/gonka/issues/2105
 issue_number: 2105
-synced_at: 2026-12-07T23:01:27Z
+synced_at: 2026-12-08T08:18:49Z
 template: issues-main.html
 ---
 

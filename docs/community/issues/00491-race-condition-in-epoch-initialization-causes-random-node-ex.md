@@ -2,7 +2,7 @@
 title: "#491 — Race Condition in Epoch Initialization Causes Random Node Exclusion"
 source: https://github.com/gonka-ai/gonka/issues/491
 issue_number: 491
-synced_at: 2026-12-07T23:06:58Z
+synced_at: 2026-12-08T08:23:05Z
 template: issues-main.html
 ---
 

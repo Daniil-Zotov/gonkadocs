@@ -2,7 +2,7 @@
 title: "#1719 — Harden ECIES primitive: restore curve validation and reject short ciphertexts"
 source: https://github.com/gonka-ai/gonka/issues/1719
 issue_number: 1719
-synced_at: 2026-12-07T23:03:17Z
+synced_at: 2026-12-08T08:20:13Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2082 — devshard gateway polls /v1/versions and /v1/epochs/* at 12/min, but default proxy api_zone allows 10/min → permanent 503s after ~5 h"
 source: https://github.com/gonka-ai/gonka/issues/2082
 issue_number: 2082
-synced_at: 2026-12-07T23:01:29Z
+synced_at: 2026-12-08T08:18:50Z
 template: issues-main.html
 ---
 

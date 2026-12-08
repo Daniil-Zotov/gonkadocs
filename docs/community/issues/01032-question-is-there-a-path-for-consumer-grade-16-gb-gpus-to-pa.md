@@ -2,7 +2,7 @@
 title: "#1032 — Question: is there a path for consumer-grade 16 GB GPUs to participate as lightweight Host nodes?"
 source: https://github.com/gonka-ai/gonka/issues/1032
 issue_number: 1032
-synced_at: 2026-12-07T23:04:56Z
+synced_at: 2026-12-08T08:21:32Z
 template: issues-main.html
 ---
 
