@@ -2,7 +2,7 @@
 title: "#1398 — Gateway allowlist request: niro"
 source: https://github.com/gonka-ai/gonka/issues/1398
 issue_number: 1398
-synced_at: 2026-12-08T08:20:29Z
+synced_at: 2026-12-08T20:37:49Z
 template: issues-main.html
 ---
 

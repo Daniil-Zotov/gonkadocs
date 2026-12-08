@@ -2,7 +2,7 @@
 title: "#2310 — [BUG] dapi: the last PoC StoreCommit often misses the deadline block, so the stage keeps a count one block short"
 source: https://github.com/gonka-ai/gonka/issues/2310
 issue_number: 2310
-synced_at: 2026-12-08T08:18:54Z
+synced_at: 2026-12-08T20:35:20Z
 template: issues-main.html
 ---
 

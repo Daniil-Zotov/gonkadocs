@@ -2,7 +2,7 @@
 title: "#2066 — Training carry: host PoC weight ratchets down while a node is leased (training_carry.go)"
 source: https://github.com/gonka-ai/gonka/issues/2066
 issue_number: 2066
-synced_at: 2026-12-08T08:19:31Z
+synced_at: 2026-12-08T20:36:18Z
 template: issues-main.html
 ---
 

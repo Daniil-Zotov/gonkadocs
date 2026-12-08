@@ -2,7 +2,7 @@
 title: "#338 — [P1] Cache for Github Actions"
 source: https://github.com/gonka-ai/gonka/issues/338
 issue_number: 338
-synced_at: 2026-12-08T08:21:42Z
+synced_at: 2026-12-08T20:39:43Z
 template: issues-main.html
 ---
 

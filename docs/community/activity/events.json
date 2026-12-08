@@ -1,5 +1,69 @@
 [
   {
+    "id": "evt_20261208204208_0316b6a5",
+    "timestamp": "2026-12-08T20:42:08.831846+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2411 — Bridge confirmations (MsgBridgeExchange) share the user-priced bridge fee group instead of being a network duty",
+      "url": "/community/issues/02411-bridge-confirmations-msgbridgeexchange-share-the-user-priced/",
+      "file": "02411-bridge-confirmations-msgbridgeexchange-share-the-user-priced.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Bridge confirmations (MsgBridgeExchange) share the user-priced bridge fee group instead of being a network duty\n    <span class=\"issues-number\">#2411</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-08 13:20 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cl"
+    },
+    "ai_description": "New issue #2411 flagged by @maria-mitina: bridge confirmations (MsgBridgeExchange) are incorrectly grouped with user-priced bridge fees instead of being treated as a network duty. This is an important distinction that could affect how fees are accounted for, so the community should weigh in on the proposed fix."
+  },
+  {
+    "id": "evt_20261208204208_ea259763",
+    "timestamp": "2026-12-08T20:42:08.831873+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2412 — Preserved participant keeps full weight while its ML node is down during PoC",
+      "url": "/community/issues/02412-preserved-participant-keeps-full-weight-while-its-ml-node-is/",
+      "file": "02412-preserved-participant-keeps-full-weight-while-its-ml-node-is.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Preserved participant keeps full weight while its ML node is down during PoC\n    <span class=\"issues-number\">#2412</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-08 14:58 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-t"
+    },
+    "ai_description": "New issue #2412 has been opened by @maria-mitina highlighting that a preserved participant continues to hold full weight even when its ML node is offline during Proof of Contribution. This is a fairness concern, as an inactive node keeping full influence could skew inference rewards and network integrity. Worth tracking closely for the community."
+  },
+  {
+    "id": "evt_20261208204208_ad33bfc5",
+    "timestamp": "2026-12-08T20:42:08.832078+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
+      "url": "/community/issues/02374-verify-new-joiner-path-for-217-and-update-instruction/",
+      "file": "02374-verify-new-joiner-path-for-217-and-update-instruction.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
+    },
+    "ai_description": "Issue #2374 on verifying the new joiner path for version 2.17 has been closed after gathering one additional comment. The task of updating the onboarding instructions is now wrapped up, so the community can rely on the finalized guidance for newcomers."
+  },
+  {
+    "id": "evt_20261208204208_d69e9d2d",
+    "timestamp": "2026-12-08T20:42:08.832100+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2399 — Test IBC transfers between testnet and INJ testnet",
+      "url": "/community/issues/02399-test-ibc-transfers-between-testnet-and-inj-testnet/",
+      "file": "02399-test-ibc-transfers-between-testnet-and-inj-testnet.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"is",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m"
+    },
+    "ai_description": "Issue #2399 on testing IBC transfers between the testnet and INJ testnet has been closed. The task, originally opened by @maria-mitina, now has three comments, indicating the testing work has wrapped up and the community can move forward."
+  },
+  {
     "id": "evt_20261208035510_950b617a",
     "timestamp": "2026-12-08T03:55:10.079551+00:00",
     "section": "gonka_docs",
@@ -8205,69 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-59\n    <span class=\"issues-number\">#1111</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:04 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issu"
     },
     "ai_description": "Issue GEB-59 has been added and closed, tracking a task opened by @tcharchian on April 24th with no comments yet. This entry helps the community keep a clear record of proposed work, even when it concludes without discussion. Watch for future GEB items to see how this shapes upcoming proposals."
-  },
-  {
-    "id": "evt_20261022192049_9303c7d0",
-    "timestamp": "2026-10-22T19:20:49.448635+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1121 — Inference /v1/chat/completions on node3 returns 429 for ~90% of requests — single live TA caps community gateways at ~10% pass-rate",
-      "url": "/community/issues/01121-inference-v1chatcompletions-on-node3-returns-429-for-90-of-r/",
-      "file": "01121-inference-v1chatcompletions-on-node3-returns-429-for-90-of-r.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Inference /v1/chat/completions on node3 returns 429 for ~90% of requests — single live TA caps community gateways at ~10% pass-rate\n    <span class=\"issues-number\">#1121</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-04-26 22:40 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span "
-    },
-    "ai_description": "New issue #1121 has been filed reporting that node3's inference endpoint is rejecting roughly 90% of requests with 429 errors, with a single live trusted authority effectively limiting community gateways to only a 10% pass rate. The issue is already closed, so the team has likely identified and addressed the bottleneck, but it highlights a critical reliability concern for community-run gateways. Keep an eye on node3 performance to ensure the fix holds under real traffic."
-  },
-  {
-    "id": "evt_20261022192049_0ea166fb",
-    "timestamp": "2026-10-22T19:20:49.448650+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1135 — PoC-decode proposal",
-      "url": "/community/issues/01135-poc-decode-proposal/",
-      "file": "01135-poc-decode-proposal.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    PoC-decode proposal\n    <span class=\"issues-number\">#1135</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Red-Caesar\">@Red-Caesar</a> opened 2026-04-30 12:35 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-color"
-    },
-    "ai_description": "New issue #1135 from @Red-Caesar proposes a proof-of-concept for the decode stage of the inference pipeline. This is a technical proposal worth reviewing, as it could improve how output tokens are processed on the network. Head over to the issue if you have insights on the design. Five comments already, so the discussion is picking up."
-  },
-  {
-    "id": "evt_20261022192049_35ea32c1",
-    "timestamp": "2026-10-22T19:20:49.448664+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1167 — `devshards` Optimizations for v0.2.13 db usage",
-      "url": "/community/issues/01167-devshards-optimizations-for-v0213-db-usage/",
-      "file": "01167-devshards-optimizations-for-v0213-db-usage.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `devshards` Optimizations for v0.2.13 db usage\n    <span class=\"issues-number\">#1167</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-05-14 15:47 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
-    },
-    "ai_description": "New issue #1167 has been added and closed, proposing devshards optimizations for v0.2.13 database usage. @akup opened this to improve how devshards handle database operations in the upcoming release. The community should keep an eye on this as it targets efficiency gains for the next version."
-  },
-  {
-    "id": "evt_20261022192049_8a89ca03",
-    "timestamp": "2026-10-22T19:20:49.448677+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1169 — [BUG] A short, specific, searchable title.",
-      "url": "/community/issues/01169-bug-a-short-specific-searchable-title/",
-      "file": "01169-bug-a-short-specific-searchable-title.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] A short, specific, searchable title.\n    <span class=\"issues-number\">#1169</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akamitch\">@akamitch</a> opened 2026-05-15 13:51 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" styl"
-    },
-    "ai_description": "A new bug report (#1169) has been filed by @akamitch, though the title is currently a placeholder. If you've encountered this issue, jump in and help clarify the details so the team can address it faster. Every report helps strengthen the network. 🐛🛠️\n\nWait, I need to check the content more carefully. The title is literally \"[BUG] A short, specific, searchable title.\" — this appears to be a template submission. Let me write a proper post about this.\n\nA new issue #1169 was opened by @akamitch, but the title is still a generic placeholder rather than a descriptive bug report. Community members are encouraged to chime in with more context so the problem can be properly identified and fixed."
   }
 ]
