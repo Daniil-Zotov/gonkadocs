@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261208035510_950b617a",
+    "timestamp": "2026-12-08T03:55:10.079551+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Gonka host protection guide (DDoS)",
+      "url": "/gonka/docs/host/ddos-protection/",
+      "file": "host/ddos-protection.md"
+    },
+    "details": {
+      "content_before": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the recommended baseline, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Baseline protection\n\nRecommended for every host. Setup takes about 15 minutes and does not change how the network reaches your node.\n\n1. **Firewall.** In your provider's firewall, open ports 5000 and 8000 to everyone, 9100 only to your own ML nodes, and 22 only to your own IPs. Close the rest. Use the provider's firewall: host firewalls such as UFW do not apply to ports published by Docker. If you changed the default ports, use your own.\n2. **Limit new connections per address.** Run on the node, and save the rule so it survives a reboot (f",
+      "content_after": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Protection layers\n\nProtection works in layers. Each layer handles what the one before it lets through.\n\n| Layer | What it does | Where to set it up |\n| --- | --- | --- |\n| 1. Upstream DDoS protection | Absorbs large floods before they reach your server | [Put protection in front of the node](#put-protection-in-front-of-the-node) |\n| 2. Firewall | Keeps only the required ports open and limits new connections per address | [Baseline protection](#baseline-protection), steps 1 and 2 |"
+    },
+    "ai_description": "The host protection guide has been restructured to introduce a clear protection layers model, showing how upstream DDoS protection, firewalls, and behaviour-based blockers work together. This makes it easier for hosts to understand what each layer does and where to configure it, which should help everyone secure their nodes more effectively."
+  },
+  {
     "id": "evt_20261207230712_5b73dedd",
     "timestamp": "2026-12-07T23:07:12.404787+00:00",
     "section": "issues",
@@ -8253,21 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] A short, specific, searchable title.\n    <span class=\"issues-number\">#1169</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akamitch\">@akamitch</a> opened 2026-05-15 13:51 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" styl"
     },
     "ai_description": "A new bug report (#1169) has been filed by @akamitch, though the title is currently a placeholder. If you've encountered this issue, jump in and help clarify the details so the team can address it faster. Every report helps strengthen the network. 🐛🛠️\n\nWait, I need to check the content more carefully. The title is literally \"[BUG] A short, specific, searchable title.\" — this appears to be a template submission. Let me write a proper post about this.\n\nA new issue #1169 was opened by @akamitch, but the title is still a generic placeholder rather than a descriptive bug report. Community members are encouraged to chime in with more context so the problem can be properly identified and fixed."
-  },
-  {
-    "id": "evt_20261022192049_6369e89e",
-    "timestamp": "2026-10-22T19:20:49.448692+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1173 — TEE Implementation",
-      "url": "/community/issues/01173-tee-implementation/",
-      "file": "01173-tee-implementation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    TEE Implementation\n    <span class=\"issues-number\">#1173</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-16 06:45 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-color:"
-    },
-    "ai_description": "New issue #1173 on TEE Implementation has been opened by @tcharchian, with 4 comments already. This is a key topic for the network, as Trusted Execution Environments could strengthen the security guarantees of our inference nodes. Head over to the issue to share your perspective on the proposed approach.New issue #1173 on TEE Implementation has been opened by @tcharchian, already gathering 4 comments from the community. This is a significant step for the network, as integrating Trusted Execution Environments would strengthen the integrity and confidentiality of inference workloads. Jump in and share your thoughts on the approach."
   }
 ]

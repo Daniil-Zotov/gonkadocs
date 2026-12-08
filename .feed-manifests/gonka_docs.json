@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-07T14:35:51.536725+00:00",
+  "snapshot_time": "2026-12-08T03:55:12.750674+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -209,8 +209,8 @@
     "host/ddos-protection.md": {
       "title": "Gonka host protection guide (DDoS)",
       "status": null,
-      "content_preview": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the recommended baseline, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Baseline protection\n\nRecommended for every host. Setup takes about 15 minutes and does not change how the network reaches your node.\n\n1. **Firewall.** In your provider's firewall, open ports 5000 and 8000 to everyone, 9100 only to your own ML nodes, and 22 only to your own IPs. Close the rest. Use the provider's firewall: host firewalls such as UFW do not apply to ports published by Docker. If you changed the default ports, use your own.\n2. **Limit new connections per address.** Run on the node, and save the rule so it survives a reboot (f",
-      "checksum": "9b330ccc46c37137ea8fc16eaeacba74d3efe50a58fbee459beb27ff36f6bcf8"
+      "content_preview": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Protection layers\n\nProtection works in layers. Each layer handles what the one before it lets through.\n\n| Layer | What it does | Where to set it up |\n| --- | --- | --- |\n| 1. Upstream DDoS protection | Absorbs large floods before they reach your server | [Put protection in front of the node](#put-protection-in-front-of-the-node) |\n| 2. Firewall | Keeps only the required ports open and limits new connections per address | [Baseline protection](#baseline-protection), steps 1 and 2 |",
+      "checksum": "b54b8654b732ca4a6e04d54386a676ae29635fd59e53971841404dcbfcb447f8"
     },
     "host/deepseek-bootstrap.md": {
       "title": "DeepSeek V4 Flash Bootstrap",
