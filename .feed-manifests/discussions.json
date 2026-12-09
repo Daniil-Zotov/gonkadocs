@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-09T05:35:27.849487+00:00",
+  "snapshot_time": "2026-12-09T20:39:01.829073+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -84,7 +84,7 @@
       "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!IMPORTANT]\n> **Draft for community discussion — not an official position of Gonka or its Core Team.** I am Sergey Konyakov, a community member acting in a personal capacity. The research was done with Claude Code (Fable 5.2); I have not yet independently verified every address and amount. **I ask community members and the Core Team to re-check the logic of the calculation and the listed addresses and amounts.** A shared position ",
-      "checksum": "4e941be8f7a614f86335a088f4579079ddf7ef8825e554e5a7264aed8cd3db9a"
+      "checksum": "8c5d738707e4f02118ed5a7c05708bc9d26311a6011521fb8ccfd93a36f98191"
     },
     "general/0670-kimi-k25.md": {
       "title": "#670 — Kimi K2.5",
