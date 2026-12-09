@@ -2,7 +2,7 @@
 title: "#1813 — `devshard`: Inter-chunk silence as QoS (input/output throughput)"
 source: https://github.com/gonka-ai/gonka/issues/1813
 issue_number: 1813
-synced_at: 2026-12-08T20:36:45Z
+synced_at: 2026-12-09T05:56:40Z
 template: issues-main.html
 ---
 

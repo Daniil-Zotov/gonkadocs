@@ -2,7 +2,7 @@
 title: "#646 — Avoid truncation for large validation weights"
 source: https://github.com/gonka-ai/gonka/issues/646
 issue_number: 646
-synced_at: 2026-12-08T20:38:43Z
+synced_at: 2026-12-09T05:58:00Z
 template: issues-main.html
 ---
 

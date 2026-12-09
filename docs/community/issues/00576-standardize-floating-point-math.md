@@ -2,7 +2,7 @@
 title: "#576 — Standardize floating point math"
 source: https://github.com/gonka-ai/gonka/issues/576
 issue_number: 576
-synced_at: 2026-12-08T20:41:11Z
+synced_at: 2026-12-09T05:59:39Z
 template: issues-main.html
 ---
 

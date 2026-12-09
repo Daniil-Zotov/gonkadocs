@@ -2,7 +2,7 @@
 title: "#2241 — perf: gRPC caching"
 source: https://github.com/gonka-ai/gonka/issues/2241
 issue_number: 2241
-synced_at: 2026-12-08T20:35:42Z
+synced_at: 2026-12-09T05:55:58Z
 template: issues-main.html
 ---
 

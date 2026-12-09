@@ -2,7 +2,7 @@
 title: "#1285 — Bridge: merge ETH README messageHash quickfix into v0.2.14"
 source: https://github.com/gonka-ai/gonka/issues/1285
 issue_number: 1285
-synced_at: 2026-12-08T20:35:52Z
+synced_at: 2026-12-09T05:56:05Z
 template: issues-main.html
 ---
 
