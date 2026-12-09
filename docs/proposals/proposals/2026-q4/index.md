@@ -34,17 +34,17 @@ hide:
 ## 2026-Q4 Summary
 
 <div class="qs-stats">
-<div class="qs-stat total"><span class="qs-num">13</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">9</span><span class="qs-desc">Passed (69%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (31%)</span></div>
+<div class="qs-stat total"><span class="qs-num">14</span><span class="qs-desc">Total Proposals</span></div>
+<div class="qs-stat passed"><span class="qs-num">9</span><span class="qs-desc">Passed (64%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (29%)</span></div>
 
 </div>
 
 <div class="qs-categories">
-<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:69%"></span></span><span class="qs-value">9</span></div>
-<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:15%"></span></span><span class="qs-value">2</span></div>
-<div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:8%"></span></span><span class="qs-value">1</span></div>
-<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:8%"></span></span><span class="qs-value">1</span></div>
+<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:64%"></span></span><span class="qs-value">9</span></div>
+<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:21%"></span></span><span class="qs-value">3</span></div>
+<div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:7%"></span></span><span class="qs-value">1</span></div>
+<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:7%"></span></span><span class="qs-value">1</span></div>
 </div>
 
 <div class="qs-funding-line">+$1,750,000 · Community Sale (inflow) · 85,000 GNK · $10,000 · Community Pool · $1,638,925 · Community Sale · 217,896 GNK · Gov Module</div>
@@ -54,7 +54,21 @@ hide:
 
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
-<p>13 proposals</p>
+<p>14 proposals</p>
+<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-11T16:30:20.981513524Z">
+  <div class="prop-card-header">
+    <a href="123/" class="prop-card-title">#123 – Approve devshard v6.1 alongside v6</a>
+    <span class="prop-vote-countdown" data-deadline="2026-12-11T16:30:20.981513524Z"></span>
+    <span class="prop-badge prop-voting">Voting</span>
+  </div>
+  <div class="prop-card-meta">
+    <span>Submitted 2026-12-09</span>
+    <span>Voting ends 2026-12-11</span>
+  </div>
+  <div class="prop-card-desc">Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.</div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
+</div>
+
 <div class="prop-card" data-status="prop-rejected">
   <div class="prop-card-header">
     <a href="122/" class="prop-card-title">#122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK</a>

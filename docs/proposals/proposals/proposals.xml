@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://gonkadocs.com/proposals/proposals/proposals.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>#123 – Approve devshard v6.1 alongside v6</title>
+      <link>https://gonkadocs.com/proposals/proposals/2026-q4/123/</link>
+      <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/123/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:30:20 +0000</pubDate>
+      <category>Voting</category>
+      <description>Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.</description>
+    </item>
+    <item>
       <title>#122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK</title>
       <link>https://gonkadocs.com/proposals/proposals/2026-q4/122/</link>
       <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/122/</guid>
