@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-09T01:33:55.146126+00:00",
+  "snapshot_time": "2026-12-09T14:02:23.754643+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -215,8 +215,8 @@
     "host/ddos-protection.md": {
       "title": "Gonka host protection guide (DDoS)",
       "status": null,
-      "content_preview": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Protection layers\n\nProtection works in layers. Each layer handles what the one before it lets through.\n\n| Layer | What it does | Where to set it up |\n| --- | --- | --- |\n| 1. Upstream DDoS protection | Absorbs large floods before they reach your server | [Put protection in front of the node](#put-protection-in-front-of-the-node) |\n| 2. Firewall | Keeps only the required ports open and limits new connections per address | [Baseline protection](#baseline-protection), steps 1 and 2 |",
-      "checksum": "b54b8654b732ca4a6e04d54386a676ae29635fd59e53971841404dcbfcb447f8"
+      "content_preview": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, two ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Protection layers\n\nProtection works in layers. Each layer handles what the one before it lets through.\n\n| Layer | What it does | Where to set it up |\n| --- | --- | --- |\n| 1. Upstream DDoS protection | Absorbs large floods before they reach your server | [Put protection in front of the node](#put-protection-in-front-of-the-node) |\n| 2. Firewall | Keeps only the required ports open and limits new connections per address | [Baseline protection](#baseline-protection), steps 1 and 2 |\n|",
+      "checksum": "db346baa6d7e0af3b1cee4948ca70e713621f657a0c0ab44e3c605b7964e619d"
     },
     "host/deepseek-bootstrap.md": {
       "title": "DeepSeek V4 Flash Bootstrap",
@@ -341,8 +341,8 @@
     "network-updates.md": {
       "title": "Announcements",
       "status": null,
-      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## November 11, 2026\n\n**A new version of DevShard is now available, bringing** **improvements to network performance, stability, and security.**\n\n**What's new in [v6](https://github.com/gonka-ai/gonka/releases/tag/devshard%2Fv6.0.0)**\n\n**• 30–50% higher thr",
-      "checksum": "107c319025e0a7308bd13aa272e1de89009f26c61dbdb0e2cbbe0664d32f8547"
+      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 9, 2026\n\n**Gonka v0.2.17 is ready for [review](https://github.com/gonka-ai/gonka/pull/2036)!**\n\nIt goes to governance on Sunday evening (UTC).\n\n**• Decode PoC**\n\nToday, Proof of Compute measures only prefill, the phase where the model reads the ",
+      "checksum": "09a84710254487b7864b74fe26c661f6ca7852fce77f6d0ed2fdc8817eca9544"
     },
     "participant/README.md": {
       "title": "Redirecting to Host Section",

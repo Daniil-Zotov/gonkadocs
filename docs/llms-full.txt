@@ -3344,6 +3344,43 @@ This page is a list of model licenses. It does not say whether a model is on Gon
    
     This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.
 
+## December 9, 2026
+
+**Gonka v0.2.17 is ready for [review](https://github.com/gonka-ai/gonka/pull/2036)!**
+
+It goes to governance on Sunday evening (UTC).
+
+**• Decode PoC**
+
+Today, Proof of Compute measures only prefill, the phase where the model reads the prompt. Prefill can be tuned at the expense of decode, the phase where the response is generated. Decode PoC measures decode, so a node tuned for fast inference is also the node that scores well. In this upgrade it runs as a trial, and weights stay on prefill.
+
+**• Security fixes**
+
+- Cosmos SDK and CometBFT: vulnerability fixes, plus CosmWasm and IBC updates.
+- BLS/DKG: interim fixes. Each DKG dealer now has to prove its commitments, and zero shares are rejected.
+- PoC validation: the number of validations one participant can submit is capped, and only hosts with voting power for the model can submit them.
+
+**• Registration**
+
+Unfunded registration is retired. A funded account registers with `MsgSubmitNewParticipant`, which pays a one-time 500,000 gas surcharge (0.0005 GNK).
+
+**• Fees for contracts and IBC**
+
+Until now, these transactions paid no fee and could declare any gas limit. They now pay 1,000 ngonka per gas, with a 10M gas limit.
+
+IBC relayer operators must raise the Gonka gas price to at least 1,000 ngonka before the upgrade height. Otherwise every relay transaction will be rejected.
+
+How Decode PoC is rolled out:
+
+1. On-chain proposal for the v0.2.17 upgrade.
+2. Upgrade to v0.2.17. Decode PoC runs as a trial, once per epoch, with no effect on weights.
+3. A separate proposal to make Decode PoC the main scheme.
+4. From then on, PoC runs only on MLNode images with Decode PoC support.
+
+**Actions required from hosts:**
+
+- [Review](https://github.com/gonka-ai/gonka/pull/2036) the upgrade proposal on GitHub and leave your comments.
+
 ## November 11, 2026
 
 **A new version of DevShard is now available, bringing** **improvements to network performance, stability, and security.**
@@ -13382,7 +13419,7 @@ For common questions, see the [Collateral FAQ](https://gonka.ai/FAQ/#collateral)
 
 # Gonka host protection guide (DDoS)
 
-This guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.
+This guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, two ways to put protection in front of the node, how to check that it works, and what to do during an attack.
 
 ## Protection layers
 
@@ -13401,6 +13438,9 @@ Protection works in layers. Each layer handles what the one before it lets throu
 Recommended for every host. Setup takes about 15 minutes and does not change how the network reaches your node.
 
 1. **Firewall.** In your provider's firewall, open ports 5000 and 8000 to everyone, 9100 only to your own ML nodes, and 22 only to your own IPs. Close the rest. Use the provider's firewall: host firewalls such as UFW do not apply to ports published by Docker. If you changed the default ports, use your own.
+
+    If you serve the API over HTTPS (`NGINX_MODE=https` or `both`), treat port 8443 the same as 8000 throughout this guide: open it in the firewall and add it to the tunnel rules in Option B.
+
 2. **Limit new connections per address.** Run once on the node, from the `deploy/join` directory. The rule drops new connections from any single address above 50 per second, so a flood from one source does not reach the node.
 
     If your node is behind your own reverse proxy or a CDN, do not add this rule on the node: all clients would arrive from the proxy's addresses and share one limit. Limit connections on the proxy instead.
@@ -13474,19 +13514,17 @@ CrowdSec reads logs on the server, detects hostile behaviour such as SSH brute f
 
 - **Baseline or Option A:** on the network node.
 - **Option B:** on the VPS, where client addresses are visible. Use `FORWARD` in place of `DOCKER-USER` in step 2.
-- **Option C:** the node sees Cloudflare addresses on ports 8000 and 5000, so use CrowdSec for SSH only.
 
 If another host reports that it cannot reach your node, look for its address in `sudo cscli decisions list -a`. Add it to the allowlist, then remove the existing block with `sudo cscli decisions delete --ip `.
 
 ## Put protection in front of the node
 
-The baseline covers the common cases. For large network-level floods, add one of these options. Options A and B are the main routes; Option C applies mainly to hosts that already use Cloudflare Enterprise.
+The baseline covers the common cases. For large network-level floods, add one of these options.
 
 | Option | Fits when | Effort | Cost |
 | --- | --- | --- | --- |
 | A. Move the network node to a protected provider | The network node runs apart from the GPU machines | Low | A server at the new provider |
 | B. Protected VPS in front, tunnel to the node | The node cannot move, or everything runs on one machine | Medium | A small VPS |
-| C. Cloudflare Spectrum | You already have a Cloudflare Enterprise contract | Low | High, by quote |
 
 ### Rules for every option
 
@@ -13601,14 +13639,6 @@ To roll back: send the transaction with the old address, restore `config.env`, r
 - All incoming traffic passes through the VPS. Monitor it and keep a spare ready.
 - The node's proxy sees real client addresses through the VPS, so its own per-client limits keep working.
 - The connection limit on the VPS, 50 new connections per second per address, is a starting value. Raise it if several of your legitimate clients share one public address.
-
-### Option C: Cloudflare with a paid Spectrum subscription
-
-Cloudflare's standard proxy (Free, Pro and Business plans) supports a fixed list of web ports, which does not include 8000, and does not carry P2P traffic on port 5000. Cloudflare Spectrum covers both: it forwards any TCP port to your node without reading the content.
-
-- **Plan.** Custom TCP ports need an Enterprise plan with Spectrum as a paid add-on; see [Spectrum protocols per plan](https://developers.cloudflare.com/spectrum/protocols-per-plan/). The price is by quote from Cloudflare sales. It is typically the most expensive of the three options.
-- **Setup.** Create one Spectrum application for TCP 8000 and one for TCP 5000, both pointing at your node. Set `PUBLIC_URL` and `P2P_EXTERNAL_ADDRESS` to the Spectrum hostname. Move the node to a new IP and allow ports 8000 and 5000 on it only from [Cloudflare's IP ranges](https://www.cloudflare.com/ips/).
-- **Limits.** Spectrum covers incoming traffic only: your node's outgoing connections still show its real IP to other nodes. The node's proxy sees Cloudflare addresses rather than client addresses, so its per-client rate limits apply to Cloudflare addresses, not to individual clients.
 
 ## Check that it works
 
@@ -22153,7 +22183,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-08 21:41 UTC
+2026-12-09 06:21 UTC
 
 ---
 
@@ -33440,7 +33470,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-121 proposals across 6 quarters. Last updated: 2026-12-09 05:08 UTC
+121 proposals across 6 quarters. Last updated: 2026-12-09 11:01 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {

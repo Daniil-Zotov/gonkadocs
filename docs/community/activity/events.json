@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261209140111_63b7a544",
+    "timestamp": "2026-12-09T14:01:11.604124+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Gonka host protection guide (DDoS)",
+      "url": "/gonka/docs/host/ddos-protection/",
+      "file": "host/ddos-protection.md"
+    },
+    "details": {
+      "content_before": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, three ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Protection layers\n\nProtection works in layers. Each layer handles what the one before it lets through.\n\n| Layer | What it does | Where to set it up |\n| --- | --- | --- |\n| 1. Upstream DDoS protection | Absorbs large floods before they reach your server | [Put protection in front of the node](#put-protection-in-front-of-the-node) |\n| 2. Firewall | Keeps only the required ports open and limits new connections per address | [Baseline protection](#baseline-protection), steps 1 and 2 |",
+      "content_after": "# Gonka host protection guide (DDoS)\n\nThis guide helps hosts protect their nodes against DDoS attacks. It covers the protection layers, the recommended baseline, an optional behaviour-based blocker, two ways to put protection in front of the node, how to check that it works, and what to do during an attack.\n\n## Protection layers\n\nProtection works in layers. Each layer handles what the one before it lets through.\n\n| Layer | What it does | Where to set it up |\n| --- | --- | --- |\n| 1. Upstream DDoS protection | Absorbs large floods before they reach your server | [Put protection in front of the node](#put-protection-in-front-of-the-node) |\n| 2. Firewall | Keeps only the required ports open and limits new connections per address | [Baseline protection](#baseline-protection), steps 1 and 2 |\n|"
+    },
+    "ai_description": "The host protection guide has been updated to reflect two ways of setting up protection in front of your node instead of three. Make sure to review the revised options to keep your DDoS defenses accurate and effective."
+  },
+  {
+    "id": "evt_20261209140111_905d4e5d",
+    "timestamp": "2026-12-09T14:01:11.604221+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Announcements",
+      "url": "/gonka/docs/network-updates/",
+      "file": "network-updates.md"
+    },
+    "details": {
+      "content_before": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## November 11, 2026\n\n**A new version of DevShard is now available, bringing** **improvements to network performance, stability, and security.**\n\n**What's new in [v6](https://github.com/gonka-ai/gonka/releases/tag/devshard%2Fv6.0.0)**\n\n**• 30–50% higher thr",
+      "content_after": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 9, 2026\n\n**Gonka v0.2.17 is ready for [review](https://github.com/gonka-ai/gonka/pull/2036)!**\n\nIt goes to governance on Sunday evening (UTC).\n\n**• Decode PoC**\n\nToday, Proof of Compute measures only prefill, the phase where the model reads the "
+    },
+    "ai_description": "The Announcements page has been updated with a new entry for December 9, 2026, announcing that Gonka v0.2.17 is ready for review ahead of its governance vote on Sunday evening UTC. The release introduces Decode PoC, which expands Proof of Compute to cover the decode phase, not just prefill, marking a significant step toward more comprehensive compute verification. Community members are encouraged to check out the pull request and weigh in before the vote."
+  },
+  {
     "id": "evt_20261209013344_14230178",
     "timestamp": "2026-12-09T01:33:44.959947+00:00",
     "section": "gonka_docs",
@@ -8237,37 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-29\n    <span class=\"issues-number\">#1107</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:01 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issu"
     },
     "ai_description": "New issue GEB-29 (#1107) has been added to the tracker by @tcharchian and is already closed with no discussion. This likely marks a completed governance or engineering task, so keep an eye on the repo for any related follow-ups or merged work.Issue GEB-29 (#1107) was posted by @tcharchian and is already closed with no comments, suggesting a quick resolution or administrative task. This keeps the tracker tidy and signals that the team is actively clearing items, so the community can focus on open work."
-  },
-  {
-    "id": "evt_20261022192049_cad2189c",
-    "timestamp": "2026-10-22T19:20:49.448581+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1108 — GEB-61",
-      "url": "/community/issues/01108-geb-61/",
-      "file": "01108-geb-61.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-61\n    <span class=\"issues-number\">#1108</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:01 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issu"
-    },
-    "ai_description": "Issue #1108 GEB-61 has been closed by @tcharchian. This marks the completion of the task, keeping our issue tracker tidy and focused on active work. Thanks for wrapping this up cleanly.Issue #1108 GEB-61 has been closed by @tcharchian, wrapping up the task with no open comments. This keeps our tracker clean and signals the work is done. Thanks for closing it out."
-  },
-  {
-    "id": "evt_20261022192049_7bdb26d2",
-    "timestamp": "2026-10-22T19:20:49.448595+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1109 — GEB-62",
-      "url": "/community/issues/01109-geb-62/",
-      "file": "01109-geb-62.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-62\n    <span class=\"issues-number\">#1109</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:02 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issue"
-    },
-    "ai_description": "Issue GEB-62 (#1109) has been closed, marking the completion of the work tracked under that task. Thanks to @tcharchian for opening it and to everyone who contributed to wrapping it up. Check the thread for the final details on what was resolved. 🚀 (1 comment) — this one’s done and dusted."
   }
 ]
