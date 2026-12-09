@@ -2,7 +2,7 @@
 title: "#2281 — [Devshard] cPoC skip protocol (devshard) — proposal"
 source: https://github.com/gonka-ai/gonka/issues/2281
 issue_number: 2281
-synced_at: 2026-12-09T05:55:46Z
+synced_at: 2026-12-09T21:21:43Z
 template: issues-main.html
 ---
 

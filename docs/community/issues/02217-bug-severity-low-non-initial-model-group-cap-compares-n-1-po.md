@@ -2,7 +2,7 @@
 title: "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution"
 source: https://github.com/gonka-ai/gonka/issues/2217
 issue_number: 2217
-synced_at: 2026-12-09T05:55:43Z
+synced_at: 2026-12-09T21:21:39Z
 template: issues-main.html
 ---
 

@@ -1,5 +1,85 @@
 [
   {
+    "id": "evt_20261209212800_190e579a",
+    "timestamp": "2026-12-09T21:28:00.097964+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2417 — BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0",
+      "url": "/community/issues/02417-bug-severity-low-dapi-retry-gas-escalation-never-runs-re-que/",
+      "file": "02417-bug-severity-low-dapi-retry-gas-escalation-never-runs-re-que.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2417</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 10:01 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cla"
+    },
+    "ai_description": "New issue #2417 flagged by @pavel-millcreek: a low-severity bug where dapi retry gas escalation never triggers, causing re-queued transactions to always broadcast as attempt 0. This means retries may not properly escalate gas fees, potentially delaying transaction confirmations under network congestion. Worth a look for anyone relying on dapi's retry logic."
+  },
+  {
+    "id": "evt_20261209212800_ddd0d795",
+    "timestamp": "2026-12-09T21:28:00.097990+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain",
+      "url": "/community/issues/02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-/",
+      "file": "02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cl"
+    },
+    "ai_description": "New issue #2422 has been opened by @pavel-millcreek highlighting a critical vulnerability where the Confirmation Proof of Concept can remove all members of the epoch group, which would halt chain operation during the next epoch formation. This is a serious consensus-level concern that the community should review promptly to ensure network stability."
+  },
+  {
+    "id": "evt_20261209212800_93ba8346",
+    "timestamp": "2026-12-09T21:28:00.098003+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2423 — Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group",
+      "url": "/community/issues/02423-devshard-settlement-fails-with-group-must-not-be-empty-when-/",
+      "file": "02423-devshard-settlement-fails-with-group-must-not-be-empty-when-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  <"
+    },
+    "ai_description": "New issue #2423 from @pavel-millcreek highlights a bug where devshard settlement crashes with \"group must not be empty\" when the last weighted member of an epoch group gets invalidated. This is a critical edge case for the network's staking and settlement logic, and the team is looking into it. If you've hit this error, your report would help narrow down the fix."
+  },
+  {
+    "id": "evt_20261209212800_8588493a",
+    "timestamp": "2026-12-09T21:28:00.098163+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1135 — PoC-decode proposal",
+      "url": "/community/issues/01135-poc-decode-proposal/",
+      "file": "01135-poc-decode-proposal.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    PoC-decode proposal\n    <span class=\"issues-number\">#1135</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Red-Caesar\">@Red-Caesar</a> opened 2026-04-30 12:35 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-color",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    PoC-decode proposal\n    <span class=\"issues-number\">#1135</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Red-Caesar\">@Red-Caesar</a> opened 2026-04-30 12:35 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issue"
+    },
+    "ai_description": "Issue #1135 \"PoC-decode proposal\" has been closed by the maintainers. The proposal, which outlined a proof-of-concept for a decode mechanism, is no longer under active consideration. Community members can review the five comments on the issue for the reasoning behind this decision."
+  },
+  {
+    "id": "evt_20261209212800_014ff03d",
+    "timestamp": "2026-12-09T21:28:00.098220+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2397 — Testnet4 setup",
+      "url": "/community/issues/02397-testnet4-setup/",
+      "file": "02397-testnet4-setup.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Testnet4 setup\n    <span class=\"issues-number\">#2397</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 10:56 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issues-content\" markdown=",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Testnet4 setup\n    <span class=\"issues-number\">#2397</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 10:56 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div"
+    },
+    "ai_description": "The Testnet4 setup issue (#2397) has been closed after receiving a second comment, marking the setup discussion as resolved. Thanks to everyone who contributed to finalizing the testnet configuration."
+  },
+  {
     "id": "evt_20261209140111_63b7a544",
     "timestamp": "2026-12-09T14:01:11.604124+00:00",
     "section": "gonka_docs",
@@ -8189,85 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Bridge: Stale epoch keys can authorize withdrawals up to 365 epochs after rotation\n    <span class=\"issues-number\">#1080</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Doog-bot534\">@Doog-bot534</a> opened 2026-04-16 03:24 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"mar"
     },
     "ai_description": "A new issue has been opened highlighting a security concern in the bridge: stale epoch keys can remain valid for authorizing withdrawals up to 365 epochs after rotation. This matters because it defines a window where old keys could still be exploited, so the community should review the proposed fix or mitigation promptly to tighten the bridge's security posture."
-  },
-  {
-    "id": "evt_20261022192049_919f7e9a",
-    "timestamp": "2026-10-22T19:20:49.448509+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1081 — Binomial test p0 floor/ceiling mismatch — stricter downtime threshold silently never enforced",
-      "url": "/community/issues/01081-binomial-test-p0-floorceiling-mismatch-stricter-downtime-thr/",
-      "file": "01081-binomial-test-p0-floorceiling-mismatch-stricter-downtime-thr.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Binomial test p0 floor/ceiling mismatch — stricter downtime threshold silently never enforced\n    <span class=\"issues-number\">#1081</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Doog-bot534\">@Doog-bot534</a> opened 2026-04-16 03:25 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </d"
-    },
-    "ai_description": "Issue #1081 has been closed, highlighting a bug where the binomial test's p0 floor and ceiling mismatch meant a stricter downtime threshold was silently never enforced. This fix matters because it ensures the network's reliability checks actually apply the intended limits, protecting node accountability. Thanks to @Doog-bot534 for flagging this subtle but critical oversight."
-  },
-  {
-    "id": "evt_20261022192049_4cf04a10",
-    "timestamp": "2026-10-22T19:20:49.448523+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1086 — [P2] Devshard escrow stats collection and off chain stats support",
-      "url": "/community/issues/01086-p2-devshard-escrow-stats-collection-and-off-chain-stats-supp/",
-      "file": "01086-p2-devshard-escrow-stats-collection-and-off-chain-stats-supp.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P2] Devshard escrow stats collection and off chain stats support\n    <span class=\"issues-number\">#1086</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-16 23:28 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-label"
-    },
-    "ai_description": "New issue #1086 has been opened by @tcharchian to add P2-priority support for collecting devshard escrow stats and off-chain stats. This will improve visibility into escrow activity and enable richer analytics for the community. Check it out if you're interested in stats infrastructure. https://github.com/tcharchian"
-  },
-  {
-    "id": "evt_20261022192049_9b7c8352",
-    "timestamp": "2026-10-22T19:20:49.448536+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1097 — Improve API response for non-existent wallet",
-      "url": "/community/issues/01097-improve-api-response-for-non-existent-wallet/",
-      "file": "01097-improve-api-response-for-non-existent-wallet.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Improve API response for non-existent wallet\n    <span class=\"issues-number\">#1097</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-21 19:47 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: "
-    },
-    "ai_description": "Issue #1097 has been closed after proposing an improvement to the API's handling of requests for non-existent wallets. The change aims to provide clearer, more useful error responses to developers and users, reducing ambiguity when a wallet address cannot be found. This is a small but important step toward a more robust and user-friendly API."
-  },
-  {
-    "id": "evt_20261022192049_8cf92696",
-    "timestamp": "2026-10-22T19:20:49.448550+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1098 — `devshards` Postgres support for `devshard` storage",
-      "url": "/community/issues/01098-devshards-postgres-support-for-devshard-storage/",
-      "file": "01098-devshards-postgres-support-for-devshard-storage.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `devshards` Postgres support for `devshard` storage\n    <span class=\"issues-number\">#1098</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-04-21 20:36 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;"
-    },
-    "ai_description": "Issue #1098 on Postgres support for devshard storage has been closed. The proposal, opened by @akup, aimed to add database backing for devshards, and the community discussion wrapped up with three comments. This closure signals the team has reached a decision on the path forward for devshard persistence."
-  },
-  {
-    "id": "evt_20261022192049_3a30e0c2",
-    "timestamp": "2026-10-22T19:20:49.448566+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1107 — GEB-29",
-      "url": "/community/issues/01107-geb-29/",
-      "file": "01107-geb-29.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-29\n    <span class=\"issues-number\">#1107</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:01 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issu"
-    },
-    "ai_description": "New issue GEB-29 (#1107) has been added to the tracker by @tcharchian and is already closed with no discussion. This likely marks a completed governance or engineering task, so keep an eye on the repo for any related follow-ups or merged work.Issue GEB-29 (#1107) was posted by @tcharchian and is already closed with no comments, suggesting a quick resolution or administrative task. This keeps the tracker tidy and signals that the team is actively clearing items, so the community can focus on open work."
   }
 ]

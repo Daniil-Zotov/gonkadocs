@@ -2,7 +2,7 @@
 title: "#327 — [P1] Performance: Measure chain performance"
 source: https://github.com/gonka-ai/gonka/issues/327
 issue_number: 327
-synced_at: 2026-12-09T05:59:26Z
+synced_at: 2026-12-09T21:26:47Z
 template: issues-main.html
 ---
 
