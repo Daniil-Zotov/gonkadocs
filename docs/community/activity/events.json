@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261209013344_14230178",
+    "timestamp": "2026-12-09T01:33:44.959947+00:00",
+    "section": "gonka_docs",
+    "action": "new",
+    "item": {
+      "title": "H100 equivalent for Gonka dashboards",
+      "url": "/gonka/docs/dashboard-maintainer-memo-h100-equivalent/",
+      "file": "dashboard-maintainer-memo-h100-equivalent.md"
+    },
+    "details": {
+      "status": null,
+      "content": "# H100 equivalent for Gonka dashboards\n\nThe H100 equivalent should answer a practical question. How many H100 GPUs would it take to match the computing power of the Gonka network?\n\n## Why change the current calculation?\n\nThe [dashboard maintainer memo for v0.2.16](dashboard-maintainer-memo-v0.2.16-h100.md) describes a method that divides the network’s total reward weight by the median reward weight per H100. For each qualifying node, it multiplies the node’s PoC weight by the model’s coefficient and divides by the number of H100s the node reports.\n\nUnusually high or low reward weights per H100 can move the median. With similar total network reward weight, a higher median makes the network look smaller in H100 terms, and a lower median makes it look larger.\n\nFor example, between epochs 467 "
+    },
+    "ai_description": "The H100 equivalent metric is getting a clearer definition to answer the practical question of how many H100 GPUs the Gonka network matches. The existing calculation can be skewed by outlier reward weights per H100, making the network appear smaller or larger depending on the median. This change clarifies the methodology so dashboards reflect a more stable and accurate measure of network computing power."
+  },
+  {
+    "id": "evt_20261209013344_6ddf0908",
+    "timestamp": "2026-12-09T01:33:44.960019+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "H100 equivalent on dashboards",
+      "url": "/gonka/docs/dashboard-maintainer-memo-v0.2.16-h100/",
+      "file": "dashboard-maintainer-memo-v0.2.16-h100.md"
+    },
+    "details": {
+      "content_before": "# H100 equivalent on dashboards\n\nRead this for the v0.2.16 upgrade, proposal 112. If it passes, the upgrade height is 6,449,400, expected around 8 October 2026, 05:48 UTC. Proposal 109 did not pass. The coefficient and weight rules below are for proposal 112.\n\n## What the number is\n\nH100 equivalent is the current network reward weight divided by the reward weight one reference H100 receives in that same epoch:\n\n```text\nH100_eq = total_weight / weight_per_h100\n```\n\nIt is a reward-weight equivalent. It is not a count of physical GPUs, and it is not difficulty-normalized compute.\n\nOn epoch 410, `total_weight` is **497,724**. It comes from `current_epoch_group_data.total_weight` and equals the sum of `validation_weights[].weight` for the 24 active participants.\nEvery dashboard that shows this ",
+      "content_after": "# H100 equivalent on dashboards\n\n!!! note \"Old memo\"\n    A newer memo replaces this method: [H100 equivalent for Gonka dashboards](dashboard-maintainer-memo-h100-equivalent.md).\n\nRead this for the v0.2.16 upgrade, proposal 112. If it passes, the upgrade height is 6,449,400, expected around 8 October 2026, 05:48 UTC. Proposal 109 did not pass. The coefficient and weight rules below are for proposal 112.\n\n## What the number is\n\nH100 equivalent is the current network reward weight divided by the reward weight one reference H100 receives in that same epoch:\n\n```text\nH100_eq = total_weight / weight_per_h100\n```\n\nIt is a reward-weight equivalent. It is not a count of physical GPUs, and it is not difficulty-normalized compute.\n\nOn epoch 410, `total_weight` is **497,724**. It comes from `current_e"
+    },
+    "ai_description": "The H100 equivalent dashboard doc has been marked as outdated, with a note pointing to a newer replacement memo for Gonka dashboards. This matters because the old calculation method is superseded, so anyone relying on the previous formula should switch to the updated guidance to stay accurate."
+  },
+  {
     "id": "evt_20261208204208_0316b6a5",
     "timestamp": "2026-12-08T20:42:08.831846+00:00",
     "section": "issues",
@@ -8237,37 +8269,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-62\n    <span class=\"issues-number\">#1109</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:02 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issue"
     },
     "ai_description": "Issue GEB-62 (#1109) has been closed, marking the completion of the work tracked under that task. Thanks to @tcharchian for opening it and to everyone who contributed to wrapping it up. Check the thread for the final details on what was resolved. 🚀 (1 comment) — this one’s done and dusted."
-  },
-  {
-    "id": "evt_20261022192049_bcdc8368",
-    "timestamp": "2026-10-22T19:20:49.448609+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1110 — GEB-60",
-      "url": "/community/issues/01110-geb-60/",
-      "file": "01110-geb-60.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-60\n    <span class=\"issues-number\">#1110</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:03 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issu"
-    },
-    "ai_description": "Issue GEB-60 (#1110) has been added and closed, opened by @tcharchian with no comments. This marks a completed task in the tracker, keeping our issue list tidy and signaling that the work is done. A clean closed item helps the community focus on active proposals, so thanks to @tcharchian for wrapping it up."
-  },
-  {
-    "id": "evt_20261022192049_d9ae4e80",
-    "timestamp": "2026-10-22T19:20:49.448622+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1111 — GEB-59",
-      "url": "/community/issues/01111-geb-59/",
-      "file": "01111-geb-59.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GEB-59\n    <span class=\"issues-number\">#1111</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-04-24 01:04 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issu"
-    },
-    "ai_description": "Issue GEB-59 has been added and closed, tracking a task opened by @tcharchian on April 24th with no comments yet. This entry helps the community keep a clear record of proposed work, even when it concludes without discussion. Watch for future GEB items to see how this shapes upcoming proposals."
   }
 ]

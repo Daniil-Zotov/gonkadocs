@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-08T15:04:30.497726+00:00",
+  "snapshot_time": "2026-12-09T01:33:55.146126+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -104,6 +104,12 @@
       "content_preview": "!!! warning \"Bridge temporarily unavailable\"\n    The Gonka–Ethereum bridge has been paused following an incident that is under investigation. Do not use the bridge until further notice. Follow official announcements for updates.\n\n# Technical Integration Guide: Exchange & Bridge Widget\n\nThis guide provides technical specifications, architectural designs, and implementation steps for community developers who want to recreate the Exchange & Bridge Widget within their own custom dashboards.\n\n## 2. Deposit Functionality\n\n### A. IBC Deposits (Cosmos to Gonka)\nIBC deposits transfer assets directly from Cosmos source chains (e.g. Osmosis, Cosmos Hub, Injective) to Gonka.\n\n1. **Enable & Connect Source Chain**: Query Keplr for the source chain credentials.\n    ```typescript\n    async function connec",
       "checksum": "db7a22669a52834976bd46e2e008dc64d5cef2fad51a491b62481708cd8539b8"
     },
+    "dashboard-maintainer-memo-h100-equivalent.md": {
+      "title": "H100 equivalent for Gonka dashboards",
+      "status": null,
+      "content_preview": "# H100 equivalent for Gonka dashboards\n\nThe H100 equivalent should answer a practical question. How many H100 GPUs would it take to match the computing power of the Gonka network?\n\n## Why change the current calculation?\n\nThe [dashboard maintainer memo for v0.2.16](dashboard-maintainer-memo-v0.2.16-h100.md) describes a method that divides the network’s total reward weight by the median reward weight per H100. For each qualifying node, it multiplies the node’s PoC weight by the model’s coefficient and divides by the number of H100s the node reports.\n\nUnusually high or low reward weights per H100 can move the median. With similar total network reward weight, a higher median makes the network look smaller in H100 terms, and a lower median makes it look larger.\n\nFor example, between epochs 467 ",
+      "checksum": "44535ab6ac4f3a6809a82c2943cbdd6cd93bad5cc5ae19e87d9c91cb198ad738"
+    },
     "dashboard-maintainer-memo-v0.2.13.md": {
       "title": "Dashboard Maintainer Memo For v0.2.13",
       "status": null,
@@ -131,8 +137,8 @@
     "dashboard-maintainer-memo-v0.2.16-h100.md": {
       "title": "H100 equivalent on dashboards",
       "status": null,
-      "content_preview": "# H100 equivalent on dashboards\n\nRead this for the v0.2.16 upgrade, proposal 112. If it passes, the upgrade height is 6,449,400, expected around 8 October 2026, 05:48 UTC. Proposal 109 did not pass. The coefficient and weight rules below are for proposal 112.\n\n## What the number is\n\nH100 equivalent is the current network reward weight divided by the reward weight one reference H100 receives in that same epoch:\n\n```text\nH100_eq = total_weight / weight_per_h100\n```\n\nIt is a reward-weight equivalent. It is not a count of physical GPUs, and it is not difficulty-normalized compute.\n\nOn epoch 410, `total_weight` is **497,724**. It comes from `current_epoch_group_data.total_weight` and equals the sum of `validation_weights[].weight` for the 24 active participants.\nEvery dashboard that shows this ",
-      "checksum": "44f8c8a592e238b8a748cc042ec5837858e46c994ec7ce784dbffc554b9e4a95"
+      "content_preview": "# H100 equivalent on dashboards\n\n!!! note \"Old memo\"\n    A newer memo replaces this method: [H100 equivalent for Gonka dashboards](dashboard-maintainer-memo-h100-equivalent.md).\n\nRead this for the v0.2.16 upgrade, proposal 112. If it passes, the upgrade height is 6,449,400, expected around 8 October 2026, 05:48 UTC. Proposal 109 did not pass. The coefficient and weight rules below are for proposal 112.\n\n## What the number is\n\nH100 equivalent is the current network reward weight divided by the reward weight one reference H100 receives in that same epoch:\n\n```text\nH100_eq = total_weight / weight_per_h100\n```\n\nIt is a reward-weight equivalent. It is not a count of physical GPUs, and it is not difficulty-normalized compute.\n\nOn epoch 410, `total_weight` is **497,724**. It comes from `current_e",
+      "checksum": "8c944b135c259c6f75ffcdc8a428c0d93ebd0bcad75c7bcbc6a89201cf81494d"
     },
     "developer/gateway-developer-quickstart.md": {
       "title": "Run your own gateway",
