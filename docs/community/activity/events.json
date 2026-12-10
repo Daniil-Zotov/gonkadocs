@@ -17,7 +17,7 @@
       "event_type": "proposal_vote_end",
       "url": "/proposals/proposals/2026-q4/123/"
     },
-    "ai_description": null
+    "ai_description": "Voting is now open for proposal #123, which seeks to approve devshard v6.1 alongside the primary v6. This update introduces a new inference validation method while also removing v4.1 and v4.2 from the approved list. Head to the calendar to cast your vote before the deadline."
   },
   {
     "id": "evt_20261209212800_190e579a",
