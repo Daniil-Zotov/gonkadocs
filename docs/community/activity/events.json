@@ -1,5 +1,25 @@
 [
   {
+    "id": "evt_20261210055354_ffe3d62b",
+    "timestamp": "2026-12-10T05:53:54.651459+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Voting ends: #123 – Approve devshard v6.1 alongside v6",
+      "url": "/proposals/proposals/2026-q4/123/",
+      "file": "66b8f13cea6dd60a4f4ae60ec39682a9f8646d0e54f128ca70b12c2a8be2b335"
+    },
+    "details": {
+      "status": null,
+      "content": "Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.",
+      "date": "2026-12-11",
+      "time": "16:30 UTC",
+      "event_type": "proposal_vote_end",
+      "url": "/proposals/proposals/2026-q4/123/"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261209212800_190e579a",
     "timestamp": "2026-12-09T21:28:00.097964+00:00",
     "section": "issues",
@@ -8253,21 +8273,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Deep Security Audit: BLS/DKG protocol, state machine consistency, and economic logic vulnerabilities\n    <span class=\"issues-number\">#1079</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Doog-bot534\">@Doog-bot534</a> opened 2026-04-16 03:20 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>"
     },
     "ai_description": "A new issue has been opened by @Doog-bot534 calling for a deep security audit of the BLS/DKG protocol, state machine consistency, and economic logic vulnerabilities. The issue is already closed, signaling the community has taken swift action on this critical review. This matters because thorough audits of these core components help ensure the network's robustness and trustworthiness."
-  },
-  {
-    "id": "evt_20261022192049_3998cdcf",
-    "timestamp": "2026-10-22T19:20:49.448493+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1080 — Bridge: Stale epoch keys can authorize withdrawals up to 365 epochs after rotation",
-      "url": "/community/issues/01080-bridge-stale-epoch-keys-can-authorize-withdrawals-up-to-365-/",
-      "file": "01080-bridge-stale-epoch-keys-can-authorize-withdrawals-up-to-365-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Bridge: Stale epoch keys can authorize withdrawals up to 365 epochs after rotation\n    <span class=\"issues-number\">#1080</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Doog-bot534\">@Doog-bot534</a> opened 2026-04-16 03:24 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"mar"
-    },
-    "ai_description": "A new issue has been opened highlighting a security concern in the bridge: stale epoch keys can remain valid for authorizing withdrawals up to 365 epochs after rotation. This matters because it defines a window where old keys could still be exploited, so the community should review the proposed fix or mitigation promptly to tighten the bridge's security posture."
   }
 ]

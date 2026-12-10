@@ -1,6 +1,6 @@
 {
   "section": "calendar",
-  "snapshot_time": "2026-12-09T15:20:13.732064+00:00",
+  "snapshot_time": "2026-12-10T05:53:54.677728+00:00",
   "files": {
     "1b608f38bcf9c2f73348e483c535a7b3f0d6bda283a50d79dbdc278ec8e7bdbe": {
       "title": "AMA: Работа маркетинг-комитета",
@@ -2782,6 +2782,15 @@
       "url": "/proposals/proposals/2026-q4/121/",
       "content_preview": "Funds two months of work by the Ancapex Team to bring decision models to Gonka: integration into confirmation PoC, validation and tokenomics, a choice of two open-weight base models, a pull request an…",
       "checksum": "37bf19b72dac2adadd13e307d804bc57d22df777f5eae504da902f10a73f8438"
+    },
+    "66b8f13cea6dd60a4f4ae60ec39682a9f8646d0e54f128ca70b12c2a8be2b335": {
+      "title": "Voting ends: #123 – Approve devshard v6.1 alongside v6",
+      "date": "2026-12-11",
+      "time": "16:30 UTC",
+      "event_type": "proposal_vote_end",
+      "url": "/proposals/proposals/2026-q4/123/",
+      "content_preview": "Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.",
+      "checksum": "84e63cc8e3daf5e59fe9fea10b4a3180655c1e542b6821ebe26b12bb49cf7eca"
     }
   }
 }
