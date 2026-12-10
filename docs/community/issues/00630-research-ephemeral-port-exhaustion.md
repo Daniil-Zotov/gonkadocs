@@ -2,7 +2,7 @@
 title: "#630 — Research: Ephemeral port exhaustion"
 source: https://github.com/gonka-ai/gonka/issues/630
 issue_number: 630
-synced_at: 2026-12-09T21:25:50Z
+synced_at: 2026-12-10T09:51:26Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#337 — [P1] Config update process"
 source: https://github.com/gonka-ai/gonka/issues/337
 issue_number: 337
-synced_at: 2026-12-09T21:27:24Z
+synced_at: 2026-12-10T09:53:01Z
 template: issues-main.html
 ---
 

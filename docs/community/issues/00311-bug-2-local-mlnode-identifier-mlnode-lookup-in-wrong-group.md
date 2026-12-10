@@ -2,7 +2,7 @@
 title: "#311 — BUG-2: Local MLNode identifier & MLNode lookup in wrong group"
 source: https://github.com/gonka-ai/gonka/issues/311
 issue_number: 311
-synced_at: 2026-12-09T21:26:45Z
+synced_at: 2026-12-10T09:52:22Z
 template: issues-main.html
 ---
 
