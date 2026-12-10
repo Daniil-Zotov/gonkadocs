@@ -3,18 +3,21 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-09T20:38:12Z
+synced_at: 2026-12-10T09:25:18Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-09 13:09 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-10 04:09 UTC
 
 ---
 
 ## 📝 Описание
+
+> [!NOTE]
+> **Update, 9 Dec 2026 — version 0.2 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.2-draft). The text below describes v0.1 and is left as it was; its links point to the v0.1 commit and keep working.
 
 > [!IMPORTANT]
 > **Draft for community discussion — not an official position of Gonka or its Core Team.** I am Sergey Konyakov, a community member acting in a personal capacity. The research was done with Claude Code (Fable 5.2); I have not yet independently verified every address and amount. **I ask community members and the Core Team to re-check the logic of the calculation and the listed addresses and amounts.** A shared position on compensation should be reached here, in discussion.

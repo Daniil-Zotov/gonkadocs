@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-09 20:39 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-10 09:26 UTC`.
 
 ## 📂 Категории
 
@@ -22,7 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
-| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-09 |
+| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-10 |
 | [2394](governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md) | [Proposal #77: INPUT Global - Monthly Report \|\| November](governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md) | :bookmark_tabs: Governance Proposal Reports | [@apakhtina](https://github.com/apakhtina) | 2026-12-07 |
 | [2387](protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md) | :gear: Protocol Improvements | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |
 | [2307](protocol-improvements/2307-proposal-from-ancapex-alternative-tokenomics.md) | [Proposal from Ancapex: Alternative Tokenomics](protocol-improvements/2307-proposal-from-ancapex-alternative-tokenomics.md) | :gear: Protocol Improvements | [@alancapex](https://github.com/alancapex) | 2026-11-27 |

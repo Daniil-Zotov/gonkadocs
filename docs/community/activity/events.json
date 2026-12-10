@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261210092602_1eb7af2f",
+    "timestamp": "2026-12-10T09:26:02.511023+00:00",
+    "section": "discussions",
+    "action": "updated",
+    "item": {
+      "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
+      "url": "/community/discussion/ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt/",
+      "file": "ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md"
+    },
+    "details": {
+      "content_before": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!IMPORTANT]\n> **Draft for community discussion — not an official position of Gonka or its Core Team.** I am Sergey Konyakov, a community member acting in a personal capacity. The research was done with Claude Code (Fable 5.2); I have not yet independently verified every address and amount. **I ask community members and the Core Team to re-check the logic of the calculation and the listed addresses and amounts.** A shared position ",
+      "content_after": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 9 Dec 2026 — version 0.2 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.2-draft). The text below describes v0.1 and is left as it was; its links point to the v0.1 commit and keep working.\n\n> [!IMPORTANT]\n> **Draft for community discussi"
+    },
+    "ai_description": "Community member Sergey Konyakov has released version 0.2 of the WGNK bridge hack compensation draft, with fingerprints and a full changelog linked for transparency. The updated release is now available, while the original v0.1 text remains intact for reference. This matters because it lets everyone verify the evolving proposal and track exactly what changed between versions."
+  },
+  {
     "id": "evt_20261210055354_ffe3d62b",
     "timestamp": "2026-12-10T05:53:54.651459+00:00",
     "section": "calendar",
@@ -8257,21 +8273,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    bug: ClaimRewards error handling — payout path silently continues on failure\n    <span class=\"issues-number\">#1067</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Mayveskii\">@Mayveskii</a> opened 2026-04-15 19:40 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"iss"
     },
     "ai_description": "Issue #1067 has been closed: it flags a bug where the ClaimRewards payout path silently continues on failure instead of stopping. This matters because unnoticed payout errors could lead to incorrect reward distribution, so the fix improves reliability for all users. Thanks to @Mayveskii for opening it and driving the discussion."
-  },
-  {
-    "id": "evt_20261022192049_b63f846b",
-    "timestamp": "2026-10-22T19:20:49.448477+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1079 — Deep Security Audit: BLS/DKG protocol, state machine consistency, and economic logic vulnerabilities",
-      "url": "/community/issues/01079-deep-security-audit-blsdkg-protocol-state-machine-consistenc/",
-      "file": "01079-deep-security-audit-blsdkg-protocol-state-machine-consistenc.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Deep Security Audit: BLS/DKG protocol, state machine consistency, and economic logic vulnerabilities\n    <span class=\"issues-number\">#1079</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Doog-bot534\">@Doog-bot534</a> opened 2026-04-16 03:20 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>"
-    },
-    "ai_description": "A new issue has been opened by @Doog-bot534 calling for a deep security audit of the BLS/DKG protocol, state machine consistency, and economic logic vulnerabilities. The issue is already closed, signaling the community has taken swift action on this critical review. This matters because thorough audits of these core components help ensure the network's robustness and trustworthiness."
   }
 ]
