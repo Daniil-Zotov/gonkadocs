@@ -1634,13 +1634,13 @@
   {
     "date": "2026-12-11",
     "category": "governance",
-    "type": "proposal_vote_end",
-    "title": "Voting ends: #123 – Approve devshard v6.1 alongside v6",
+    "type": "proposal_report",
+    "title": "Passed: #123 – Approve devshard v6.1 alongside v6",
     "url": "/proposals/proposals/2026-q4/123/",
     "time": "16:30 UTC",
     "description": "Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.",
     "tags": [
-      "voting"
+      "passed"
     ]
   }
 ]

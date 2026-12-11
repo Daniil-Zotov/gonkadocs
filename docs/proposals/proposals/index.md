@@ -35,7 +35,7 @@ hide:
 
 <div class="qs-stats">
 <div class="qs-stat total"><span class="qs-num">122</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">81</span><span class="qs-desc">Passed (66%)</span></div>
+<div class="qs-stat passed"><span class="qs-num">82</span><span class="qs-desc">Passed (67%)</span></div>
 <div class="qs-stat rejected"><span class="qs-num">39</span><span class="qs-desc">Rejected (32%)</span></div>
 <div class="qs-stat failed"><span class="qs-num">1</span><span class="qs-desc">Failed (1%)</span></div>
 </div>
@@ -60,11 +60,10 @@ hide:
 
 *14 proposals*
 
-<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-11T16:30:20.981513524Z">
+<div class="prop-card" data-status="prop-passed">
   <div class="prop-card-header">
     <a href="2026-q4/123/" class="prop-card-title">#123 – Approve devshard v6.1 alongside v6</a>
-    <span class="prop-vote-countdown" data-deadline="2026-12-11T16:30:20.981513524Z"></span>
-    <span class="prop-badge prop-voting">Voting</span>
+    <span class="prop-badge prop-passed">Passed</span>
   </div>
   <div class="prop-card-meta">
     <span>Submitted 2026-12-09</span>
@@ -1737,7 +1736,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>122 proposals across 6 quarters. Last updated: 2026-12-11 16:22 UTC</em>
+<em>122 proposals across 6 quarters. Last updated: 2026-12-11 16:55 UTC</em>
 </div>
 
 <script>
