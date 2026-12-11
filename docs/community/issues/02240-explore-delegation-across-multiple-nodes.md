@@ -2,7 +2,7 @@
 title: "#2240 — Explore delegation across multiple nodes"
 source: https://github.com/gonka-ai/gonka/issues/2240
 issue_number: 2240
-synced_at: 2026-12-11T03:37:50Z
+synced_at: 2026-12-11T21:03:07Z
 template: issues-main.html
 ---
 

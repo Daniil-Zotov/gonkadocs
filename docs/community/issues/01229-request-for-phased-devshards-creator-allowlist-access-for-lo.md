@@ -2,7 +2,7 @@
 title: "#1229 — Request for phased DevShards creator allowlist access for local gateway MVP validation"
 source: https://github.com/gonka-ai/gonka/issues/1229
 issue_number: 1229
-synced_at: 2026-12-11T03:39:20Z
+synced_at: 2026-12-11T21:05:30Z
 template: issues-main.html
 ---
 

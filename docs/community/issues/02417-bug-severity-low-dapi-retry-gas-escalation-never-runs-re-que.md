@@ -2,7 +2,7 @@
 title: "#2417 — BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0"
 source: https://github.com/gonka-ai/gonka/issues/2417
 issue_number: 2417
-synced_at: 2026-12-11T03:37:24Z
+synced_at: 2026-12-11T21:02:23Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/pavel-millcreek">@pavel-millcreek</a> opened 2026-12-09 10:01 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-11 01:49 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-11 13:40 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #4cbc0f; color: #24292f; border-color: #4cbc0f;">up-for-grabs</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -147,7 +147,7 @@ func TestQA_AttemptReadByObserverAfterRequeue(t *testing.T) {
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -156,6 +156,28 @@ func TestQA_AttemptReadByObserverAfterRequeue(t *testing.T) {
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian  severity low, put on v0.2.18. Small change in dapi tx_manager, fits up-for-grabs.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/TheNetherWatcher">@TheNetherWatcher</a></span>
+    <span class="issues-meta-item">commented 2026-12-11 07:57 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Starting work on this.</p>
+<p>Plan is option 1 (carry the retry count into <code>TxInfo.Attempts</code> in <code>putOnRetry</code>/<code>putBatchOnRetry</code>/<code>requeue</code> so broadcast and observer see it) plus a regression test. I'll base on <code>upgrade-v0.2.18</code> since it's on that milestone.</p>
+<p>One question: with option 1 alone the gas doubling fires on every retryable error (connection errors, full mempool), not just out-of-gas. Should I keep that as-is, or limit the escalation to out-of-gas retries (option 2)?</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/pavel-millcreek">@pavel-millcreek</a></span>
+    <span class="issues-meta-item">commented 2026-12-11 13:40 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@TheNetherWatcher  thanks for picking this up.</p>
+<p>Please go with option 2: raise gas only when the previous attempt failed with out of gas. The doubling was added for that case (see the gasRetryMultiplier comment), and doubling on connection errors or a full mempool would also double the fee for nothing.</p>
+<p>One way: count out-of-gas retries separately and pass that count to the broadcast instead of Attempts. Attempts keeps counting every retry for maxAttempts and the observer. Then HardwareDiff also keeps re-simulating on retries that were not out of gas.</p>
   </div>
 </div>
 

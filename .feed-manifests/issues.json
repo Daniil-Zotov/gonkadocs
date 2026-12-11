@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-11T03:41:24.757266+00:00",
+  "snapshot_time": "2026-12-11T21:09:13.947740+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4970,16 +4970,17 @@
     "02374-verify-new-joiner-path-for-217-and-update-instruction.md": {
       "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
-      "comment_checksum": "a25cb039e8b1c6497dd0820d3b1b4f56fd5d4d70bfa446bfc606649c841ddf78",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
+      "comment_checksum": "114fd1e820ea21fc944d69c29cb3f486f8e55a67b9bc8cf643239b039889ab1b",
       "comment_bodies": [
         "Happy to take this up",
         "Ran the new-joiner path twice on the provided filfox host (RTX 3090) against gonka-testnet-4, following test-net-cloud/nebius/docs/testnet-2.17-join-instruction-4.md @ testnet/main. Run 1 (Dec 4): cold key gonka1c3e69rn6vyjdtfhxgnm2q3c0w4ly3364rfyz43. Run 2 (Dec 7): full clean of the host, a fresh cold key gonka1qclptfljwadfpfcmj3e294qvfe5red9g7ldn52 and a new consensus key, doc followed verbatim.",
         "Follow-up to the report above. Quickstart gaps — @maria-mitina @tcharchian (https://gonka.ai/docs/host/quickstart/, section 3): 1. 3.2 register-new-participant returns 410 on a v0.2.17 seed: POST /v1/participants is deprecated; fund your account and register on-chain with MsgSubmitNewParticipant. The quickstart presents it as the main path (expected output Account balance: 0), so it will stop work",
         "@tcharchian this is complete we will need to update gonka-docs with new fee groups",
-        "@maria-mitina do you mean this https://github.com/gonka-ai/gonka-docs/pull/1527 only?"
+        "@maria-mitina do you mean this https://github.com/gonka-ai/gonka-docs/pull/1527 only?",
+        "@tcharchian yes. the full list of groups (if it needs to be mentioned in Quickstart) will be availble after today's fixes to 2.17"
       ],
-      "checksum": "5bf8b00a808e78cf4d8319a9b937398064012e1caf1721746b06b57f7b3775d9"
+      "checksum": "99e421a3fbdfc76d1ee6143fc61917528c7b687be64ae213a44ffce06b888de1"
     },
     "02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev.md": {
       "title": "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)",
@@ -5038,12 +5039,14 @@
     "02417-bug-severity-low-dapi-retry-gas-escalation-never-runs-re-que.md": {
       "title": "#2417 — BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2417</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 10:01 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cla",
-      "comment_checksum": "6cdd026245426533fdad7f94263b1c31e851acf42cd6da92dd955bd5d6ff700f",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2417</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 10:01 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cl",
+      "comment_checksum": "bcafd15b800cf91af56720f4a097c99fc296f7c85fb708d00c00b4c61ecddf1f",
       "comment_bodies": [
-        "@tcharchian  severity low, put on v0.2.18. Small change in dapi tx_manager, fits up-for-grabs."
+        "@tcharchian  severity low, put on v0.2.18. Small change in dapi tx_manager, fits up-for-grabs.",
+        "Starting work on this. Plan is option 1 (carry the retry count into TxInfo.Attempts in putOnRetry/putBatchOnRetry/requeue so broadcast and observer see it) plus a regression test. I'll base on upgrade-v0.2.18 since it's on that milestone. One question: with option 1 alone the gas doubling fires on every retryable error (connection errors, full mempool), not just out-of-gas. Should I keep that as-i",
+        "@TheNetherWatcher  thanks for picking this up. Please go with option 2: raise gas only when the previous attempt failed with out of gas. The doubling was added for that case (see the gasRetryMultiplier comment), and doubling on connection errors or a full mempool would also double the fee for nothing. One way: count out-of-gas retries separately and pass that count to the broadcast instead of Atte"
       ],
-      "checksum": "546e24608e2221e5a0f3690ddc96f026c5ab5f613f2b4de9a83702206dd5f3f0"
+      "checksum": "a920e6cfd728f53a55c9b9531b0f82c617e6ed8ea9bb991f411e0e80c95ca73a"
     },
     "02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-.md": {
       "title": "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain",

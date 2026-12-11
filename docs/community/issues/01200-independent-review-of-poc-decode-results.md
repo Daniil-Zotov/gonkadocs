@@ -2,7 +2,7 @@
 title: "#1200 — Independent review of PoC-decode results"
 source: https://github.com/gonka-ai/gonka/issues/1200
 issue_number: 1200
-synced_at: 2026-12-11T03:38:03Z
+synced_at: 2026-12-11T21:03:28Z
 template: issues-main.html
 ---
 

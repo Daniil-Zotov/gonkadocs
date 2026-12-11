@@ -2,7 +2,7 @@
 title: "#714 — Bug Report: New Nodes Fail to Sign Transactions (Keyring Backend Mismatch)"
 source: https://github.com/gonka-ai/gonka/issues/714
 issue_number: 714
-synced_at: 2026-12-11T03:40:28Z
+synced_at: 2026-12-11T21:07:17Z
 template: issues-main.html
 ---
 

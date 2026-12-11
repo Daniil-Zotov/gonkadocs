@@ -2,7 +2,7 @@
 title: "#746 — Vested payouts in x/inference ignore caller funding module and always debit inference account"
 source: https://github.com/gonka-ai/gonka/issues/746
 issue_number: 746
-synced_at: 2026-12-11T03:39:26Z
+synced_at: 2026-12-11T21:05:39Z
 template: issues-main.html
 ---
 

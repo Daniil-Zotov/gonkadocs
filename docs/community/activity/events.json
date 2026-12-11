@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261211210841_2b88eb65",
+    "timestamp": "2026-12-11T21:08:41.063835+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
+      "url": "/community/issues/02374-verify-new-joiner-path-for-217-and-update-instruction/",
+      "file": "02374-verify-new-joiner-path-for-217-and-update-instruction.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
+    },
+    "ai_description": "Issue #2374 on verifying the new joiner path for version 2.17 has been updated with a sixth comment. The issue remains closed, meaning the verification task is done, but the new comment likely adds final notes or clarifications for anyone following the onboarding flow. Check the thread if you're setting up new contributors for 2.17."
+  },
+  {
+    "id": "evt_20261211210841_33b29524",
+    "timestamp": "2026-12-11T21:08:41.063877+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2417 — BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0",
+      "url": "/community/issues/02417-bug-severity-low-dapi-retry-gas-escalation-never-runs-re-que/",
+      "file": "02417-bug-severity-low-dapi-retry-gas-escalation-never-runs-re-que.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2417</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 10:01 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cla",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2417</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 10:01 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cl"
+    },
+    "ai_description": "Issue #2417 on the dapi retry gas escalation bug has picked up momentum with two new comments added. The community is actively engaging with this low-severity issue, which is a good sign that the underlying transaction broadcasting problem is being taken seriously. Head over to the thread to see the latest technical discussion."
+  },
+  {
     "id": "evt_20261211204342_a5e8ea97",
     "timestamp": "2026-12-11T20:43:42.319626+00:00",
     "section": "discussions",
@@ -8249,37 +8281,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    subnetctl: inference error handling\n    <span class=\"issues-number\">#1019</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-04-06 02:29 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"is"
     },
     "ai_description": "Issue #1019 by @akup has been closed, focusing on improving error handling for inference operations in subnetctl. The proposal addresses making failures more transparent and actionable when models run into issues, which directly strengthens reliability for miners and validators relying on subnet inference. This is a solid step toward smoother operations across the network."
-  },
-  {
-    "id": "evt_20261022192049_ab519894",
-    "timestamp": "2026-10-22T19:20:49.448408+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1026 — VLM inference and validation in Gonka",
-      "url": "/community/issues/01026-vlm-inference-and-validation-in-gonka/",
-      "file": "01026-vlm-inference-and-validation-in-gonka.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    VLM inference and validation in Gonka\n    <span class=\"issues-number\">#1026</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/fedor-konovalenko\">@fedor-konovalenko</a> opened 2026-04-07 12:47 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issue"
-    },
-    "ai_description": "New issue #1026 has been opened by @fedor-konovalenko to explore VLM inference and validation within Gonka, signaling a push toward supporting vision-language models on the network. This is an exciting development as it broadens the scope of what the community can deploy and verify. Check it out and join the discussion with your input!"
-  },
-  {
-    "id": "evt_20261022192049_1aa18fae",
-    "timestamp": "2026-10-22T19:20:49.448421+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1028 — `devshards` `SessionConfig` setting by governmant",
-      "url": "/community/issues/01028-devshards-sessionconfig-setting-by-governmant/",
-      "file": "01028-devshards-sessionconfig-setting-by-governmant.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `devshards` `SessionConfig` setting by governmant\n    <span class=\"issues-number\">#1028</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-04-07 18:44 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><"
-    },
-    "ai_description": "Issue #1028 has been added and closed: a proposal from @akup to enable governance control over the devshards SessionConfig setting. This means the community can now vote on how this network parameter is configured, removing the need for manual or unilateral adjustments. A key step toward more transparent and decentralized network management."
   }
 ]
