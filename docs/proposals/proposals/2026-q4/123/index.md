@@ -37,18 +37,18 @@ Devshard v6.1 introduces a new inference validation method. If approved, v6.1 wi
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:41.2%"></div>
+    <div class="prop-tally-yes" style="width:35.0%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
-    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (440,880)</span>
+    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (466,453)</span>
     <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
-    <span class="prop-tally-total-text">Total 440,880 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>41.2%</strong> (440,880 / 1,069,148) · Quorum <strong>25%</strong> (267,287)</span>
+    <span class="prop-tally-total-text">Total 466,453 votes</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>35.0%</strong> (466,453 / 1,331,048) · Quorum <strong>25%</strong> (332,762)</span>
   </div>
 </div>
 

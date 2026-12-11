@@ -71,8 +71,8 @@ hide:
     <span>Voting ends 2026-12-11</span>
   </div>
   <div class="prop-card-desc">Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.</div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (440,880)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>41.2%</strong> (440,880 / 1,069,148) · Quorum <strong>25%</strong> (267,287)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (466,453)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>35.0%</strong> (466,453 / 1,331,048) · Quorum <strong>25%</strong> (332,762)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-rejected">
@@ -1737,7 +1737,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>122 proposals across 6 quarters. Last updated: 2026-12-10 15:42 UTC</em>
+<em>122 proposals across 6 quarters. Last updated: 2026-12-11 01:28 UTC</em>
 </div>
 
 <script>
