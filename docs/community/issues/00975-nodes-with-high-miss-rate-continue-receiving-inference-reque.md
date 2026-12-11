@@ -2,7 +2,7 @@
 title: "#975 — Nodes with high miss rate continue receiving inference requests for the rest of the epoch"
 source: https://github.com/gonka-ai/gonka/issues/975
 issue_number: 975
-synced_at: 2026-12-10T09:51:16Z
+synced_at: 2026-12-11T03:39:57Z
 template: issues-main.html
 ---
 

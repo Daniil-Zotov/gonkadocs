@@ -2,7 +2,7 @@
 title: "#2374 — Verify New Joiner Path for 2.17 and update instruction"
 source: https://github.com/gonka-ai/gonka/issues/2374
 issue_number: 2374
-synced_at: 2026-12-10T09:47:01Z
+synced_at: 2026-12-11T03:37:23Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Closed</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>
-    <span class="issues-meta-item">4 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-08 10:21 UTC</span>
+    <span class="issues-meta-item">5 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-11 02:50 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #4cbc0f; color: #24292f; border-color: #4cbc0f;">up-for-grabs</span></div>
 </div>
@@ -41,7 +41,7 @@ Task:
 
 ---
 
-## 💬 Comments (4)
+## 💬 Comments (5)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -496,6 +496,15 @@ decentai@xj7-5:/srv/dai/gonka/deploy/join$ curl -s http://xj7-5.s.filfox.io:1924
   <div class="issues-comment-body issues-content">
     <p>@tcharchian this is complete
 we will need to update gonka-docs with new fee groups</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tcharchian">@tcharchian</a></span>
+    <span class="issues-meta-item">commented 2026-12-11 02:50 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@maria-mitina do you mean this https://github.com/gonka-ai/gonka-docs/pull/1527 only?</p>
   </div>
 </div>
 

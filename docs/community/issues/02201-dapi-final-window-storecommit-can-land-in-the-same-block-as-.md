@@ -2,7 +2,7 @@
 title: "#2201 — dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)"
 source: https://github.com/gonka-ai/gonka/issues/2201
 issue_number: 2201
-synced_at: 2026-12-10T09:47:50Z
+synced_at: 2026-12-11T03:37:57Z
 template: issues-main.html
 ---
 

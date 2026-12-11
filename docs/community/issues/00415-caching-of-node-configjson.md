@@ -2,7 +2,7 @@
 title: "#415 — Caching of node-config.json"
 source: https://github.com/gonka-ai/gonka/issues/415
 issue_number: 415
-synced_at: 2026-12-10T09:53:26Z
+synced_at: 2026-12-11T03:41:14Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2033 — Mnemonic phrase transfer"
 source: https://github.com/gonka-ai/gonka/issues/2033
 issue_number: 2033
-synced_at: 2026-12-10T09:48:11Z
+synced_at: 2026-12-11T03:38:10Z
 template: issues-main.html
 ---
 

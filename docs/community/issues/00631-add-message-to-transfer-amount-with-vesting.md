@@ -2,7 +2,7 @@
 title: "#631 — Add message to transfer amount with vesting"
 source: https://github.com/gonka-ai/gonka/issues/631
 issue_number: 631
-synced_at: 2026-12-10T09:51:58Z
+synced_at: 2026-12-11T03:40:23Z
 template: issues-main.html
 ---
 

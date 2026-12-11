@@ -2,7 +2,7 @@
 title: "#313 — [P0] Negative balance panic"
 source: https://github.com/gonka-ai/gonka/issues/313
 issue_number: 313
-synced_at: 2026-12-10T09:53:35Z
+synced_at: 2026-12-11T03:41:19Z
 template: issues-main.html
 ---
 

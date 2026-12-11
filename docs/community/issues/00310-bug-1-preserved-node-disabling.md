@@ -2,7 +2,7 @@
 title: "#310 — BUG-1: Preserved node disabling"
 source: https://github.com/gonka-ai/gonka/issues/310
 issue_number: 310
-synced_at: 2026-12-10T09:51:54Z
+synced_at: 2026-12-11T03:40:21Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#942 — Intra-epoch fast circuit breaker for degraded executor nodes (miss rate + cooldown/probe recovery)"
 source: https://github.com/gonka-ai/gonka/issues/942
 issue_number: 942
-synced_at: 2026-12-10T09:51:17Z
+synced_at: 2026-12-11T03:39:58Z
 template: issues-main.html
 ---
 

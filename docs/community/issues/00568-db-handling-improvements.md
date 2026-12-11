@@ -2,7 +2,7 @@
 title: "#568 — DB handling improvements"
 source: https://github.com/gonka-ai/gonka/issues/568
 issue_number: 568
-synced_at: 2026-12-10T09:53:12Z
+synced_at: 2026-12-11T03:41:05Z
 template: issues-main.html
 ---
 

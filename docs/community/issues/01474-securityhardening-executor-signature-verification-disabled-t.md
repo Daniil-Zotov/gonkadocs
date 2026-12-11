@@ -2,7 +2,7 @@
 title: "#1474 — Security/hardening: Executor signature verification disabled; token counts self-reported on Finish"
 source: https://github.com/gonka-ai/gonka/issues/1474
 issue_number: 1474
-synced_at: 2026-12-10T09:49:49Z
+synced_at: 2026-12-11T03:39:08Z
 template: issues-main.html
 ---
 

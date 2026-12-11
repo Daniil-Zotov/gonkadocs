@@ -2,7 +2,7 @@
 title: "#1405 — OpenBroker API moved hosts and existing broker accounts (and balances) are gone — follow-up to #1319"
 source: https://github.com/gonka-ai/gonka/issues/1405
 issue_number: 1405
-synced_at: 2026-12-10T09:50:02Z
+synced_at: 2026-12-11T03:39:15Z
 template: issues-main.html
 ---
 

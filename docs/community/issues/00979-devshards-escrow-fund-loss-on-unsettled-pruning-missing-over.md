@@ -2,7 +2,7 @@
 title: "#979 — `devshards` escrow: fund loss on unsettled pruning + missing overflow guards in host stats aggregation"
 source: https://github.com/gonka-ai/gonka/issues/979
 issue_number: 979
-synced_at: 2026-12-10T09:50:36Z
+synced_at: 2026-12-11T03:39:34Z
 template: issues-main.html
 ---
 
