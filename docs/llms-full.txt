@@ -32072,8 +32072,8 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-11
   
   Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.
-  Yes 100.0% (440,880) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 41.2% (440,880 / 1,069,148) · Quorum 25% (267,287)
+  Yes 100.0% (466,453) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 35.0% (466,453 / 1,331,048) · Quorum 25% (332,762)
 
   
     #122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK
@@ -33483,7 +33483,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-122 proposals across 6 quarters. Last updated: 2026-12-10 15:42 UTC
+122 proposals across 6 quarters. Last updated: 2026-12-11 01:28 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -82808,8 +82808,8 @@ Software Upgrade1
     Voting ends 2026-12-11
   
   Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.
-  Yes 100.0% (440,880) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 41.2% (440,880 / 1,069,148) · Quorum 25% (267,287)
+  Yes 100.0% (466,453) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 35.0% (466,453 / 1,331,048) · Quorum 25% (332,762)
 
   
     #122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK
@@ -85686,12 +85686,12 @@ Devshard v6.1 introduces a new inference validation method. If approved, v6.1 wi
     
   
   
-    Yes 100.0% (440,880)
+    Yes 100.0% (466,453)
     No 0.0% (0)
     Veto 0.0% (0)
     Abstain 0.0% (0)
-    Total 440,880 votes
-    ✓ Turnout 41.2% (440,880 / 1,069,148) · Quorum 25% (267,287)
+    Total 466,453 votes
+    ✓ Turnout 35.0% (466,453 / 1,331,048) · Quorum 25% (332,762)
   
 
 Voters
