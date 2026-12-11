@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-11T03:18:37.187190+00:00",
+  "snapshot_time": "2026-12-11T20:43:48.611510+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -83,8 +83,8 @@
     "ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md": {
       "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
       "status": null,
-      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 9 Dec 2026 — version 0.2 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.2-draft). The text below describes v0.1 and is left as it was; its links point to the v0.1 commit and keep working.\n\n> [!IMPORTANT]\n> **Draft for community discussi",
-      "checksum": "492b0d273f670280d7544bc554e314cb34def6c8f8926496320cb3da0125341c"
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff",
+      "checksum": "08a22abaab070aa9336044702cea720a47a40467c050a2d5c9609f475ea35cf1"
     },
     "general/0670-kimi-k25.md": {
       "title": "#670 — Kimi K2.5",

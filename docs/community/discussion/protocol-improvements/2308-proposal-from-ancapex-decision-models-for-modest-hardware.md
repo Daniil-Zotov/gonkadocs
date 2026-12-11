@@ -3,7 +3,7 @@ title: "#2308 — Proposal from Ancapex: Decision Models for Modest Hardware"
 source: https://github.com/gonka-ai/gonka/discussions/2308
 discussion_number: 2308
 category: protocol-improvements
-synced_at: 2026-12-11T03:17:44Z
+synced_at: 2026-12-11T20:43:03Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2308](https://github.com/gonka-ai/gonka/discussions/2308) every hour. 

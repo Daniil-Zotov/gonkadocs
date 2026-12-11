@@ -3,7 +3,7 @@ title: "#2195 — **QUN × Gonka — exploring collaboration on accessible distr
 source: https://github.com/gonka-ai/gonka/discussions/2195
 discussion_number: 2195
 category: show-and-tell
-synced_at: 2026-12-11T03:17:47Z
+synced_at: 2026-12-11T20:43:05Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2195](https://github.com/gonka-ai/gonka/discussions/2195) every hour. 

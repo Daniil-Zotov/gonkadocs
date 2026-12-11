@@ -20,7 +20,8 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 ## Community Calendar
 
 - [All Calendar Events](/community/calendar/events/): Every event (AMAs, committee calls, proposal milestones, network updates) — machine-readable page, also indexed by search
-- 2026-12-11 16:30 UTC — Voting ends: #123 – Approve devshard v6.1 alongside v6: https://gonkadocs.com/proposals/proposals/2026-q4/123/
+- 2026-12-11 16:30 UTC — Passed: #123 – Approve devshard v6.1 alongside v6: https://gonkadocs.com/proposals/proposals/2026-q4/123/
+- 2026-12-16 17:00 UTC — ⚫️ Ежемесячный колл команды MillCreek по Gonka | ⚫️ MillCreek Monthly Community Call on Gonka: https://meet.google.com/gkq-zxpa-fcs
 
 ## Protocol Documentation
 

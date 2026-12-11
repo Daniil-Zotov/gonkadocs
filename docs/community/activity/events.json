@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261211204342_a5e8ea97",
+    "timestamp": "2026-12-11T20:43:42.319626+00:00",
+    "section": "discussions",
+    "action": "updated",
+    "item": {
+      "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
+      "url": "/community/discussion/ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt/",
+      "file": "ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md"
+    },
+    "details": {
+      "content_before": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 9 Dec 2026 — version 0.2 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.2-draft). The text below describes v0.1 and is left as it was; its links point to the v0.1 commit and keep working.\n\n> [!IMPORTANT]\n> **Draft for community discussi",
+      "content_after": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff"
+    },
+    "ai_description": "The WGNK bridge hack compensation draft has been updated to version 0.3, building on the previous 0.2 release with new fingerprints and changes. Head over to the discussion to review the latest revision and share your feedback on the three compensation options."
+  },
+  {
     "id": "evt_20261211121358_db90d249",
     "timestamp": "2026-12-11T12:13:58.210264+00:00",
     "section": "calendar",
@@ -8265,21 +8281,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `devshards` `SessionConfig` setting by governmant\n    <span class=\"issues-number\">#1028</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-04-07 18:44 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><"
     },
     "ai_description": "Issue #1028 has been added and closed: a proposal from @akup to enable governance control over the devshards SessionConfig setting. This means the community can now vote on how this network parameter is configured, removing the need for manual or unilateral adjustments. A key step toward more transparent and decentralized network management."
-  },
-  {
-    "id": "evt_20261022192049_20eff170",
-    "timestamp": "2026-10-22T19:20:49.448434+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1032 — Question: is there a path for consumer-grade 16 GB GPUs to participate as lightweight Host nodes?",
-      "url": "/community/issues/01032-question-is-there-a-path-for-consumer-grade-16-gb-gpus-to-pa/",
-      "file": "01032-question-is-there-a-path-for-consumer-grade-16-gb-gpus-to-pa.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Question: is there a path for consumer-grade 16 GB GPUs to participate as lightweight Host nodes?\n    <span class=\"issues-number\">#1032</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/JFFby\">@JFFby</a> opened 2026-04-08 19:42 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <d"
-    },
-    "ai_description": "A new question has been opened and closed in the Issues section: whether consumer-grade 16 GB GPUs can join the network as lightweight Host nodes. The issue, filed by @JFFby, has no comments and was closed without a public answer, so the community is left wondering about the viability of lower-end hardware. If you have insights on minimum GPU requirements, this might be a good moment to start a discussion or check the docs for clarity."
   }
 ]
