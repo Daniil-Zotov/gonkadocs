@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-10T21:43:57.729942+00:00",
+  "snapshot_time": "2026-12-11T11:17:30.073138+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -318,7 +318,7 @@
       "title": "Set up a Gonka host",
       "status": null,
       "content_preview": "# Set up a Gonka host\n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containers.",
-      "checksum": "3e623c5df9dfe997141c7d2b20cfe296f48a64a3c5c64f15ade6cbbe7f8e703a"
+      "checksum": "57cc03307f8e1e2122ce200144a1e559b5b6987e6d249dc8b9220f996b920b32"
     },
     "introduction.md": {
       "title": "introduction",

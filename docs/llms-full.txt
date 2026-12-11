@@ -18787,6 +18787,45 @@ source config.env && \
 docker compose -f docker-compose.yml -f docker-compose.mlnode.yml up -d
 ```
 
+## Install the v0.2.16-post5 node patch {#install-v0216-post5}
+
+> **Temporary step, until the v0.2.17 upgrade**
+    Mainnet nodes run `v0.2.16-post5`, a security patch of the chain node. The `node` image in `docker-compose.yml` is an earlier v0.2.16 build, so install the patch by hand once the containers are up.
+
+Make sure you are in the `gonka/deploy/join` folder, the one that contains `.inference`.
+
+Download the binary and verify it:
+
+```bash
+sudo mkdir -p .inference/cosmovisor/upgrades/v0.2.16-post5/bin/
+
+wget -q -O inferenced-amd64.zip \
+'https://github.com/millcreek-rd/gonka-public/releases/download/release%2Fv0.2.16-post5/inferenced-amd64.zip' && \
+echo "b72076aedf021870d8095ed8ef21766757370232a00e9aa9d7ba67cce209e716 inferenced-amd64.zip" | sha256sum --check && \
+sudo unzip -o -j inferenced-amd64.zip -d .inference/cosmovisor/upgrades/v0.2.16-post5/bin/ && \
+sudo chmod 755 .inference/cosmovisor/upgrades/v0.2.16-post5/bin/inferenced && \
+echo "9d6d8a4f0abaee37218097a3ea618d37f9d3dc4c557cc4f056369ad5f6316dfe .inference/cosmovisor/upgrades/v0.2.16-post5/bin/inferenced" | sudo sha256sum --check
+```
+
+Continue only if both checks print `OK`. Then switch the node to the new binary:
+
+```bash
+docker stop node && \
+sudo rm -f .inference/data/upgrade-info.json && \
+sudo rm -rf .inference/cosmovisor/current && \
+sudo ln -sf upgrades/v0.2.16-post5 .inference/cosmovisor/current && \
+docker start node
+```
+
+Check the result:
+
+```bash
+readlink .inference/cosmovisor/current   # upgrades/v0.2.16-post5
+docker logs --tail 50 node               # blocks keep advancing, no errors
+```
+
+The binary and its checksums are published in the [v0.2.16-post5 release](https://github.com/millcreek-rd/gonka-public/releases/tag/release/v0.2.16-post5).
+
 ## Verify Node Status {#verify-node-status}
 
 Verify HTTPS is working:
@@ -22183,7 +22222,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-10 10:14 UTC
+2026-12-11 04:04 UTC
 
 ---
 
@@ -22249,7 +22288,7 @@ curl -s "https://node3.gonka.ai/chain-api/cosmwasm/wasm/v1/contract/gonka15ggwj9
 
 **Address:** [`gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33`](https://gonka.gg/address/gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33)
 
-Current balance: 9,121,050 GNK
+Current balance: 9,138,579 GNK
 
 The Gov Module authority is the only address permitted to execute `MsgCommunityPoolSpend` transfers from the Community Pool. When a governance proposal passes, this address signs and sends the requested funds to the specified recipient.
 
@@ -33483,7 +33522,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-122 proposals across 6 quarters. Last updated: 2026-12-11 01:28 UTC
+122 proposals across 6 quarters. Last updated: 2026-12-11 07:02 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
