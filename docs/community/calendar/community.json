@@ -399,5 +399,25 @@
   "duration_minutes": 60,
   "uid": "gonka-2026-11-12-eb7fc150f810@gonkadocs.com",
   "location": "https://us06web.zoom.us/j/89408236633"
+ },
+ {
+  "date": "2026-12-16",
+  "category": "community",
+  "type": "community_call",
+  "title": "⚫️ Ежемесячный колл команды MillCreek по Gonka | ⚫️ MillCreek Monthly Community Call on Gonka",
+  "url": "https://meet.google.com/gkq-zxpa-fcs",
+  "time": "17:00 UTC",
+  "description": "Ежемесячный колл команды MillCreek по Gonka: что было сделано и что дальше.\n\nТемы:\n• Безопасность: инцидент с мостом Gonka–Ethereum, новый мост и SecOps\n• Развитие сети: прототип Decode в v0.2.17 и валидация с выборкой на основе seed в DevShard v6.1\n• Планы: приоритеты и новые модели\n• Вопросы и ответы с сообществом\n\n📅 Среда, 16 декабря\n🕣 9:00 PT · 17:00 UTC · 18:00 CET · 20:00 МСК\n🔗 Google Meet: https://meet.google.com/gkq-zxpa-fcs\n🎙 Участники: Глеб Моргачёв и Анастасия Матвеева\n🎤 Ведущий: Султан Сулейманов\n🗣 Язык: английский\n\n---\n\nJoin the MillCreek team for its monthly community call on Gonka: what was done and what comes next.\n\nTopics:\n• Security: the Gonka–Ethereum bridge incident, the new bridge, and SecOps\n• Network development: the Decode prototype in v0.2.17 and seed-based sampled validation in DevShard v6.1\n• Roadmap: priorities and new models\n• Community Q&A\n\n📅 Wednesday, December 16\n🕣 9:00 PT · 17:00 UTC · 18:00 CET · 20:00 MSK\n🔗 Google Meet: https://meet.google.com/gkq-zxpa-fcs\n🎙 Speakers: Gleb Morgachev and Anastasia Matveeva\n🎤 Host: Sultan Suleymanov\n🗣 Language: English",
+  "tags": [
+   "millcreek",
+   "community-call",
+   "bridge",
+   "security",
+   "devshard"
+  ],
+  "is_all_day": false,
+  "duration_minutes": 60,
+  "location": "https://meet.google.com/gkq-zxpa-fcs",
+  "uid": "gonka-2026-12-16-53df16d5e7bf@gonkadocs.com"
  }
 ]
