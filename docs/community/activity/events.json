@@ -17,7 +17,7 @@
       "event_type": "community_call",
       "url": "https://meet.google.com/gkq-zxpa-fcs"
     },
-    "ai_description": null
+    "ai_description": "The MillCreek team is hosting its monthly community call on Gonka this Wednesday, December 16th. The agenda covers critical security updates on the Gonka–Ethereum bridge incident and SecOps, plus network development milestones like the Decode prototype in v0.2.17. Join the live Q&A with Gleb Morgachev and Anastasia Matveeva to hear about priorities and what's next."
   },
   {
     "id": "evt_20261212060200_92a767bf",
@@ -37,7 +37,7 @@
       "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/123/"
     },
-    "ai_description": null
+    "ai_description": "The community has passed proposal #123, approving devshard v6.1 which introduces a new inference validation method. It will run alongside v6 as the primary version, while v4.1 and v4.2 are now removed from the approved list. This marks a solid step forward for our network's reliability and focus."
   },
   {
     "id": "evt_20261211210841_2b88eb65",
