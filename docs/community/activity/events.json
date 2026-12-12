@@ -1,5 +1,45 @@
 [
   {
+    "id": "evt_20261212060200_322e25bc",
+    "timestamp": "2026-12-12T06:02:00.248699+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "⚫️ Ежемесячный колл команды MillCreek по Gonka | ⚫️ MillCreek Monthly Community Call on Gonka",
+      "url": "https://meet.google.com/gkq-zxpa-fcs",
+      "file": "1aff6e11461070c2ff2b4912a77ba758e72d4eff9aedaaa8ef5e7a3678c94a19"
+    },
+    "details": {
+      "status": null,
+      "content": "Ежемесячный колл команды MillCreek по Gonka: что было сделано и что дальше.\n\nТемы:\n• Безопасность: инцидент с мостом Gonka–Ethereum, новый мост и SecOps\n• Развитие сети: прототип Decode в v0.2.17 и валидация с выборкой на основе seed в DevShard v6.1\n• Планы: приоритеты и новые модели\n• Вопросы и ответы с сообществом\n\n📅 Среда, 16 декабря\n🕣 9:00 PT · 17:00 UTC · 18:00 CET · 20:00 МСК\n🔗 Google Meet: https://meet.google.com/gkq-zxpa-fcs\n🎙 Участники: Глеб Моргачёв и Анастасия Матвеева\n🎤 Ведущий: Султан Сулейманов\n🗣 Язык: английский\n\n---\n\nJoin the MillCreek team for its monthly community call on Gonka: what was done and what comes next.\n\nTopics:\n• Security: the Gonka–Ethereum bridge incident, the new bridge, and SecOps\n• Network development: the Decode prototype in v0.2.17 and seed-based sampled",
+      "date": "2026-12-16",
+      "time": "17:00 UTC",
+      "event_type": "community_call",
+      "url": "https://meet.google.com/gkq-zxpa-fcs"
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261212060200_92a767bf",
+    "timestamp": "2026-12-12T06:02:00.248734+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Passed: #123 – Approve devshard v6.1 alongside v6",
+      "url": "/proposals/proposals/2026-q4/123/",
+      "file": "61e0d8c4a3dfb82b8d2ddb28b56667cd93512c03521e777312ea47db1ac77e07"
+    },
+    "details": {
+      "status": null,
+      "content": "Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.",
+      "date": "2026-12-11",
+      "time": "16:30 UTC",
+      "event_type": "proposal_report",
+      "url": "/proposals/proposals/2026-q4/123/"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261211210841_2b88eb65",
     "timestamp": "2026-12-11T21:08:41.063835+00:00",
     "section": "issues",
@@ -8249,37 +8289,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Bug: GET /api/v1/epochs/{N}/participants returns 500 for past epochs (CreatedAtBlockHeight=0)\n    <span class=\"issues-number\">#983</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/mingles-agent\">@mingles-agent</a> opened 2026-03-31 08:51 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labe"
     },
     "ai_description": "A new issue has been opened by @mingles-agent reporting that the GET /api/v1/epochs/{N}/participants endpoint returns a 500 error for past epochs when CreatedAtBlockHeight is 0. This is a critical bug for anyone querying historical participant data, so we encourage the community to weigh in with reproduction steps or potential fixes."
-  },
-  {
-    "id": "evt_20261022192049_8baee139",
-    "timestamp": "2026-10-22T19:20:49.448381+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#985 — [P0] Bug: unsupported OpenAI type input for the inference requests",
-      "url": "/community/issues/00985-p0-bug-unsupported-openai-type-input-for-the-inference-reque/",
-      "file": "00985-p0-bug-unsupported-openai-type-input-for-the-inference-reque.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] Bug: unsupported OpenAI type input for the inference requests\n    <span class=\"issues-number\">#985</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tamazgadaev\">@tamazgadaev</a> opened 2026-03-31 15:15 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-lab"
-    },
-    "ai_description": "Issue #985 has been closed after addressing a critical P0 bug where OpenAI-format type inputs were not supported for inference requests. This fix ensures broader compatibility with OpenAI-style payloads, which is essential for developers integrating standard clients into the network. Thanks to the reporter and contributors for resolving this blocker quickly. Great news for ecosystem stability."
-  },
-  {
-    "id": "evt_20261022192049_954f5dc3",
-    "timestamp": "2026-10-22T19:20:49.448394+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#1019 — subnetctl: inference error handling",
-      "url": "/community/issues/01019-subnetctl-inference-error-handling/",
-      "file": "01019-subnetctl-inference-error-handling.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    subnetctl: inference error handling\n    <span class=\"issues-number\">#1019</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-04-06 02:29 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"is"
-    },
-    "ai_description": "Issue #1019 by @akup has been closed, focusing on improving error handling for inference operations in subnetctl. The proposal addresses making failures more transparent and actionable when models run into issues, which directly strengthens reliability for miners and validators relying on subnet inference. This is a solid step toward smoother operations across the network."
   }
 ]

@@ -1,6 +1,6 @@
 {
   "section": "calendar",
-  "snapshot_time": "2026-12-11T12:58:24.939255+00:00",
+  "snapshot_time": "2026-12-12T06:02:00.280363+00:00",
   "files": {
     "1b608f38bcf9c2f73348e483c535a7b3f0d6bda283a50d79dbdc278ec8e7bdbe": {
       "title": "AMA: Работа маркетинг-комитета",
@@ -199,6 +199,15 @@
       "url": "https://us06web.zoom.us/j/89408236633",
       "content_preview": "АМА по пропозалу от MillCreek R&D\n\nРебята ответят на вопросы сообщества о своих планах и предложении о финансировании.\n\nПрисоединяйтесь к AMA в этот четверг, 12 ноября: обсудим предложение MillCreek о финансировании. Встреча сразу после встречи по токеномике!\n\n🕣 Четверг, 12 ноября | 10:30 PT · 18:30 UTC · 21:30 МСК (GMT+3)\n🎙 Гости: Глеб Моргачёв и Анастасия Матвеева\n🗣 Язык: EN\n\n💻 Zoom: https://us06web.zoom.us/j/89408236633\n\n---\n\nAMA on the proposal from MillCreek R&D\n\nThe team will answer the community's questions about their plans and funding proposal.\n\nJoin the AMA this Thursday, November 12: let's discuss the MillCreek funding proposal. The meeting takes place right after the tokenomics meeting!\n\n🕣 Thursday, November 12 | 10:30 PT · 18:30 UTC · 21:30 MSK (GMT+3)\n🎙 Guests: Gleb Morgachev",
       "checksum": "aa0e937db65ade511024217f422f1ad423b2e5cbfff98735ddde567e919eb06d"
+    },
+    "1aff6e11461070c2ff2b4912a77ba758e72d4eff9aedaaa8ef5e7a3678c94a19": {
+      "title": "⚫️ Ежемесячный колл команды MillCreek по Gonka | ⚫️ MillCreek Monthly Community Call on Gonka",
+      "date": "2026-12-16",
+      "time": "17:00 UTC",
+      "event_type": "community_call",
+      "url": "https://meet.google.com/gkq-zxpa-fcs",
+      "content_preview": "Ежемесячный колл команды MillCreek по Gonka: что было сделано и что дальше.\n\nТемы:\n• Безопасность: инцидент с мостом Gonka–Ethereum, новый мост и SecOps\n• Развитие сети: прототип Decode в v0.2.17 и валидация с выборкой на основе seed в DevShard v6.1\n• Планы: приоритеты и новые модели\n• Вопросы и ответы с сообществом\n\n📅 Среда, 16 декабря\n🕣 9:00 PT · 17:00 UTC · 18:00 CET · 20:00 МСК\n🔗 Google Meet: https://meet.google.com/gkq-zxpa-fcs\n🎙 Участники: Глеб Моргачёв и Анастасия Матвеева\n🎤 Ведущий: Султан Сулейманов\n🗣 Язык: английский\n\n---\n\nJoin the MillCreek team for its monthly community call on Gonka: what was done and what comes next.\n\nTopics:\n• Security: the Gonka–Ethereum bridge incident, the new bridge, and SecOps\n• Network development: the Decode prototype in v0.2.17 and seed-based sampled",
+      "checksum": "8e6d3bac1a8061c812ae4425b175327d851ca092ec848cf81ee4f57a2fecf1f6"
     },
     "015318275ce4c6ddcce55303ca58da5d9dff5af5df09c297e535d061bccfc680": {
       "title": "A new version of DevShard is now available, bringing** **improvements to network performance, stability, and security.",
@@ -2783,14 +2792,14 @@
       "content_preview": "Funds two months of work by the Ancapex Team to bring decision models to Gonka: integration into confirmation PoC, validation and tokenomics, a choice of two open-weight base models, a pull request an…",
       "checksum": "37bf19b72dac2adadd13e307d804bc57d22df777f5eae504da902f10a73f8438"
     },
-    "66b8f13cea6dd60a4f4ae60ec39682a9f8646d0e54f128ca70b12c2a8be2b335": {
-      "title": "Voting ends: #123 – Approve devshard v6.1 alongside v6",
+    "61e0d8c4a3dfb82b8d2ddb28b56667cd93512c03521e777312ea47db1ac77e07": {
+      "title": "Passed: #123 – Approve devshard v6.1 alongside v6",
       "date": "2026-12-11",
       "time": "16:30 UTC",
-      "event_type": "proposal_vote_end",
+      "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/123/",
       "content_preview": "Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.",
-      "checksum": "84e63cc8e3daf5e59fe9fea10b4a3180655c1e542b6821ebe26b12bb49cf7eca"
+      "checksum": "b03cab0b2f4058206c90fefcccc5a5bbecbe9c0b7aa9fd0eb98141ade4f1acd5"
     }
   }
 }
