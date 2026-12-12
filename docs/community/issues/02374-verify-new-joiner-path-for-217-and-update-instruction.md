@@ -2,7 +2,7 @@
 title: "#2374 — Verify New Joiner Path for 2.17 and update instruction"
 source: https://github.com/gonka-ai/gonka/issues/2374
 issue_number: 2374
-synced_at: 2026-12-11T21:02:24Z
+synced_at: 2026-12-12T11:14:12Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Closed</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>
-    <span class="issues-meta-item">6 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-11 11:08 UTC</span>
+    <span class="issues-meta-item">7 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-12 01:52 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #4cbc0f; color: #24292f; border-color: #4cbc0f;">up-for-grabs</span></div>
 </div>
@@ -41,7 +41,7 @@ Task:
 
 ---
 
-## 💬 Comments (6)
+## 💬 Comments (7)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -514,6 +514,15 @@ we will need to update gonka-docs with new fee groups</p>
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian yes. the full list of groups (if it needs to be mentioned in Quickstart) will be availble after today's fixes to 2.17</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/ismail-akh">@ismail-akh</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 01:52 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Gonka wallet for the contributor reward: <code>gonka1r7le8nxnfppauu7ysxcnry8ycg69hvkdhp442p</code></p>
   </div>
 </div>
 

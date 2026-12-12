@@ -2,7 +2,7 @@
 title: "#2423 — Devshard settlement fails with "group must not be empty" when it invalidates the last weighted member of the epoch group"
 source: https://github.com/gonka-ai/gonka/issues/2423
 issue_number: 2423
-synced_at: 2026-12-11T21:02:25Z
+synced_at: 2026-12-12T11:14:03Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/pavel-millcreek">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-10 23:10 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-12 10:06 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -244,7 +244,7 @@ func TestQA_SettlementInvalidatingLastGroupMember(t *testing.T) {
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -253,6 +253,24 @@ func TestQA_SettlementInvalidatingLastGroupMember(t *testing.T) {
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian fyi, minor</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tcharchian">@tcharchian</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 06:23 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>hey @zpoken, do you want to work on this issue? </p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/zpoken">@zpoken</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 10:06 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@tcharchian yes, I will pick up this task.</p>
   </div>
 </div>
 

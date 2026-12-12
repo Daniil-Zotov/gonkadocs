@@ -2,7 +2,7 @@
 title: "#1867 — Feature: Expose lightweight ParticipantWeight query to CosmWasm (AcceptedGrpcQueries)"
 source: https://github.com/gonka-ai/gonka/issues/1867
 issue_number: 1867
-synced_at: 2026-12-11T21:04:22Z
+synced_at: 2026-12-12T11:15:38Z
 template: issues-main.html
 ---
 

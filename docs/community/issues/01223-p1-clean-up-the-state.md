@@ -2,7 +2,7 @@
 title: "#1223 — [P1] Clean up the state"
 source: https://github.com/gonka-ai/gonka/issues/1223
 issue_number: 1223
-synced_at: 2026-12-11T21:04:40Z
+synced_at: 2026-12-12T11:14:05Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 2026-05-21 22:34 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-09-17 06:52 UTC</span>
+    <span class="issues-meta-item">4 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-12 06:42 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #12a6e8; color: #24292f; border-color: #12a6e8;">Priority: Medium</span></div>
 </div>
@@ -27,7 +27,7 @@ Review what’s currently stored, identify any leftovers, and remove them.
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (4)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -52,6 +52,24 @@ Review what’s currently stored, identify any leftovers, and remove them.
 - #1793: gradual legacy developer-stats cleanup (~10.4 GiB), stacked on #1499
 - #1287: independent v0.2.16 bounded legacy cleanup + state analysis tooling</p>
 <p>Relevant keeper/types/upgrade tests pass locally.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tcharchian">@tcharchian</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 06:40 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>hey @Ryanchen911, is https://github.com/gonka-ai/gonka/pull/1287 ready for review? </p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Ryanchen911">@Ryanchen911</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 06:41 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@tcharchian yeah for sure!</p>
   </div>
 </div>
 

@@ -2,7 +2,7 @@
 title: "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18"
 source: https://github.com/gonka-ai/gonka/issues/2300
 issue_number: 2300
-synced_at: 2026-12-11T21:02:52Z
+synced_at: 2026-12-12T11:14:03Z
 template: issues-main.html
 ---
 
@@ -15,10 +15,10 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-11-20 09:42 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-12 10:05 UTC</span>
   </div>
-  <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
+  <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
 
 <div class="issues-content" markdown="1">
@@ -58,7 +58,7 @@ Any script, guide or wallet that votes, or sends other small paid txs, with `--g
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -67,6 +67,24 @@ Any script, guide or wallet that votes, or sends other small paid txs, with `--g
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian fyi, minor</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tcharchian">@tcharchian</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 06:21 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Hey @zpoken, do you want to check what was already doen for this issue or finalise fix yourself?</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/zpoken">@zpoken</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 10:05 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@tcharchian yes, I will pick up this task.</p>
   </div>
 </div>
 

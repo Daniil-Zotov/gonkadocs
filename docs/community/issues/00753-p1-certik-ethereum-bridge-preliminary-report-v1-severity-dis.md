@@ -2,7 +2,7 @@
 title: "#753 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Discussion [Priority 1]"
 source: https://github.com/gonka-ai/gonka/issues/753
 issue_number: 753
-synced_at: 2026-12-11T21:06:13Z
+synced_at: 2026-12-12T11:17:07Z
 template: issues-main.html
 ---
 

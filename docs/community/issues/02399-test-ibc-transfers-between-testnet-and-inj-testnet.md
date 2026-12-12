@@ -2,7 +2,7 @@
 title: "#2399 — Test IBC transfers between testnet and INJ testnet"
 source: https://github.com/gonka-ai/gonka/issues/2399
 issue_number: 2399
-synced_at: 2026-12-11T21:02:31Z
+synced_at: 2026-12-12T11:14:12Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Closed</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>
-    <span class="issues-meta-item">3 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-08 16:13 UTC</span>
+    <span class="issues-meta-item">4 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-12 01:52 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #4cbc0f; color: #24292f; border-color: #4cbc0f;">up-for-grabs</span></div>
 </div>
@@ -29,7 +29,7 @@ with references to tx on testnet3
 
 ---
 
-## 💬 Comments (3)
+## 💬 Comments (4)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -64,6 +64,15 @@ with references to tx on testnet3
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian the task was completed well. </p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/ismail-akh">@ismail-akh</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 01:52 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Gonka wallet for the contributor reward: <code>gonka1r7le8nxnfppauu7ysxcnry8ycg69hvkdhp442p</code></p>
   </div>
 </div>
 

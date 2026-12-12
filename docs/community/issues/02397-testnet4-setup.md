@@ -2,7 +2,7 @@
 title: "#2397 — Testnet4 setup"
 source: https://github.com/gonka-ai/gonka/issues/2397
 issue_number: 2397
-synced_at: 2026-12-11T21:02:30Z
+synced_at: 2026-12-12T11:14:16Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#329 — [P1] Check data limits for PoC"
 source: https://github.com/gonka-ai/gonka/issues/329
 issue_number: 329
-synced_at: 2026-12-11T21:07:13Z
+synced_at: 2026-12-12T11:17:54Z
 template: issues-main.html
 ---
 

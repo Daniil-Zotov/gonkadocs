@@ -1,5 +1,133 @@
 [
   {
+    "id": "evt_20261212111902_016b42c6",
+    "timestamp": "2026-12-12T11:19:02.596872+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1223 — [P1] Clean up the state",
+      "url": "/community/issues/01223-p1-clean-up-the-state/",
+      "file": "01223-p1-clean-up-the-state.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P1] Clean up the state\n    <span class=\"issues-number\">#1223</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:34 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-c",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P1] Clean up the state\n    <span class=\"issues-number\">#1223</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:34 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-c"
+    },
+    "ai_description": "Issue #1223 on cleaning up the state has picked up two new comments, bringing the total to four. The discussion is growing around this P1 priority task, so check in to see the latest input from the community."
+  },
+  {
+    "id": "evt_20261212111902_98f80444",
+    "timestamp": "2026-12-12T11:19:02.596944+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2032 — Residual: whitespace `InferenceUrl` overwrites a live one",
+      "url": "/community/issues/02032-residual-whitespace-inferenceurl-overwrites-a-live-one/",
+      "file": "02032-residual-whitespace-inferenceurl-overwrites-a-live-one.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Residual: whitespace `InferenceUrl` overwrites a live one\n    <span class=\"issues-number\">#2032</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-10-15 18:01 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issu",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Residual: whitespace `InferenceUrl` overwrites a live one\n    <span class=\"issues-number\">#2032</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-10-15 18:01 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma"
+    },
+    "ai_description": "Issue #2032 has been closed after a second comment confirmed a fix for the whitespace InferenceUrl bug that was overwriting live endpoints. Thanks to everyone who helped identify and resolve this configuration edge case."
+  },
+  {
+    "id": "evt_20261212111902_45c59f06",
+    "timestamp": "2026-12-12T11:19:02.596962+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2152 — Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces",
+      "url": "/community/issues/02152-decode-poc-verdict-collapses-each-nonces-257-steps-into-one-/",
+      "file": "02152-decode-poc-verdict-collapses-each-nonces-257-steps-into-one-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces\n    <span class=\"issues-number\">#2152</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-10-27 22:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces\n    <span class=\"issues-number\">#2152</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-10-27 22:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-me"
+    },
+    "ai_description": "Issue #2152 on the Decode PoC verdict has been closed. The report highlighted a flaw where each nonce's 257 verification steps were reduced to a single bit, allowing MiniMax hosts to submit 8-20% nonces with zero actual work. This closure marks the resolution of a significant integrity concern for the community."
+  },
+  {
+    "id": "evt_20261212111902_2c243ba2",
+    "timestamp": "2026-12-12T11:19:02.596976+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution",
+      "url": "/community/issues/02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po/",
+      "file": "02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n "
+    },
+    "ai_description": "Issue #2217 on the non-initial model group cap bug has picked up two new comments, bringing the total to five. The discussion is growing, so check it out if you're following this low-severity collateral weighting inconsistency."
+  },
+  {
+    "id": "evt_20261212111902_ebefa02b",
+    "timestamp": "2026-12-12T11:19:02.596992+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18",
+      "url": "/community/issues/02300-gas-simulation-misses-24k-gas-on-paid-msgvote-gas-adjustment/",
+      "file": "02300-gas-simulation-misses-24k-gas-on-paid-msgvote-gas-adjustment.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" s",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" "
+    },
+    "ai_description": "Issue #2300 about gas simulation missing ~24k gas on paid MsgVote now has two new comments, bringing the total to three. The discussion is progressing on this v0.2.18 bug that causes votes with --gas-adjustment 1.5 to fail, so check in if you are affected."
+  },
+  {
+    "id": "evt_20261212111902_b235a25d",
+    "timestamp": "2026-12-12T11:19:02.597003+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
+      "url": "/community/issues/02374-verify-new-joiner-path-for-217-and-update-instruction/",
+      "file": "02374-verify-new-joiner-path-for-217-and-update-instruction.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
+    },
+    "ai_description": "Issue #2374 on verifying the new joiner path for version 2.17 has been updated with an additional comment, bringing the total to seven. The thread remains closed, but this new input likely provides further clarification or feedback on the onboarding instructions. Community members should check the latest comment to stay aligned with any revised guidance for the 2.17 release."
+  },
+  {
+    "id": "evt_20261212111902_5252b977",
+    "timestamp": "2026-12-12T11:19:02.597016+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2399 — Test IBC transfers between testnet and INJ testnet",
+      "url": "/community/issues/02399-test-ibc-transfers-between-testnet-and-inj-testnet/",
+      "file": "02399-test-ibc-transfers-between-testnet-and-inj-testnet.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m"
+    },
+    "ai_description": "Issue #2399 on testing IBC transfers between our testnet and the INJ testnet has a new comment, bringing the total to four. The discussion is still open for community input, so if you have insights on cross-chain transfer testing, jump in and share your thoughts."
+  },
+  {
+    "id": "evt_20261212111902_712e0b4e",
+    "timestamp": "2026-12-12T11:19:02.597030+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2423 — Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group",
+      "url": "/community/issues/02423-devshard-settlement-fails-with-group-must-not-be-empty-when-/",
+      "file": "02423-devshard-settlement-fails-with-group-must-not-be-empty-when-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  <",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  "
+    },
+    "ai_description": "Issue #2423 on devshard settlement failures has gained two new comments, bringing the total to three. The discussion continues around the crash that occurs when invalidating the last weighted member of an epoch group. Community input is growing, so check the thread to see the latest perspectives on this edge case."
+  },
+  {
     "id": "evt_20261212060200_322e25bc",
     "timestamp": "2026-12-12T06:02:00.248699+00:00",
     "section": "calendar",
@@ -8161,133 +8289,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Set up IBC channels\n    <span class=\"issues-number\">#950</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/mtvnastya\">@mtvnastya</a> opened 2026-03-26 03:23 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-l"
     },
     "ai_description": "New issue #950 \"Set up IBC channels\" has been filed and quickly closed by @mtvnastya with no comments. This likely marks the completion of cross-chain integration work, which matters for enabling token transfers and interoperability between networks. Keep an eye out for a follow-up discussion if any details emerge later."
-  },
-  {
-    "id": "evt_20261022192049_509ca105",
-    "timestamp": "2026-10-22T19:20:49.447369+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#955 — [P0] Make handling of warm keys deterministic (implementation)",
-      "url": "/community/issues/00955-p0-make-handling-of-warm-keys-deterministic-implementation/",
-      "file": "00955-p0-make-handling-of-warm-keys-deterministic-implementation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P0] Make handling of warm keys deterministic (implementation)\n    <span class=\"issues-number\">#955</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-26 15:12 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"is"
-    },
-    "ai_description": "New P0 issue #955 is now open, asking for deterministic handling of warm keys in the implementation. This is a high-priority fix that will bring predictable behavior to key management, which matters for reliability across the network. Check it out if you are working on node stability. @dcastro opened it on March 26, and it already has one comment."
-  },
-  {
-    "id": "evt_20261022192049_3510fb61",
-    "timestamp": "2026-10-22T19:20:49.447385+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#966 — Validation Eligibility and Accounting Consistency",
-      "url": "/community/issues/00966-validation-eligibility-and-accounting-consistency/",
-      "file": "00966-validation-eligibility-and-accounting-consistency.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Validation Eligibility and Accounting Consistency\n    <span class=\"issues-number\">#966</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-03-27 13:43 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><s"
-    },
-    "ai_description": "Issue #966 \"Validation Eligibility and Accounting Consistency\" has been closed, marking the resolution of a proposal that aimed to tighten the rules around who can validate and how their work is counted. This matters because it helps ensure fairer participation and more reliable rewards across the network. Thanks to @akup for raising it and to everyone who weighed in."
-  },
-  {
-    "id": "evt_20261022192049_ecded554",
-    "timestamp": "2026-10-22T19:20:49.447397+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#975 — Nodes with high miss rate continue receiving inference requests for the rest of the epoch",
-      "url": "/community/issues/00975-nodes-with-high-miss-rate-continue-receiving-inference-reque/",
-      "file": "00975-nodes-with-high-miss-rate-continue-receiving-inference-reque.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Nodes with high miss rate continue receiving inference requests for the rest of the epoch\n    <span class=\"issues-number\">#975</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/mingles-agent\">@mingles-agent</a> opened 2026-03-30 09:08 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div"
-    },
-    "ai_description": "A new issue has been filed highlighting a fairness problem in our inference routing: nodes with high miss rates keep getting assigned requests for the rest of the epoch, wasting network resources and delaying responses. The issue is now closed, meaning the team has likely addressed or is actively working on the fix. This matters because it directly impacts service reliability and reward distribution for all node operators."
-  },
-  {
-    "id": "evt_20261022192049_a9431904",
-    "timestamp": "2026-10-22T19:20:49.448302+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#976 — [P0] `devshards`: Distribute `WorkCoins` at the end of the epoch",
-      "url": "/community/issues/00976-p0-devshards-distribute-workcoins-at-the-end-of-the-epoch/",
-      "file": "00976-p0-devshards-distribute-workcoins-at-the-end-of-the-epoch.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] `devshards`: Distribute `WorkCoins` at the end of the epoch\n    <span class=\"issues-number\">#976</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-30 11:10 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style="
-    },
-    "ai_description": "New P0 issue #976 has been opened by @dcastro to track distributing WorkCoins at the end of each epoch in the devshards module. This is a critical priority item, so keep an eye on it if you're involved in reward settlement timing. The issue is already closed, suggesting a fix or plan is in motion."
-  },
-  {
-    "id": "evt_20261022192049_db3c047b",
-    "timestamp": "2026-10-22T19:20:49.448323+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#977 — [P0] `devshards`: Limit amount of inferences",
-      "url": "/community/issues/00977-p0-devshards-limit-amount-of-inferences/",
-      "file": "00977-p0-devshards-limit-amount-of-inferences.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] `devshards`: Limit amount of inferences\n    <span class=\"issues-number\">#977</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-30 11:17 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><"
-    },
-    "ai_description": "devshards just got a critical fix: limiting the number of inferences per session to prevent resource exhaustion. This closes issue #977, keeping the network stable under heavy load. Thanks to @dcastro for flagging it. More predictable throughput for everyone. Check the issue for full details. dcastro opened the issue with one clarifying comment before it was closed."
-  },
-  {
-    "id": "evt_20261022192049_64d3f6d1",
-    "timestamp": "2026-10-22T19:20:49.448339+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#979 — `devshards` escrow: fund loss on unsettled pruning + missing overflow guards in host stats aggregation",
-      "url": "/community/issues/00979-devshards-escrow-fund-loss-on-unsettled-pruning-missing-over/",
-      "file": "00979-devshards-escrow-fund-loss-on-unsettled-pruning-missing-over.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `devshards` escrow: fund loss on unsettled pruning + missing overflow guards in host stats aggregation\n    <span class=\"issues-number\">#979</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-03-30 17:05 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></spa"
-    },
-    "ai_description": "New issue #979 has been filed by @unameisfine, highlighting two critical risks in the devshards escrow system: potential fund loss when pruning occurs before settlement, and missing overflow protections in host stats aggregation. This matters because it could directly impact user funds and data integrity on the network. The issue is now closed, so the team is likely already addressing these vulnerabilities."
-  },
-  {
-    "id": "evt_20261022192049_57ad7f8b",
-    "timestamp": "2026-10-22T19:20:49.448353+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#982 — Enable simulation and fuzz testing for inference-chain",
-      "url": "/community/issues/00982-enable-simulation-and-fuzz-testing-for-inference-chain/",
-      "file": "00982-enable-simulation-and-fuzz-testing-for-inference-chain.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Enable simulation and fuzz testing for inference-chain\n    <span class=\"issues-number\">#982</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/patimen\">@patimen</a> opened 2026-03-30 21:41 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-la"
-    },
-    "ai_description": "New issue #982 by @patimen proposes adding simulation and fuzz testing to the inference-chain, which would help uncover edge-case bugs before they reach production. With 7 comments already, this is clearly a topic the community cares about, and robust testing is essential for a decentralized network's reliability. Keep an eye on this one, as it could significantly harden our infrastructure."
-  },
-  {
-    "id": "evt_20261022192049_25538d20",
-    "timestamp": "2026-10-22T19:20:49.448368+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#983 — Bug: GET /api/v1/epochs/{N}/participants returns 500 for past epochs (CreatedAtBlockHeight=0)",
-      "url": "/community/issues/00983-bug-get-apiv1epochsnparticipants-returns-500-for-past-epochs/",
-      "file": "00983-bug-get-apiv1epochsnparticipants-returns-500-for-past-epochs.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Bug: GET /api/v1/epochs/{N}/participants returns 500 for past epochs (CreatedAtBlockHeight=0)\n    <span class=\"issues-number\">#983</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/mingles-agent\">@mingles-agent</a> opened 2026-03-31 08:51 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labe"
-    },
-    "ai_description": "A new issue has been opened by @mingles-agent reporting that the GET /api/v1/epochs/{N}/participants endpoint returns a 500 error for past epochs when CreatedAtBlockHeight is 0. This is a critical bug for anyone querying historical participant data, so we encourage the community to weigh in with reproduction steps or potential fixes."
   }
 ]

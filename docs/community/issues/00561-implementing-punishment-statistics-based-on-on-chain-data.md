@@ -2,7 +2,7 @@
 title: "#561 — Implementing punishment statistics based on on-chain data"
 source: https://github.com/gonka-ai/gonka/issues/561
 issue_number: 561
-synced_at: 2026-12-11T21:07:11Z
+synced_at: 2026-12-12T11:17:52Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1286 — Bridge: add retry cap or monitoring for stale refund cleanup retries"
 source: https://github.com/gonka-ai/gonka/issues/1286
 issue_number: 1286
-synced_at: 2026-12-11T21:04:50Z
+synced_at: 2026-12-12T11:16:00Z
 template: issues-main.html
 ---
 

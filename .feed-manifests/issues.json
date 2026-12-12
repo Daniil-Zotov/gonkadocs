@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-11T21:09:13.947740+00:00",
+  "snapshot_time": "2026-12-12T11:19:30.240337+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -2736,13 +2736,15 @@
     "01223-p1-clean-up-the-state.md": {
       "title": "#1223 — [P1] Clean up the state",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P1] Clean up the state\n    <span class=\"issues-number\">#1223</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:34 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-c",
-      "comment_checksum": "4c1fbb2be22ed853a97ac6a68b23b9648b74b7b4d04662606cc127516052fc2f",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P1] Clean up the state\n    <span class=\"issues-number\">#1223</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-21 22:34 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style=\"background-c",
+      "comment_checksum": "56446f35d9a8ce3776f723c5cfeeaa7bdd8c23321ab08480c28a2d01a5b6dca1",
       "comment_bodies": [
         "hi @tcharchian ,I will take this one, thank you!",
-        "Developer-stats scope is now resolved: the pre-devshard DeveloperStatsByTime, DeveloperStatsByEpoch, embedded InferenceStats, and supporting stats/... indexes do not need to be retained. They must be removed gradually rather than from an upgrade handler. I opened #1793 for that cleanup. It sweeps all four prefixes (~10.4 GiB / ~34.7M keys in the measured snapshot) with a shared 1,000-key per-block"
+        "Developer-stats scope is now resolved: the pre-devshard DeveloperStatsByTime, DeveloperStatsByEpoch, embedded InferenceStats, and supporting stats/... indexes do not need to be retained. They must be removed gradually rather than from an upgrade handler. I opened #1793 for that cleanup. It sweeps all four prefixes (~10.4 GiB / ~34.7M keys in the measured snapshot) with a shared 1,000-key per-block",
+        "hey @Ryanchen911, is https://github.com/gonka-ai/gonka/pull/1287 ready for review?",
+        "@tcharchian yeah for sure!"
       ],
-      "checksum": "2a8071e1af4f240f1260bf3cca29639cd9b73b4eb15c2b9cb80ad5290c614ac2"
+      "checksum": "ae9fa750eac4e8bb6a18e86ff86ccdfa3c93ef81ac34e910653a08c254e9058c"
     },
     "01225-p2-clean-pow-from-mlnode-and-keep-poc-networking-patch-local.md": {
       "title": "#1225 — [P2] Clean PoW from MLNode and keep PoC networking patch local",
@@ -4260,12 +4262,13 @@
     "02032-residual-whitespace-inferenceurl-overwrites-a-live-one.md": {
       "title": "#2032 — Residual: whitespace `InferenceUrl` overwrites a live one",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Residual: whitespace `InferenceUrl` overwrites a live one\n    <span class=\"issues-number\">#2032</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-10-15 18:01 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issu",
-      "comment_checksum": "31886e9ec79495e67411e0cd1fa3daa5551d84a38b00a85cbb0b07f27bf35345",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Residual: whitespace `InferenceUrl` overwrites a live one\n    <span class=\"issues-number\">#2032</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-10-15 18:01 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma",
+      "comment_checksum": "9742e927a07ae7918bec992c67fd75a47b01786ad56362d9d33078e68c0271a9",
       "comment_bodies": [
-        "Taking this one: trim msg.Url in the SubmitNewParticipant handler and store it only when the trimmed value is non-empty (update and create paths), with cases added to the existing EmptyValuesNoEffect test. Branch based on upgrade-v0.2.17; PR follows shortly."
+        "Taking this one: trim msg.Url in the SubmitNewParticipant handler and store it only when the trimmed value is non-empty (update and create paths), with cases added to the existing EmptyValuesNoEffect test. Branch based on upgrade-v0.2.17; PR follows shortly.",
+        "Closed with #2038 and #2373"
       ],
-      "checksum": "dab36d770fafd7f14e302d1b458a697ad508c38d69bf40111793747a0ec5b583"
+      "checksum": "b54f40edb244b434ca9c8220ace9a8cc58eb4820690e8af3a3a1cd8d1be1cc84"
     },
     "02033-mnemonic-phrase-transfer.md": {
       "title": "#2033 — Mnemonic phrase transfer",
@@ -4433,10 +4436,10 @@
     "02152-decode-poc-verdict-collapses-each-nonces-257-steps-into-one-.md": {
       "title": "#2152 — Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces\n    <span class=\"issues-number\">#2152</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-10-27 22:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces\n    <span class=\"issues-number\">#2152</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-10-27 22:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-me",
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
-      "checksum": "741cb499826d818780be2b83fb0ee8db3cd77d5680df5a3da1eafa4c174b5066"
+      "checksum": "3bf484d5d0385b3e3bf03acf89278c7c5e57b22c3d676a1a4ac1012c6a833eae"
     },
     "02153-ethereum-bridge-update.md": {
       "title": "#2153 — Ethereum bridge update",
@@ -4598,14 +4601,16 @@
     "02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po.md": {
       "title": "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
-      "comment_checksum": "6ac83edcf3bb1b696a5c0d8c1a1066d0f0e79c652c3dc577fe256868591f442e",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
+      "comment_checksum": "33c69c8d75cb6b083cde89518a754208915a43e9981b70118fb7aa094befaccf",
       "comment_bodies": [
         "@GLiberman, let's fix it in 0.2.18, please.",
         "Chain logs from testnet (epoch 881 formation) These are from v0.2.17-testnet-1, and the same pattern repeats in epochs 879, 880 and 882. Addresses are shortened. INF Collateral grace period has ended. Adjusting weights by collateral. current_epoch=881 INF Universal power capping applied to epoch powers originalTotalPower=6943 cappedTotalPower=1714 participantCount=7 INF weight_group epoch=881 mode",
-        "This already happened on mainnet once, so \"Mainnet impact today: None\" no longer holds. In epoch 451 the GLM-5.3-Flash group held 37% of the epoch's weight and was still cut by the 75% cap: all 8 members got the same 0.917 of their GLM part, so GLM's share of that epoch's rewards fell from 37.4% to 35.4%. Collateral and the 30% cap played no part. The cap came out at about 734k because the N-1 con"
+        "This already happened on mainnet once, so \"Mainnet impact today: None\" no longer holds. In epoch 451 the GLM-5.3-Flash group held 37% of the epoch's weight and was still cut by the 75% cap: all 8 members got the same 0.917 of their GLM part, so GLM's share of that epoch's rewards fell from 37.4% to 35.4%. Collateral and the 30% cap played no part. The cap came out at about 734k because the N-1 con",
+        "hey @zpoken, are you ready to take this issue?",
+        "@tcharchian yes, I will pick up this task."
       ],
-      "checksum": "1a07e83c7caf066586ac5aa03641cf4632dcc4521344d9ed0078ea2609293918"
+      "checksum": "88cf1ab28d910bb0e3cdc4f2919f147427a670dd2cae8975feb8b2c3d0856ef5"
     },
     "02219-bug-decentralized-api-admin-api-cannot-disable-enable-or-del.md": {
       "title": "#2219 — [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains \"/\"",
@@ -4888,12 +4893,14 @@
     "02300-gas-simulation-misses-24k-gas-on-paid-msgvote-gas-adjustment.md": {
       "title": "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" s",
-      "comment_checksum": "1d28aa0cfaac7d65c6112c00303aacf413dc02a3a36ea8e135ddc0237f9235e1",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" ",
+      "comment_checksum": "9bca8854638be708e083222415e1758681165b4a7035f81878ec09cf4d99a285",
       "comment_bodies": [
-        "@tcharchian fyi, minor"
+        "@tcharchian fyi, minor",
+        "Hey @zpoken, do you want to check what was already doen for this issue or finalise fix yourself?",
+        "@tcharchian yes, I will pick up this task."
       ],
-      "checksum": "8f0e84aabdc7a1cb21d7e264d8b3e15b80c5c54fc2b2302452c5460793b411f2"
+      "checksum": "fe8eb49c422280d242339b29b64b528ccc329dbb48d58ac9a6e8325c98e8c7be"
     },
     "02310-bug-dapi-the-last-poc-storecommit-often-misses-the-deadline-.md": {
       "title": "#2310 — [BUG] dapi: the last PoC StoreCommit often misses the deadline block, so the stage keeps a count one block short",
@@ -4970,17 +4977,18 @@
     "02374-verify-new-joiner-path-for-217-and-update-instruction.md": {
       "title": "#2374 — Verify New Joiner Path for 2.17 and update instruction",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
-      "comment_checksum": "114fd1e820ea21fc944d69c29cb3f486f8e55a67b9bc8cf643239b039889ab1b",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Verify New Joiner Path for 2.17 and update instruction\n    <span class=\"issues-number\">#2374</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-04 11:25 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
+      "comment_checksum": "e83343b948bc87a25d4acb5fc4224bdde7d79a96b71e1eefd4fbbd688a172d17",
       "comment_bodies": [
         "Happy to take this up",
         "Ran the new-joiner path twice on the provided filfox host (RTX 3090) against gonka-testnet-4, following test-net-cloud/nebius/docs/testnet-2.17-join-instruction-4.md @ testnet/main. Run 1 (Dec 4): cold key gonka1c3e69rn6vyjdtfhxgnm2q3c0w4ly3364rfyz43. Run 2 (Dec 7): full clean of the host, a fresh cold key gonka1qclptfljwadfpfcmj3e294qvfe5red9g7ldn52 and a new consensus key, doc followed verbatim.",
         "Follow-up to the report above. Quickstart gaps — @maria-mitina @tcharchian (https://gonka.ai/docs/host/quickstart/, section 3): 1. 3.2 register-new-participant returns 410 on a v0.2.17 seed: POST /v1/participants is deprecated; fund your account and register on-chain with MsgSubmitNewParticipant. The quickstart presents it as the main path (expected output Account balance: 0), so it will stop work",
         "@tcharchian this is complete we will need to update gonka-docs with new fee groups",
         "@maria-mitina do you mean this https://github.com/gonka-ai/gonka-docs/pull/1527 only?",
-        "@tcharchian yes. the full list of groups (if it needs to be mentioned in Quickstart) will be availble after today's fixes to 2.17"
+        "@tcharchian yes. the full list of groups (if it needs to be mentioned in Quickstart) will be availble after today's fixes to 2.17",
+        "Gonka wallet for the contributor reward: gonka1r7le8nxnfppauu7ysxcnry8ycg69hvkdhp442p"
       ],
-      "checksum": "99e421a3fbdfc76d1ee6143fc61917528c7b687be64ae213a44ffce06b888de1"
+      "checksum": "fa6c2e3bd29ae1d208a7e3afc5bdd6802f4ce97dfe00b883ae27120fe2c79bda"
     },
     "02382-v0217-group-key-validation-signature-runs-out-of-gas-dkg-nev.md": {
       "title": "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)",
@@ -5007,14 +5015,15 @@
     "02399-test-ibc-transfers-between-testnet-and-inj-testnet.md": {
       "title": "#2399 — Test IBC transfers between testnet and INJ testnet",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m",
-      "comment_checksum": "4a4b73e686d95f596339c7489f83d68c68b85bea99283622f370b340bb62beb1",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Test IBC transfers between testnet and INJ testnet\n    <span class=\"issues-number\">#2399</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-07 11:42 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m",
+      "comment_checksum": "b4e17d9fbf75701bf5f6782335647d2e0f6ac40c6ad19fde5150e8b17fba7879",
       "comment_bodies": [
         "I'll take this one, please assign it to me.",
         "I'm from Tessel Works and I'd like to take this one (I have open devshard PRs here: #2392, #2386). I don't run a testnet3 node myself, so I'd need the same kind of access #2374 got: a testnet3 host (SSH) with 2.17 latest and the Hermes relayer from test-net-cloud/nebius/bridge/, or a reachable testnet3 chain-rpc/API endpoint plus some testnet GNK on an address I give you. If the Injective-side rel",
-        "@tcharchian the task was completed well."
+        "@tcharchian the task was completed well.",
+        "Gonka wallet for the contributor reward: gonka1r7le8nxnfppauu7ysxcnry8ycg69hvkdhp442p"
       ],
-      "checksum": "3f20994d660fb973fd6b938a03d0ddc13d4821e48927e832ddfdc293184a59f4"
+      "checksum": "ccf244937713df9798d745d19a450cb552e8a46cbcbf5ebbc0ae5c8d4b04d185"
     },
     "02411-bridge-confirmations-msgbridgeexchange-share-the-user-priced.md": {
       "title": "#2411 — Bridge confirmations (MsgBridgeExchange) share the user-priced bridge fee group instead of being a network duty",
@@ -5034,7 +5043,7 @@
       "comment_bodies": [
         "@tcharchian there is another issue to revise the preserved participant algorithm in the backlog. this one is a bug that could be linked to the other ticket"
       ],
-      "checksum": "5905486902947c4a5d9de62e0117c40626d9036b40847da50bc2038f94d13f3a"
+      "checksum": "610a56557f649b3e8809d1cf53c8897efb0bf0ef7608d20e027de687795c2671"
     },
     "02417-bug-severity-low-dapi-retry-gas-escalation-never-runs-re-que.md": {
       "title": "#2417 — BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0",
@@ -5061,12 +5070,14 @@
     "02423-devshard-settlement-fails-with-group-must-not-be-empty-when-.md": {
       "title": "#2423 — Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  <",
-      "comment_checksum": "1d28aa0cfaac7d65c6112c00303aacf413dc02a3a36ea8e135ddc0237f9235e1",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  ",
+      "comment_checksum": "4641cef259d796b632c99b08557f73a0fd98795ec1062b702e6225ecc0bfe1d9",
       "comment_bodies": [
-        "@tcharchian fyi, minor"
+        "@tcharchian fyi, minor",
+        "hey @zpoken, do you want to work on this issue?",
+        "@tcharchian yes, I will pick up this task."
       ],
-      "checksum": "4b1e73648ae42ad49f3af0e54383e0359a1387dff0063a4dbf9a581bdace8763"
+      "checksum": "0f7b66bc8f46d81ec10c511242296e29cba780f691cf7b2b1defcd154c8146f0"
     }
   }
 }
