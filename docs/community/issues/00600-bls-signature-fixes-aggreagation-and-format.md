@@ -2,7 +2,7 @@
 title: "#600 — BLS Signature Fixes: Aggreagation and format"
 source: https://github.com/gonka-ai/gonka/issues/600
 issue_number: 600
-synced_at: 2026-12-12T11:18:27Z
+synced_at: 2026-12-13T03:05:33Z
 template: issues-main.html
 ---
 

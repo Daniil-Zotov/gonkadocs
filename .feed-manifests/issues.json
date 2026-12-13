@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-12T11:19:30.240337+00:00",
+  "snapshot_time": "2026-12-13T03:06:29.747040+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4601,16 +4601,17 @@
     "02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po.md": {
       "title": "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
-      "comment_checksum": "33c69c8d75cb6b083cde89518a754208915a43e9981b70118fb7aa094befaccf",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
+      "comment_checksum": "056d8587fdaf53f4c4154e78d4fcbdca343654c71437275c91fb508eb0ed3c7f",
       "comment_bodies": [
         "@GLiberman, let's fix it in 0.2.18, please.",
         "Chain logs from testnet (epoch 881 formation) These are from v0.2.17-testnet-1, and the same pattern repeats in epochs 879, 880 and 882. Addresses are shortened. INF Collateral grace period has ended. Adjusting weights by collateral. current_epoch=881 INF Universal power capping applied to epoch powers originalTotalPower=6943 cappedTotalPower=1714 participantCount=7 INF weight_group epoch=881 mode",
         "This already happened on mainnet once, so \"Mainnet impact today: None\" no longer holds. In epoch 451 the GLM-5.3-Flash group held 37% of the epoch's weight and was still cut by the 75% cap: all 8 members got the same 0.917 of their GLM part, so GLM's share of that epoch's rewards fell from 37.4% to 35.4%. Collateral and the 30% cap played no part. The cap came out at about 734k because the N-1 con",
         "hey @zpoken, are you ready to take this issue?",
-        "@tcharchian yes, I will pick up this task."
+        "@tcharchian yes, I will pick up this task.",
+        "@zpoken a data point for the fix: since my earlier comment the GLM group cap has bound four more times on mainnet, in epochs 470, 472, 473 and 483. The pattern is the same as 451: every GLM member's GLM part gets the same factor, the other models are untouched. Epoch 473 is the worst so far: factor 0.812, about 199k weight (9.5% of the epoch) taken from the GLM hosts, GLM's share fell from 50.6% t"
       ],
-      "checksum": "88cf1ab28d910bb0e3cdc4f2919f147427a670dd2cae8975feb8b2c3d0856ef5"
+      "checksum": "c1e7dd7709211bd349473ee36db9d9adf1466179674c74f66fa7cf57c540a5c8"
     },
     "02219-bug-decentralized-api-admin-api-cannot-disable-enable-or-del.md": {
       "title": "#2219 — [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains \"/\"",

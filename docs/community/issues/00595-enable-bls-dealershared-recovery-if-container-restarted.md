@@ -2,7 +2,7 @@
 title: "#595 — Enable BLS DealerShared recovery if container restarted"
 source: https://github.com/gonka-ai/gonka/issues/595
 issue_number: 595
-synced_at: 2026-12-12T11:18:30Z
+synced_at: 2026-12-13T03:05:37Z
 template: issues-main.html
 ---
 

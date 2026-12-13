@@ -2,7 +2,7 @@
 title: "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution"
 source: https://github.com/gonka-ai/gonka/issues/2217
 issue_number: 2217
-synced_at: 2026-12-12T11:14:04Z
+synced_at: 2026-12-13T03:01:33Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>
-    <span class="issues-meta-item">5 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-12 10:05 UTC</span>
+    <span class="issues-meta-item">6 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-12 12:55 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -84,7 +84,7 @@ A non-initial group whose members all had zero N-1 weight, for example after eve
 
 ---
 
-## 💬 Comments (5)
+## 💬 Comments (6)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -188,6 +188,17 @@ INF weight_pipeline epoch=881 addr=…2f3a2y modes=7B:DELEGATE,4B:DIRECT consens
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian yes, I will pick up this task.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/cyberdelamain">@cyberdelamain</a></span>
+    <span class="issues-meta-item">commented 2026-12-12 12:55 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@zpoken a data point for the fix: since my earlier comment the GLM group cap has bound four more times on mainnet, in epochs 470, 472, 473 and 483.</p>
+<p>The pattern is the same as 451: every GLM member's GLM part gets the same factor, the other models are untouched. Epoch 473 is the worst so far: factor 0.812, about 199k weight (9.5% of the epoch) taken from the GLM hosts, GLM's share fell from 50.6% to 45.4%. The other three cut 2.9-5.7%.</p>
+<p>So it's now 4 binds in the last 17 epochs instead of one in forty. Any epoch can be checked by comparing root <code>total_weight</code> with the sum of <code>effective_coefficient × weight</code> over the <code>?model_id=</code> subgroups.</p>
   </div>
 </div>
 
