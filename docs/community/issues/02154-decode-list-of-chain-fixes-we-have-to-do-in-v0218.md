@@ -2,7 +2,7 @@
 title: "#2154 — Decode: List of chain fixes we have to do in v0.2.18"
 source: https://github.com/gonka-ai/gonka/issues/2154
 issue_number: 2154
-synced_at: 2026-12-13T03:02:12Z
+synced_at: 2026-12-13T18:00:51Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1472 — Security: ClaimRewards — ClaimValidationEnabled default false; sample RNG uses claim-time block hash"
 source: https://github.com/gonka-ai/gonka/issues/1472
 issue_number: 1472
-synced_at: 2026-12-13T03:03:36Z
+synced_at: 2026-12-13T18:02:33Z
 template: issues-main.html
 ---
 

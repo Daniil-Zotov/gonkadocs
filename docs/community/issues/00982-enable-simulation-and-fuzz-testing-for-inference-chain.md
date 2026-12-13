@@ -2,7 +2,7 @@
 title: "#982 — Enable simulation and fuzz testing for inference-chain"
 source: https://github.com/gonka-ai/gonka/issues/982
 issue_number: 982
-synced_at: 2026-12-13T03:03:55Z
+synced_at: 2026-12-13T18:02:55Z
 template: issues-main.html
 ---
 

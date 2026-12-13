@@ -2,7 +2,7 @@
 title: "#1593 — Verification note: timeout/retry terminalization depends on protocol-time, not wall-clock time"
 source: https://github.com/gonka-ai/gonka/issues/1593
 issue_number: 1593
-synced_at: 2026-12-13T03:03:24Z
+synced_at: 2026-12-13T18:02:19Z
 template: issues-main.html
 ---
 

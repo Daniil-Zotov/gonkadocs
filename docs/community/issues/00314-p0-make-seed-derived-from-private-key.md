@@ -2,7 +2,7 @@
 title: "#314 — [P0] Make Seed derived from private key"
 source: https://github.com/gonka-ai/gonka/issues/314
 issue_number: 314
-synced_at: 2026-12-13T03:06:01Z
+synced_at: 2026-12-13T18:05:23Z
 template: issues-main.html
 ---
 

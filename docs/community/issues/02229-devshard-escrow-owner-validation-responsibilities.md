@@ -2,7 +2,7 @@
 title: "#2229 — `devshard`: escrow-owner validation responsibilities"
 source: https://github.com/gonka-ai/gonka/issues/2229
 issue_number: 2229
-synced_at: 2026-12-13T03:02:14Z
+synced_at: 2026-12-13T18:00:54Z
 template: issues-main.html
 ---
 

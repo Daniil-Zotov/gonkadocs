@@ -2,7 +2,7 @@
 title: "#388 — [P0]: Cuda failure + other small fixed"
 source: https://github.com/gonka-ai/gonka/issues/388
 issue_number: 388
-synced_at: 2026-12-13T03:06:01Z
+synced_at: 2026-12-13T18:05:23Z
 template: issues-main.html
 ---
 

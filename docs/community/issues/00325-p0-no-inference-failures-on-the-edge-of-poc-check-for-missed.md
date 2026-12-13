@@ -2,7 +2,7 @@
 title: "#325 — [P0] No inference failures on the edge of PoC; Check for missed validation during epoch"
 source: https://github.com/gonka-ai/gonka/issues/325
 issue_number: 325
-synced_at: 2026-12-13T03:05:11Z
+synced_at: 2026-12-13T18:04:25Z
 template: issues-main.html
 ---
 

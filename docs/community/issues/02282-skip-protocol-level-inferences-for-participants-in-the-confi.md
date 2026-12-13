@@ -2,7 +2,7 @@
 title: "#2282 — Skip protocol-level inferences for participants in the confirmation PoC phase and revisit the discussion in https://github.com/gonka-ai/gonka/pull/1289"
 source: https://github.com/gonka-ai/gonka/issues/2282
 issue_number: 2282
-synced_at: 2026-12-13T03:01:59Z
+synced_at: 2026-12-13T18:00:35Z
 template: issues-main.html
 ---
 
