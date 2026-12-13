@@ -3,14 +3,14 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-13T02:45:34Z
+synced_at: 2026-12-13T17:25:30Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-11 12:08 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-13 07:17 UTC
 
 ---
 
@@ -114,7 +114,7 @@ Published content will not be rewritten; any correction will be a new tagged ver
 
 ---
 
-## 💬 Комментарии (2)
+## 💬 Комментарии (3)
 
 ### Комментарий 1 — [@Konyakoff](https://github.com/Konyakoff)
 
@@ -247,3 +247,15 @@ Please keep checking the logic, the addresses and the amounts.
 
 Being thanked does not mean endorsing the proposal; the work and every remaining error are mine. · Благодарность не означает согласия с предложением; работа и все оставшиеся ошибки — мои.
 
+
+### Комментарий 3 — [@AceMax66](https://github.com/AceMax66)
+
+*2026-12-13 07:17 UTC*
+
+Support for Option 3 (Row #660 in the register)
+I am a regular retail user (row #660 in register.csv, 0x27d7...2fd79), not a professional trader or arbitrageur. I bought WGNK for USDT through the built-in swap in Binance Web3 Wallet before the data freeze. At the time of the swaps, there were no warnings or restrictions inside the Binance Web3 interface, and as an everyday wallet user I was not monitoring real-time alerts in Discord or X.
+Looking at the draft numbers, the difference for the community pool between Option 1 and Option 3 is only ~$17.3k (~0.1% of the pool), whereas for retail buyers like me who purchased in good faith without knowing about the exploit, Option 3 means recovering the actual USDT spent rather than taking a massive loss. Please support Option 3 so that uninformed retail users are not treated like late speculators.
+
+В поддержку Варианта 3 (строка №660 в реестре)
+Я обычный розничный пользователь (строка №660 в register.csv, 0x27d7...2fd79), а не профессиональный трейдер или арбитражник. Я покупал WGNK за USDT через встроенный обменник в Binance Web3 Wallet до заморозки данных. В момент покупок в интерфейсе Binance Web3 не было никаких предупреждений или ограничений, а как рядовой пользователь кошелька я не отслеживаю экстренные сообщения в Discord или X в реальном времени.
+Судя по расчётам в черновике, разница для пула сообщества между Вариантом 1 и Вариантом 3 составляет всего около $17.3 тыс. (~0.1% пула), тогда как для обычных покупателей вроде меня, добросовестно купивших токен без информации об эксплойте, Вариант 3 позволяет вернуть реально потраченные USDT. Прошу поддержать Вариант 3, чтобы розничные пользователи, не знавшие о взломе, не приравнивались к спекулянтам.
