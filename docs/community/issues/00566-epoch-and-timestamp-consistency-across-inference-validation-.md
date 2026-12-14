@@ -2,7 +2,7 @@
 title: "#566 — Epoch and timestamp consistency across inference, validation, and claims"
 source: https://github.com/gonka-ai/gonka/issues/566
 issue_number: 566
-synced_at: 2026-12-13T18:04:21Z
+synced_at: 2026-12-14T08:05:56Z
 template: issues-main.html
 ---
 

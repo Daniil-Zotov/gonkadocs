@@ -2,7 +2,7 @@
 title: "#2297 — devshardd: a replay that the validator's own ML node aborts at PoC start is voted invalid against the executor"
 source: https://github.com/gonka-ai/gonka/issues/2297
 issue_number: 2297
-synced_at: 2026-12-13T18:00:34Z
+synced_at: 2026-12-14T08:02:20Z
 template: issues-main.html
 ---
 

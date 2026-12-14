@@ -2,7 +2,7 @@
 title: "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain"
 source: https://github.com/gonka-ai/gonka/issues/2422
 issue_number: 2422
-synced_at: 2026-12-13T18:00:16Z
+synced_at: 2026-12-14T08:02:04Z
 template: issues-main.html
 ---
 

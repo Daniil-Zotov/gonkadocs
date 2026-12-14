@@ -2,7 +2,7 @@
 title: "#658 — POC_SLOT attack"
 source: https://github.com/gonka-ai/gonka/issues/658
 issue_number: 658
-synced_at: 2026-12-13T18:04:23Z
+synced_at: 2026-12-14T08:05:58Z
 template: issues-main.html
 ---
 

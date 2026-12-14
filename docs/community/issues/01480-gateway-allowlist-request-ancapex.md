@@ -2,7 +2,7 @@
 title: "#1480 — Gateway allowlist request: Ancapex"
 source: https://github.com/gonka-ai/gonka/issues/1480
 issue_number: 1480
-synced_at: 2026-12-13T18:02:26Z
+synced_at: 2026-12-14T08:04:05Z
 template: issues-main.html
 ---
 

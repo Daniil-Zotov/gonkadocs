@@ -2,7 +2,7 @@
 title: "#2417 — BUG: Severity Low: dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0"
 source: https://github.com/gonka-ai/gonka/issues/2417
 issue_number: 2417
-synced_at: 2026-12-13T18:00:06Z
+synced_at: 2026-12-14T08:01:55Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#754 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Centralization [Priority 2]"
 source: https://github.com/gonka-ai/gonka/issues/754
 issue_number: 754
-synced_at: 2026-12-13T18:03:31Z
+synced_at: 2026-12-14T08:05:07Z
 template: issues-main.html
 ---
 

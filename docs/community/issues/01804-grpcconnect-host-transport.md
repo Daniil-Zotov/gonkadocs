@@ -2,7 +2,7 @@
 title: "#1804 — gRPC/Connect host transport"
 source: https://github.com/gonka-ai/gonka/issues/1804
 issue_number: 1804
-synced_at: 2026-12-13T18:01:38Z
+synced_at: 2026-12-14T08:03:19Z
 template: issues-main.html
 ---
 

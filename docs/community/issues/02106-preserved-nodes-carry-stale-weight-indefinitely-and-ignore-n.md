@@ -2,7 +2,7 @@
 title: "#2106 — Preserved nodes carry stale weight indefinitely and ignore node changes (v0.2.17)"
 source: https://github.com/gonka-ai/gonka/issues/2106
 issue_number: 2106
-synced_at: 2026-12-13T18:00:40Z
+synced_at: 2026-12-14T08:02:25Z
 template: issues-main.html
 ---
 

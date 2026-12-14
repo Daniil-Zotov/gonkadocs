@@ -2,7 +2,7 @@
 title: "#359 — [P0]: AI Developer onboarding: Aiden Chat integration"
 source: https://github.com/gonka-ai/gonka/issues/359
 issue_number: 359
-synced_at: 2026-12-13T18:04:34Z
+synced_at: 2026-12-14T08:06:09Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#348 — [P0]: Add SSL (https) for our dashboard and API (we need it to add us to wallets)"
 source: https://github.com/gonka-ai/gonka/issues/348
 issue_number: 348
-synced_at: 2026-12-13T18:04:19Z
+synced_at: 2026-12-14T08:05:54Z
 template: issues-main.html
 ---
 
