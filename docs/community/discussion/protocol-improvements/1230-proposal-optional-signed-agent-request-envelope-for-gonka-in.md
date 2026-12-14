@@ -3,14 +3,14 @@ title: "#1230 — Proposal: optional signed agent request envelope for Gonka inf
 source: https://github.com/gonka-ai/gonka/discussions/1230
 discussion_number: 1230
 category: protocol-improvements
-synced_at: 2026-12-13T17:25:54Z
+synced_at: 2026-12-14T07:42:09Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1230](https://github.com/gonka-ai/gonka/discussions/1230) every hour. 
 
 # Proposal: optional signed agent request envelope for Gonka inference
 
-**Автор:** [@aeoess](https://github.com/aeoess) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-05-22 17:24 UTC · **Обновлено:** 2026-10-20 23:29 UTC
+**Автор:** [@aeoess](https://github.com/aeoess) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-05-22 17:24 UTC · **Обновлено:** 2026-12-13 21:56 UTC
 
 ---
 

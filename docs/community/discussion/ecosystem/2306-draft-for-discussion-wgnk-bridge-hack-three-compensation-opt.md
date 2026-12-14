@@ -3,14 +3,14 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-13T17:25:30Z
+synced_at: 2026-12-14T07:41:47Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-13 07:17 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-14 01:04 UTC
 
 ---
 
@@ -114,7 +114,7 @@ Published content will not be rewritten; any correction will be a new tagged ver
 
 ---
 
-## 💬 Комментарии (3)
+## 💬 Комментарии (4)
 
 ### Комментарий 1 — [@Konyakoff](https://github.com/Konyakoff)
 
@@ -259,3 +259,26 @@ Looking at the draft numbers, the difference for the community pool between Opti
 В поддержку Варианта 3 (строка №660 в реестре)
 Я обычный розничный пользователь (строка №660 в register.csv, 0x27d7...2fd79), а не профессиональный трейдер или арбитражник. Я покупал WGNK за USDT через встроенный обменник в Binance Web3 Wallet до заморозки данных. В момент покупок в интерфейсе Binance Web3 не было никаких предупреждений или ограничений, а как рядовой пользователь кошелька я не отслеживаю экстренные сообщения в Discord или X в реальном времени.
 Судя по расчётам в черновике, разница для пула сообщества между Вариантом 1 и Вариантом 3 составляет всего около $17.3 тыс. (~0.1% пула), тогда как для обычных покупателей вроде меня, добросовестно купивших токен без информации об эксплойте, Вариант 3 позволяет вернуть реально потраченные USDT. Прошу поддержать Вариант 3, чтобы розничные пользователи, не знавшие о взломе, не приравнивались к спекулянтам.
+
+### Комментарий 4 — [@KEITA-yy](https://github.com/KEITA-yy)
+
+*2026-12-14 01:04 UTC*
+
+Hello, thank you for putting together this detailed compensation proposal.
+
+I would like to raise a critical edge case regarding Section 7 (Step 3: "Nothing to register / direct payout to the original Ethereum address").
+
+**My Situation & The Issue:**
+I purchased WGNK during Window A (between the bridge hack and the official warning) using ETH, which makes my address eligible for an ETH refund under this proposal.
+
+However, my original Ethereum wallet was recently compromised, and an automated sweeper bot is now active on that address. Fortunately, before the wallet was compromised, I had already moved the purchased WGNK to a separate, clean wallet—so I still hold the exact WGNK tokens required to verify my claim/exchange.
+
+Under the current draft, if the ETH refund is automatically sent directly to my original compromised address, the attacker's sweeper bot will immediately drain the ETH upon arrival, making it impossible for me to receive my compensation.
+
+**Request / Suggestion:**
+Could the team and community consider adding an optional, opt-in mechanism during the "objection window" (Step 2) for verified victims whose original wallets have been compromised?
+For example:
+- Keeping direct automatic airdrop/refund as the default for normal users.
+- Allowing compromised wallet holders to verify their ownership (e.g., via an off-chain message signature from the original wallet so no gas ETH is lost to sweeper bots, and/or proving possession of the moved WGNK in the new wallet) to redirect their ETH/token payout to a clean Ethereum address before distribution occurs.
+
+Thank you for considering this safeguard so that refunds reach the actual victims rather than au

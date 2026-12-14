@@ -3,14 +3,14 @@ title: "#1304 — APS for delegated wallets and agent accounts (Track 2, Project
 source: https://github.com/gonka-ai/gonka/discussions/1304
 discussion_number: 1304
 category: general
-synced_at: 2026-12-13T17:25:35Z
+synced_at: 2026-12-14T07:41:51Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1304](https://github.com/gonka-ai/gonka/discussions/1304) every hour. 
 
 # APS for delegated wallets and agent accounts (Track 2, Project 3)
 
-**Автор:** [@aeoess](https://github.com/aeoess) · **Категория:** :speech_balloon: General · **Создано:** 2026-06-04 01:38 UTC · **Обновлено:** 2026-10-20 23:36 UTC
+**Автор:** [@aeoess](https://github.com/aeoess) · **Категория:** :speech_balloon: General · **Создано:** 2026-06-04 01:38 UTC · **Обновлено:** 2026-12-13 21:56 UTC
 
 ---
 

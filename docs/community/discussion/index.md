@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-13 17:26 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-14 07:42 UTC`.
 
 ## 📂 Категории
 
@@ -22,7 +22,10 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
-| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-13 |
+| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-14 |
+| [1304](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | [APS for delegated wallets and agent accounts (Track 2, Project 3)](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | :speech_balloon: General | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
+| [1230](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [Proposal: optional signed agent request envelope for Gonka inference](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | :gear: Protocol Improvements | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
+| [930](protocol-improvements/0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | [Proposal: Agent identity and delegation governance for Gonka compute](protocol-improvements/0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | :gear: Protocol Improvements | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [2394](governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md) | [Proposal #77: INPUT Global - Monthly Report \|\| November](governance-proposal-reports/2394-proposal-77-input-global-monthly-report-november.md) | :bookmark_tabs: Governance Proposal Reports | [@apakhtina](https://github.com/apakhtina) | 2026-12-07 |
 | [2387](protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](protocol-improvements/2387-independent-protocol-infrastructure-testing-fintech-associat.md) | :gear: Protocol Improvements | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |
 | [2307](protocol-improvements/2307-proposal-from-ancapex-alternative-tokenomics.md) | [Proposal from Ancapex: Alternative Tokenomics](protocol-improvements/2307-proposal-from-ancapex-alternative-tokenomics.md) | :gear: Protocol Improvements | [@alancapex](https://github.com/alancapex) | 2026-11-27 |
@@ -39,6 +42,3 @@ title: "GitHub Discussions"
 | [836](ecosystem/0836-gonka-native-coding-cli.md) | [Gonka-native Coding CLI](ecosystem/0836-gonka-native-coding-cli.md) | :jigsaw: Ecosystem | [@Apha205](https://github.com/Apha205) | 2026-10-27 |
 | [1884](show-and-tell/1884-sagg-an-openai-compatible-gateway-over-several-gonka-provide.md) | [SAGG — an OpenAI-compatible gateway over several Gonka providers, with measured results](show-and-tell/1884-sagg-an-openai-compatible-gateway-over-several-gonka-provide.md) | :raised_hands: Show and Tell | [@privatedeskai](https://github.com/privatedeskai) | 2026-10-26 |
 | [2076](ecosystem/2076-devshard-release-testing-flow.md) | [DevShard Release Testing Flow](ecosystem/2076-devshard-release-testing-flow.md) | :jigsaw: Ecosystem | [@aikuznetsov](https://github.com/aikuznetsov) | 2026-10-21 |
-| [1304](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | [APS for delegated wallets and agent accounts (Track 2, Project 3)](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | :speech_balloon: General | [@aeoess](https://github.com/aeoess) | 2026-10-20 |
-| [670](general/0670-kimi-k25.md) | [Kimi K2.5](general/0670-kimi-k25.md) | :speech_balloon: General | [@Yockium](https://github.com/Yockium) | 2026-10-20 |
-| [801](protocol-improvements/0801-inference-scaling.md) | [Inference Scaling](protocol-improvements/0801-inference-scaling.md) | :gear: Protocol Improvements | [@gmorgachev](https://github.com/gmorgachev) | 2026-10-20 |

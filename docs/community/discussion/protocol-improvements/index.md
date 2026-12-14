@@ -4,7 +4,7 @@ title: ":gear: Protocol Improvements"
 
 # :gear: Protocol Improvements
 
-Дискуссии в категории **:gear: Protocol Improvements**. Всего: **55**. Обновлено: `2026-12-13 17:26 UTC`.
+Дискуссии в категории **:gear: Protocol Improvements**. Всего: **55**. Обновлено: `2026-12-14 07:42 UTC`.
 
 [← ко всем категориям](../index.md)
 
@@ -39,7 +39,7 @@ title: ":gear: Protocol Improvements"
 | [1309](1309-design-and-implementation-of-maintenance-windows.md) | [Design and Implementation of Maintenance Windows](1309-design-and-implementation-of-maintenance-windows.md) | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-06-09 |
 | [1256](1256-devshard-cpoc-skip-protocol.md) | [`devshard` cPoC skip protocol](1256-devshard-cpoc-skip-protocol.md) | [@akup](https://github.com/akup) | 2026-10-20 |
 | [1244](1244-devshard-technical-height-sync-protocol.md) | [`devshard` `technical` Height-sync protocol](1244-devshard-technical-height-sync-protocol.md) | [@akup](https://github.com/akup) | 2026-10-20 |
-| [1230](1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [Proposal: optional signed agent request envelope for Gonka inference](1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [@aeoess](https://github.com/aeoess) | 2026-10-20 |
+| [1230](1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [Proposal: optional signed agent request envelope for Gonka inference](1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [1207](1207-devshard-improvement-cpoc-skip-protocol.md) | [`devshard improvement` cPoC skip protocol](1207-devshard-improvement-cpoc-skip-protocol.md) | [@alexanderkuprin](https://github.com/alexanderkuprin) | 2026-10-20 |
 | [1206](1206-devshard-improvement-height-sync-protocol.md) | [`devshard improvement` Height-sync protocol](1206-devshard-improvement-height-sync-protocol.md) | [@alexanderkuprin](https://github.com/alexanderkuprin) | 2026-10-20 |
 | [1192](1192-inc4-gonka-nop-grant-for-the-node-deployment-tool.md) | [INC4 \| Gonka NOP - grant for the node deployment tool](1192-inc4-gonka-nop-grant-for-the-node-deployment-tool.md) | [@rwxr-xr-x](https://github.com/rwxr-xr-x) | 2026-10-20 |
@@ -56,7 +56,7 @@ title: ":gear: Protocol Improvements"
 | [1008](1008-token-based-governance-splitting-technical-and-community-dec.md) | [Token-Based Governance: Splitting Technical and Community Decisions](1008-token-based-governance-splitting-technical-and-community-dec.md) | [@Alert17](https://github.com/Alert17) | 2026-10-20 |
 | [954](0954-optimistic-parallel-execution-of-messages-for-inference-chai.md) | [Optimistic parallel execution of messages for inference-chain](0954-optimistic-parallel-execution-of-messages-for-inference-chai.md) | [@akup](https://github.com/akup) | 2026-10-20 |
 | [951](0951-tee-implementation.md) | [TEE Implementation](0951-tee-implementation.md) | [@mtvnastya](https://github.com/mtvnastya) | 2026-10-20 |
-| [930](0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | [Proposal: Agent identity and delegation governance for Gonka compute](0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | [@aeoess](https://github.com/aeoess) | 2026-10-20 |
+| [930](0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | [Proposal: Agent identity and delegation governance for Gonka compute](0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [870](0870-gonka-ai-testnet.md) | [Gonka AI Testnet](0870-gonka-ai-testnet.md) | [@Alert17](https://github.com/Alert17) | 2026-10-20 |
 | [869](0869-gip-860-inference-quality-protocol-semantic-inference-optimi.md) | [GiP #860 — Inference Quality Protocol: Semantic Inference Optimization](0869-gip-860-inference-quality-protocol-semantic-inference-optimi.md) | [@Mayveskii](https://github.com/Mayveskii) | 2026-10-20 |
 | [860](0860-gip-inference-quality-axis-registry-extending-cachequalitywe.md) | [GiP: Inference Quality Axis Registry — extending CacheQualityWeight toward measurable useful work](0860-gip-inference-quality-axis-registry-extending-cachequalitywe.md) | [@Mayveskii](https://github.com/Mayveskii) | 2026-10-20 |

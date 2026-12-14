@@ -3,14 +3,14 @@ title: "#930 — Proposal: Agent identity and delegation governance for Gonka co
 source: https://github.com/gonka-ai/gonka/discussions/930
 discussion_number: 930
 category: protocol-improvements
-synced_at: 2026-12-13T17:26:03Z
+synced_at: 2026-12-14T07:42:17Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #930](https://github.com/gonka-ai/gonka/discussions/930) every hour. 
 
 # Proposal: Agent identity and delegation governance for Gonka compute
 
-**Автор:** [@aeoess](https://github.com/aeoess) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-03-20 00:42 UTC · **Обновлено:** 2026-10-20 22:39 UTC
+**Автор:** [@aeoess](https://github.com/aeoess) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-03-20 00:42 UTC · **Обновлено:** 2026-12-13 21:56 UTC
 
 ---
 

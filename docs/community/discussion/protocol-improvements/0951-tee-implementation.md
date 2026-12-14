@@ -3,7 +3,7 @@ title: "#951 — TEE Implementation"
 source: https://github.com/gonka-ai/gonka/discussions/951
 discussion_number: 951
 category: protocol-improvements
-synced_at: 2026-12-13T17:25:38Z
+synced_at: 2026-12-14T07:41:54Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #951](https://github.com/gonka-ai/gonka/discussions/951) every hour. 
