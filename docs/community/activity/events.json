@@ -21,7 +21,7 @@
       ],
       "count": 1
     },
-    "ai_description": null
+    "ai_description": "Today's calendar features one key event: a report on proposal #49, which focuses on Gonka Media's dominance in the tech and AI space through collaboration with five AI influencers. This update is crucial for the community as it highlights a strategic push to amplify our network's visibility and influence. Stay tuned for the full report to see how this initiative unfolds."
   },
   {
     "id": "evt_20261215141851_67d4a6ce",
@@ -41,7 +41,7 @@
       "event_type": "proposal_vote_end",
       "url": "/proposals/proposals/2026-q4/124/"
     },
-    "ai_description": null
+    "ai_description": "Voting for Upgrade Proposal v0.2.17 is now open, with results due soon. This upgrade introduces decode-based Proof of Compute to measure host token generation speed, starting with a trial in the first Confirmation PoC of each epoch. Head over to the calendar to cast your vote and help shape the network’s performance standards."
   },
   {
     "id": "evt_20261215141851_bbbc3518",
@@ -61,7 +61,7 @@
       "event_type": "proposal_report_upload",
       "url": "/proposals/proposals/2026-q2/49/"
     },
-    "ai_description": null
+    "ai_description": "A second report for proposal #49, covering Gonka's media push with five AI influencers in the tech and AI space, is now live on the community calendar. Head over to the docs to see how the campaign is tracking."
   },
   {
     "id": "evt_20261215122203_c4063c82",
