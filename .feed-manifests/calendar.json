@@ -1,6 +1,6 @@
 {
   "section": "calendar",
-  "snapshot_time": "2026-12-14T17:53:51.165070+00:00",
+  "snapshot_time": "2026-12-15T14:18:51.844202+00:00",
   "files": {
     "1b608f38bcf9c2f73348e483c535a7b3f0d6bda283a50d79dbdc278ec8e7bdbe": {
       "title": "AMA: Работа маркетинг-комитета",
@@ -2800,6 +2800,24 @@
       "url": "/proposals/proposals/2026-q4/123/",
       "content_preview": "Devshard v6.1 introduces a new inference validation method. If approved, v6.1 will run alongside v6, which remains the primary version. The proposal also removes v4.1 and v4.2 from the approved list.",
       "checksum": "b03cab0b2f4058206c90fefcccc5a5bbecbe9c0b7aa9fd0eb98141ade4f1acd5"
+    },
+    "f8db39f6760ae11e794ff46c47c5cd1c6ea13484b83eb8abb2ca29d36e1eac29": {
+      "title": "Report for proposal #49 — Gonka Media Dominance in TechL/AI with 5 AI Influencers",
+      "date": "2026-12-15",
+      "time": "",
+      "event_type": "proposal_report_upload",
+      "url": "/proposals/proposals/2026-q2/49/",
+      "content_preview": "Report report2 for proposal #49 has been uploaded. Read it: https://gonkadocs.com/proposals/proposals/2026-q2/49/report2/",
+      "checksum": "1b4349df9a8fc7be309b8ae5b3688d2c053b17d5924d9ed0b7c3843d43db20ce"
+    },
+    "50a2fd2bf3cbc19ba545a092f8e1852b651e5ad6cda28d378e73afbc78f59ed8": {
+      "title": "Voting ends: #124 – Upgrade Proposal: v0.2.17",
+      "date": "2026-12-17",
+      "time": "09:28 UTC",
+      "event_type": "proposal_vote_end",
+      "url": "/proposals/proposals/2026-q4/124/",
+      "content_preview": "Upgrade Proposal: v0.2.17\n\nThe v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…",
+      "checksum": "faaff88551f8b6af3b810e4d661aed3718eaa889a6f659a2ca0fa85fb30703e3"
     }
   }
 }

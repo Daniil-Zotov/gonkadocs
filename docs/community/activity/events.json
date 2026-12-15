@@ -1,5 +1,69 @@
 [
   {
+    "id": "evt_20261215141851_b9ba7126",
+    "timestamp": "2026-12-15T14:18:51.900534+00:00",
+    "section": "calendar",
+    "action": "daily_reminder",
+    "item": {
+      "title": "Today: 1 events — Report for proposal #49 — Gonka Media Dominance in TechL/AI with 5 AI Influencers",
+      "url": "/community/calendar/",
+      "file": null
+    },
+    "details": {
+      "today": [
+        {
+          "title": "Report for proposal #49 — Gonka Media Dominance in TechL/AI with 5 AI Influencers",
+          "date": "2026-12-15",
+          "time": "",
+          "event_type": "proposal_report_upload",
+          "url": "/proposals/proposals/2026-q2/49/"
+        }
+      ],
+      "count": 1
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261215141851_67d4a6ce",
+    "timestamp": "2026-12-15T14:18:51.821351+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Voting ends: #124 – Upgrade Proposal: v0.2.17",
+      "url": "/proposals/proposals/2026-q4/124/",
+      "file": "50a2fd2bf3cbc19ba545a092f8e1852b651e5ad6cda28d378e73afbc78f59ed8"
+    },
+    "details": {
+      "status": null,
+      "content": "Upgrade Proposal: v0.2.17\n\nThe v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…",
+      "date": "2026-12-17",
+      "time": "09:28 UTC",
+      "event_type": "proposal_vote_end",
+      "url": "/proposals/proposals/2026-q4/124/"
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261215141851_bbbc3518",
+    "timestamp": "2026-12-15T14:18:51.821375+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Report for proposal #49 — Gonka Media Dominance in TechL/AI with 5 AI Influencers",
+      "url": "/proposals/proposals/2026-q2/49/",
+      "file": "f8db39f6760ae11e794ff46c47c5cd1c6ea13484b83eb8abb2ca29d36e1eac29"
+    },
+    "details": {
+      "status": null,
+      "content": "Report report2 for proposal #49 has been uploaded. Read it: https://gonkadocs.com/proposals/proposals/2026-q2/49/report2/",
+      "date": "2026-12-15",
+      "time": "",
+      "event_type": "proposal_report_upload",
+      "url": "/proposals/proposals/2026-q2/49/"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261215122203_c4063c82",
     "timestamp": "2026-12-15T12:22:03.782580+00:00",
     "section": "gonka_docs",
@@ -8241,53 +8305,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Inference validation optimization\n    <span class=\"issues-number\">#929</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-03-21 19:22 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issues-cont"
     },
     "ai_description": "New issue #929 from @tcharchian proposes optimizing inference validation to reduce latency and resource overhead on the network. This is worth a look for anyone running nodes, as it could meaningfully improve throughput efficiency. Check it out and share your thoughts.New issue #929 from @tcharchian proposes optimizing inference validation to cut latency and resource overhead on the network. This could meaningfully improve throughput for node operators, so it's worth a close look. Jump in and share your perspective."
-  },
-  {
-    "id": "evt_20261022192049_b835856a",
-    "timestamp": "2026-10-22T19:20:49.447263+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#931 — Bridge safety issues: lexicographic block comparison, silent address validation failure, inconsistent chain ID mapping",
-      "url": "/community/issues/00931-bridge-safety-issues-lexicographic-block-comparison-silent-a/",
-      "file": "00931-bridge-safety-issues-lexicographic-block-comparison-silent-a.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bridge safety issues: lexicographic block comparison, silent address validation failure, inconsistent chain ID mapping\n    <span class=\"issues-number\">#931</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-03-23 00:07 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-"
-    },
-    "ai_description": "A new issue (#931) has been filed by @unameisfine highlighting three bridge safety concerns: lexicographic block comparison, silent address validation failures, and inconsistent chain ID mapping. While the issue is already closed without comments, it flags potential vulnerabilities that the community should review carefully, especially around how blocks and addresses are validated across chains. Worth a look for anyone working on bridge security."
-  },
-  {
-    "id": "evt_20261022192049_7af84670",
-    "timestamp": "2026-10-22T19:20:49.447275+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#933 — AdjustWeightsByCollateral missing baseWeightRatio range validation — weight inflation for uncollateralized participants",
-      "url": "/community/issues/00933-adjustweightsbycollateral-missing-baseweightratio-range-vali/",
-      "file": "00933-adjustweightsbycollateral-missing-baseweightratio-range-vali.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    AdjustWeightsByCollateral missing baseWeightRatio range validation — weight inflation for uncollateralized participants\n    <span class=\"issues-number\">#933</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-03-23 01:42 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues"
-    },
-    "ai_description": "Gonka community, a critical bug has been identified and fixed in issue #933. The AdjustWeightsByCollateral function lacked validation for the baseWeightRatio, which could allow uncollateralized participants to inflate their voting weight. This closed issue highlights the importance of strict parameter checks in our inference network's governance mechanics, ensuring fair participation for all."
-  },
-  {
-    "id": "evt_20261022192049_aecf522f",
-    "timestamp": "2026-10-22T19:20:49.447291+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#935 — [P0] `devshards` fees",
-      "url": "/community/issues/00935-p0-devshards-fees/",
-      "file": "00935-p0-devshards-fees.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] `devshards` fees\n    <span class=\"issues-number\">#935</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-23 11:12 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-labe"
-    },
-    "ai_description": "Issue #935 has been closed, resolving the P0 priority concern around devshards fees. The fix ensures proper fee handling for development shards, which is critical for accurate cost accounting on the network. Thanks to @dcastro for flagging and driving this to completion. This keeps our infrastructure reliable for all contributors."
   }
 ]
