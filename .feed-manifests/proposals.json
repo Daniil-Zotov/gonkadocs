@@ -1,6 +1,6 @@
 {
   "section": "proposals",
-  "snapshot_time": "2026-12-15T10:02:30.867368+00:00",
+  "snapshot_time": "2026-12-15T10:22:28.016190+00:00",
   "files": {
     "2025-q3/1/full-proposal.md": {
       "title": "Adjust Params According to real block length",
@@ -231,6 +231,16 @@
       "voting_end": "",
       "description": "",
       "checksum": "351dac537fce04e346c2ac13b82f5dd51ff3ae44b71631f2dedfa1e67230a81a"
+    },
+    "2026-q2/49/report2.md": {
+      "title": "ICG × Gonka: отчёт по пропозалу #49",
+      "status": null,
+      "content_preview": "# ICG × Gonka: отчёт по пропозалу #49\n\n**Дата публикации:** 2026-12-15\n\n---\n\nОтчёт о проделанной работе по пропозалу #49 «Gonka Media Dominance in Tech/AI with 5 AI Influencers». Сравниваем с текстом оффера в Notion, на который ссылается пропозал. Срез данных: 11.12.2026, публикации посчитаны на 13.12.2026.\n\nКоротко. По объёму контента план перевыполнен в 1,8 раза (181%), по подписчикам нижняя граница прогноза пройдена. Интеграций Gonka выпустили 180, маркетинг-комитет ожидает 540 за весь срок*. Два теста воронки дали брокерам Gonka 9,5 тыс. переходов, 1,7 тыс. новых пользователей и почти 12 млрд потреблённых токенов (воронки, тексты, трафик и маркетинг не входили в пропозал, но были сделаны). Не сделали: Gonka в био, сообщество в Skool/Discord и интеграции с первого месяца. Подробно ниже.",
+      "funding": "",
+      "quorum_met": null,
+      "voting_end": "",
+      "description": "",
+      "checksum": "50b3484b1f86663079cfdcd16b5228549f245842f7df034120554de58ef8407d"
     },
     "2026-q2/51/full-proposal.md": {
       "title": "Support Gonka's Presence at WebX Asia",

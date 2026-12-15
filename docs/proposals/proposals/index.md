@@ -1118,6 +1118,7 @@ hide:
   <div class="prop-card-desc">We're ICG - AI Influencer Lab, a team that builds and scales hyper-realistic AI avatars on Instagram, TikTok, and YouTube as full ambassadors across verticals. We manage 160+ accounts in AI, finance, …</div>
   <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>71.1%</strong> (496,683)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>28.9%</strong> (201,560)</span><span class="prop-card-funding">$45,000 · Community Sale</span></div>
   <div class="prop-card-report"><a class="prop-report-link" href="2026-q2/49/report1/"><span class="prop-report-name">report1</span><span class="prop-report-date">2026-07-21</span></a></div>
+  <div class="prop-card-report"><a class="prop-report-link" href="2026-q2/49/report2/"><span class="prop-report-name">report2</span><span class="prop-report-date">2026-12-15</span></a></div>
 </div>
 
 <div class="prop-card" data-status="prop-passed">
@@ -1750,7 +1751,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>123 proposals across 6 quarters. Last updated: 2026-12-15 10:02 UTC</em>
+<em>123 proposals across 6 quarters. Last updated: 2026-12-15 10:22 UTC</em>
 </div>
 
 <script>
