@@ -34,17 +34,17 @@ hide:
 ## 2026-Q4 Summary
 
 <div class="qs-stats">
-<div class="qs-stat total"><span class="qs-num">14</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">10</span><span class="qs-desc">Passed (71%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (29%)</span></div>
+<div class="qs-stat total"><span class="qs-num">15</span><span class="qs-desc">Total Proposals</span></div>
+<div class="qs-stat passed"><span class="qs-num">10</span><span class="qs-desc">Passed (67%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (27%)</span></div>
 
 </div>
 
 <div class="qs-categories">
-<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:64%"></span></span><span class="qs-value">9</span></div>
-<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:21%"></span></span><span class="qs-value">3</span></div>
+<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:60%"></span></span><span class="qs-value">9</span></div>
+<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:20%"></span></span><span class="qs-value">3</span></div>
+<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:13%"></span></span><span class="qs-value">2</span></div>
 <div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:7%"></span></span><span class="qs-value">1</span></div>
-<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:7%"></span></span><span class="qs-value">1</span></div>
 </div>
 
 <div class="qs-funding-line">+$1,750,000 · Community Sale (inflow) · 85,000 GNK · $10,000 · Community Pool · $1,638,925 · Community Sale · 217,896 GNK · Gov Module</div>
@@ -54,7 +54,21 @@ hide:
 
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
-<p>14 proposals</p>
+<p>15 proposals</p>
+<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-17T09:28:01.055565973Z">
+  <div class="prop-card-header">
+    <a href="124/" class="prop-card-title">#124 – Upgrade Proposal: v0.2.17</a>
+    <span class="prop-vote-countdown" data-deadline="2026-12-17T09:28:01.055565973Z"></span>
+    <span class="prop-badge prop-voting">Voting</span>
+  </div>
+  <div class="prop-card-meta">
+    <span>Submitted 2026-12-15</span>
+    <span>Voting ends 2026-12-17</span>
+  </div>
+  <div class="prop-card-desc">Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…</div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
+</div>
+
 <div class="prop-card" data-status="prop-passed">
   <div class="prop-card-header">
     <a href="123/" class="prop-card-title">#123 – Approve devshard v6.1 alongside v6</a>

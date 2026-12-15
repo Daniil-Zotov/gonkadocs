@@ -7,6 +7,18 @@
     <language>en</language>
     <atom:link href="https://gonkadocs.com/proposals/proposals/proposals.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>#124 – Upgrade Proposal: v0.2.17</title>
+      <link>https://gonkadocs.com/proposals/proposals/2026-q4/124/</link>
+      <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/124/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:25:24 +0000</pubDate>
+      <category>Voting</category>
+      <description>Upgrade Proposal: v0.2.17
+
+The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with a 256-token prompt followed by 256 decode steps. The results do not affect reward weights. Regular PoC continues to measure prompt processing (prefill). Switching regular PoC to decode requires a separate governance vote.
+
+PoC validation. Only validators with voting power for a model in the stage s</description>
+    </item>
+    <item>
       <title>#123 – Approve devshard v6.1 alongside v6</title>
       <link>https://gonkadocs.com/proposals/proposals/2026-q4/123/</link>
       <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/123/</guid>

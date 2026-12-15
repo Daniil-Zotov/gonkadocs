@@ -1,0 +1,13 @@
+[
+  {
+    "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+    "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+    "plan": {
+      "name": "v0.2.17",
+      "time": "0001-01-01T00:00:00Z",
+      "height": "7585000",
+      "info": "{\n    \"binaries\": {\n        \"linux/amd64\": \"https://github.com/gonka-ai/gonka/releases/download/release%2Fv0.2.17/inferenced-amd64.zip?checksum=sha256:72d353f643c2c0638bc5fd367d9149802b979aca88f4029a3fb5279412fcf3ff\"\n    },\n    \"api_binaries\": {\n        \"linux/amd64\": \"https://github.com/gonka-ai/gonka/releases/download/release%2Fv0.2.17/decentralized-api-amd64.zip?checksum=sha256:cde958ee564c0cce3ec5f3ca113896575589e8ea862a54c80a87a1d037001a78\"\n    }\n}",
+      "upgraded_client_state": null
+    }
+  }
+]
