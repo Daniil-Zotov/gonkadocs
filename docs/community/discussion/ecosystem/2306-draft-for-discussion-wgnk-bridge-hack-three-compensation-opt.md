@@ -3,14 +3,14 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-14T07:41:47Z
+synced_at: 2026-12-15T04:56:55Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-14 01:04 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-15 00:28 UTC
 
 ---
 
@@ -282,3 +282,28 @@ For example:
 - Allowing compromised wallet holders to verify their ownership (e.g., via an off-chain message signature from the original wallet so no gas ETH is lost to sweeper bots, and/or proving possession of the moved WGNK in the new wallet) to redirect their ETH/token payout to a clean Ethereum address before distribution occurs.
 
 Thank you for considering this safeguard so that refunds reach the actual victims rather than au
+
+**↳ Ответ от [@KEITA-yy](https://github.com/KEITA-yy)** · *2026-12-14 08:03 UTC*
+
+> This hacking incident was not caused by individual negligence, but rather because the project became entangled in an organized crime scheme.
+> For your reference, I have attached a link to Etherscan where you can view the transaction history of one of the hackers’ main wallets.
+>
+> https://etherscan.io/address/0x28Cb6e872AeeF373Cc5d5612eEfD8b4D9C68E5DE
+>
+> Address
+> 0x28Cb6e872AeeF373Cc5d5612eEfD8b4D9C68E5DE
+>
+> As of now, there are still over 10,000 WGNK held there.
+> *This is not my WGNK. I was the victim of a hack after transferring my WGNK to a different wallet. However, the receiving wallet was compromised by a bot.
+>
+> If there is anything I can do to assist the GONKA team regarding this matter, please let me know.
+
+**↳ Ответ от [@KEITA-yy](https://github.com/KEITA-yy)** · *2026-12-15 00:28 UTC*
+
+> This large-scale hacking incident has been covered by news sites.
+>
+> We hope this helps you understand the magnitude of the situation.
+>
+> https://tml.news/stories/dop-presale-sweeper-3037-wallets-370000/
+>
+> Thank you for your cooperation.

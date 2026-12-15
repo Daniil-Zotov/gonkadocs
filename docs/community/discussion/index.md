@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-14 07:42 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-15 04:57 UTC`.
 
 ## 📂 Категории
 
@@ -22,7 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
-| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-14 |
+| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-15 |
 | [1304](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | [APS for delegated wallets and agent accounts (Track 2, Project 3)](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | :speech_balloon: General | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [1230](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [Proposal: optional signed agent request envelope for Gonka inference](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | :gear: Protocol Improvements | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [930](protocol-improvements/0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | [Proposal: Agent identity and delegation governance for Gonka compute](protocol-improvements/0930-proposal-agent-identity-and-delegation-governance-for-gonka-.md) | :gear: Protocol Improvements | [@aeoess](https://github.com/aeoess) | 2026-12-13 |

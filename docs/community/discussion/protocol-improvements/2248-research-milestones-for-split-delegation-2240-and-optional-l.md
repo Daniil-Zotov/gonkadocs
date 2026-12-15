@@ -3,7 +3,7 @@ title: "#2248 — Research milestones for split delegation (#2240) and optional 
 source: https://github.com/gonka-ai/gonka/discussions/2248
 discussion_number: 2248
 category: protocol-improvements
-synced_at: 2026-12-14T07:41:49Z
+synced_at: 2026-12-15T04:56:58Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2248](https://github.com/gonka-ai/gonka/discussions/2248) every hour. 

@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-14T07:42:22.217120+00:00",
+  "snapshot_time": "2026-12-15T04:57:39.620836+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -84,7 +84,7 @@
       "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff",
-      "checksum": "22a78c113ed6b3afea4e95f6cb4a52cf63c0ccbb240b412bc8028db7d98ff2f4"
+      "checksum": "600bf9e6759d259a5af41ce740126e7bf1623819293582bc42f7b6a4e90eac00"
     },
     "general/0670-kimi-k25.md": {
       "title": "#670 — Kimi K2.5",
