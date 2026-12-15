@@ -9,5 +9,16 @@
       }
     ],
     "metadata": ""
+  },
+  {
+    "proposal_id": "124",
+    "voter": "gonka1rqm2u7lxzn7r68y0drcyhag6xnckpsnfmgd53t",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
   }
 ]
