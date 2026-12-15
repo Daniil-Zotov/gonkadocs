@@ -20,7 +20,9 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 ## Community Calendar
 
 - [All Calendar Events](/community/calendar/events/): Every event (AMAs, committee calls, proposal milestones, network updates) — machine-readable page, also indexed by search
+- 2026-12-15 — Report for proposal #49 — Gonka Media Dominance in TechL/AI with 5 AI Influencers: https://gonkadocs.com/proposals/proposals/2026-q2/49/
 - 2026-12-16 17:00 UTC — ⚫️ Ежемесячный колл команды MillCreek по Gonka | ⚫️ MillCreek Monthly Community Call on Gonka: https://meet.google.com/gkq-zxpa-fcs
+- 2026-12-17 09:28 UTC — Voting ends: #124 – Upgrade Proposal: v0.2.17: https://gonkadocs.com/proposals/proposals/2026-q4/124/
 
 ## Protocol Documentation
 
@@ -88,6 +90,8 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 - [Report a Vulnerability](/gonka/docs/report-vulnerability/): Auto-synced content
 - [Sign Up](/gonka/docs/signup/): Auto-synced content
 - [Wallet & Transfer Guide](/gonka/docs/wallet/wallet-and-transfer-guide/): Auto-synced content
+- [Integrating a new accelerator](/gonka/docs/contributor/hardware-integration/): Auto-synced content
+- [Releasing a model on the chain: required experiments](/gonka/docs/contributor/model-release-experiments/): Auto-synced content
 - [Addresses and keys](/gonka/docs/cross-chain-transfers/ethereum-bridge/addresses-and-keys/): Auto-synced content
 - [Bridge epoch update](/gonka/docs/cross-chain-transfers/ethereum-bridge/bridge-epoch-update/): Auto-synced content
 - [Bridge via dashboard (UI guide)](/gonka/docs/cross-chain-transfers/ethereum-bridge/dashboard/): Auto-synced content
@@ -218,6 +222,7 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 - [#50 – Retroactive bounty: open-source PoC throughput optimization (+10–12% measured) with 250 total installations](/proposals/proposals/2026-q2/50/): Auto-synced content
 - [#49 – Gonka Media Dominance in TechL/AI with 5 AI Influencers](/proposals/proposals/2026-q2/49/): Auto-synced content
 - [ICG — AI Avatars Monthly Report No.1](/proposals/proposals/2026-q2/49/report1/): Auto-synced content
+- [ICG × Gonka: отчёт по пропозалу #49](/proposals/proposals/2026-q2/49/report2/): Auto-synced content
 - [Full Proposal](/proposals/proposals/2026-q2/70/full-proposal/): Auto-synced content
 - [#70 – GNK Racers: Launch GameFi Mini-App to Drive User Growth & Wallet Activity](/proposals/proposals/2026-q2/70/): Auto-synced content
 - [#77 – Gonka PR Proposal for US/Global Regions](/proposals/proposals/2026-q2/77/): Auto-synced content
@@ -279,6 +284,7 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 - [#119 – Community Support for the Gonka Foundation](/proposals/proposals/2026-q4/119/): Auto-synced content
 - [#113 – Distribute v0.2.16 bounty rewards](/proposals/proposals/2026-q4/113/): Auto-synced content
 - [#123 – Approve devshard v6.1 alongside v6](/proposals/proposals/2026-q4/123/): Auto-synced content
+- [#124 – Upgrade Proposal: v0.2.17](/proposals/proposals/2026-q4/124/): Auto-synced content
 - [#115 – Activate full range Dynamic Coeff](/proposals/proposals/2026-q4/115/): Auto-synced content
 - [#117 – Bitfury buys another tranche of GNK for 1.75M USDT as part of previously approved 12M USDT smart contract: 1.14M to Community Pool, 0.6M reimbursement of expenditures paid by Bitfury directly to vendors for bug bounty program and security audit](/proposals/proposals/2026-q4/117/): Auto-synced content
 - [#120 – Quorint: Bridge Relaunch Security Review + 6-Month Attack Registry, Economic Attack Simulator & Upgrade Audits (Roadmap Track 6 P3, Track 5 P1/P2)](/proposals/proposals/2026-q4/120/): Auto-synced content

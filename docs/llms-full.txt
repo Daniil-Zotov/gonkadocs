@@ -8722,6 +8722,676 @@ Full steps: [How to report](bounty-program.md#how-to-report). For public protoco
 
 ---
 
+## Integrating a new accelerator
+
+# Integrating a new accelerator
+
+This guide is for the owner or vendor of an accelerator that Gonka hosts do not run on yet. It says what
+has to exist before a host with that hardware can join the network, in which order to build it, and how to
+check each step. It was written from the integration of Intel Gaudi 2, which is the worked example in
+[Appendix A](#appendix-a-worked-example-intel-gaudi-2).
+
+File paths in this guide are in the [`gonka-ai/gonka`](https://github.com/gonka-ai/gonka) repository unless another repository is named.
+
+## Background
+
+Gonka is a network of hosts that serve LLM inference. Three facts about it shape the integration:
+
+- **A host runs MLNode.** MLNode is a service around the Gonka fork of vLLM
+  ([`gonka-ai/vllm`](https://github.com/gonka-ai/vllm)) with the PoC plugin `gonka-poc`
+  ([`gonka-ai/gonka-vllm-plugins`](https://github.com/gonka-ai/gonka-vllm-plugins)). The models a host may
+  serve, their pinned weights and their startup arguments are fixed on the chain.
+- **Hosts prove their compute with the model itself.** Once per epoch every host runs Proof of Compute
+  (PoC). In the decode scheme one unit of work, a *nonce*, is 256 synthetic prompt tokens followed by 256
+  decode steps through the served model; after every step the hidden state is snapped to one of 16 points,
+  and the sequence of points is the artifact. Other hosts recompute a sample of 200 nonces. A nonce is a
+  *mismatch* when the validator disagrees with a claimed point by more than the model's tolerance τ, and a
+  binomial test over the sample decides whether the host is honest. A host's weight in the network grows
+  with the number of valid nonces it computes in the PoC window. The scheme is described in
+  [`docs/gonka_poc_decode.md`](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.17/docs/gonka_poc_decode.md) on the `upgrade-v0.2.17` branch.
+- **Served inference is spot-checked.** Another host replays a response through its own model with the
+  response's tokens enforced. Since devshard v6.1 the vote is cast by the seeded-sampling check, "the
+  tape": devshard pins the sampling seed of every request, the validator recomputes the sampling noise of
+  that seed and counts the positions where the response's token is not the winner of log-probability plus
+  noise. The share of such positions has to stay under the model's `flip_rate`, and the token that ends the
+  response is judged on its own. The earlier check, the distance between stored and replayed
+  log-probabilities against the model's `validation_threshold`, remains where the tape cannot judge. See
+  [`devshard/docs/proposals/tape-validation.md`](https://github.com/gonka-ai/gonka/blob/devshard-0.2.x-v6.1.0/devshard/docs/proposals/tape-validation.md)
+  on `devshard-0.2.x-v6.1.0`.
+
+The chain does not know hardware. Thresholds are per model, not per device, and the validator of a nonce
+may run on any hardware. A device can take part when its results agree with CUDA within those thresholds,
+and it earns in proportion to how fast it computes nonces. Integration is therefore software and evidence:
+no chain parameter is added for a device.
+
+One part of this is not about the model's arithmetic. The noise of the tape is what PyTorch draws on CUDA
+for a seeded request: exponential values from a Philox4x32-10 generator in a fixed layout. A device whose
+seeded sampler draws from another generator returns tokens that are off the tape at many positions, as a
+response under another seed is, and fails the check with a correct model. On such a device the sampler has
+to compute that stream itself.
+
+## What has to exist
+
+1. The vLLM fork serves a network model on the device with that model's release arguments.
+2. Decode PoC artifacts computed on the device are accepted by a CUDA validator, and the device accepts
+   artifacts computed on CUDA, at the chain's τ for the model.
+3. Inference served on the device passes the seeded-sampling check of devshard v6.1 on a CUDA validator,
+   and the device serves the replay that validates CUDA hosts.
+4. Measured throughput: nonces per minute and tokens per second, with the settings that produce them.
+5. An MLNode image and a node config for the device.
+
+## Before you start
+
+- **Device.** It must be addressable from PyTorch, and the group of devices one vLLM instance uses must
+  hold a network model. DeepSeek-V4-Flash-0731 in FP8 is a 156 GB checkpoint and its release profile serves
+  a 400 000-token context (`deploy/join/node-config-deepseekv4flash0731-*.json`).
+- **Work.** This is engine work in Python and PyTorch, not configuration. For Gaudi 2 it was about 2 400
+  lines in 12 files of the vLLM fork (a worker for the device, an attention backend, a device variant of
+  the model) and 500 lines in 10 files of the plugin.
+- **Versions.** Build on what the current MLNode image uses, not on the newest branches:
+  `mlnode/packages/api/Dockerfile` on the release branch names the fork build in `VLLM_BASE_IMAGE` and the
+  plugin in `GONKA_POC_REF`.
+- **A CUDA side.** Any single CUDA GPU that runs `Qwen/Qwen3-0.6B` is enough for stages 2 and 3. For the
+  network model the PoC reference is committed in `gonka-ai/gonka`, so stage 5 needs no CUDA server. Stage 7
+  needs a CUDA host that serves the network model; arrange it with the maintainers if you have none.
+- **Where to ask.** Open a GitHub Discussion in `gonka-ai/gonka` before investing in the port
+  ([`CONTRIBUTING.md`](https://github.com/gonka-ai/gonka/blob/main/CONTRIBUTING.md)).
+
+## Workflow
+
+Each stage ends with a check that does not depend on the next one. Finish the check before moving on: a
+later failure is otherwise ambiguous between the device, the engine, the model port and the PoC.
+
+### Stage 1. Host
+
+Install the vendor's driver, container runtime and PyTorch container by the vendor's supported path.
+Download the model weights on the node and verify every file by sha256 against the Hugging Face listing; a
+partially written shard loads and produces plausible garbage. Run the vendor's own serving stack on a small
+model once: it shows what the platform can do and tells later whether a slow step is yours.
+
+Check: the vendor stack answers a chat request on `Qwen/Qwen3-0.6B`.
+
+### Stage 2. The engine on the device
+
+Port the fork's stock model runner to the device. Do not start from the vendor's runner: the PoC plugin and
+inference validation hook into the stock runner and would have to be ported again for another one.
+
+- A worker class that selects the device and replaces what the device lacks (CUDA graphs, Triton kernels,
+  CUDA streams and events).
+- An attention backend in plain PyTorch over the engine's paged KV cache, with all indices built on the
+  device and nothing read back to the host inside a step.
+- Tensor parallelism over the device's own communication backend.
+- If the device compiles graphs for fixed shapes only, pad every step to one of a few sizes.
+
+```text
+# in a checkout of the fork, inside the vendor's PyTorch container; builds no CUDA extension
+VLLM_TARGET_DEVICE=empty pip install --no-build-isolation -e .
+python -m vllm.entrypoints.openai.api_server --model Qwen/Qwen3-0.6B \
+  --worker-cls  --enforce-eager
+```
+
+Check: chat requests are answered through the stock runner, and greedy output at tensor parallelism 2
+equals that at 1. Compare a few greedy answers with a CUDA GPU.
+
+### Stage 3. PoC arithmetic on the device
+
+The PoC derives its inputs, per-layer reflections, expert routes and coordinate picks from seeds by integer
+hashing, and relies on a few behaviours of CUDA. Every host must derive the same values, so probe the
+device before running PoC:
+
+| Probe | Why it matters | Found on Gaudi 2 |
+|---|---|---|
+| Integer width and overflow | Seeds are murmur3 hashes held as uint32 values in int64 tensors. | int64 is computed in 32 bits, signed, and addition saturates: every hash differed. |
+| Order returned by `torch.topk(sorted=False)` | The coordinate picks use that order. The network's order is CUDA's: the k − 1 best by ascending index, then the k-th. | A different order. |
+| Rounding of casts and of compiled arithmetic | Quantized activations must match the reference bit for bit. | The cast to FP8 rounds a tie away from zero; two graphs of one formula can differ in the last bit. |
+| Missing operations and dtypes | They surface as errors far from the call. | No bool `index_fill_`, no int64 `gather`, no uint64 tensors. |
+| Generator behind the seeded sampler | Inference validation recomputes CUDA's Philox noise from the pinned seed (stage 7). | Another stream: no token sampled under a seed matched CUDA's. |
+| Shapes the graph compiler accepts | Decides between dynamic graphs and padding. | Fixed shapes only. |
+
+Fix what the probes find inside the plugin, in separate modules that leave the reference code untouched and
+verify themselves against the CPU when the server starts. Then install the plugin and start the server with
+it:
+
+```text
+pip install --no-deps -e .                         # in a checkout of the plugin
+python -m vllm.entrypoints.openai.api_server ... \
+  --worker-extension-cls gonka_poc.worker.PoCWorkerExtension --scheduling-policy priority
+```
+
+Check: on `Qwen/Qwen3-0.6B`, the device validates 32 nonces computed on the CUDA GPU and the CUDA GPU
+validates 32 nonces computed on the device, with no mismatch. [Appendix B](#appendix-b-checking-a-reference-without-mlnode)
+shows the request.
+
+### Stage 4. The network model
+
+- Write the model's reference math in plain PyTorch and verify it on the CPU against the reference
+  implementation of the checkpoint, quantizers element for element.
+- Replace the heavy parts with what the device offers natively, and compile the rest if single operations
+  are expensive on the device.
+- Keep the KV cache under the engine's block manager so that prefix caching keeps working.
+- Verify in a ladder, each rung against the previous one: every operation on the device against the CPU;
+  every compiled graph against the function it was compiled from; the engine against the reference on
+  prompts; repeated and prefix-sharing prompts for the cache.
+
+Check: a reference prompt returns the reference tokens through the engine, with the tensor parallelism and
+the arguments of the release profile.
+
+### Stage 5. PoC on the network model
+
+Validate the committed decode reference of the model on the device: 200 nonces computed on CUDA
+(`mlnode/packages/benchmarks/scripts/poc_validation/artifacts/-decode.json` on `upgrade-v0.2.17`).
+Count the mismatches at the chain's τ for the model (`decodePoCTemplates` in
+`inference-chain/app/upgrades/v0_2_17/poc_decode.go` on the same branch), not only at the tolerance stored
+in the reference.
+With 200 nonces the test reports fraud from 31 mismatches; an honest device should be far below that.
+
+Check: the reference passes. Keep the full response; stage 6 repeats this check after every change.
+
+### Stage 6. Speed
+
+A host on the device earns by nonces per minute, so measure before changing anything:
+
+- the time of every engine step together with the number of rows in it — a PoC round is a prefill phase
+  followed by decode steps, and their costs are unrelated;
+- the share of each part of a step, by switching parts off on a warm server;
+- every compiled graph alone on one device at the real sizes, to compare rewrites.
+
+Then take the levers in order of size, and repeat stage 5 after each: the decode batch up to what the KV
+cache holds, the number of prompt tokens per step, rewrites of the slow graphs that keep results bit for
+bit, and derivations that run on the host moved to the device. Read rates from a warm server; on a device
+that compiles graphs on first use the first rounds are slower.
+
+Check: stage 5 passes on the final build; the rates are recorded with the settings that produce them.
+
+### Stage 7. Inference validation
+
+The check is devshard's and runs on the validator; `devshard/docs/proposals/tape-validation.md` describes
+it and lists the honest shares measured per model. A device takes part on both sides.
+
+As the executor, the device has to sample a seeded request on CUDA's noise:
+
+- vLLM samples a request that carries a `seed` as the argmax of probability over an exponential draw per
+  token. Make the sampler on the device take those draws from the Philox4x32-10 stream in the layout the
+  tape document gives, not from the device's own generator.
+- Compare first on the small model: over many requests of one token (`max_tokens` 1) with the same prompts
+  and seeds at temperature 1, the device and the CUDA GPU return the same token in almost every request.
+  Longer responses part ways at the first near tie, so they are compared by the tape, not token by token.
+
+As the validator, the device only serves the replay with enforced tokens and the processed
+log-probabilities of the response's token and of the five most likely ones; devshard computes the noise.
+
+Then count flips on the network model, in both directions: answers served on the device and replayed on
+CUDA, and answers served on CUDA and replayed on the device. A position is a flip when the answer's token
+is not the winner of log-probability plus noise among the candidates the replay returns; the measure is
+flips over positions. For the end of the answer, record how far the real end token is behind the winner of
+its position. devshard computes both from a stored answer and its replay (`TapeOfReplay` in
+`common/validation/tape.go`) and writes them as `steps`, `count`, `end` and `end_gap` in its
+`tape validation` log line. Cover what the tape document covers: temperatures 0 to 1, top-p and top-k,
+tool calls, `json_object`, reasoning off, long answers and long prompts.
+
+The earlier comparison can be run without devshard, for the cases where the tape does not judge:
+
+```text
+python3 mlnode/packages/benchmarks/scripts/inference_validation/inference.py \
+  --exp-name device_to_cuda --url http://:
+python3 mlnode/packages/benchmarks/scripts/inference_validation/validation.py \
+  --inference-artifact /inference_results.jsonl --validation-url http://:
+```
+
+Check: in both directions the share of flips is in the honest range the tape document gives for the model
+and under its `flip_rate`, real end tokens are inside `end_gap_limit`, and the earlier comparison stays
+above `validation_threshold`.
+
+### Stage 8. Serving benchmarks
+
+Measure output tokens per second at several concurrencies, time to first token, and a load with long
+shared prefixes, with the context length of the release profile. Record how much KV cache a request holds:
+it can bound concurrency before compute does.
+
+### Stage 9. MLNode image and node config
+
+- An MLNode image on the vendor's base image with the fork and the plugin at pinned commits, following
+  `mlnode/packages/api/Dockerfile`.
+- `deploy/join/node-config--.json` with the settings of stage 6.
+- Driver and vendor software versions, the cold start time.
+- The end-to-end check through MLNode, `skills/mlnode-validate` (the decode option is on
+  `upgrade-v0.2.17`):
+
+```text
+python3 mlnode/packages/benchmarks/scripts/poc_validation/validate.py \
+  --mlnode-url http://:8080 --model  --scheme decode
+```
+
+- Lifecycle on the image: inference, PoC, stop, inference, twice in a row; PoC under chat load; a restart.
+
+### Stage 10. Release
+
+| Step | Who |
+|---|---|
+| Rebase the device branches onto the current release versions; repeat stages 5 and 7. | Integrator |
+| Pull requests to the fork and to the plugin, the part that does not depend on a model first. | Integrator; maintainers review |
+| Pull request to `gonka-ai/gonka`: node config, image, and the evidence of stages 5 to 9 in the form of [`release-candidate-gpu-profile.md`](https://github.com/gonka-ai/gonka/blob/main/docs/release-candidate-gpu-profile.md). | Integrator; maintainers review |
+| Build and publish the MLNode image. | Maintainers |
+| A full epoch on a test network with hosts on the device next to CUDA hosts. | Maintainers with the integrator |
+
+No governance vote is needed for a device. Its throughput per 8 devices can be reported next to the GPU
+classes in [`proposals/multi-model-poc/dynamic-coeff-init.md`](https://github.com/gonka-ai/gonka/blob/main/proposals/multi-model-poc/dynamic-coeff-init.md);
+whether it enters the model coefficients is a governance decision. The experiments a new model needs are
+in [Releasing a model on the chain](model-release-experiments.md).
+
+## Appendix A. Worked example: Intel Gaudi 2
+
+Intel Gaudi 2 (HL-225, 96 GB, 8 cards per server), Intel Gaudi software 1.24.2, the `vllm-gaudi` platform
+plugin 0.30.0 for device registration only. Model: DeepSeek-V4-Flash-0731 FP8 at tensor parallelism 4, two
+instances per server.
+
+### Code
+
+None of these branches is merged and none has a pull request yet. They fork from the fork's
+`release/v0.30-decode-int` at `92aa868134` and from the plugin's `decode/vlm030` at `gonka-poc` 0.2.1.
+
+| Repository | Branch | Head | Contents |
+|---|---|---|---|
+| `gonka-ai/vllm` | [`feat/gaudi2`](https://github.com/gonka-ai/vllm/tree/feat/gaudi2) | `0c991914e0` | Stage 2: `vllm/v1/worker/hpu_torch_worker.py`, `vllm/v1/attention/backends/torch_paged_attn.py`, tensor parallelism, batch buckets. |
+| `gonka-ai/vllm` | [`feat/gaudi2-deepseek`](https://github.com/gonka-ai/vllm/tree/feat/gaudi2-deepseek) | `0e4cdf7ee0` | Stages 4 and 6: `vllm/models/deepseek_v4/hpu/`. The branch to run. |
+| `gonka-ai/vllm` | [`feat/gaudi2-deepseek-async`](https://github.com/gonka-ai/vllm/tree/feat/gaudi2-deepseek-async) | `7a21d1d118` | Async scheduling on the device. It works, but a PoC round is slower with it, so it is not part of the branch to run. |
+| `gonka-ai/gonka-vllm-plugins` | [`feat/gaudi2`](https://github.com/gonka-ai/gonka-vllm-plugins/tree/feat/gaudi2) | `86107fd` | Stage 3: `host_random.py`, `int32_random.py`. |
+| `gonka-ai/gonka-vllm-plugins` | [`feat/gaudi2-deepseek`](https://github.com/gonka-ai/gonka-vllm-plugins/tree/feat/gaudi2-deepseek) | `88b8594` | Stages 5 and 6 on top of `feat/gaudi2`. The branch to run. |
+
+### State
+
+| Stage | State |
+|---|---|
+| 1–3 | Done. Qwen3-0.6B: tensor parallelism 2 equals 1; 32 nonces validated in both directions against a CUDA GPU with no mismatch. |
+| 4 | Done with a 16 384-token context: the reference prompt returns the reference tokens, 17 of 17. The 400 000-token context and the parser arguments of the release profile were not exercised. |
+| 5 | Done. Decode reference, 200 nonces: 0 over the reference's tolerance of 0.05; 5 over the chain's τ of 0.027 (fraud from 31). 6.8–7.0 % of the steps differ; largest margin per nonce: median 0.013, maximum 0.038–0.046. |
+| 6 | Done. 225–228 nonces per minute per instance of 4 cards. |
+| 7 | Not started. The card's generator gives another stream than CUDA's, so the seeded sampler has to compute the Philox draws itself before the check can pass. |
+| 8 | Measured before stage 6 only: 207.7 output tokens per second per card at 512 concurrent requests, 24.7–34.8 on a load with long shared prefixes. |
+| 9, 10 | Not started. |
+
+### Speed
+
+| Lever | Nonces per minute per 4 cards |
+|---|---|
+| Starting point, decode batch 256 | 87 |
+| Decode batch 1024, the KV cache limit | 173 |
+| Bit-exact rewrites of activation rounding and RoPE | 198 |
+| 16 384 prompt tokens per step instead of 4096 | 225–228 |
+
+Half of a decode step is the vendor's MoE kernel, whose time depends on the number of experts touched and
+not on the number of rows, which is why the batch is the largest lever. For comparison, the release
+profiles of the same model on CUDA are in [`release-candidate-gpu-profile.md`](https://github.com/gonka-ai/gonka/blob/main/docs/release-candidate-gpu-profile.md).
+These are measurements on a test server, not admission limits or calibrated weights.
+
+### Server command
+
+```text
+VLLM_SKIP_WARMUP=true GONKA_POC_FUSED=0 OMP_NUM_THREADS=8 PT_HPU_ENABLE_EAGER_CACHE=true \
+python -m vllm.entrypoints.openai.api_server \
+  --model  --served-model-name deepseek \
+  --worker-cls vllm.v1.worker.hpu_torch_worker.HPUTorchWorker --enforce-eager --no-async-scheduling \
+  --tensor-parallel-size 4 --gpu-memory-utilization 0.9 --block-size 256 --max-model-len 16384 \
+  --max-num-seqs 1024 --max-num-batched-tokens 16384 \
+  --worker-extension-cls gonka_poc.worker.PoCWorkerExtension --scheduling-policy priority
+```
+
+## Appendix B. Checking a reference without MLNode
+
+Before an MLNode image exists for the device, send the reference to the PoC route of the vLLM server. It is
+the request `validate.py` makes through MLNode.
+
+```python
+import json, sys, urllib.request
+
+url, served_model, reference = sys.argv[1], sys.argv[2], json.load(open(sys.argv[3]))
+entries = reference["artifacts"][:200]
+artifacts = [{"nonce": int(a["nonce"]), "vector_b64": "",
+              "k_points_steps": [int(c, 16) for c in a["k_points"]]} for a in entries]
+body = {
+    "block_hash": reference["block_hash"], "block_height": int(reference.get("block_height", 100)),
+    "public_key": reference["public_key"],
+    "node_id": int(reference.get("node_id", 0)), "node_count": int(reference.get("node_count", 1)),
+    "nonces": [a["nonce"] for a in artifacts], "batch_size": 100, "wait": True,
+    "params": {"model": served_model, "seq_len": int(reference["seq_len"]), "k_dim": int(reference["k_dim"]),
+               "decode": True, "max_tokens": int(reference["max_tokens"])},
+    "validation": {"artifacts": artifacts},
+    # the chain's tau for the model and the chain's significance level
+    "stat_test": dict(reference["stat_test"], dist_threshold=float(sys.argv[4]), fraud_threshold=0.01),
+}
+request = urllib.request.Request(url + "/api/v1/pow/generate", json.dumps(body).encode(),
+                                 {"Content-Type": "application/json"})
+result = json.loads(urllib.request.urlopen(request, timeout=7200).read())
+print({k: result[k] for k in ("n_total", "n_mismatch", "p_value", "fraud_detected")})
+```
+
+```text
+python3 check_reference.py http://127.0.0.1:8000 deepseek deepseek-ai-deepseek-v4-flash-0731-decode.json 0.027
+```
+
+To compute nonces instead of validating them, send the same body without `validation` and `stat_test`; the
+response carries the artifacts.
+
+---
+
+## Releasing a model on the chain: required experiments
+
+# Releasing a model on the chain: required experiments
+
+This guide is for a team that wants hosts of the network to serve a model that is not on the chain yet. It
+lists the experiments the model needs before it is activated, in the order they are run: why each one is
+needed, the tool for it, what to record, the gate it has to pass, and the parameter it produces.
+
+File paths in this guide are in the [`gonka-ai/gonka`](https://github.com/gonka-ai/gonka) repository unless another repository is named.
+
+## Background
+
+The network needs four things from a model, and every experiment below serves one of them.
+
+- **Every host runs the same model.** The chain pins the Hugging Face repository, the revision and the
+  startup arguments. Hosts start the model through MLNode, a service around the Gonka fork of vLLM with the
+  PoC plugin `gonka-poc`.
+- **Hosts prove their compute on the model.** Once per epoch a host runs Proof of Compute (PoC) in the
+  decode scheme: one *nonce* is 256 synthetic prompt tokens and 256 decode steps through the model, with
+  seeded reflections after every layer and seeded expert routing; after each step the hidden state is
+  snapped to one of 16 points and the sequence of points is the artifact. Other hosts recompute a sample of
+  200 nonces. A nonce is a *mismatch* when the validator disagrees with a claimed point by a *margin* above
+  the model's tolerance τ; a binomial test with the expected honest rate `p_mismatch` decides between
+  honest and fraud. τ has to be loose enough for honest hosts on different GPUs and tight enough to catch a
+  cheaper substitute of the model. See
+  [`docs/gonka_poc_decode.md`](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.17/docs/gonka_poc_decode.md) on `upgrade-v0.2.17` and
+  [`binom-stattest.md`](https://github.com/gonka-ai/gonka/blob/main/docs/binom-stattest.md).
+- **Served inference is spot-checked.** Another host replays a response through its own model with the
+  response's tokens enforced. Since devshard v6.1 the vote is cast by the seeded-sampling check, "the
+  tape": devshard pins the sampling seed of every request, the validator recomputes the sampling noise of
+  that seed and counts the *flips*, the positions where the response's token is not the winner of
+  log-probability plus noise. An honest host flips at a few percent of positions; the count is tested
+  against the model's expected share `flip_rate`, and the token that ends the response is judged on its own
+  against `end_gap_limit`. The earlier check, the distance between stored and replayed log-probabilities
+  against `validation_threshold`, casts the vote where the tape cannot judge. See
+  [`devshard/docs/proposals/tape-validation.md`](https://github.com/gonka-ai/gonka/blob/devshard-0.2.x-v6.1.0/devshard/docs/proposals/tape-validation.md)
+  on `devshard-0.2.x-v6.1.0`.
+- **Work on different models is comparable.** A host's weight is its number of valid nonces times the
+  model's coefficient, and the coefficient is derived from measured throughput. See
+  [`proposals/multi-model-poc/dynamic-coeff-init.md`](https://github.com/gonka-ai/gonka/blob/main/proposals/multi-model-poc/dynamic-coeff-init.md).
+
+Terms used below. *GPU profile*: a GPU type with the number of GPUs per vLLM instance and its settings,
+for example 4× H100. *Consensus arguments*: the vLLM arguments every host must use, as opposed to the
+per-profile ones. *Directed pair*: artifacts or responses produced on A and checked on B; A on B and B on A
+are two pairs. *Honest pair*: both sides run the released model. *Fraud arm*: one side runs something
+cheaper. *Golden reference*: nonces computed on a trusted host and committed to the repository, against
+which any host can be checked.
+
+## Before the experiments
+
+- The weights are public on Hugging Face at a fixed revision.
+- The model runs in the vLLM version of the current MLNode image (`VLLM_BASE_IMAGE` in
+  `mlnode/packages/api/Dockerfile`). If it needs a newer vLLM or new model code, that is engine work and
+  comes first.
+- The model fits the GPU profiles hosts have, with the context length it is meant to be served with.
+- The idea has been raised in a GitHub Discussion ([`CONTRIBUTING.md`](https://github.com/gonka-ai/gonka/blob/main/CONTRIBUTING.md)). Activation is a
+  governance decision; the experiments are its evidence.
+
+No single team has to run everything. Past releases combined campaigns of several teams and credited them
+in the pull request.
+
+## What a release sets
+
+| Artifact | Where | From |
+|---|---|---|
+| Model id, repository, pinned revision | `Model.id`, `hf_repo`, `hf_commit` | E1 |
+| Consensus arguments | `Model.model_args`; `additional_args` of the golden reference | E1, E2 |
+| Seeded-sampling check: `flip_rate`, `end_gap_limit` | devshard v6.1 takes them per model from the operator's `DEVSHARD_TAPE_MODELS`, then from the model record on chain (`tape_flip_rate`, `tape_end_gap_limit`, added by gonka-ai/gonka#2408), then from its built-in table | E7, E8 |
+| Threshold of the earlier log-probability comparison | `Model.validation_threshold` | E7, E8 |
+| PoC parameters: `seq_len` 256, `decode_steps` 256, τ as `stat_test.dist_threshold`, `p_mismatch` | the decode block of `PoCModelConfig.schemes` | E5, E6 |
+| Coefficient bounds and relative difficulty | `DynamicCoefficientModelConfig`: `coeff_min`, `coeff_max`, `relative_difficulty`; `target_share_bps` is a governance choice | E11 |
+| First epoch with penalties | `PoCModelConfig.penalty_start_epoch` | release schedule |
+| Node config per GPU profile | `deploy/join/node-config--.json` | E1, E3, E4 |
+| MLNode image, by digest | `deploy/join/docker-compose.mlnode.yml` | E10 |
+| Golden reference | `mlnode/packages/benchmarks/scripts/poc_validation/artifacts/-decode.json` | E10 |
+| Evidence | `docs/release-candidate-gpu-profile.md` and the pull request description | all |
+| Host instructions | a bootstrap page on this site, like [DeepSeek V4 Flash bootstrap](../host/deepseek-bootstrap.md) | E1 |
+
+`Model.units_of_compute_per_token`, `v_ram`, `throughput_per_nonce` and `context_window` are set with the
+release manager; MiniMax M2.7 was registered with 10000, 320 and 5000.
+
+Code to copy from: the model record and its PoC block in `inference-chain/app/upgrades/v0_2_13/upgrades.go`
+(`minimaxGovernanceModel`, `minimaxPoCModelConfig`); the decode parameters of the three current models in
+`v0_2_17/poc_decode.go` on `upgrade-v0.2.17` (`decodePoCTemplates`).
+
+## Hardware
+
+- Every GPU profile that will be advertised to hosts. Past releases covered 1× B300, 2× B200, 2× H200 and
+  4× H100.
+- The four classes the coefficients are derived from, eight GPUs each: H100, H200, B200, B300.
+- For honest comparisons at least two GPU families and two servers of one family.
+- One host trusted to be honest, to compute the golden reference.
+
+## Experiments
+
+### E0. PoC attaches to the model
+
+Why: the proof is only worth something if it runs through the whole model. On a new architecture the
+plugin may find no layers to reflect or no routers to seed, and PoC still returns artifacts.
+
+How: start the model with `--worker-extension-cls gonka_poc.worker.PoCWorkerExtension` and read the
+plugin's line in the log, `PoC native attach: N layers, ..., M MoE routers seeded`.
+
+Gate: N is the number of decoder layers and M the number of MoE layers of the model; a model whose
+routers choose experts by token id is rejected by the plugin until it is added to its list on purpose.
+The host validates its own nonces with no mismatch; with another block hash the trajectories differ.
+
+### E1. Startup settings per GPU profile
+
+Why: hosts need settings that start and serve on their hardware, and the chain needs the arguments common
+to all of them.
+
+How: for each profile find tensor parallelism, GPU memory share, `--max-model-len`,
+`--max-num-batched-tokens`, `--max-num-seqs`, KV cache dtype and the model's tokenizer, tool and reasoning
+parsers. Pin the revision.
+
+Record: the full argument list, driver and CUDA versions, cold start time, the number of instances MLNode
+starts on the server. Gate: every profile starts within the cold start allowance (3600 s so far).
+
+### E2. Functional checks
+
+Why: the consensus arguments are frozen at activation; a broken template or parser cannot be fixed by a
+host.
+
+How, on every profile through MLNode: chat with the model's own template, tool calling, reasoning returned
+in `message.reasoning`, reasoning switched off, structured output with a JSON schema, a request at the full
+context length, streamed and non-streamed responses.
+
+Gate: all pass on every profile with the same consensus arguments.
+
+### E3. Serving capacity and soak
+
+Why: a profile that drops requests under load loses its host reward and the network a response.
+
+How: output tokens per second at several concurrencies and on a load with long shared prefixes; one
+request at the full context; long prompts under concurrency. Calibrate `--max-num-seqs`. If speculative
+decoding is considered, compare it off and on against the expected traffic and record the KV capacity it
+costs.
+
+Gate: no lost request, no GPU error, out-of-memory or engine restart during the soak.
+
+### E4. PoC throughput
+
+Why: it sets the PoC batch of every profile and is the input of the coefficient.
+
+How: nonces per minute over PoC batches up to what the KV cache holds, after a warm-up, per vLLM instance
+and with all instances of a server running at once. The script reads the PoC parameters from a reference,
+so compute a first reference on one host with the command of E10 before measuring. The decode option of
+the scripts is on `upgrade-v0.2.17`.
+
+```text
+python3 mlnode/packages/benchmarks/scripts/poc_validation/validate.py \
+  --mlnode-url http://:8080 --model  --scheme decode \
+  --reference  --skip-validate --batch-size 
+```
+
+Record: the table per profile and the rate per 8 GPUs of each class. Gate: the batch chosen for the node
+config completes on every profile.
+
+### E5. PoC, honest margins
+
+Why: this chooses τ. Two honest hosts on different GPUs disagree on some steps because of rounding; τ has
+to cover that.
+
+How: compute a reference on one GPU family (the `make_artifact.py` command of E10) and validate it on
+another, for every directed pair of families and for two servers of one family, 200 nonces per pair at
+least. The response lists for every nonce the number of disagreeing steps and the largest margin.
+
+```text
+python3 mlnode/packages/benchmarks/scripts/poc_validation/validate.py \
+  --mlnode-url http://:8080 --model  --scheme decode \
+  --reference  --threshold  --skip-throughput
+```
+
+Record: the share of steps that disagree, the largest margin per nonce (median, p90, maximum), and the
+number of mismatching nonces out of 200 at each candidate τ. Gate: at the chosen τ every honest pair is far
+below 31 mismatches of 200, the count at which the test reports fraud (`p_mismatch` 0.1, significance
+0.01). τ so far: 0.0395 MiniMax M2.7, 0.027 DeepSeek-V4-Flash, 0.017 GLM-5.3-Flash.
+
+### E6. PoC, fraud arms
+
+Why: this checks that the chosen τ still catches a cheaper substitute.
+
+How: validate against the honest model nonces computed with another quantization of the same checkpoint,
+with a different model, with trajectories in which points are replaced, and with trajectories produced
+without the full computation. Measure how much faster each cheaper variant computes nonces: it is the size
+of the incentive.
+
+Gate: every arm is reported as fraud at the chosen τ on every validating GPU family. An arm that is not
+separable is named in the evidence with the decision taken for it: allowed as a variant of the model (then
+E11 uses the fastest allowed variant per class) or left to a separate policy.
+
+### E7. Inference validation, honest side
+
+Why: this chooses `flip_rate` and confirms `end_gap_limit` for the seeded-sampling check, and
+`validation_threshold` for the earlier comparison. All three read the same replay.
+
+How: count flips on the honest model. Serve requests with a pinned seed on each GPU family and replay
+every answer on every family, the source included. A position is a flip when the answer's token is not the
+winner of log-probability plus noise among the candidates the replay returns; the measure is flips over
+positions. For the end of the answer, take answers that end with their real end token and record how far
+that token is behind the winner of its position. Cover temperatures 0 to 1, top-p and top-k, a frequency
+penalty, `json_object`, tool calls, stop strings, reasoning off, long answers and long prompts.
+
+devshard computes these numbers from a stored answer and its replay (`TapeOfReplay` in
+`common/validation/tape.go`) and writes them as `steps`, `count`, `end` and `end_gap` in its
+`tape validation` log line; a model that has no share yet gets a provisional one in
+`DEVSHARD_TAPE_MODELS='{"":{"flip_rate":0.05}}'`. The comparison alone runs without devshard:
+
+```text
+python3 mlnode/packages/benchmarks/scripts/inference_validation/inference.py \
+  --exp-name  --url http://: --n-prompts 1000
+python3 mlnode/packages/benchmarks/scripts/inference_validation/validation.py \
+  --inference-artifact /inference_results.jsonl --validation-url http://:
+```
+
+Record: per directed pair the share of flips; the gap of real end tokens; the similarity of the comparison,
+its minimum and its dependence on output length
+(`mlnode/packages/benchmarks/scripts/analysis/inference_length_vs_distance.py`).
+
+Gate: `flip_rate` is the largest honest share measured plus two points of margin, and at that value about
+one honest answer in a hundred is rejected or fewer. So far: 0.08 DeepSeek-V4-Flash (honest 3.4–6.0 %),
+0.08 MiniMax M2.7 (1.7–4.6 %), 0.09 GLM-5.3-Flash. Real end tokens sit far inside `end_gap_limit`, 10
+logits so far (honest end tokens were at most 0.10 behind). `validation_threshold` is strictly below every
+honest pair with a margin; so far 0.94 Qwen, 0.90 Kimi K2.6, 0.922 MiniMax M2.7.
+
+### E8. Inference validation, fraud side
+
+Why: this checks that the values of E7 separate fraud from honest.
+
+How: the same two counts on fraud, validated on the honest model.
+
+- Flips: answers sampled under another seed or without one, and answers of a pruned or more heavily
+  quantized checkpoint.
+- End of the answer: answers cut short, with the end token forced at the cut. Its gap is compared with the
+  gap of the real end tokens of E7.
+
+Record: per arm the share of flips and the share of answers rejected; the gap of forced end tokens and the
+share of cut answers rejected. For scale, DeepSeek-V4-Flash at 0.08: another seed is 20 % off the winner
+and about three answers in four are rejected; a checkpoint with half the experts pruned is 18 % off and
+four in five are rejected. Forced end tokens were 9 to 48 logits behind where real ones were at most 0.10.
+
+Gate: at the values of E7 each arm is rejected often enough to be unprofitable, or is named in the evidence
+as not caught. Very short answers are not caught by construction.
+
+### E9. Isolation and lifecycle
+
+Why: PoC and chat share one engine, and a host switches between them every epoch.
+
+How, on the final image: inference, PoC, stop, inference, twice in a row; a PoC round under chat load; a
+chat request sharing a prefix with an earlier one right after a PoC round; validation while chat is being
+served; several instances on one server under simultaneous load; a restart of MLNode.
+
+Gate: every request after PoC returns 200, nonces computed under load validate, no GPU error,
+out-of-memory or engine restart.
+
+### E10. Golden reference and the final image
+
+Why: the reference is what hosts and reviewers check an installation against.
+
+How: on the trusted host compute the reference with the chosen τ, then check the published image against
+it on every advertised profile (`skills/mlnode-validate`).
+
+```text
+python3 mlnode/packages/benchmarks/scripts/poc_validation/make_artifact.py \
+  --mlnode-url http://:8080 --model  --scheme decode \
+  --num-nonces 200 --dist-threshold  --out artifacts/-decode.json
+python3 mlnode/packages/benchmarks/scripts/poc_validation/validate.py \
+  --mlnode-url http://:8080 --model  --scheme decode
+```
+
+Gate: PASS on every profile; the image digest in the compose file is the one that was tested.
+
+### E11. Coefficients
+
+Why: without a coefficient, hosts would all move to the model that yields most nonces per GPU.
+
+How: from E4 take nonces per minute per 8 GPUs of H100, H200, B200 and B300, for the fastest allowed
+variant on each class, and apply the formulas of `proposals/multi-model-poc/dynamic-coeff-init.md`: the
+parity coefficient against the base model per class, `coeff_min` and `coeff_max` 5 % outside the extreme
+parities, `relative_difficulty` as the throughput ratio on 8× H100.
+
+Record: the measurement table and the three derived values.
+
+### E12. Network rehearsal
+
+Why: it is the only test of the chain side together with the hosts.
+
+How, on a test network with the model registered: hosts on the old and on the new image through a full
+epoch, PoC and confirmation PoC, inference validation between them, a host switching to the model, and the
+tests of the upgrade handler.
+
+Gate: no honest host loses weight or is reported during the rehearsal.
+
+## Order
+
+E0 to E3 decide whether the model is worth the rest and fix the consensus arguments; nothing after them is
+valid if those arguments change. E4 to E6 and E7 to E8 can run in parallel on the same servers. E9 and E10
+need the final image, E11 needs E4 on all four classes, E12 needs everything.
+
+A change of the vLLM fork, of the plugin or of the consensus arguments after E5 repeats E5, E7 and E10 at
+the least: the thresholds describe one build.
+
+## What the pull requests carry
+
+- MLNode side, to `main`: node configs, compose file with the image digest, the golden reference and the
+  evidence document. The description lists what the pull request carries, the startup settings, the table
+  of hardware profiles and the verification results; `docs/release-candidate-gpu-profile.md` is the
+  evidence of a past release in the expected form.
+- Chain side, to the upgrade branch: the model record, its `PoCModelConfig`, the coefficient configuration
+  and the handler tests, with every activation candidate stated once together with the experiment it comes
+  from.
+
+Running a model on a new class of hardware is a separate task, described in
+[Integrating a new accelerator](hardware-integration.md).
+
+---
+
 ## Technical Integration Guide: Exchange & Bridge Widget
 
 > **Bridge temporarily unavailable**
@@ -22222,7 +22892,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-14 08:27 UTC
+2026-12-15 06:01 UTC
 
 ---
 
@@ -22288,7 +22958,7 @@ curl -s "https://node3.gonka.ai/chain-api/cosmwasm/wasm/v1/contract/gonka15ggwj9
 
 **Address:** [`gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33`](https://gonka.gg/address/gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33)
 
-Current balance: 9,186,916 GNK
+Current balance: 9,225,116 GNK
 
 The Gov Module authority is the only address permitted to execute `MsgCommunityPoolSpend` transfers from the Community Pool. When a governance proposal passes, this address signs and sends the requested funds to the specified recipient.
 
@@ -32082,14 +32752,14 @@ HardCore Arena позволит протестировать модель на �
 
 ## Overview
 
-122Total Proposals
+123Total Proposals
 82Passed (67%)
 39Rejected (32%)
 1Failed (1%)
 
 Funding / Grants53
 Governance Parameters37
-Software Upgrade20
+Software Upgrade21
 Other7
 GRC / Restitution3
 Models / IBC2
@@ -32099,7 +32769,20 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
 
 ## 2026-Q4
 
-*14 proposals*
+*15 proposals*
+
+  
+    #124 – Upgrade Proposal: v0.2.17
+    
+    Voting
+  
+  
+    Submitted 2026-12-15
+    Voting ends 2026-12-17
+  
+  Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…
+  Yes 100.0% (1,663) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✗ Turnout 0.1% (1,663 / 1,125,655) · Quorum 25% (281,413)
 
   
     #123 – Approve devshard v6.1 alongside v6
@@ -32992,6 +33675,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   We're ICG - AI Influencer Lab, a team that builds and scales hyper-realistic AI avatars on Instagram, TikTok, and YouTube as full ambassadors across verticals. We manage 160+ accounts in AI, finance, …
   Yes 71.1% (496,683) · No 0.0% (0) · Veto 0.0% (0) · Abstain 28.9% (201,560)$45,000 · Community Sale
   report12026-07-21
+  report22026-12-15
 
   
     #48 – Lower Direct Participation Threshold to 10%
@@ -33521,7 +34205,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-122 proposals across 6 quarters. Last updated: 2026-12-15 04:21 UTC
+123 proposals across 6 quarters. Last updated: 2026-12-15 12:02 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -45434,6 +46118,7 @@ $54,075 USDT · Bounty Reward
   We're ICG - AI Influencer Lab, a team that builds and scales hyper-realistic AI avatars on Instagram, TikTok, and YouTube as full ambassadors across verticals. We manage 160+ accounts in AI, finance, …
   Yes 71.1% (496,683) · No 0.0% (0) · Veto 0.0% (0) · Abstain 28.9% (201,560)$45,000 · Community Sale
   report12026-07-21
+  report22026-12-15
 
   
     #48 – Lower Direct Participation Threshold to 10%
@@ -62468,6 +63153,132 @@ Instagram растёт ниже плана — параллельно запус
 ## Что дальше
 
 Усиливаем Gonka 3, докатываем параллельные аккаунты там, где рост ниже плана, и смотрим на первые цифры AI 5 с новой внешностью. Через 2 недели вернёмся с новым апдейтом.
+
+---
+
+## ICG × Gonka: отчёт по пропозалу #49
+
+# ICG × Gonka: отчёт по пропозалу #49
+
+**Дата публикации:** 2026-12-15
+
+---
+
+Отчёт о проделанной работе по пропозалу #49 «Gonka Media Dominance in Tech/AI with 5 AI Influencers». Сравниваем с текстом оффера в Notion, на который ссылается пропозал. Срез данных: 11.12.2026, публикации посчитаны на 13.12.2026.
+
+Коротко. По объёму контента план перевыполнен в 1,8 раза (181%), по подписчикам нижняя граница прогноза пройдена. Интеграций Gonka выпустили 180, маркетинг-комитет ожидает 540 за весь срок*. Два теста воронки дали брокерам Gonka 9,5 тыс. переходов, 1,7 тыс. новых пользователей и почти 12 млрд потреблённых токенов (воронки, тексты, трафик и маркетинг не входили в пропозал, но были сделаны). Не сделали: Gonka в био, сообщество в Skool/Discord и интеграции с первого месяца. Подробно ниже.
+
+* Разночтение идёт из самого оффера. В нём стоит 180 интеграций в месяц, но не сказано, с какого месяца. На АМА 29.04 мы называли меньший объём и старт после раскачки аккаунтов.
+
+## 1. Заявлено и сделано
+
+Срок
+- План: 3 месяца запуска и управления.
+- Факт: работаем с конца мая 2026 по сей день, 6,5 месяца. Оплачены 3. Раскачка аккаунтов заняла 4,5 месяца вместо 3 из-за перезапусков (подробнее в разделе 4). Лишние месяцы за наш счёт.
+
+Аватары
+- План: 5 уникальных ИИ-инфлюенсеров в нишах AI / Tech / Innovation в Instagram, TikTok, YouTube.
+- Факт: 5 аватаров на трёх площадках. Маркетинг-комитет Gonka подтвердил аккаунты, географию аудитории (США и ЕС в топе) и её профиль: вайбкодеры, разработчики, ИИ-энтузиасты.
+
+Публикации (один ролик в одной соцсети на одном аккаунте)
+- План: 720 в месяц, 2 160 за 3 месяца.
+- Факт: 3 899 на 13.12, это 181% плана. Уникальных роликов 1 021 на 16.10 при плане 720.
+- Из них 797 роликов на старых аккаунтах, которые мы сохранили при перезапусках. Ссылки на них есть в план-факте (раздел 6).
+
+Интеграции Gonka
+- План: 180 в месяц. В тексте #49 не сказано, с какого месяца. На АМА 29.04 мы проговорили, что коммерческие интеграции начинаются, когда аккаунты подрастут, а до этого аккаунты набирают аудиторию (запись АМА, 50:56).
+- Факт: аккаунты были готовы в сентябре. За первый месяц интеграций выпустили 180: 136 за 18 дней (10–28.09, два рана с брокерами Dahl и GonkaRouter) и ещё 44 на тех же брокеров следом.
+- Расхождение с комитетом: комитет читает #49 как 180 × 3 = 540 за весь срок. По тексту это так. По логике процесса, которую мы объясняли на АМА и в координационном чате, интеграции на неготовых аккаунтах не имели смысла и убьют аккаунт. Как закрываем разницу, написано в разделе 5 и в пропозале фазы 2.
+
+Подписчики и охват
+- План (прогноз): 50–200 тыс. подписчиков к 3-му месяцу, охват 20–35 млн за 3 месяца.
+- Факт на 11.12: 69 811 подписчиков на пяти аватарах, 24,3 млн просмотров за всё время, 5,0 млн за последние 30 дней, +13,2 тыс. подписчиков за последние 30 дней. Нижняя граница прогноза пройдена, но позже срока: к концу 3-го месяца было существенно меньше из-за перезапусков.
+
+Амбассадорство
+- План: Gonka в био всех пяти аватаров, обзоры апдейтов.
+- Факт: не сделано. Ждали лендинг и новостную повестку Gonka, чтобы было куда вести и о чём рассказывать. Gonka звучала в интеграциях: у GonkaRouter в названии продукта, в сценариях второго рана по просьбе кор-тима. В фазе 2 «Gonka ambassador» ставим в био с первого дня - так как запускается полноценный новый лендинг.
+
+DM-воронка
+- План: ManyChat (комментарий → ссылка в DM), сбор аудитории в Skool или Discord.
+- Факт: Chatplace.io настроен, кодовое слово в комментариях работало во всех интеграциях. Skool/Discord не строили: тесты показали, что вести трафик сразу на точку входа брокера с понятным оффером эффективнее, чем через промежуточное сообщество. Результат этой воронки в разделе 2.
+
+Что входило в пакет
+- Трендвотчинг, сценарии, продакшн, публикация: сделано, в объёме выше плана.
+- Тесты воронок, сценарии интеграций, сбор данных у брокеров, отчёты по ранам и в целом маркетинг и реальный value в деньгах для Гонки - подтверждение что актив приносит результат, а не только просмотры. Все это сделано дополнительно, хотя в #49 не входило. На АМА мы говорили, что маркетинговые гипотезы и точки входа даёт сторона Gonka (АМА, 32:02 и 32:26). Лендинга и воронки у Gonka не появилось, поэтому сделали сами.
+
+## 2. Что это дало Gonka
+
+Два тестовых рана, 10–28.09, брокеры Dahl и GonkaRouter, трафик размечен UTM, данные от самих брокеров.
+
+Ран 1, Dahl, 10–17.09, 1 сценарий, 15 публикаций
+- 1 392 уникальных посетителя, 146 API-пользователей (10,5%), 28% недельного трафика Dahl.
+
+Ран 2, Dahl + GonkaRouter, 18–28.09, 11 сценариев, 121 публикация
+- 474 333 просмотра: TikTok 256 820, Instagram 110 322, YouTube 107 191.
+- GonkaRouter: 7 111 посетителей, 1 478 регистраций (20,8%), 449 API-пользователей, 1,14 млрд токенов за дни кампании.
+- Dahl: 1 004 просмотра страницы, 53 новых аккаунта.
+
+Итого за 18 дней
+- 9 507 целевых переходов к брокерам.
+- 1 677 новых пользователей (регистрации, аккаунты и гостевые ключи).
+- 595+ API-пользователей.
+- До 20,8% конверсии из перехода в регистрацию.
+
+Что было дальше с этими пользователями
+- По оценке маркетинг-комитета, GonkaRouter за октябрь–ноябрь получил в рамках кампании 2 380 регистраций, более 660 пользователей использовали API, 247,5 тыс. API-запросов и 11,98 млрд потреблённых токенов.
+- Это главный результат: 1,14 млрд токенов во время кампании выросли почти до 12 млрд за следующий месяц. Пришедшие люди не забрали бесплатные токены и ушли, а продолжают пользоваться инференсом.
+
+Что поняли (пригодится всему маркетингу Gonka)
+- Воронка важна не меньше ролика: простая регистрация у GonkaRouter дала в 11 раз больше регистраций на просмотр, чем у Dahl (0,58% против 0,05%).
+- Работает конкретная выгода в первых секундах, а не громкий хук. Из 11 сценариев 2 явных победителя и 1 середняк, это нормальная доля для перформанса.
+- Подача «кто-то сделал X бесплатным» расходится лучше рекламы.
+- Объём даёт TikTok: 54% просмотров интеграций.
+- Победители найдены, их можно масштабировать на все аккаунты.
+
+## 3. Статистика по пяти аватарам
+
+На 11.12.2026, данные дашбордов TrendWatch. Подписчики суммарно по трём сетям, просмотры за всё время работы аккаунта.
+- GONKA #1: 18 080 подписчиков, 6,3 млн просмотров.
+- GONKA #2: 5 327 подписчиков, 3,3 млн просмотров.
+- GONKA #3: 19 716 подписчиков, 10,7 млн просмотров.
+- GONKA #4: 26 611 подписчиков, 3,8 млн просмотров.
+- GONKA #5: 77 подписчиков, 110 тыс. просмотров. Перезапущен в октябре после слабой первой версии; до 1 000 подписчиков доводим в фазе 2.
+- Итого: 69 811 подписчиков, 24,3 млн просмотров; за последние 30 дней 5,0 млн просмотров и +13,2 тыс. подписчиков.
+
+Ссылки на действующие профили публично не даём: это защита аккаунтов. Доступ к аккаунтам и дашбордам есть у маркетинг-комитета, кор-тима и представителей Bitfury, комитет сверил данные и подтвердил их в своём отчёте.
+
+## 4. Что пошло не по плану
+
+- Перезапуски. 68 аккаунтов запущено за время работы, у 56 выходили ролики, 21 архивный аккаунт с роликами сохранён. На каждого аватара параллельно работали 2–3 аккаунта в одной сети, чтобы быстрее найти связку образа, монтажа и контента. Из-за этого раскачка заняла 4,5 месяца вместо 3.
+- Интеграции начались на 4,5-м месяце, а не на 3-м. Поэтому на данный момент мы имеем только первые 180 интеграций.
+- Отчитывались редко. Работали в координационном чате по маркетингу (кор-тим, Bitfury, маркетинг-комитет), а в общий чат пришли с отчётом только в ноябре. Это наша ошибка. В следующем пропозале переходим на отчёт раз в 2 недели.
+- Gonka в био и Skool/Discord не сделали, причины в разделе 1.
+
+## 5. Ответ на оценку маркетинг-комитета
+
+1. GONKA #5 довести до 1 000 подписчиков. Согласны, не успели, делаем в фазе 2 как обязательство. При этом минимальный порог по сумме пяти аватаров пройден: 69,8 тыс. подписчиков при 50 тыс.
+2. Стремиться к середине прогноза 50–200 тыс. Сейчас 69,8 тыс. и +13 тыс. в месяц, идём в ту сторону.
+3. 180 интеграций в месяц = 540 за срок. По тексту верно, по процессу интеграции начались после раскачки. Технически мы эту разницу делать не должны: она идёт из расхождения между АМА и текстом оффера, а по нашей схеме работы такой объём на неготовых аккаунтах невозможен. Но идём навстречу: берём обязательство выпустить 360 интеграций в фазе 2 с нашей собственной фермы, сверх плана пяти аватаров и без оплаты. Этот вариант мы обсуждали с маркетинг-комитетом. Если фаза 2 не пройдёт голосование, обсудим с сообществом отдельный порядок.
+4. Не переносить обязательства в следующий пропозал. Понимаем позицию, предложение выше и есть наше встречное предложение.
+5. Усилить brand awareness, позиционирование и use cases Gonka. В фазе 2 Gonka называется в каждой интеграции голосом ведущего и в описании, не меньше половины интеграций показывают конкретное применение.
+6. Расширить круг брокеров на прозрачных условиях. В фазу 2 берём брокеров, у которых Gonka видна на странице входа и которые отдают данные по UTM в течение 7 дней после рана.
+7. Case study по кампаниям. Делаем по итогам фазы 2: сроки, стоимость, ресурсы, форматы, трафик, конверсии.
+8. Не перегружать аккаунты рекламой. Согласны, в фазе 2 не меньше половины публикаций остаётся нативным контентом, между ранами держим паузы.
+
+## 6. Ссылки для проверки
+
+- Пропозал #49: https://gonka.gg/network/proposals/49
+- Исходный оффер в Notion: https://app.notion.com/p/Gonka-AI-AI-Influencer-Lab-Proposal-3514ff1f5a9a81faae76efbeb153cbe2
+- Расшифровка АМА 29.04.2026 (скачать и открыть): https://drive.google.com/file/d/1GIyefyNEriUuGH74RZ0lMjlU6ZhlEjJa/view
+- Первый отчёт в чате сообщества: https://t.me/GonkaAI_ru/61212
+- План-факт со списком старых аккаунтов (скачать и открыть): https://drive.google.com/file/d/1F4DppzG5YMoxldPY4C20aDYZtG0kqaoW/view
+- Сценарии рана 1: https://docs.google.com/document/d/1wWT19EWgP4BuNW8ZPx373mmC57HW_4MAsvPCn5AaxPs/edit
+- Сценарии рана 2: https://docs.google.com/document/d/1fblcSGa7E72d79NAql_jPvJkHhgk7a-r8iYp4O-5gxY/edit
+- Отчёт по рану 1 (скачать и открыть): https://drive.google.com/file/d/1RtEp5CUqiM0nFb8qI7L-jO_q8YL4Zvoi/view
+- Отчёт по рану 2 с разбором сценариев (скачать и открыть): https://drive.google.com/file/d/1WK2l8pyfCZYPJnH5D_IQD-ioAQ10WnTK/view
+- Оценка маркетинг-комитета: https://docs.google.com/document/d/1FawT8pw4n2dx0peoziWXb8U7sChXuMJ7_EKGxGD-9z8/edit?usp=sharing
+
+Контакты: Егор (@egor_donde), Андрей (@AndreyShpa).
 
 ---
 
@@ -82822,19 +83633,32 @@ Contract Details
 
 ## 2026-Q4 Summary
 
-14Total Proposals
-10Passed (71%)
-4Rejected (29%)
+15Total Proposals
+10Passed (67%)
+4Rejected (27%)
 
 Funding / Grants9
 Other3
+Software Upgrade2
 Governance Parameters1
-Software Upgrade1
 
 +$1,750,000 · Community Sale (inflow) · 85,000 GNK · $10,000 · Community Pool · $1,638,925 · Community Sale · 217,896 GNK · Gov Module
 
 2026-Q4
-14 proposals
+15 proposals
+
+  
+    #124 – Upgrade Proposal: v0.2.17
+    
+    Voting
+  
+  
+    Submitted 2026-12-15
+    Voting ends 2026-12-17
+  
+  Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…
+  Yes 100.0% (1,663) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✗ Turnout 0.1% (1,663 / 1,125,655) · Quorum 25% (281,413)
 
   
     #123 – Approve devshard v6.1 alongside v6
@@ -85771,6 +86595,98 @@ Contract Details
       "name": "v6.1",
       "binary": "https://github.com/gonka-ai/gonka/releases/download/devshard%2Fv6.1.0/devshardd.zip",
       "sha256": "d1bf9646d4dd2cec696eafd769adbe74de4e1a67da05dd9023a163004efeab4f"
+    }
+  }
+]
+```
+
+---
+
+## #124 – Upgrade Proposal: v0.2.17
+
+# #124 – Upgrade Proposal: v0.2.17
+
+Voting
+
+**Proposal ID:** `124`
+
+**Type:** Software Upgrade
+
+**Submit:** 2026-12-15 09:25 UTC
+
+**Voting:** 2026-12-15 09:28 UTC → 2026-12-17 09:28 UTC
+
+**Proposer:** [`gonka18vmr86x9pjmldpckswsfc6lpvapm6u7zm47cn2`](https://gonka.gg/address/gonka18vmr86x9pjmldpckswsfc6lpvapm6u7zm47cn2){:target="_blank"}
+
+**Metadata:** [https://github.com/gonka-ai/gonka/blob/aa9093efd129af54ac4b0e5af9119c31ce46e833/proposals/governance-artifacts/update-v0.2.17/README.md](https://github.com/gonka-ai/gonka/blob/aa9093efd129af54ac4b0e5af9119c31ce46e833/proposals/governance-artifacts/update-v0.2.17/README.md)
+
+[View on gonka.gg](https://gonka.gg/network/proposals/124){:target="_blank"}
+
+Upgrade Proposal: v0.2.17
+
+The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with a 256-token prompt followed by 256 decode steps. The results do not affect reward weights. Regular PoC continues to measure prompt processing (prefill). Switching regular PoC to decode requires a separate governance vote.
+
+PoC validation. Only validators with voting power for a model in the stage snapshot can vote on participants' PoC results for that model. Each message can contain up to 128 votes. Each participant can report up to 256 ML node entries with positive weight per model.
+
+PoC nonces. The API numbers nonces separately for each model so that work on one model no longer creates gaps in another model's sequence.
+
+Fees. Contract and IBC transactions require at least 1,000 ngonka per gas. Each group has a separate limit of 10,000,000 gas per transaction and per block. IBC relayers must meet the new minimum gas price before the upgrade to avoid rejected transactions.
+
+Registration. New participants must use a funded account and pay a one-time surcharge of 500,000 gas.
+
+BLS key generation. Each dealer must provide a proof of knowledge for every commitment. Verifiers reject zero shares, and one faulty dealer can no longer invalidate a verifier's complaints about other dealers. These are partial fixes from the ongoing BLS audit. Further changes are expected in later upgrades.
+
+Bridge transfers. Inbound transfers require approval from a majority of the remaining voting weight, with a minimum of one third of the epoch's starting weight. The upgrade voids untrusted records and rechecks pending transfers. Incident token distribution and bounty payments require separate votes.
+
+Security. The upgrade includes the fixes from v0.2.16-post4 and v0.2.16-post5 and the December 2026 security updates for CometBFT, the Cosmos SDK and CosmWasm.
+
+The description:  (sha256 e94fad44a775ae088e41ff55747c8f1eb11713b5811f4198cd4ea910e8423664)
+
+---
+
+## Final Tally
+
+  
+    
+    
+    
+    
+  
+  
+    Yes 100.0% (1,663)
+    No 0.0% (0)
+    Veto 0.0% (0)
+    Abstain 0.0% (0)
+    Total 1,663 votes
+    ✗ Turnout 0.1% (1,663 / 1,125,655) · Quorum 25% (281,413)
+  
+
+Voters
+
+VoterVote
+
+gonka1p2lhgn…k6h26mYes 100.0%
+
+---
+## Messages
+
+| # | Type |
+| :- | :--- |
+| 1 | `/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade` |
+
+Contract Details
+
+```json
+[
+  {
+    "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+    "authority": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+    "plan": {
+      "name": "v0.2.17",
+      "time": "0001-01-01T00:00:00Z",
+      "height": "7585000",
+      "info": "{\n    \"binaries\": {\n        \"linux/amd64\": \"https://github.com/gonka-ai/gonka/releases/download/release%2Fv0.2.17/inferenced-amd64.zip?checksum=sha256:72d353f643c2c0638bc5fd367d9149802b979aca88f4029a3fb5279412fcf3ff\"\n    },\n    \"api_binaries\": {\n        \"linux/amd64\": \"https://github.com/gonka-ai/gonka/releases/download/release%2Fv0.2.17/decentralized-api-amd64.zip?checksum=sha256:cde958ee564c0cce3ec5f3ca113896575589e8ea862a54c80a87a1d037001a78\"\n    }\n}",
+      "upgraded_client_state": null
     }
   }
 ]
