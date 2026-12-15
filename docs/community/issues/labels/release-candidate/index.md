@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: release-candidate
 
 Issues with label **release-candidate**. Total: **12**.
-Updated: `2026-12-14 08:07 UTC`.
+Updated: `2026-12-15 05:24 UTC`.
 
 [← All Issues](../../index.md)
 

@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261215052424_bb0a086d",
+    "timestamp": "2026-12-15T05:24:24.303212+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2438 — mlnode: after `systemctl daemon-reload` on the host the running container loses the GPU; the next vLLM start fails with HTTP 500 while /health stays healthy",
+      "url": "/community/issues/02438-mlnode-after-systemctl-daemon-reload-on-the-host-the-running/",
+      "file": "02438-mlnode-after-systemctl-daemon-reload-on-the-host-the-running.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    mlnode: after `systemctl daemon-reload` on the host the running container loses the GPU; the next vLLM start fails with HTTP 500 while /health stays healthy\n    <span class=\"issues-number\">#2438</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-14 11:17 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span"
+    },
+    "ai_description": "New issue #2438 reports a tricky bug: running systemctl daemon-reload on the host causes the mlnode container to lose GPU access, and subsequent vLLM startups return HTTP 500 while the health endpoint misleadingly reports healthy. This is a serious reliability concern for inference workloads, so if you've hit similar failures after host updates, please weigh in on the thread."
+  },
+  {
+    "id": "evt_20261215052424_99677075",
+    "timestamp": "2026-12-15T05:24:24.303241+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2439 — chain CLI: `register-bridge-key-link` reads a `0x`-prefixed Ethereum signature as base64, so the tx is rejected with \"eth_signature must be 65 bytes\"",
+      "url": "/community/issues/02439-chain-cli-register-bridge-key-link-reads-a-0x-prefixed-ether/",
+      "file": "02439-chain-cli-register-bridge-key-link-reads-a-0x-prefixed-ether.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    chain CLI: `register-bridge-key-link` reads a `0x`-prefixed Ethereum signature as base64, so the tx is rejected with \"eth_signature must be 65 bytes\"\n    <span class=\"issues-number\">#2439</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-14 12:09 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class="
+    },
+    "ai_description": "New issue #2439 reports that the register-bridge-key-link CLI command misinterprets a standard 0x-prefixed Ethereum signature as base64, causing transactions to fail with a \"eth_signature must be 65 bytes\" error. This is an important usability bug for anyone bridging assets, as it blocks a core workflow and likely needs a quick fix to properly detect hex-encoded signatures."
+  },
+  {
     "id": "evt_20261213030606_9a92cfc5",
     "timestamp": "2026-12-13T03:06:06.397402+00:00",
     "section": "issues",
@@ -8257,37 +8289,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] vLLM 0.15.1\n    <span class=\"issues-number\">#939</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-03-24 00:18 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div cl"
     },
     "ai_description": "A new P0 priority issue has been filed for the vLLM 0.15.1 upgrade, and it is already closed with three comments on record. This signals that the team acted quickly to address a critical compatibility or performance concern, which matters for keeping the inference stack stable. Keep an eye on the discussion thread for details on the resolution."
-  },
-  {
-    "id": "evt_20261022192049_622706fc",
-    "timestamp": "2026-10-22T19:20:49.447332+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#942 — Intra-epoch fast circuit breaker for degraded executor nodes (miss rate + cooldown/probe recovery)",
-      "url": "/community/issues/00942-intra-epoch-fast-circuit-breaker-for-degraded-executor-nodes/",
-      "file": "00942-intra-epoch-fast-circuit-breaker-for-degraded-executor-nodes.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Intra-epoch fast circuit breaker for degraded executor nodes (miss rate + cooldown/probe recovery)\n    <span class=\"issues-number\">#942</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/mingles-agent\">@mingles-agent</a> opened 2026-03-24 18:37 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span"
-    },
-    "ai_description": "A new proposal, #942, introduces an intra-epoch fast circuit breaker to automatically sideline degraded executor nodes based on miss rate, with a cooldown and probe-based recovery mechanism. This is a proactive reliability upgrade that aims to keep the network healthy by catching failing nodes quickly without waiting for the next epoch. The issue is already closed, so the community can look forward to more robust execution performance."
-  },
-  {
-    "id": "evt_20261022192049_b4e0edfa",
-    "timestamp": "2026-10-22T19:20:49.447344+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#946 — Nil pointer dereference in /v1/chat/completions — gRPC responses not nil-checked",
-      "url": "/community/issues/00946-nil-pointer-dereference-in-v1chatcompletions-grpc-responses-/",
-      "file": "00946-nil-pointer-dereference-in-v1chatcompletions-grpc-responses-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Nil pointer dereference in /v1/chat/completions — gRPC responses not nil-checked\n    <span class=\"issues-number\">#946</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-03-25 15:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div clas"
-    },
-    "ai_description": "Issue #946 has been closed after reporting a nil pointer dereference in /v1/chat/completions where gRPC responses weren't properly nil-checked, which could cause server crashes. Thanks to @unameisfine for flagging this important stability bug. The fix ensures more reliable inference requests for the whole network."
   }
 ]

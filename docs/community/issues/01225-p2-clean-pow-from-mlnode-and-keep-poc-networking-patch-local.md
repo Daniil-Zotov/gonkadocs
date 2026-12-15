@@ -2,7 +2,7 @@
 title: "#1225 — [P2] Clean PoW from MLNode and keep PoC networking patch local"
 source: https://github.com/gonka-ai/gonka/issues/1225
 issue_number: 1225
-synced_at: 2026-12-14T08:04:01Z
+synced_at: 2026-12-15T05:21:59Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2411 — Bridge confirmations (MsgBridgeExchange) share the user-priced bridge fee group instead of being a network duty"
 source: https://github.com/gonka-ai/gonka/issues/2411
 issue_number: 2411
-synced_at: 2026-12-14T08:02:06Z
+synced_at: 2026-12-15T05:20:28Z
 template: issues-main.html
 ---
 

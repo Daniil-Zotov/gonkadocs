@@ -2,7 +2,7 @@
 title: "#966 — Validation Eligibility and Accounting Consistency"
 source: https://github.com/gonka-ai/gonka/issues/966
 issue_number: 966
-synced_at: 2026-12-14T08:05:12Z
+synced_at: 2026-12-15T05:22:55Z
 template: issues-main.html
 ---
 

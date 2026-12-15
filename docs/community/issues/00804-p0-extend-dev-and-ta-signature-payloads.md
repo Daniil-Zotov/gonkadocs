@@ -2,7 +2,7 @@
 title: "#804 — [P0?] Extend dev and TA signature payloads"
 source: https://github.com/gonka-ai/gonka/issues/804
 issue_number: 804
-synced_at: 2026-12-14T08:04:40Z
+synced_at: 2026-12-15T05:22:29Z
 template: issues-main.html
 ---
 
