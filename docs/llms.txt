@@ -20,7 +20,6 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 ## Community Calendar
 
 - [All Calendar Events](/community/calendar/events/): Every event (AMAs, committee calls, proposal milestones, network updates) — machine-readable page, also indexed by search
-- 2026-12-15 — Report for proposal #49 — Gonka Media Dominance in TechL/AI with 5 AI Influencers: https://gonkadocs.com/proposals/proposals/2026-q2/49/
 - 2026-12-16 17:00 UTC — ⚫️ Ежемесячный колл команды MillCreek по Gonka | ⚫️ MillCreek Monthly Community Call on Gonka: https://meet.google.com/gkq-zxpa-fcs
 - 2026-12-17 09:28 UTC — Voting ends: #124 – Upgrade Proposal: v0.2.17: https://gonkadocs.com/proposals/proposals/2026-q4/124/
 

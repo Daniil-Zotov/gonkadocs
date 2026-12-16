@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **126**. Обновлено: `2026-12-15 04:57 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **127**. Обновлено: `2026-12-16 01:02 UTC`.
 
 ## 📂 Категории
 
@@ -13,7 +13,7 @@ title: "GitHub Discussions"
 | [:mega: Announcements](announcements/index.md) | 1 |
 | [:jigsaw: Ecosystem](ecosystem/index.md) | 13 |
 | [:speech_balloon: General](general/index.md) | 8 |
-| [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 18 |
+| [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 19 |
 | [:gear: Protocol Improvements](protocol-improvements/index.md) | 55 |
 | [:interrobang: Q&A](q-a/index.md) | 5 |
 | [:raised_hands: Show and Tell](show-and-tell/index.md) | 26 |
@@ -22,6 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2455](governance-proposal-reports/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [[Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka](governance-proposal-reports/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | :bookmark_tabs: Governance Proposal Reports | [@mustafa8907-png](https://github.com/mustafa8907-png) | 2026-12-15 |
 | [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-15 |
 | [1304](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | [APS for delegated wallets and agent accounts (Track 2, Project 3)](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | :speech_balloon: General | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [1230](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [Proposal: optional signed agent request envelope for Gonka inference](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | :gear: Protocol Improvements | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
@@ -41,4 +42,3 @@ title: "GitHub Discussions"
 | [1636](protocol-improvements/1636-proposal-cache-served-token-pricing.md) | [Proposal: Cache-Served Token Pricing](protocol-improvements/1636-proposal-cache-served-token-pricing.md) | :gear: Protocol Improvements | [@theaungmyatmoe](https://github.com/theaungmyatmoe) | 2026-10-28 |
 | [836](ecosystem/0836-gonka-native-coding-cli.md) | [Gonka-native Coding CLI](ecosystem/0836-gonka-native-coding-cli.md) | :jigsaw: Ecosystem | [@Apha205](https://github.com/Apha205) | 2026-10-27 |
 | [1884](show-and-tell/1884-sagg-an-openai-compatible-gateway-over-several-gonka-provide.md) | [SAGG — an OpenAI-compatible gateway over several Gonka providers, with measured results](show-and-tell/1884-sagg-an-openai-compatible-gateway-over-several-gonka-provide.md) | :raised_hands: Show and Tell | [@privatedeskai](https://github.com/privatedeskai) | 2026-10-26 |
-| [2076](ecosystem/2076-devshard-release-testing-flow.md) | [DevShard Release Testing Flow](ecosystem/2076-devshard-release-testing-flow.md) | :jigsaw: Ecosystem | [@aikuznetsov](https://github.com/aikuznetsov) | 2026-10-21 |

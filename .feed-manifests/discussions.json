@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-15T04:57:39.620836+00:00",
+  "snapshot_time": "2026-12-16T01:02:25.362133+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -241,6 +241,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2394](https://github.com/gonka-ai/gonka/discussions/2394) every hour. \n\n# Proposal #77: INPUT Global - Monthly Report || November\n\n**Автор:** [@apakhtina](https://github.com/apakhtina) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-07 04:47 UTC · \n\n---\n\n## 📝 Описание\n\n### November 2026 Monthly Report\n<img width=\"3840\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b57fe661-7669-458b-9189-0db7fa156b94\" />\n\nHi Team, happy to share our November 2026 Monthly Report for Gonka! You can find a detailed breakdown of our results in the report here: https://www.figma.com/deck/nPmxXlHrrzMjGWKuAllWQQ\n\nThis month we delivered **13 unique pieces** across global business, developer, technical and regional",
       "checksum": "4512163535019466fd9e0a9f1a8c39de0a04e668c00bbb854f045f788485f357"
+    },
+    "governance-proposal-reports/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md": {
+      "title": "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2455](https://github.com/gonka-ai/gonka/discussions/2455) every hour. \n\n# [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka\n\n**Автор:** [@mustafa8907-png](https://github.com/mustafa8907-png) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-15 18:53 UTC · \n\n---\n\n## 📝 Описание\n\n**Gonka Code** (@gonkacode/gonka-code) is an open-source Rust terminal coding agent with the core foundation already built and live on Linux, macOS, and Windows.\n\n```\nnpm install -g @gonkacode/gonka-code\ngonka\n```\n\n• Built-in Brokers: Native support for all 9 **Gonka** brokers (JoinGonka, Gonka API, Dahl, Gonka.gg, GonkaRouter, etc.) with live model discovery.\n• Agent Loops: Ask, Plan, Accept Edits, Auto, and Yolo modes, parallel sub-ag",
+      "checksum": "71e1a1ca676aa6b4f8b0d2b94725b9a2b8f03ab82e50c6640638a25e9d7ae64a"
     },
     "protocol-improvements/0795-welcome-to-proposals.md": {
       "title": "#795 — Welcome to Proposals 👋",

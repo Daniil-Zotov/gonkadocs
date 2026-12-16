@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261216010214_754f2522",
+    "timestamp": "2026-12-16T01:02:14.364028+00:00",
+    "section": "discussions",
+    "action": "new",
+    "item": {
+      "title": "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka",
+      "url": "/community/discussion/governance-proposal-reports/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka/",
+      "file": "governance-proposal-reports/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md"
+    },
+    "details": {
+      "status": null,
+      "content": "> 🔄 **Auto-sync:** from [Discussion #2455](https://github.com/gonka-ai/gonka/discussions/2455) every hour. \n\n# [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka\n\n**Автор:** [@mustafa8907-png](https://github.com/mustafa8907-png) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-15 18:53 UTC · \n\n---\n\n## 📝 Описание\n\n**Gonka Code** (@gonkacode/gonka-code) is an open-source Rust terminal coding agent with the core foundation already built and live on Linux, macOS, and Windows.\n\n```\nnpm install -g @gonkacode/gonka-code\ngonka\n```\n\n• Built-in Brokers: Native support for all 9 **Gonka** brokers (JoinGonka, Gonka API, Dahl, Gonka.gg, GonkaRouter, etc.) with live model discovery.\n• Agent Loops: Ask, Plan, Accept Edits, Auto, and Yolo modes, parallel sub-ag"
+    },
+    "ai_description": "A new governance proposal has been added to the community feed: Gonka Code, an open-source Rust terminal coding agent designed for the Gonka network. The project already supports all nine Gonka brokers with live model discovery and offers multiple agent loop modes, including Ask, Plan, and Yolo. This proposal is worth reviewing if you are interested in native CLI tooling that integrates directly with Gonka's infrastructure."
+  },
+  {
     "id": "evt_20261215141851_b9ba7126",
     "timestamp": "2026-12-15T14:18:51.900534+00:00",
     "section": "calendar",
@@ -8289,21 +8305,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P1] Open Questions: Block Gas Limits, Fees, Cost per Participant, and System TX Prioritization\n    <span class=\"issues-number\">#928</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-03-20 23:46 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div"
     },
     "ai_description": "New issue #928 has been opened by @tcharchian to tackle some critical open questions around block gas limits, fee structures, and per-participant costs, plus how system transactions get prioritized. It's already closed with one comment, so the community is clearly moving fast on this. These answers will shape how the network scales and stays affordable for everyone."
-  },
-  {
-    "id": "evt_20261022192049_e0b58804",
-    "timestamp": "2026-10-22T19:20:49.447251+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#929 — Inference validation optimization",
-      "url": "/community/issues/00929-inference-validation-optimization/",
-      "file": "00929-inference-validation-optimization.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Inference validation optimization\n    <span class=\"issues-number\">#929</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-03-21 19:22 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issues-cont"
-    },
-    "ai_description": "New issue #929 from @tcharchian proposes optimizing inference validation to reduce latency and resource overhead on the network. This is worth a look for anyone running nodes, as it could meaningfully improve throughput efficiency. Check it out and share your thoughts.New issue #929 from @tcharchian proposes optimizing inference validation to cut latency and resource overhead on the network. This could meaningfully improve throughput for node operators, so it's worth a close look. Jump in and share your perspective."
   }
 ]

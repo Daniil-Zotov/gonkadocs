@@ -32781,8 +32781,8 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-17
   
   Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…
-  Yes 100.0% (1,663) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✗ Turnout 0.1% (1,663 / 1,125,655) · Quorum 25% (281,413)
+  Yes 100.0% (276,014) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 27.7% (276,014 / 997,074) · Quorum 25% (249,268)
 
   
     #123 – Approve devshard v6.1 alongside v6
@@ -34205,7 +34205,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-123 proposals across 6 quarters. Last updated: 2026-12-15 12:02 UTC
+123 proposals across 6 quarters. Last updated: 2026-12-15 20:42 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -83657,8 +83657,8 @@ Governance Parameters1
     Voting ends 2026-12-17
   
   Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…
-  Yes 100.0% (1,663) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✗ Turnout 0.1% (1,663 / 1,125,655) · Quorum 25% (281,413)
+  Yes 100.0% (276,014) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 27.7% (276,014 / 997,074) · Quorum 25% (249,268)
 
   
     #123 – Approve devshard v6.1 alongside v6
@@ -86653,12 +86653,12 @@ The description:  (sha256 e94fad44a775ae088e41ff55747c8f1eb11713b5811f4198cd4ea9
     
   
   
-    Yes 100.0% (1,663)
+    Yes 100.0% (276,014)
     No 0.0% (0)
     Veto 0.0% (0)
     Abstain 0.0% (0)
-    Total 1,663 votes
-    ✗ Turnout 0.1% (1,663 / 1,125,655) · Quorum 25% (281,413)
+    Total 276,014 votes
+    ✓ Turnout 27.7% (276,014 / 997,074) · Quorum 25% (249,268)
   
 
 Voters
@@ -86666,6 +86666,9 @@ Voters
 VoterVote
 
 gonka1p2lhgn…k6h26mYes 100.0%
+gonka1rqm2u7…mgd53tYes 100.0%
+gonka1nurzpp…9rggstYes 100.0%
+gonka147qfck…4gpvz8Yes 100.0%
 
 ---
 ## Messages
