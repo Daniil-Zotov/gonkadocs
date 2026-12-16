@@ -68,7 +68,7 @@ The description: <https://github.com/gonka-ai/gonka/blob/aa9093efd129af54ac4b0e5
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 311,801 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>33.4%</strong> (311,801 / 932,444) · Quorum <strong>25%</strong> (233,111)</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>33.4%</strong> (311,801 / 932,443) · Quorum <strong>25%</strong> (233,110)</span>
   </div>
 </div>
 
