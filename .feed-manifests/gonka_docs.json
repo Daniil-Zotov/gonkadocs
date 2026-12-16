@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-16T06:15:24.232811+00:00",
+  "snapshot_time": "2026-12-16T17:42:59.875480+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -353,8 +353,8 @@
     "network-updates.md": {
       "title": "Announcements",
       "status": null,
-      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 9, 2026\n\n**Gonka v0.2.17 is ready for [review](https://github.com/gonka-ai/gonka/pull/2036)!**\n\nIt goes to governance on Sunday evening (UTC).\n\n**• Decode PoC**\n\nToday, Proof of Compute measures only prefill, the phase where the model reads the ",
-      "checksum": "09a84710254487b7864b74fe26c661f6ca7852fce77f6d0ed2fdc8817eca9544"
+      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 16, 2026\n\n**Gonka v0.2.17 is ready for voting!**\n\n[Proposal 124, Upgrade Proposal: v0.2.17](https://node3.gonka.ai/dashboard/gonka/gov/124)\n\n**Main feature: Decode PoC**\n\nToday, Proof of Compute measures only prefill, the phase where the model r",
+      "checksum": "cdc8fd2d30d00ec4024fffac3dbc7f9148f85ac9e9793fb469cc4d3d171bf074"
     },
     "participant/README.md": {
       "title": "Redirecting to Host Section",
