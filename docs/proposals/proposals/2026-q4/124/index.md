@@ -57,18 +57,18 @@ The description: <https://github.com/gonka-ai/gonka/blob/aa9093efd129af54ac4b0e5
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:33.4%"></div>
+    <div class="prop-tally-yes" style="width:34.5%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
-    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (311,801)</span>
+    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (322,321)</span>
     <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
-    <span class="prop-tally-total-text">Total 311,801 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>33.4%</strong> (311,801 / 932,443) · Quorum <strong>25%</strong> (233,110)</span>
+    <span class="prop-tally-total-text">Total 322,321 votes</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>34.5%</strong> (322,321 / 935,079) · Quorum <strong>25%</strong> (233,769)</span>
   </div>
 </div>
 
