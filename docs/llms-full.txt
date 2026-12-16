@@ -23310,12 +23310,6 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 
 ---
 
-## Reports Dashboard
-
-Weekly dashboard of proposal reports: published reports and upcoming report calls.
-
----
-
 ## Gonka Community Pre-Proposals
 
 # Gonka Community Pre-Proposals

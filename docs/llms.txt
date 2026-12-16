@@ -136,7 +136,6 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 
 - [Community Pool](/proposals/community pool/): Auto-synced content
 - [Readme For Propose](/proposals/readme-for-propose/): Auto-synced content
-- [Reports Dashboard](/proposals/reports-dashboard/): Auto-synced content
 - [On-Chain Governance Proposals](/proposals/proposals/): Auto-synced content
 - [2026-Q1 Proposals](/proposals/proposals/2026-q1/): Auto-synced content
 - [#30 – Test Proposal](/proposals/proposals/2026-q1/30/): Auto-synced content
