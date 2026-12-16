@@ -2,7 +2,7 @@
 title: "#742 — [P2] Deleting PoC v1 + Extend state endpoint with PoC metadata"
 source: https://github.com/gonka-ai/gonka/issues/742
 issue_number: 742
-synced_at: 2026-12-16T01:24:50Z
+synced_at: 2026-12-16T12:35:34Z
 template: issues-main.html
 ---
 

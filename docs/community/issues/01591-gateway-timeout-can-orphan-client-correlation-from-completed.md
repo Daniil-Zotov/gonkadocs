@@ -2,7 +2,7 @@
 title: "#1591 — Gateway timeout can orphan client correlation from completed request accounting"
 source: https://github.com/gonka-ai/gonka/issues/1591
 issue_number: 1591
-synced_at: 2026-12-16T01:23:29Z
+synced_at: 2026-12-16T12:34:30Z
 template: issues-main.html
 ---
 

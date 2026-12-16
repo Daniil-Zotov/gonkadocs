@@ -2,7 +2,7 @@
 title: "#1665 — Height-sync: one roundtrip per host, not per slot"
 source: https://github.com/gonka-ai/gonka/issues/1665
 issue_number: 1665
-synced_at: 2026-12-16T01:23:22Z
+synced_at: 2026-12-16T12:34:25Z
 template: issues-main.html
 ---
 

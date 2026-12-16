@@ -2,7 +2,7 @@
 title: "#2310 — [BUG] dapi: the last PoC StoreCommit often misses the deadline block, so the stage keeps a count one block short"
 source: https://github.com/gonka-ai/gonka/issues/2310
 issue_number: 2310
-synced_at: 2026-12-16T01:21:50Z
+synced_at: 2026-12-16T12:32:48Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/gafrustam">@gafrustam</a> opened 2026-11-23 18:00 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-11-24 04:20 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-16 12:19 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -58,6 +58,21 @@ The commit worker code involved is the same in `release/v0.2.16-post3`, `upgrade
 
 Related: #2201 (two commits in one block in the final window; it reports no effect on weight, which holds mid-stage but not at D), #2186 (noise in confirmation readings). Epoch 466 ended with 3.2% of its weight trimmed from `confirmation_weight` (18 of 23 hosts), epoch 465 with 1.5%. I haven't reconstructed per-event readings, so I don't claim how much of that the misses caused.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Alias1177">@Alias1177</a></span>
+    <span class="issues-meta-item">commented 2026-12-16 11:07 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <h1>2428 (merged into upgrade-v0.2.18-sdk) covers both cases: the commit is sent as soon as a new block is seen, and a late one expires instead of pushing out the newer one.</h1>
+<p>Still open: if the commits sent at D-2 and D-1 are both late, the stage keeps the D-3 count. That needs a handler change (accept a higher count in the same block).</p>
+  </div>
 </div>
 
 ---
