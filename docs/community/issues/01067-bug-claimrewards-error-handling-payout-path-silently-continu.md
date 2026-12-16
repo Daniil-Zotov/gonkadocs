@@ -2,7 +2,7 @@
 title: "#1067 — bug: ClaimRewards error handling — payout path silently continues on failure"
 source: https://github.com/gonka-ai/gonka/issues/1067
 issue_number: 1067
-synced_at: 2026-12-15T05:22:36Z
+synced_at: 2026-12-16T01:24:18Z
 template: issues-main.html
 ---
 

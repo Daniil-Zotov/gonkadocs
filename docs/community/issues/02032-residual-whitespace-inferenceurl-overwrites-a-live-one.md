@@ -2,7 +2,7 @@
 title: "#2032 — Residual: whitespace `InferenceUrl` overwrites a live one"
 source: https://github.com/gonka-ai/gonka/issues/2032
 issue_number: 2032
-synced_at: 2026-12-15T05:20:21Z
+synced_at: 2026-12-16T01:21:28Z
 template: issues-main.html
 ---
 

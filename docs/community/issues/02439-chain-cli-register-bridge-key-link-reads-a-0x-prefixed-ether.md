@@ -2,7 +2,7 @@
 title: "#2439 — chain CLI: `register-bridge-key-link` reads a `0x`-prefixed Ethereum signature as base64, so the tx is rejected with "eth_signature must be 65 bytes""
 source: https://github.com/gonka-ai/gonka/issues/2439
 issue_number: 2439
-synced_at: 2026-12-15T05:20:15Z
+synced_at: 2026-12-16T01:21:21Z
 template: issues-main.html
 ---
 
@@ -16,7 +16,7 @@ template: issues-main.html
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/pavel-millcreek">@pavel-millcreek</a> opened 2026-12-14 12:09 UTC</span>
     <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-15 03:14 UTC</span>
+    <span class="issues-meta-item">Updated 2026-12-15 06:21 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>

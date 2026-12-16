@@ -2,7 +2,7 @@
 title: "#612 — `/chat/completion` flow development"
 source: https://github.com/gonka-ai/gonka/issues/612
 issue_number: 612
-synced_at: 2026-12-15T05:22:56Z
+synced_at: 2026-12-16T01:24:45Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1198 — Re-validate VLM inference and validation results from #1026"
 source: https://github.com/gonka-ai/gonka/issues/1198
 issue_number: 1198
-synced_at: 2026-12-15T05:22:23Z
+synced_at: 2026-12-16T01:24:02Z
 template: issues-main.html
 ---
 

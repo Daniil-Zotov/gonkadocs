@@ -2,7 +2,7 @@
 title: "#1475 — MiniMax-M2.7 tool messages: gateway rejects standard OpenAI string content instead of normalizing it"
 source: https://github.com/gonka-ai/gonka/issues/1475
 issue_number: 1475
-synced_at: 2026-12-15T05:22:05Z
+synced_at: 2026-12-16T01:23:40Z
 template: issues-main.html
 ---
 
