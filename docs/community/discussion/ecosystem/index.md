@@ -4,13 +4,15 @@ title: ":jigsaw: Ecosystem"
 
 # :jigsaw: Ecosystem
 
-Дискуссии в категории **:jigsaw: Ecosystem**. Всего: **13**. Обновлено: `2026-12-16 12:18 UTC`.
+Дискуссии в категории **:jigsaw: Ecosystem**. Всего: **15**. Обновлено: `2026-12-16 21:39 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
-| [2306](2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-15 |
+| [2466](2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | [Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)](2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |
+| [2455](2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [[Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka](2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [@mustafa8907-png](https://github.com/mustafa8907-png) | 2026-12-16 |
+| [2306](2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-16 |
 | [2076](2076-devshard-release-testing-flow.md) | [DevShard Release Testing Flow](2076-devshard-release-testing-flow.md) | [@aikuznetsov](https://github.com/aikuznetsov) | 2026-10-21 |
 | [2067](2067-fundingscoping-proposal-a-resumable-local-gonka-batch-workbe.md) | [Funding/scoping proposal: a resumable local Gonka batch workbench](2067-fundingscoping-proposal-a-resumable-local-gonka-batch-workbe.md) | [@brodyga45](https://github.com/brodyga45) | 2026-10-20 |
 | [1825](1825-proposal-107-gonka-at-hsc-asset-management-singapore-8-octob.md) | [Proposal #107: Gonka at HSC Asset Management Singapore, 8 October 2026](1825-proposal-107-gonka-at-hsc-asset-management-singapore-8-octob.md) | [@JetterHSC](https://github.com/JetterHSC) | 2026-10-20 |

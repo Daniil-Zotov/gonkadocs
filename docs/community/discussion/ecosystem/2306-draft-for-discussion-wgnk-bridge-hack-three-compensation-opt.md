@@ -3,14 +3,14 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-16T12:17:38Z
+synced_at: 2026-12-16T21:39:16Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-15 00:28 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-16 13:05 UTC
 
 ---
 
@@ -307,3 +307,21 @@ Thank you for considering this safeguard so that refunds reach the actual victim
 > https://tml.news/stories/dop-presale-sweeper-3037-wallets-370000/
 >
 > Thank you for your cooperation.
+
+**↳ Ответ от [@Konyakoff](https://github.com/Konyakoff)** · *2026-12-16 13:05 UTC*
+
+> @KEITA-yy, thank you for raising this — and for the links. You are right that a refund sent to a compromised address would most likely be taken, and the current draft had no answer for that.
+>
+> The next version of the proposal (v0.4) will include an optional mechanism for exactly this case. The default stays the same: nothing to register, payouts go to the address in the register. A holder whose key was stolen may name a different delivery address if all three conditions are met:
+>
+> 1. The original (compromised) address itself sent WGNK to the new address by a direct transfer of at least 1 WGNK, no later than Ethereum block 26,476,573 (23 Nov 2026 08:15:11 UTC, the moment the compensation rules were first published).
+> 2. A short fixed text naming both addresses is signed with the keys of BOTH addresses — the original one and the new one. These are off-chain text signatures: no transaction and no gas, so nothing needs to be sent to the compromised address.
+> 3. The new address is an ordinary wallet address, not a smart contract.
+>
+> Requests will be filed through a simple web page linked from the repository (a GitHub account is needed). They are checked automatically, and every accepted request is published so that anyone can re-check it.
+>
+> Why we ask for this: a signature made with the compromised key alone cannot tell the owner from whoever stole the key, because both hold it. A transfer made before the theft and recorded on chain can. The signature of the new address shows that the person filing the request controls the wallet that will receive the money. If two different requests are filed for the same original address, its payout is not sent anywhere and stays listed. That way a thief gains nothing by filing a request of their own.
+>
+> From your description, if the transfer of your WGNK to the separate wallet was made by your original address itself before that block, your case is the one this mechanism is meant for. Please keep the key of the new wallet safe. Never type a private key or seed phrase into any website: the only thing you will ever be asked to sign is a text starting with "Gonka WGNK bridge compensation".
+>
+> A note on my role: I prepare this proposal as a community member and take no decisions; the rules, including this one, are decided by the network's governance vote. I will post the details here when v0.4 is published.

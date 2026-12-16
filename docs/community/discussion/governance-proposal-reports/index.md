@@ -4,13 +4,13 @@ title: ":bookmark_tabs: Governance Proposal Reports"
 
 # :bookmark_tabs: Governance Proposal Reports
 
-Дискуссии в категории **:bookmark_tabs: Governance Proposal Reports**. Всего: **19**. Обновлено: `2026-12-16 12:18 UTC`.
+Дискуссии в категории **:bookmark_tabs: Governance Proposal Reports**. Всего: **19**. Обновлено: `2026-12-16 21:39 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
-| [2455](2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [[Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka](2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [@mustafa8907-png](https://github.com/mustafa8907-png) | 2026-12-15 |
+| [2462](2462-proposal-49-gonka-media-dominance-in-techlai-with-5-ai-influ.md) | [Proposal #49: Gonka Media Dominance in TechL/AI with 5 AI Influencers](2462-proposal-49-gonka-media-dominance-in-techlai-with-5-ai-influ.md) | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |
 | [2394](2394-proposal-77-input-global-monthly-report-november.md) | [Proposal #77: INPUT Global - Monthly Report \|\| November](2394-proposal-77-input-global-monthly-report-november.md) | [@apakhtina](https://github.com/apakhtina) | 2026-12-07 |
 | [2304](2304-proposal-74-gonka-labs-monthly-report-no5.md) | [Proposal #74: Gonka Labs - Monthly Report No.5](2304-proposal-74-gonka-labs-monthly-report-no5.md) | [@gonkalabs](https://github.com/gonkalabs) | 2026-11-21 |
 | [2216](2216-proposal-77-input-global-monthly-report-october.md) | [Proposal #77: INPUT Global - Monthly Report \|\| October](2216-proposal-77-input-global-monthly-report-october.md) | [@apakhtina](https://github.com/apakhtina) | 2026-11-04 |

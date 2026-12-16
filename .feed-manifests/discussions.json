@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-16T12:18:23.286472+00:00",
+  "snapshot_time": "2026-12-16T21:40:05.775749+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -84,7 +84,19 @@
       "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff",
-      "checksum": "600bf9e6759d259a5af41ce740126e7bf1623819293582bc42f7b6a4e90eac00"
+      "checksum": "8be8c157539f80727034380b3b18fc0d4668d1a903f279cf30ac826a1298ea1f"
+    },
+    "ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md": {
+      "title": "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2455](https://github.com/gonka-ai/gonka/discussions/2455) every hour. \n\n# [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka\n\n**Автор:** [@mustafa8907-png](https://github.com/mustafa8907-png) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-12-15 18:53 UTC · \n\n---\n\n## 📝 Описание\n\nGonka Code is live. It’s an open-source coding agent, written in Rust, that runs in the terminal and is built for the Gonka Network. It works on Linux, macOS, and Windows.\n\nIt talks to all 9 Gonka brokers, runs agentic coding loops, shows inline diffs, lets you roll back with `/undo`, and compacts context so you spend fewer tokens.\n\n```bash\nnpm install -g @gonkacode/gonka-code\ngonka\n```\n\nGitHub: https://github.com/mustafa8907-png/gonka-code\n\n**Grant request: $1",
+      "checksum": "1431b3350ec3c1fd22f83409ac4ec4403e8cbe7e9cd1d32f6634db009cb5700e"
+    },
+    "ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md": {
+      "title": "#2466 — Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2466](https://github.com/gonka-ai/gonka/discussions/2466) every hour. \n\n# Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)\n\n**Автор:** [@ICGAgency](https://github.com/ICGAgency) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-12-16 19:17 UTC · \n\n---\n\n## 📝 Описание\n\nHi Gonka community! In Phase 1 we grew 5 AI influencers in AI and tech. Now they are ready to bring developers and vibe coders into the network on a steady basis.\n\n## ✅ Where we are now\n\n- **69.8k followers** and **24.3M views**, 5M of them in the last 30 days\n- **3,899 publications**, 181% of plan\n- First 18 days of integrations: **9.5k visits** to brokers, **1,677 new users** and **5,000+ comments**\n- GonkaRouter over two months: **2,380 sign-ups** and al",
+      "checksum": "632b7aa67d221a451ed848d1ae86c2843eada9b87c8ccadbbede0f166bd2f82b"
     },
     "general/0670-kimi-k25.md": {
       "title": "#670 — Kimi K2.5",
@@ -242,11 +254,11 @@
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2394](https://github.com/gonka-ai/gonka/discussions/2394) every hour. \n\n# Proposal #77: INPUT Global - Monthly Report || November\n\n**Автор:** [@apakhtina](https://github.com/apakhtina) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-07 04:47 UTC · \n\n---\n\n## 📝 Описание\n\n### November 2026 Monthly Report\n<img width=\"3840\" height=\"2160\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b57fe661-7669-458b-9189-0db7fa156b94\" />\n\nHi Team, happy to share our November 2026 Monthly Report for Gonka! You can find a detailed breakdown of our results in the report here: https://www.figma.com/deck/nPmxXlHrrzMjGWKuAllWQQ\n\nThis month we delivered **13 unique pieces** across global business, developer, technical and regional",
       "checksum": "4512163535019466fd9e0a9f1a8c39de0a04e668c00bbb854f045f788485f357"
     },
-    "governance-proposal-reports/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md": {
-      "title": "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka",
+    "governance-proposal-reports/2462-proposal-49-gonka-media-dominance-in-techlai-with-5-ai-influ.md": {
+      "title": "#2462 — Proposal #49: Gonka Media Dominance in TechL/AI with 5 AI Influencers",
       "status": null,
-      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2455](https://github.com/gonka-ai/gonka/discussions/2455) every hour. \n\n# [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka\n\n**Автор:** [@mustafa8907-png](https://github.com/mustafa8907-png) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-15 18:53 UTC · \n\n---\n\n## 📝 Описание\n\n**Gonka Code** (@gonkacode/gonka-code) is an open-source Rust terminal coding agent with the core foundation already built and live on Linux, macOS, and Windows.\n\n```\nnpm install -g @gonkacode/gonka-code\ngonka\n```\n\n• Built-in Brokers: Native support for all 9 **Gonka** brokers (JoinGonka, Gonka API, Dahl, Gonka.gg, GonkaRouter, etc.) with live model discovery.\n• Agent Loops: Ask, Plan, Accept Edits, Auto, and Yolo modes, parallel sub-ag",
-      "checksum": "71e1a1ca676aa6b4f8b0d2b94725b9a2b8f03ab82e50c6640638a25e9d7ae64a"
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2462](https://github.com/gonka-ai/gonka/discussions/2462) every hour. \n\n# Proposal #49: Gonka Media Dominance in TechL/AI with 5 AI Influencers\n\n**Автор:** [@ICGAgency](https://github.com/ICGAgency) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-16 12:41 UTC · \n\n---\n\n## 📝 Описание\n\n# ICG × Gonka: report on proposal #⁠49\n\nA report on the work done under proposal #⁠49, \"Gonka Media Dominance in Tech/AI with 5 AI Influencers\". We compare against the offer text in Notion that the proposal links to. Data as of 11.12.2026; publications counted as of 13.12.2026 (dates are DD.MM.YYYY).\n\nIn short. Content volume exceeded the plan 1.8 times (181%), and followers have passed the lower end of the forecast. We have published 180 ",
+      "checksum": "f6a1f3c0fbeb9f555b888ce06c49841d7f7aea871ec4f62bf9d780e2beff20cb"
     },
     "protocol-improvements/0795-welcome-to-proposals.md": {
       "title": "#795 — Welcome to Proposals 👋",
