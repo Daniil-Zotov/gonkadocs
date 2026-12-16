@@ -1,7 +1,7 @@
 """MkDocs hook: appends full-proposal.md content inside a spoiler block.
 
 Looks for a file named `full-proposal.md` in the same directory as each
-proposal page (both on-chain and pre-proposals). If found, its content is
+on-chain proposal page. If found, its content is
 appended at the bottom of the page under a collapsible <details> block.
 """
 
@@ -15,12 +15,8 @@ _FRONTMATTER_RE = re.compile(r"\A---\s*\n.*?^---\s*\n", re.DOTALL | re.MULTILINE
 def _is_overview_page(src_path: str) -> bool:
     """Return True for overview/index pages, False for proposal detail pages.
 
-    On-chain:
-      proposals/proposals/2026-q2/index.md     → overview (exclude)
-      proposals/proposals/2026-q2/74/index.md  → detail  (keep)
-    Pre-proposals:
-      proposals/preproposals/index.md          → overview (exclude)
-      proposals/preproposals/{uuid}/index.md   → detail  (keep)
+    proposals/proposals/2026-q2/index.md     → overview (exclude)
+    proposals/proposals/2026-q2/74/index.md  → detail  (keep)
     """
     if src_path.startswith("proposals/proposals/"):
         rest = src_path[len("proposals/proposals/"):]
@@ -28,12 +24,6 @@ def _is_overview_page(src_path: str) -> bool:
         # ["2026-q2", "index.md"]          → overview
         # ["2026-q2", "74", "index.md"]    → detail
         return len(parts) == 2
-    if src_path.startswith("proposals/preproposals/"):
-        rest = src_path[len("proposals/preproposals/"):]
-        parts = rest.split("/")
-        # ["index.md"]             → overview
-        # ["uuid", "index.md"]     → detail
-        return len(parts) == 1
     return False
 
 
@@ -59,7 +49,7 @@ def on_page_markdown(markdown: str, page=None, config=None, **kwargs):
     src_path = page.file.src_path.replace("\\", "/")
 
     # Only process proposal detail pages
-    if not (src_path.startswith("proposals/proposals/") or src_path.startswith("proposals/preproposals/")):
+    if not src_path.startswith("proposals/proposals/"):
         return markdown
 
     if _is_overview_page(src_path):

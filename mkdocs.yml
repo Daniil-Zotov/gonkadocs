@@ -21,7 +21,6 @@ not_in_nav: |
   community/discussion/**/*.md
   community/issues/**/*.md
   community/**/*.md
-  proposals/preproposals/**/*.md
   proposals/proposals/**/full-proposal.md
   proposals/proposals/**/report*.md
   proposals/readme-for-propose.md
@@ -67,10 +66,6 @@ nav:
   - Proposals:
     - Community Pool: proposals/community pool.md
     - How to Propose: proposals/readme-for-propose.md
-    - Pre-Proposals:
-      - Overview: proposals/preproposals/index.md
-      - Active: proposals/preproposals/index.md
-      - Expired: proposals/preproposals/index.md
     - On-Chain Governance Proposals:
       - On-Chain Governance: proposals/proposals/index.md
       - 2026-Q4:

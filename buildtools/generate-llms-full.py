@@ -38,7 +38,7 @@ SKIP_PATTERNS_ALWAYS = {
 
 # Files to skip ONLY at the root of their scan directory, but include in subdirs
 SKIP_PATTERNS_ROOT_ONLY = {
-    "index.md",  # Keep index.md in subdirs (e.g. proposals/preproposals/<uuid>/index.md)
+    "index.md",  # Keep index.md in subdirs (e.g. proposals/proposals/2026-q4/index.md)
     "README.md",
 }
 

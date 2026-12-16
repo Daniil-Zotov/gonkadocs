@@ -19,10 +19,6 @@ def _is_detail_page(src_path: str) -> bool:
         rest = src_path[len("proposals/proposals/"):]
         parts = rest.split("/")
         return len(parts) >= 3
-    if src_path.startswith("proposals/preproposals/"):
-        rest = src_path[len("proposals/preproposals/"):]
-        parts = rest.split("/")
-        return len(parts) >= 2
     return False
 
 

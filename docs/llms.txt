@@ -1,6 +1,6 @@
 # Gonka Docs
 
-> Gonka is a decentralized AI inference network with Proof of Compute consensus. This portal unifies official protocol documentation, GitHub Discussions, community governance docs, on-chain proposals, and community pre-proposals into a single searchable site at gonkadocs.com.
+> Gonka is a decentralized AI inference network with Proof of Compute consensus. This portal unifies official protocol documentation, GitHub Discussions, community governance docs, on-chain proposals into a single searchable site at gonkadocs.com.
 
 Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute goes to useful LLM inference. Hosts contribute GPU resources and earn GNK tokens. Developers access inference through OpenAI-compatible APIs via community brokers or self-hosted gateways. The network runs epochs (~24h) with on-chain governance.
 
@@ -328,10 +328,6 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 - [#6 – Upgrade Proposal: v0.2.2](/proposals/proposals/2025-q3/6/): Auto-synced content
 - [Upgrade Proposal 1](/proposals/proposals/2025-q3/4/full-proposal/): Auto-synced content
 - [#4 – Upgrade Proposal: v0.2.2](/proposals/proposals/2025-q3/4/): Auto-synced content
-
-## Pre-Proposals (auto-synced)
-
-- [Pre-Proposals Overview](/proposals/preproposals/): Active and expired community proposals with vote tallies and comments
 
 ## AI Agent Resources
 

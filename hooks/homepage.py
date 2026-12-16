@@ -32,7 +32,6 @@ _MONTHS = [
 
 _SECTION_LABELS = {
     "proposals": "Proposals",
-    "preproposals": "Pre-Proposals",
     "discussions": "Discussions",
     "issues": "Issues",
     "gonka_docs": "Docs",

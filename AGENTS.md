@@ -35,7 +35,7 @@ gonkadocs/
 │   ├── scripts/                 # JS (proposals-countdown.js)
 │   ├── gonka/docs/              # Protocol docs (synced from gonka-ai/gonka-docs)
 │   ├── community/               # Discussions, Issues, Roadmap, Calendar, Activity, Committees
-│   └── proposals/               # On-chain proposals (by quarter, with RSS + sitemap) + pre-proposals
+│   └── proposals/               # On-chain proposals (by quarter, with RSS + sitemap)
 ├── hooks/                       # MkDocs hooks (Python, auto-loaded by mkdocs.yml)
 ├── mcp.json                     # MCP server config (Cursor/Windsurf/Cline)
 ├── .opencode/
@@ -43,8 +43,8 @@ gonkadocs/
 │   ├── opencode.schema.json     # Local JSON Schema for opencode config
 │   └── model-schema.json        # Model provider schema (local ref)
 ├── .github/
-│   ├── workflows/               # 6 GitHub Actions (5 sync + 1 deploy)
-│   └── scripts/                 # 4 sync scripts
+│   ├── workflows/               # 8 GitHub Actions (7 sync + 1 deploy)
+│   └── scripts/                 # 3 sync scripts
 └── .feed-manifests/             # Change detection state for activity feed
 ```
 
@@ -64,7 +64,7 @@ gonkadocs/
 
 - **Dual MkDocs build**: main site (`mkdocs.yml`) + Gonka protocol docs (`docs/gonka/docs/mkdocs.yml`) merged into `_site/`
 - **AI-first**: llms.txt, llms-full.txt, .html.md page copies, MCP server
-- **Auto-sync**: 5 hourly workflows sync Discussions, Issues, protocol docs, pre-proposals + on-chain proposals every 10 min
+- **Auto-sync**: 7 hourly sync workflows update Discussions, Issues, protocol docs, source code, calendar/activity, community pool, and on-chain proposals
 - **SEO**: OpenGraph, JSON-LD, merged sitemap, zh sitemap, hreflang, proposals sitemap
 
 ## Conventions

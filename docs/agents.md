@@ -137,7 +137,6 @@ Key sections:
   /community/gonka restitution committee/ → GRC (bug compensation)
   /community/governance support committee/ → GSC (self-governance)
   /proposals/proposals/  → On-chain governance proposals by quarter with funding amounts and source (Community Pool / Community Sale / Gov Module)
-  /proposals/preproposals/ → Community pre-proposals (off-chain indicative polls)
 
 Every page is also available as markdown at {url}.html.md (e.g. /gonka/docs/architecture/index.html.md).
 Fetch /llms-full.txt for complete documentation before writing code.
@@ -194,7 +193,6 @@ Key topics:
 - GRC (Restitution): /community/gonka restitution committee/
 - GSC (Self-Governance): /community/governance support committee/
 - On-Chain Proposals: /proposals/proposals/ — quarterly overviews with status, funding amounts, and source (Community Pool / Community Sale / Gov Module)
-- Pre-Proposals: /proposals/preproposals/ — community grant requests and polls
 - Issues: Bugs, feature requests, enhancements from gonka-ai/gonka
 - Chinese docs: /gonka/docs/zh/
 ```

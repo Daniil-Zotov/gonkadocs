@@ -103,15 +103,6 @@ SECTIONS = [
         ],
     },
     {
-        "dir": "proposals/preproposals",
-        "heading": "## Pre-Proposals (auto-synced)",
-        "url_prefix": "/proposals/preproposals/",
-        "desc": "Community proposals from gonka.vote — off-chain indicative polls",
-        "entries": [
-            ("index.md", "Pre-Proposals Overview", "Active and expired community proposals with vote tallies and comments"),
-        ],
-    },
-    {
         "dir": "docs",
         "heading": "## AI Agent Resources",
         "url_prefix": "/",
@@ -130,7 +121,6 @@ SKIP_SUBDIRS = {
     "community/discussion",
     "gonka/docs/docs/zh",
     "gonka/docs/docs/participant",
-    "proposals/preproposals",  # Already covered by explicit entries
 }
 
 
@@ -270,7 +260,7 @@ def _calendar_upcoming_lines(limit: int = 5) -> list[str]:
 def main():
     parts = []
     parts.append("# Gonka Docs\n")
-    parts.append(f"> Gonka is a decentralized AI inference network with Proof of Compute consensus. This portal unifies official protocol documentation, GitHub Discussions, community governance docs, on-chain proposals, and community pre-proposals into a single searchable site at gonkadocs.com.\n")
+    parts.append(f"> Gonka is a decentralized AI inference network with Proof of Compute consensus. This portal unifies official protocol documentation, GitHub Discussions, community governance docs, and on-chain proposals into a single searchable site at gonkadocs.com.\n")
     parts.append("Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute goes to useful LLM inference. Hosts contribute GPU resources and earn GNK tokens. Developers access inference through OpenAI-compatible APIs via community brokers or self-hosted gateways. The network runs epochs (~24h) with on-chain governance.\n")
 
     # GitHub discussions section (always included)

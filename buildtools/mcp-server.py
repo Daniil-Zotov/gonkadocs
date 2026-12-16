@@ -211,7 +211,7 @@ def read_gonka_page(url_path: str) -> str:
                 content = content[:50000] + "\n\n[... truncated, full content at " + SITE_URL + "/" + path + "/]"
             return f"# {path}\n\nSource: {SITE_URL}/{path}/\n\n{content}"
 
-    return f"Page not found: {url_path}. Use search_gonka_docs to find the correct path or check /proposals/ for on-chain proposals and pre-proposals."
+    return f"Page not found: {url_path}. Use search_gonka_docs to find the correct path or check /proposals/ for on-chain proposals."
 
 
 @mcp.tool()
@@ -250,7 +250,7 @@ Community governance and planning documents.
 - GSC — Self-Governance Committee (charter)
 
 ## On-Chain Proposals (/proposals/)
-Full table of governance proposals with statuses and summaries, plus pre-proposals (community grant requests and polls).
+Full table of governance proposals with statuses and summaries.
 
 ## Machine-Readable
 - /llms.txt — AI agent entry point

@@ -40,7 +40,7 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 
 </details>
 
-### 2. Препропозал — gonka.vote ([`/proposals/preproposals/`](/proposals/preproposals/))
+### 2. Препропозал — [gonka.vote](https://gonka.vote)
 
 Препропозал размещается на портале [gonka.vote](https://gonka.vote) и представляет собой **предварительное обсуждение внешних пропозалов перед созданием on-chain голосования**. На этом этапе:
 
@@ -65,7 +65,7 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 
 - Ознакомиться с актуальным [Gonka Network Development Roadmap](/community/roadmap/), понять приоритеты сообщества и утверждённые направления развития сети — это поможет сформулировать предложение, которое соответствует текущим целям экосистемы и имеет наибольшие шансы на поддержку.
 - Изучить [прошедшие пропозалы](/proposals/proposals/) и собранные best practices, чтобы понять формат, требования и типичные ошибки. Обратите внимание на структуру: описание, бюджет, сроки, KPI и механизм отчетности — все успешные пропозалы следуют схожему шаблону.
-- Проанализировать текущие [ончейн-пропозалы](/proposals/proposals/) и активные [препропозалы](/proposals/preproposals/), чтобы избежать дублирования и найти синергию. Возможно, ваша идея уже частично реализуется или может быть объединена с другой инициативой.
+- Проанализировать текущие [ончейн-пропозалы](/proposals/proposals/) и активные [препропозалы](https://gonka.vote), чтобы избежать дублирования и найти синергию. Возможно, ваша идея уже частично реализуется или может быть объединена с другой инициативой.
 - Просмотреть [GitHub Discussions](/community/discussion/), [Issues](/community/issues/) — часто там уже есть частичные решения, обсуждения похожих идей или ценный фидбек от сообщества, который можно учесть заранее.
 - Ознакомиться с рекомендациями профильных комитетов: [Governance support committee](/community/governance%20support%20committee/), [Gonka restitution committee](/community/gonka%20restitution%20committee/), [Go-to-market committee](/community/go-to-market%20committee/). Учёт их требований на раннем этапе ускоряет прохождение следующих стадий.  
 - Продуктовый комитет [Gonka Product Committee](/community/gonka%20product%20committee/) для оценки продуктовых и технических пропозалов использует [Proposal Scoring Framework v1](https://docs.google.com/spreadsheets/d/1EGYF2ua8RhbOwqBw7iY-w0ExSnhsEn9MPGFYI1fW8rw/edit?gid=1411278224#gid=1411278224). Комитет будет оценивать предложение и риски по следующим направлениям (более детально описаны во фреймворке): команда, продукт и польза для сети, цели и измеримость целей, структура финансирования, стратегия выхода и устойчивость. По итогам рассмотрения комитет публикует заполненную оценку в каналах сообщества и направляет её хостам.

@@ -2,7 +2,7 @@
 """
 Activity Feed — change detection engine for Gonka Docs.
 
-Tracks changes in synced data directories (proposals, pre-proposals,
+Tracks changes in synced data directories (proposals,
 discussions, issues, protocol docs) and generates structured events
 for the community activity feed.
 
@@ -47,7 +47,7 @@ def _strip_timestamps(text: str) -> str:
     text = re.sub(r'\*\*Обновлено:\*\*\s*\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC', '', text)
     # Discussion frontmatter: `synced_at: 2026-07-13T11:25:00Z`
     text = re.sub(r'(?m)^synced_at:\s*\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z\s*$', '', text)
-    # Proposals/preproposals: `Last updated: 2026-07-13 12:00 UTC`
+    # Proposals: `Last updated: 2026-07-13 12:00 UTC`
     text = re.sub(r'Last updated:\s*\d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC', '', text)
     return text
 
@@ -78,7 +78,6 @@ def make_event_id() -> str:
 
 SECTION_LABELS = {
     'proposals':    'On-Chain Proposals',
-    'preproposals': 'Pre-Proposals',
     'discussions':  'Discussions',
     'issues':       'Issues',
     'gonka_docs':   'Protocol Docs',
@@ -149,8 +148,6 @@ def _is_detail_page(rel_path: Path, section: str) -> bool:
         return False
     if section == 'proposals':
         return len(parts) >= 3
-    elif section == 'preproposals':
-        return len(parts) >= 2
     elif section == 'issues':
         # Only track individual issue files (not label overviews in subdirs)
         return len(parts) == 1
@@ -160,8 +157,8 @@ def _is_detail_page(rel_path: Path, section: str) -> bool:
     return True
 
 def _extract_title(content: str, fallback: str) -> str:
-    # Prefer the frontmatter `title:` field: for synced issues/discussions/
-    # preproposals it holds the authoritative title, whereas the first
+    # Prefer the frontmatter `title:` field: for synced issues/discussions
+    # it holds the authoritative title, whereas the first
     # markdown heading can sometimes be a `#` comment line inside a bash
     # code block, which would otherwise be mistaken for the title.
     m = re.search(r'^title:\s*"?(.+?)?"?\s*$', content, re.MULTILINE)
@@ -229,13 +226,6 @@ def extract_metadata(section: str, rel_path: Path, content: str) -> dict:
             meta['voting_end'] = _extract_voting_end(content)
             meta['description'] = _extract_description(content)
 
-    elif section == 'preproposals':
-        if _is_detail_page(rel_path, section):
-            if '🟢 Active' in content:
-                meta['status'] = 'active'
-            elif '🔴 Expired' in content:
-                meta['status'] = 'expired'
-
     elif section == 'issues':
         if re.search(r'\bstate:\s*open\b', content, re.IGNORECASE):
             meta['status'] = 'open'
@@ -255,7 +245,7 @@ def scan_directory(dir_path: Path, section: str) -> dict:
         return files
     for fpath in sorted(dir_path.rglob('*.md')):
         rel = fpath.relative_to(dir_path)
-        # skip overview/index pages for proposals and preproposals
+        # skip overview/index pages for proposals
         if not _is_detail_page(rel, section):
             continue
         # skip Chinese documentation translations
@@ -335,7 +325,6 @@ def make_url(section: str, file_path: str) -> str:
 
     url_section = {
         'proposals':    'proposals/proposals',
-        'preproposals': 'proposals/preproposals',
         'discussions':  'community/discussion',
         'issues':       'community/issues',
         'gonka_docs':   'gonka/docs',

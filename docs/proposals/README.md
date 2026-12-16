@@ -16,6 +16,4 @@ The Gonka network uses on-chain governance for protocol upgrades, parameter chan
 | Threshold (pass) | 50% |
 | Veto Threshold | 33.4% |
 
-For off-chain community signalling, see [Pre-Proposals](preproposals/index.md).
-
 *Data synced hourly from [rpc.gonka.gg](https://rpc.gonka.gg).*
