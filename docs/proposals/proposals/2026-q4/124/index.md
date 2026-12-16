@@ -57,18 +57,18 @@ The description: <https://github.com/gonka-ai/gonka/blob/aa9093efd129af54ac4b0e5
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:27.7%"></div>
+    <div class="prop-tally-yes" style="width:33.4%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
-    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (276,014)</span>
+    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (311,801)</span>
     <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
-    <span class="prop-tally-total-text">Total 276,014 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>27.7%</strong> (276,014 / 997,074) · Quorum <strong>25%</strong> (249,268)</span>
+    <span class="prop-tally-total-text">Total 311,801 votes</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>33.4%</strong> (311,801 / 932,444) · Quorum <strong>25%</strong> (233,111)</span>
   </div>
 </div>
 
@@ -83,6 +83,7 @@ The description: <https://github.com/gonka-ai/gonka/blob/aa9093efd129af54ac4b0e5
 <tr><td><a href="https://gonka.gg/address/gonka1p2lhgng7tcqju7emk989s5fpdr7k2c3ek6h26m" target="_blank" class="prop-voter-addr">gonka1p2lhgn…k6h26m</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka1rqm2u7lxzn7r68y0drcyhag6xnckpsnfmgd53t" target="_blank" class="prop-voter-addr">gonka1rqm2u7…mgd53t</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst" target="_blank" class="prop-voter-addr">gonka1nurzpp…9rggst</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
+<tr><td><a href="https://gonka.gg/address/gonka150qu674ny3qwr4uh9saxhglflaq4e0ph7fwfut" target="_blank" class="prop-voter-addr">gonka150qu67…7fwfut</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka147qfckm9hpdzd9dgfvfj2r5rsv0eeunj4gpvz8" target="_blank" class="prop-voter-addr">gonka147qfck…4gpvz8</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 </tbody>
 </table>

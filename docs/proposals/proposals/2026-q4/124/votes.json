@@ -34,6 +34,17 @@
   },
   {
     "proposal_id": "124",
+    "voter": "gonka150qu674ny3qwr4uh9saxhglflaq4e0ph7fwfut",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "124",
     "voter": "gonka147qfckm9hpdzd9dgfvfj2r5rsv0eeunj4gpvz8",
     "options": [
       {
