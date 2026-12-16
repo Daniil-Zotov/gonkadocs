@@ -532,7 +532,7 @@ if [ -d "$ROOT/gonka-code" ]; then
 <meta name="robots" content="noindex">
 <title>Gonka Source Code Mirror</title>
 <style>
-body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #24292f; }
+body { font-family: "ABC Monument Grotesk Mono", "DM Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #24292f; }
 a { color: #0969da; text-decoration: none; } a:hover { text-decoration: underline; }
 code { background: #f6f8fa; padding: 2px 6px; border-radius: 6px; }
 </style>

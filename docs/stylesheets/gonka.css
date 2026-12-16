@@ -9,77 +9,37 @@
      • акценты: тёплый #ff7029 и холодный #bbbfff
      • волосяные линии 1px #3e405d вместо теней и градиентов
      • border-radius: 0 у всех компонентов
-     • заголовки PP Mori → здесь Geist (open-source фолбэк gonka.ai)
-     • моно-лейблы uppercase +0.04em (DM Mono — второй фолбэк gonka.ai)
+     • заголовки/текст — PP Mori (Geist — именованный фолбэк, как на gonka.ai)
+     • моно-лейблы uppercase +0.04em — DM Mono (--marker gonka.ai)
+     • код — ABC Monument Grotesk Mono (--mono gonka.ai)
    ===================================================================== */
 
 /* ---------------------------------------------------------------------
-   1. ШРИФТЫ — self-hosted (SIL OFL). Geist и DM Mono — родные фолбэки
-      gonka.ai (PP Mori и ABC Monument Grotesk Mono — коммерческие).
+   1. ШРИФТЫ — self-hosted, настоящие шрифты gonka.ai (файлы из assets
+      gonka.ai): PP Mori (текст/заголовки, --head), ABC Monument Grotesk
+      Mono (код, --mono), DM Mono (лейблы/маркеры, --marker). Стеки и роли
+      совпадают с gonka.ai один-в-один.
    --------------------------------------------------------------------- */
 @font-face {
-  font-family: "Geist";
-  src: url("../fonts/geist-var-latin-ext.woff2") format("woff2");
+  font-family: "PP Mori";
+  src: url("../fonts/pp-mori-semibold.woff2") format("woff2");
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: "Geist";
-  src: url("../fonts/geist-var-latin.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Geist";
-  src: url("../fonts/geist-italic-var-latin-ext.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: italic;
-  font-display: swap;
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Geist";
-  src: url("../fonts/geist-italic-var-latin.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: italic;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "DM Mono";
-  src: url("../fonts/dmmono-400-latin-ext.woff2") format("woff2");
+  font-family: "ABC Monument Grotesk Mono";
+  src: url("../fonts/abc-monument-grotesk-mono-regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
   font-family: "DM Mono";
-  src: url("../fonts/dmmono-400-latin.woff2") format("woff2");
+  src: url("../fonts/dm-mono-400.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "DM Mono";
-  src: url("../fonts/dmmono-500-latin-ext.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "DM Mono";
-  src: url("../fonts/dmmono-500-latin.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /* ---------------------------------------------------------------------
@@ -102,6 +62,11 @@
   --gk-violet: #b9a8ff;      /* функциональный: example */
   --gk-deco: rgba(222, 223, 242, 0.35); /* подчёркивание ссылок 40% */
   --gk-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  /* Шрифтовые стеки gonka.ai (--mono и --marker) */
+  --gk-mono: "ABC Monument Grotesk Mono", "DM Mono", ui-monospace,
+    SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --gk-marker: "DM Mono", ui-monospace, SFMono-Regular, "SF Mono",
+    Menlo, Consolas, monospace;
 }
 
 /* Светлая схема — производная: фон-«бумага», чернила #2b2d42 (--t-dark) */
@@ -178,7 +143,7 @@
 }
 
 /* ---------------------------------------------------------------------
-   6. ЗАГОЛОВКИ — плотный трекинг PP Mori / Geist
+   6. ЗАГОЛОВКИ — плотный трекинг PP Mori (как --head на gonka.ai)
    --------------------------------------------------------------------- */
 .md-typeset h1,
 .md-typeset h2,
@@ -205,7 +170,7 @@
   opacity: 1;
 }
 .md-tabs__link {
-  font-family: var(--md-code-font-family);
+  font-family: var(--gk-marker);
   font-size: 0.62rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -220,7 +185,7 @@
    --------------------------------------------------------------------- */
 .md-sidebar--primary .md-nav__title,
 .md-sidebar--primary .md-nav__item--section > .md-nav__link {
-  font-family: var(--md-code-font-family);
+  font-family: var(--gk-marker);
   font-size: 0.58rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -250,7 +215,7 @@
    10. ТАБЛИЦЫ — моно-uppercase шапка
    --------------------------------------------------------------------- */
 .md-typeset table:not([class]) th {
-  font-family: var(--md-code-font-family);
+  font-family: var(--gk-marker);
   font-size: 0.66em;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -301,7 +266,7 @@
    12. CONTENT-TABS — моно-uppercase подписи
    --------------------------------------------------------------------- */
 .md-typeset .tabbed-labels > label {
-  font-family: var(--md-code-font-family);
+  font-family: var(--gk-marker);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
@@ -313,7 +278,7 @@
    13. КНОПКИ — квадратные, моно, hairline; primary — тёплая заливка
    --------------------------------------------------------------------- */
 .md-typeset .md-button {
-  font-family: var(--md-code-font-family);
+  font-family: var(--gk-marker);
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -351,7 +316,7 @@
   box-shadow: none;
 }
 .md-typeset .md-tag {
-  font-family: var(--md-code-font-family);
+  font-family: var(--gk-marker);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   border: 1px solid var(--gk-line);

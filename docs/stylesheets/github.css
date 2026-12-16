@@ -11,13 +11,15 @@
 
 /* ---------- ШРИФТЫ ---------- */
 :root {
+  /* Тот же стек, что --head на gonka.ai: PP Mori + Geist-фолбэк */
   --md-text-font-family:
-    "Geist", "PP Mori", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PP Mori", "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI",
     "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji",
     "Segoe UI Emoji";
+  /* Тот же стек, что --mono на gonka.ai */
   --md-code-font-family:
-    "DM Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
-    "Liberation Mono", monospace;
+    "ABC Monument Grotesk Mono", "DM Mono", ui-monospace, SFMono-Regular,
+    "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
   --md-sidebar-width: 18rem;
 }
 
