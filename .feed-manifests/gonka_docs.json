@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-16T17:42:59.875480+00:00",
+  "snapshot_time": "2026-12-16T23:40:57.301220+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -151,6 +151,12 @@
       "status": null,
       "content_preview": "# H100 equivalent on dashboards\n\n!!! note \"Old memo\"\n    A newer memo replaces this method: [H100 equivalent for Gonka dashboards](dashboard-maintainer-memo-h100-equivalent.md).\n\nRead this for the v0.2.16 upgrade, proposal 112. If it passes, the upgrade height is 6,449,400, expected around 8 October 2026, 05:48 UTC. Proposal 109 did not pass. The coefficient and weight rules below are for proposal 112.\n\n## What the number is\n\nH100 equivalent is the current network reward weight divided by the reward weight one reference H100 receives in that same epoch:\n\n```text\nH100_eq = total_weight / weight_per_h100\n```\n\nIt is a reward-weight equivalent. It is not a count of physical GPUs, and it is not difficulty-normalized compute.\n\nOn epoch 410, `total_weight` is **497,724**. It comes from `current_e",
       "checksum": "8c944b135c259c6f75ffcdc8a428c0d93ebd0bcad75c7bcbc6a89201cf81494d"
+    },
+    "dashboard-maintainer-memo-v0.2.17.md": {
+      "title": "Dashboard Maintainer Memo — Gonka v0.2.17",
+      "status": null,
+      "content_preview": "# Dashboard Maintainer Memo — Gonka v0.2.17\n\nThis memo covers the changes in Gonka v0.2.17 that affect dashboards, explorers, and other applications that collect and display network data.\n\n## 1. Transaction fee reporting\n\nTo report the network fee paid, read the `fee` attribute of the `tx` event. The amount in `tx.auth_info.fee` is the fee the signer authorized. Before the upgrade, a DevShard escrow settlement could carry a positive signed fee even when the chain charged nothing.\n\nFor example, the [settlement at block 7,570,763](https://node3.gonka.ai/chain-api/cosmos/tx/v1beta1/txs/CEBDDA095131095F4C4ED663B05853530B67EE4B4649C1F32AA005FD10A4F3D1) specified 0.001 GNK. The `fee` attribute was empty, and the settlement was free. Report 0 GNK for that transaction.\n\nFrom the upgrade height, th",
+      "checksum": "6df865c2e898c88c2cb90c4446e6e15b06f9893d3dd45f67fa40eab60700e866"
     },
     "developer/gateway-developer-quickstart.md": {
       "title": "Run your own gateway",
