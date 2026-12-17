@@ -23001,7 +23001,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-17 02:57 UTC
+2026-12-17 09:21 UTC
 
 ---
 
@@ -23466,8 +23466,8 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-17
   
   Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…
-  Yes 100.0% (322,321) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 34.5% (322,321 / 935,079) · Quorum 25% (233,769)
+  Yes 100.0% (326,626) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 34.9% (326,626 / 935,079) · Quorum 25% (233,769)
 
   
     #123 – Approve devshard v6.1 alongside v6
@@ -24890,7 +24890,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-123 proposals across 6 quarters. Last updated: 2026-12-17 00:14 UTC
+123 proposals across 6 quarters. Last updated: 2026-12-17 09:22 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74342,8 +74342,8 @@ Governance Parameters1
     Voting ends 2026-12-17
   
   Upgrade Proposal: v0.2.17  The v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…
-  Yes 100.0% (322,321) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 34.5% (322,321 / 935,079) · Quorum 25% (233,769)
+  Yes 100.0% (326,626) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 34.9% (326,626 / 935,079) · Quorum 25% (233,769)
 
   
     #123 – Approve devshard v6.1 alongside v6
@@ -77338,20 +77338,22 @@ The description:  (sha256 e94fad44a775ae088e41ff55747c8f1eb11713b5811f4198cd4ea9
     
   
   
-    Yes 100.0% (322,321)
+    Yes 100.0% (326,626)
     No 0.0% (0)
     Veto 0.0% (0)
     Abstain 0.0% (0)
-    Total 322,321 votes
-    ✓ Turnout 34.5% (322,321 / 935,079) · Quorum 25% (233,769)
+    Total 326,626 votes
+    ✓ Turnout 34.9% (326,626 / 935,079) · Quorum 25% (233,769)
   
 
 Voters
 
 VoterVote
 
+gonka1qh2qe4…yy3k5fYes 100.0%
 gonka1p2lhgn…k6h26mYes 100.0%
 gonka1rqm2u7…mgd53tYes 100.0%
+gonka1ym3np7…0e4a2pYes 100.0%
 gonka1nurzpp…9rggstYes 100.0%
 gonka150qu67…7fwfutYes 100.0%
 gonka147qfck…4gpvz8Yes 100.0%
