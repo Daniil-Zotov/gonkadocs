@@ -7,6 +7,20 @@
     <language>en</language>
     <atom:link href="https://gonkadocs.com/proposals/proposals/proposals.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>#125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC</title>
+      <link>https://gonkadocs.com/proposals/proposals/2026-q4/125/</link>
+      <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/125/</guid>
+      <pubDate>Thu, 17 Dec 2026 13:19:55 +0000</pubDate>
+      <category>Voting</category>
+      <description>Epoch 481 restitution
+
+WHAT HAPPENED
+On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five members were set INACTIVE at block 7426368. In total, ten of the 27 members received no epoch-481 reward. The unpaid shares went to the gov module.
+
+WHAT THIS PROPOSAL DOES
+Pays 87,923.33 GNK from the gov module to 13 recipients, vested over 180 epochs. This is part of the 149,950.92 GNK of epoch-481</description>
+    </item>
+    <item>
       <title>#124 – Upgrade Proposal: v0.2.17</title>
       <link>https://gonkadocs.com/proposals/proposals/2026-q4/124/</link>
       <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/124/</guid>

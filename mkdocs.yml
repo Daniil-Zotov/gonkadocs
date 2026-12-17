@@ -70,6 +70,7 @@ nav:
       - On-Chain Governance: proposals/proposals/index.md
       - 2026-Q4:
         - Overview: proposals/proposals/2026-q4/index.md
+        - "#125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC": proposals/proposals/2026-q4/125/index.md
         - "#124 – Upgrade Proposal: v0.2.17": proposals/proposals/2026-q4/124/index.md
         - "#123 – Approve devshard v6.1 alongside v6": proposals/proposals/2026-q4/123/index.md
         - "#122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK": proposals/proposals/2026-q4/122/index.md

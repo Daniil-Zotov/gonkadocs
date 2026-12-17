@@ -34,17 +34,18 @@ hide:
 ## 2026-Q4 Summary
 
 <div class="qs-stats">
-<div class="qs-stat total"><span class="qs-num">15</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (73%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (27%)</span></div>
+<div class="qs-stat total"><span class="qs-num">16</span><span class="qs-desc">Total Proposals</span></div>
+<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (69%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (25%)</span></div>
 
 </div>
 
 <div class="qs-categories">
-<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:60%"></span></span><span class="qs-value">9</span></div>
-<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:20%"></span></span><span class="qs-value">3</span></div>
-<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:13%"></span></span><span class="qs-value">2</span></div>
-<div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:7%"></span></span><span class="qs-value">1</span></div>
+<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:56%"></span></span><span class="qs-value">9</span></div>
+<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:19%"></span></span><span class="qs-value">3</span></div>
+<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:12%"></span></span><span class="qs-value">2</span></div>
+<div class="qs-row"><span class="qs-label">GRC / Restitution</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:6%"></span></span><span class="qs-value">1</span></div>
+<div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:6%"></span></span><span class="qs-value">1</span></div>
 </div>
 
 <div class="qs-funding-line">+$1,750,000 · Community Sale (inflow) · 85,000 GNK · $10,000 · Community Pool · $1,638,925 · Community Sale · 217,896 GNK · Gov Module</div>
@@ -54,7 +55,21 @@ hide:
 
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
-<p>15 proposals</p>
+<p>16 proposals</p>
+<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-19T13:19:55.987261539Z">
+  <div class="prop-card-header">
+    <a href="125/" class="prop-card-title">#125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC</a>
+    <span class="prop-vote-countdown" data-deadline="2026-12-19T13:19:55.987261539Z"></span>
+    <span class="prop-badge prop-voting">Voting</span>
+  </div>
+  <div class="prop-card-meta">
+    <span>Submitted 2026-12-17</span>
+    <span>Voting ends 2026-12-19</span>
+  </div>
+  <div class="prop-card-desc">Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…</div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">87,923 GNK · Gov Module</span></div>
+</div>
+
 <div class="prop-card" data-status="prop-passed">
   <div class="prop-card-header">
     <a href="124/" class="prop-card-title">#124 – Upgrade Proposal: v0.2.17</a>

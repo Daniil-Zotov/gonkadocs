@@ -1,0 +1,126 @@
+[
+  {
+    "@type": "/inference.streamvesting.MsgBatchTransferWithVesting",
+    "sender": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+    "outputs": [
+      {
+        "recipient": "gonka1u7s3mpw4654l30vwzlzsxkhfrmscl6p4p80asy",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "36507244639583"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1sk6fh7mm74w6hn5wq0667zca00lt3cpr7pfvyv",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "21932005164457"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1zvxg6dnqdukvdznjwhpjpt5fzzuzrumh4v49fm",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "6438697626762"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "3798501120650"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka134v38qkpc54un3uxftl7fqszj7gtd0mkxkvu25",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "3639161040090"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka18pftj32s3zx2t930l5y3vwzm9fvvt0pqu39p7r",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "12127702937"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "6289522921329"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka12jurnq3mlwgnfd7ssrmr9p9nl3dltfc9rcu3rp",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "5107431886828"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1al62tfyd6xud4hr25zxwcx78rapwhx5gjz0qxy",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "1521859823720"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1vdmxnx8efq55un7tsqegjnmc6rh7rt7u4904vl",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "1228792213274"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "799093233949"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "512478896626"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1kx9mca3xm8u8ypzfuhmxey66u0ufxhs7nm6wc5",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "136408842220"
+          }
+        ]
+      }
+    ],
+    "vesting_epochs": "180"
+  }
+]
