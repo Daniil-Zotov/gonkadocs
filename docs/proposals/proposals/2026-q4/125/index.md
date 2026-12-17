@@ -56,6 +56,40 @@ Full calculation, evidence and all 13 amounts: <https://pastebin.com/ZjT58fg0>
 
 ---
 
+## Final Tally
+
+
+<div class="prop-tally">
+  <div class="prop-tally-bar">
+    <div class="prop-tally-yes" style="width:0.0%"></div>
+    <div class="prop-tally-no" style="width:0.0%"></div>
+    <div class="prop-tally-veto" style="width:0.0%"></div>
+    <div class="prop-tally-abstain" style="width:0.0%"></div>
+  </div>
+  <div class="prop-tally-stats">
+    <span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span>
+    <span class="prop-tally-no-text">No <strong>100.0%</strong> (1)</span>
+    <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
+    <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
+    <span class="prop-tally-total-text">Total 1 votes</span>
+    <span class="prop-tally-veto-text">✗ Turnout <strong>0.0%</strong> (1 / 1,128,267) · Quorum <strong>25%</strong> (282,066)</span>
+  </div>
+</div>
+
+
+
+<h2 id="voters">Voters</h2>
+
+<div class="prop-voters-wrap">
+<table class="prop-voters">
+<thead><tr><th>Voter</th><th>Vote</th></tr></thead>
+<tbody>
+<tr><td><a href="https://gonka.gg/address/gonka1rqm2u7lxzn7r68y0drcyhag6xnckpsnfmgd53t" target="_blank" class="prop-voter-addr">gonka1rqm2u7…mgd53t</a></td><td><span class="prop-voter-option prop-vote-no">No 100.0%</span></td></tr>
+</tbody>
+</table>
+</div>
+
+---
 ## Messages
 
 | # | Type |
