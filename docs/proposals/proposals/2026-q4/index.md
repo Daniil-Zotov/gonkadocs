@@ -35,7 +35,7 @@ hide:
 
 <div class="qs-stats">
 <div class="qs-stat total"><span class="qs-num">15</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">10</span><span class="qs-desc">Passed (67%)</span></div>
+<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (73%)</span></div>
 <div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (27%)</span></div>
 
 </div>
@@ -55,11 +55,10 @@ hide:
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
 <p>15 proposals</p>
-<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-17T09:28:01.055565973Z">
+<div class="prop-card" data-status="prop-passed">
   <div class="prop-card-header">
     <a href="124/" class="prop-card-title">#124 – Upgrade Proposal: v0.2.17</a>
-    <span class="prop-vote-countdown" data-deadline="2026-12-17T09:28:01.055565973Z"></span>
-    <span class="prop-badge prop-voting">Voting</span>
+    <span class="prop-badge prop-passed">Passed</span>
   </div>
   <div class="prop-card-meta">
     <span>Submitted 2026-12-15</span>
