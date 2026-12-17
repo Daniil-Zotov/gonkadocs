@@ -203,7 +203,8 @@ Add Kimi K2.6 and GLM 5.2 model
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -227,7 +228,8 @@ Add Kimi K2.6 and GLM 5.2 model
               "exponent": -2
             },
             "penalty_start_epoch": "310",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -251,11 +253,13 @@ Add Kimi K2.6 and GLM 5.2 model
               "exponent": -2
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -501,7 +505,9 @@ Add Kimi K2.6 and GLM 5.2 model
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {

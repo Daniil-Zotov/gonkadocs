@@ -242,7 +242,8 @@ The activation epoch (penalty_start_epoch) for GLM-5.3-Flash is 394.
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -266,7 +267,8 @@ The activation epoch (penalty_start_epoch) for GLM-5.3-Flash is 394.
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -290,11 +292,13 @@ The activation epoch (penalty_start_epoch) for GLM-5.3-Flash is 394.
               "exponent": -2
             },
             "penalty_start_epoch": "394",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -554,7 +558,9 @@ The activation epoch (penalty_start_epoch) for GLM-5.3-Flash is 394.
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {

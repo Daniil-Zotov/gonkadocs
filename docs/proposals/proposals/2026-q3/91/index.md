@@ -91,7 +91,10 @@ Set max_signing_attempts to 1 and signing_deadline_blocks to 60 epoch lengths (9
       "signing_deadline_blocks": "923460",
       "dispute_phase_duration_blocks": "3",
       "completed_fallback_blocks": "0",
-      "max_signing_attempts": 1
+      "max_signing_attempts": 1,
+      "dkg_quorum_numerator": 0,
+      "dkg_quorum_denominator": 0,
+      "max_dealer_attempts_per_epoch": 0
     }
   }
 ]

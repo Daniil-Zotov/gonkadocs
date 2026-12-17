@@ -209,7 +209,8 @@ Register devshard approved version v2.
               "exponent": -4
             },
             "penalty_start_epoch": "0",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -233,7 +234,8 @@ Register devshard approved version v2.
               "exponent": -2
             },
             "penalty_start_epoch": "251",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "MiniMaxAI/MiniMax-M2.7",
@@ -257,11 +259,13 @@ Register devshard approved version v2.
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -507,7 +511,9 @@ Register devshard approved version v2.
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {

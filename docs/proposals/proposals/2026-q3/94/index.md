@@ -235,7 +235,8 @@ No existing parameter or model is modified - the only change is the new model en
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -259,7 +260,8 @@ No existing parameter or model is modified - the only change is the new model en
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -283,7 +285,8 @@ No existing parameter or model is modified - the only change is the new model en
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -307,11 +310,13 @@ No existing parameter or model is modified - the only change is the new model en
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -566,7 +571,9 @@ No existing parameter or model is modified - the only change is the new model en
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {

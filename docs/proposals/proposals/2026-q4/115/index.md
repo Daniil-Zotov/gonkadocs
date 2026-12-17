@@ -256,7 +256,8 @@ The new configuration applies from the first PoC start after execution. Hosts co
                 "exponent": 0
               },
               "target_share_bps": 3334
-            }
+            },
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -291,7 +292,8 @@ The new configuration applies from the first PoC start after execution. Hosts co
                 "exponent": -12
               },
               "target_share_bps": 3333
-            }
+            },
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -326,7 +328,8 @@ The new configuration applies from the first PoC start after execution. Hosts co
                 "exponent": -1
               },
               "target_share_bps": 3333
-            }
+            },
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
@@ -344,8 +347,10 @@ The new configuration applies from the first PoC start after execution. Hosts co
             "value": "25",
             "exponent": -2
           },
-          "bootstrap_share_bps": 100
-        }
+          "bootstrap_share_bps": 100,
+          "weight_multiplier": null
+        },
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -587,13 +592,15 @@ The new configuration applies from the first PoC start after execution. Hosts co
                   "unit": "kb"
                 }
               }
-            ]
+            ],
+            "max_gas": "0"
           },
           {
             "name": "cosmos",
             "min_gas_price": "1",
             "base": null,
-            "msgs": []
+            "msgs": [],
+            "max_gas": "0"
           }
         ]
       },
@@ -642,7 +649,9 @@ The new configuration applies from the first PoC start after execution. Hosts co
         },
         "max_active_challenges": 4,
         "min_punishable_segment_blocks": "300"
-      }
+      },
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]

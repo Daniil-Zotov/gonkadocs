@@ -203,7 +203,8 @@ Update Expiration Dates for Developer Access and Participant Allowlist
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -357,7 +358,9 @@ Update Expiration Dates for Developer Access and Participant Allowlist
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
