@@ -6,7 +6,7 @@
 When answering questions about Gonka internals, use this map to find the relevant
 files, then fetch the raw source from the /gonka-code/ URLs below.
 
-- Source files: 3027 (Go/proto: 1702, markdown design docs: 354)
+- Source files: 3033 (Go/proto: 1705, markdown design docs: 356)
 
 ## Inference Chain (Cosmos SDK blockchain)
 
@@ -1324,6 +1324,7 @@ Devshard protocol: short-lived escrow sessions for per-request inference billing
 - `devshard/cmd/devshardd/inference/params.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/params.go
 - `devshard/cmd/devshardd/inference/proxy.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/proxy.go
 - `devshard/cmd/devshardd/inference/recover.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/recover.go
+- `devshard/cmd/devshardd/inference/tape.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/tape.go
 - `devshard/cmd/devshardd/inference/threshold.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/threshold.go
 - `devshard/cmd/devshardd/inference/validate.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/validate.go
 - `devshard/cmd/devshardd/inference/validation_budget.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/inference/validation_budget.go
@@ -1391,6 +1392,7 @@ Devshard protocol: short-lived escrow sessions for per-request inference billing
 - `devshard/docs/proposals/high-availability.md` → https://gonkadocs.com/gonka-code/devshard/docs/proposals/high-availability.md
 - `devshard/docs/proposals/short-output-validation.md` → https://gonkadocs.com/gonka-code/devshard/docs/proposals/short-output-validation.md
 - `devshard/docs/proposals/start-inference-receipt-floor.md` → https://gonkadocs.com/gonka-code/devshard/docs/proposals/start-inference-receipt-floor.md
+- `devshard/docs/proposals/tape-validation.md` → https://gonkadocs.com/gonka-code/devshard/docs/proposals/tape-validation.md
 - `devshard/docs/proposals/verify-timeout-observability.md` → https://gonkadocs.com/gonka-code/devshard/docs/proposals/verify-timeout-observability.md
 - `devshard/docs/proxy-architecture.md` → https://gonkadocs.com/gonka-code/devshard/docs/proxy-architecture.md
 - `devshard/docs/ready-on-boot-warm-cutover-plan.md` → https://gonkadocs.com/gonka-code/devshard/docs/ready-on-boot-warm-cutover-plan.md
@@ -2555,10 +2557,13 @@ Shared Go libraries: chain, completionapi, logging, nodemanager, observability, 
 - `common/utils/verify.go` → https://gonkadocs.com/gonka-code/common/utils/verify.go
 - `common/validation/payload_fetch_observability.go` → https://gonkadocs.com/gonka-code/common/validation/payload_fetch_observability.go
 - `common/validation/payload_retrieval.go` → https://gonkadocs.com/gonka-code/common/validation/payload_retrieval.go
+- `common/validation/philox.go` → https://gonkadocs.com/gonka-code/common/validation/philox.go
 - `common/validation/scoring.go` → https://gonkadocs.com/gonka-code/common/validation/scoring.go
+- `common/validation/tape.go` → https://gonkadocs.com/gonka-code/common/validation/tape.go
 - `common/validation/testdata/inference_response.json` → https://gonkadocs.com/gonka-code/common/validation/testdata/inference_response.json
 - `common/validation/testdata/inference_response_int4.json` → https://gonkadocs.com/gonka-code/common/validation/testdata/inference_response_int4.json
 - `common/validation/testdata/minimax_m27_honest_pairs.json` → https://gonkadocs.com/gonka-code/common/validation/testdata/minimax_m27_honest_pairs.json
+- `common/validation/testdata/torch_exponential_100000.json` → https://gonkadocs.com/gonka-code/common/validation/testdata/torch_exponential_100000.json
 - `common/validation/testdata/validation_response.json` → https://gonkadocs.com/gonka-code/common/validation/testdata/validation_response.json
 - `common/validation/testdata/validation_response_fp8.json` → https://gonkadocs.com/gonka-code/common/validation/testdata/validation_response_fp8.json
 - `common/validation/validation.go` → https://gonkadocs.com/gonka-code/common/validation/validation.go
@@ -3081,6 +3086,7 @@ Protocol design docs and governance artifacts — one dir per feature/upgrade. G
 - `proposals/governance-artifacts/update-v0.2.16/bounty.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16/bounty.md
 - `proposals/governance-artifacts/update-v0.2.16-devshard-v6/release-0.2.16-v6.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16-devshard-v6/release-0.2.16-v6.md
 - `proposals/governance-artifacts/update-v0.2.16-devshard-v6/v6-bounty-estimation.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16-devshard-v6/v6-bounty-estimation.md
+- `proposals/governance-artifacts/update-v0.2.16-devshard-v6.1/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16-devshard-v6.1/README.md
 - `proposals/governance-artifacts/update-v0.2.2/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.2/README.md
 - `proposals/governance-artifacts/update-v0.2.3/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.3/README.md
 - `proposals/governance-artifacts/update-v0.2.4/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.4/README.md
