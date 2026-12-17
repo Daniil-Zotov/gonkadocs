@@ -17,7 +17,7 @@
       "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/124/"
     },
-    "ai_description": null
+    "ai_description": "The v0.2.17 upgrade proposal has passed, bringing decode-based Proof of Compute to measure host token generation speed. This marks a key step toward verifiable performance in our network, with the first Confirmation PoC trial per epoch setting the new standard."
   },
   {
     "id": "evt_20261217151751_cd73339d",
@@ -37,7 +37,7 @@
       "event_type": "proposal_vote_end",
       "url": "/proposals/proposals/2026-q4/125/"
     },
-    "ai_description": null
+    "ai_description": "Voting is now open on proposal #125, which seeks to restore rewards lost during an HTTP flood that disrupted epoch 481's confirmation proof-of-concept event. The incident, triggered by an attack on the public API, caused valid proofs to be missed, and this vote decides whether affected participants get compensated. Head to the calendar to cast your vote before the deadline."
   },
   {
     "id": "evt_20261217023836_99e5eba3",

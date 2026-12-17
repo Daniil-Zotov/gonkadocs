@@ -23001,7 +23001,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-17 09:21 UTC
+2026-12-17 16:13 UTC
 
 ---
 
@@ -23067,7 +23067,7 @@ curl -s "https://node3.gonka.ai/chain-api/cosmwasm/wasm/v1/contract/gonka15ggwj9
 
 **Address:** [`gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33`](https://gonka.gg/address/gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33)
 
-Current balance: 9,341,598 GNK
+Current balance: 9,422,733 GNK
 
 The Gov Module authority is the only address permitted to execute `MsgCommunityPoolSpend` transfers from the Community Pool. When a governance proposal passes, this address signs and sends the requested funds to the specified recipient.
 
@@ -23437,16 +23437,16 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 
 ## Overview
 
-123Total Proposals
+124Total Proposals
 83Passed (67%)
-39Rejected (32%)
+39Rejected (31%)
 1Failed (1%)
 
 Funding / Grants53
 Governance Parameters37
 Software Upgrade21
 Other7
-GRC / Restitution3
+GRC / Restitution4
 Models / IBC2
 
 +$1,750,000 · Community Sale (inflow) · 20,387,572 GNK · $10,000 · Community Pool · $2,827,675 · Community Sale · 4,909,356 GNK · Gov Module
@@ -23454,7 +23454,19 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
 
 ## 2026-Q4
 
-*15 proposals*
+*16 proposals*
+
+  
+    #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
+    
+    Voting
+  
+  
+    Submitted 2026-12-17
+    Voting ends 2026-12-19
+  
+  Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
+  Yes 0.0% (0) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
 
   
     #124 – Upgrade Proposal: v0.2.17
@@ -24889,7 +24901,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-123 proposals across 6 quarters. Last updated: 2026-12-17 11:21 UTC
+124 proposals across 6 quarters. Last updated: 2026-12-17 14:23 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -25181,7 +25193,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -25287,7 +25300,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -25649,7 +25664,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -25755,7 +25771,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -26589,7 +26607,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -26695,7 +26714,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -26840,7 +26861,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -26946,7 +26968,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -27091,7 +27115,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -27197,7 +27222,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -28188,7 +28215,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -28305,7 +28333,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -28793,7 +28823,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -28899,7 +28930,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -31421,7 +31454,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -31567,7 +31601,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -31789,7 +31825,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -31943,7 +31980,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -32141,7 +32180,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -32295,7 +32335,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -33345,7 +33387,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -33509,7 +33552,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -33724,7 +33769,8 @@ Contract Details
         "poc_stronger_rng_enabled": false,
         "models": [],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -33880,7 +33926,9 @@ Contract Details
       "fee_params": null,
       "delegation_params": null,
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -53374,7 +53422,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "0",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -53398,11 +53447,13 @@ Contract Details
               "exponent": -16
             },
             "penalty_start_epoch": "251",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -53639,7 +53690,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -59122,7 +59175,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "0",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -59146,7 +59200,8 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "251",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "MiniMaxAI/MiniMax-M2.7",
@@ -59170,11 +59225,13 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -59416,7 +59473,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -60951,7 +61010,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "0",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -60975,7 +61035,8 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "251",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "MiniMaxAI/MiniMax-M2.7",
@@ -60999,11 +61060,13 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -61249,7 +61312,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -61914,11 +61979,13 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -62164,7 +62231,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -62372,7 +62441,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -62396,7 +62466,8 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "310",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -62420,11 +62491,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -62670,7 +62743,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -63336,7 +63411,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -63360,7 +63436,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -63384,7 +63461,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -63408,11 +63486,13 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -63672,7 +63752,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -63901,7 +63983,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -63925,7 +64008,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -63949,11 +64033,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "394",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -64213,7 +64299,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -64651,7 +64739,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -64675,7 +64764,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -64699,11 +64789,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "394",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -64968,7 +65060,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -65302,7 +65396,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -65326,7 +65421,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -65350,11 +65446,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "394",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -65619,7 +65717,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -66143,7 +66243,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -66167,7 +66268,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -66191,11 +66293,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "394",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -66450,7 +66554,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -68199,7 +68305,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -68223,7 +68330,8 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "310",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -68247,11 +68355,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -68502,7 +68612,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -69372,7 +69484,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -69396,7 +69509,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "310",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -69420,11 +69534,13 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -69675,7 +69791,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -69872,7 +69990,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -69896,11 +70015,13 @@ Contract Details
               "exponent": -2
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -70151,7 +70272,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -70353,7 +70476,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -70377,7 +70501,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -70401,11 +70526,13 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 0,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -70646,7 +70773,9 @@ Contract Details
         }
       },
       "maintenance_params": null,
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -71206,7 +71335,10 @@ Contract Details
       "signing_deadline_blocks": "923460",
       "dispute_phase_duration_blocks": "3",
       "completed_fallback_blocks": "0",
-      "max_signing_attempts": 1
+      "max_signing_attempts": 1,
+      "dkg_quorum_numerator": 0,
+      "dkg_quorum_denominator": 0,
+      "max_dealer_attempts_per_epoch": 0
     }
   }
 ]
@@ -71570,7 +71702,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -71594,7 +71727,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -71618,11 +71752,13 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -71877,7 +72013,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -72097,7 +72235,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -72121,7 +72260,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -72145,7 +72285,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -72169,11 +72310,13 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -72428,7 +72571,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   },
   {
@@ -72760,7 +72905,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -72784,7 +72930,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -72808,7 +72955,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -72832,11 +72980,13 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -73091,7 +73241,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -73310,7 +73462,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -73334,7 +73487,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -73358,7 +73512,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -73382,11 +73537,13 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -73641,7 +73798,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -73863,7 +74022,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "278",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "moonshotai/Kimi-K2.6",
@@ -73887,7 +74047,8 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "332",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.2-FP8",
@@ -73911,7 +74072,8 @@ Contract Details
               "exponent": -4
             },
             "penalty_start_epoch": "500",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -73935,11 +74097,13 @@ Contract Details
               "exponent": -3
             },
             "penalty_start_epoch": "360",
-            "dynamic_coefficient": null
+            "dynamic_coefficient": null,
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
-        "dynamic_coefficient_params": null
+        "dynamic_coefficient_params": null,
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -74194,7 +74358,9 @@ Contract Details
         "maintenance_credit_cap_blocks": "400",
         "maintenance_credit_earn_per_successful_epoch_blocks": "20"
       },
-      "poc_challenge_params": null
+      "poc_challenge_params": null,
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -74317,19 +74483,32 @@ Contract Details
 
 ## 2026-Q4 Summary
 
-15Total Proposals
-11Passed (73%)
-4Rejected (27%)
+16Total Proposals
+11Passed (69%)
+4Rejected (25%)
 
 Funding / Grants9
 Other3
 Software Upgrade2
+GRC / Restitution1
 Governance Parameters1
 
 +$1,750,000 · Community Sale (inflow) · 85,000 GNK · $10,000 · Community Pool · $1,638,925 · Community Sale · 217,896 GNK · Gov Module
 
 2026-Q4
-15 proposals
+16 proposals
+
+  
+    #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
+    
+    Voting
+  
+  
+    Submitted 2026-12-17
+    Voting ends 2026-12-19
+  
+  Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
+  Yes 0.0% (0) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
 
   
     #124 – Upgrade Proposal: v0.2.17
@@ -75894,7 +76073,8 @@ Contract Details
                 "exponent": 0
               },
               "target_share_bps": 3334
-            }
+            },
+            "schemes": []
           },
           {
             "model_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -75929,7 +76109,8 @@ Contract Details
                 "exponent": -12
               },
               "target_share_bps": 3333
-            }
+            },
+            "schemes": []
           },
           {
             "model_id": "zai-org/GLM-5.3-Flash",
@@ -75964,7 +76145,8 @@ Contract Details
                 "exponent": -1
               },
               "target_share_bps": 3333
-            }
+            },
+            "schemes": []
           }
         ],
         "validation_vote_threshold_bps": 5000,
@@ -75982,8 +76164,10 @@ Contract Details
             "value": "25",
             "exponent": -2
           },
-          "bootstrap_share_bps": 100
-        }
+          "bootstrap_share_bps": 100,
+          "weight_multiplier": null
+        },
+        "poc_scheme": "POC_SCHEME_PREFILL"
       },
       "tokenomics_params": {
         "subsidy_reduction_interval": {
@@ -76225,13 +76409,15 @@ Contract Details
                   "unit": "kb"
                 }
               }
-            ]
+            ],
+            "max_gas": "0"
           },
           {
             "name": "cosmos",
             "min_gas_price": "1",
             "base": null,
-            "msgs": []
+            "msgs": [],
+            "max_gas": "0"
           }
         ]
       },
@@ -76280,7 +76466,9 @@ Contract Details
         },
         "max_active_challenges": 4,
         "min_punishable_segment_blocks": "300"
-      }
+      },
+      "epoch_validation_params": null,
+      "tx_admission_params": null
     }
   }
 ]
@@ -77377,6 +77565,191 @@ Contract Details
       "info": "{\n    \"binaries\": {\n        \"linux/amd64\": \"https://github.com/gonka-ai/gonka/releases/download/release%2Fv0.2.17/inferenced-amd64.zip?checksum=sha256:72d353f643c2c0638bc5fd367d9149802b979aca88f4029a3fb5279412fcf3ff\"\n    },\n    \"api_binaries\": {\n        \"linux/amd64\": \"https://github.com/gonka-ai/gonka/releases/download/release%2Fv0.2.17/decentralized-api-amd64.zip?checksum=sha256:cde958ee564c0cce3ec5f3ca113896575589e8ea862a54c80a87a1d037001a78\"\n    }\n}",
       "upgraded_client_state": null
     }
+  }
+]
+```
+
+---
+
+## #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
+
+# #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
+
+Voting
+
+**Proposal ID:** `125`
+
+**Type:** Batch Transfer With Vesting
+
+**Submit:** 2026-12-17 13:19 UTC
+
+**Voting:** 2026-12-17 13:19 UTC → 2026-12-19 13:19 UTC
+
+**Proposer:** [`gonka1n5s55fj0stwuku5a0ar5zcfzs6u5zpyeevtpyz`](https://gonka.gg/address/gonka1n5s55fj0stwuku5a0ar5zcfzs6u5zpyeevtpyz){:target="_blank"}
+
+**Metadata:** [https://pastebin.com/ZjT58fg0](https://pastebin.com/ZjT58fg0)
+
+87,923 GNK · Gov Module
+
+[View on gonka.gg](https://gonka.gg/network/proposals/125){:target="_blank"}
+
+Epoch 481 restitution
+
+WHAT HAPPENED
+On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five members were set INACTIVE at block 7426368. In total, ten of the 27 members received no epoch-481 reward. The unpaid shares went to the gov module.
+
+WHAT THIS PROPOSAL DOES
+Pays 87,923.33 GNK from the gov module to 13 recipients, vested over 180 epochs. This is part of the 149,950.92 GNK of epoch-481 rewards that went to the gov module. No other member's result changes.
+
+WHO IS PAID
+- 2 participants with a confirmed attack (operated by the authors of this proposal): 58,439.25 GNK
+- 8 other members with zero epoch-481 reward: 28,036.09 GNK
+- 3 members who lost PoC-delegation shares from unpaid members: 1,447.98 GNK
+
+PLEASE NOTE
+We can confirm the attack only on our own two participants. Seven recipients (28,023.97 GNK) missed more than 10% of their inference requests and would have received 0 under the normal downtime rule; one of them was also set INACTIVE before the flood. This proposal deliberately waives that rule for them, to restore the epoch for every member that lost income rather than judge each case.
+
+HOW IT WAS CALCULATED
+With the chain's own settlement formula. Run on the epoch-481 inputs, it reproduces the actual payout of all 27 members to the ngonka. Earlier restitution proposals #32, #67 and #110 used the same payout mechanism.
+
+Full calculation, evidence and all 13 amounts: 
+(sha256 of the raw paste: dac730c64c49a90ba95e53d1906328ff188ef78298feafc96a77cf13161b3fb2)
+
+---
+
+## Messages
+
+| # | Type |
+| :- | :--- |
+| 1 | `/inference.streamvesting.MsgBatchTransferWithVesting` |
+
+Contract Details
+
+```json
+[
+  {
+    "@type": "/inference.streamvesting.MsgBatchTransferWithVesting",
+    "sender": "gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33",
+    "outputs": [
+      {
+        "recipient": "gonka1u7s3mpw4654l30vwzlzsxkhfrmscl6p4p80asy",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "36507244639583"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1sk6fh7mm74w6hn5wq0667zca00lt3cpr7pfvyv",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "21932005164457"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1zvxg6dnqdukvdznjwhpjpt5fzzuzrumh4v49fm",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "6438697626762"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1kvmerzu64094dt9t62ea0cp75larh39ulzldum",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "3798501120650"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka134v38qkpc54un3uxftl7fqszj7gtd0mkxkvu25",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "3639161040090"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka18pftj32s3zx2t930l5y3vwzm9fvvt0pqu39p7r",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "12127702937"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka16dgkvx7mh609ntkzknckwaskgq9lcdp86j0skk",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "6289522921329"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka12jurnq3mlwgnfd7ssrmr9p9nl3dltfc9rcu3rp",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "5107431886828"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1al62tfyd6xud4hr25zxwcx78rapwhx5gjz0qxy",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "1521859823720"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1vdmxnx8efq55un7tsqegjnmc6rh7rt7u4904vl",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "1228792213274"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1y2a9p56kv044327uycmqdexl7zs82fs5ryv5le",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "799093233949"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "512478896626"
+          }
+        ]
+      },
+      {
+        "recipient": "gonka1kx9mca3xm8u8ypzfuhmxey66u0ufxhs7nm6wc5",
+        "amount": [
+          {
+            "denom": "ngonka",
+            "amount": "136408842220"
+          }
+        ]
+      }
+    ],
+    "vesting_epochs": "180"
   }
 ]
 ```
