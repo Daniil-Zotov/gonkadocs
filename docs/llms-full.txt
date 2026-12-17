@@ -23053,7 +23053,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-17 16:13 UTC
+2026-12-17 20:54 UTC
 
 ---
 
@@ -23518,7 +23518,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-19
   
   Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
-  Yes 0.0% (0) · No 100.0% (1) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
+  Yes 100.0% (1) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
   ✗ Turnout 0.0% (1 / 1,128,267) · Quorum 25% (282,066)
 
   
@@ -24954,7 +24954,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-124 proposals across 6 quarters. Last updated: 2026-12-17 17:22 UTC
+124 proposals across 6 quarters. Last updated: 2026-12-17 19:02 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74561,7 +74561,7 @@ Governance Parameters1
     Voting ends 2026-12-19
   
   Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
-  Yes 0.0% (0) · No 100.0% (1) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
+  Yes 100.0% (1) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
   ✗ Turnout 0.0% (1 / 1,128,267) · Quorum 25% (282,066)
 
   
@@ -77680,8 +77680,8 @@ Full calculation, evidence and all 13 amounts:
     
   
   
-    Yes 0.0% (0)
-    No 100.0% (1)
+    Yes 100.0% (1)
+    No 0.0% (0)
     Veto 0.0% (0)
     Abstain 0.0% (0)
     Total 1 votes
@@ -77692,7 +77692,7 @@ Voters
 
 VoterVote
 
-gonka1rqm2u7…mgd53tNo 100.0%
+gonka1rqm2u7…mgd53tYes 100.0%
 
 ---
 ## Messages
