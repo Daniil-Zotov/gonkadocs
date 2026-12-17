@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-17T16:47:43.066913+00:00",
+  "snapshot_time": "2026-12-17T21:24:51.607441+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -5077,14 +5077,15 @@
     "02423-devshard-settlement-fails-with-group-must-not-be-empty-when-.md": {
       "title": "#2423 — Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  ",
-      "comment_checksum": "4641cef259d796b632c99b08557f73a0fd98795ec1062b702e6225ecc0bfe1d9",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  ",
+      "comment_checksum": "bbf7da42724aeeb2b1244269218d27d070f9ec3f86bff66ed65d51bae9126d0a",
       "comment_bodies": [
         "@tcharchian fyi, minor",
         "hey @zpoken, do you want to work on this issue?",
-        "@tcharchian yes, I will pick up this task."
+        "@tcharchian yes, I will pick up this task.",
+        "https://github.com/gonka-ai/gonka/pull/2483"
       ],
-      "checksum": "0f7b66bc8f46d81ec10c511242296e29cba780f691cf7b2b1defcd154c8146f0"
+      "checksum": "210e6c17c97198dc6a8075fe0317329d137b41bb8f66464a44df92534828359f"
     },
     "02438-mlnode-after-systemctl-daemon-reload-on-the-host-the-running.md": {
       "title": "#2438 — mlnode: after `systemctl daemon-reload` on the host the running container loses the GPU; the next vLLM start fails with HTTP 500 while /health stays healthy",
@@ -5170,6 +5171,14 @@
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
       "checksum": "ee42b878db9965933c58e501583e48bb1d81bc7db460bb45dce7fb33841ce63d"
+    },
+    "02484-gateway-one-slow-timeout-vote-holds-up-every-other-vote-of-i.md": {
+      "title": "#2484 — Gateway: one slow timeout vote holds up every other vote of its escrow",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gateway: one slow timeout vote holds up every other vote of its escrow\n    <span class=\"issues-number\">#2484</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-17 17:31 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "c79a62cbff036fb3b6813fa9dcf84e6fc44d0ba551a6270f5760582f3a394d06"
     }
   }
 }

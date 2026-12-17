@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261217212442_4a892c29",
+    "timestamp": "2026-12-17T21:24:42.084167+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2484 — Gateway: one slow timeout vote holds up every other vote of its escrow",
+      "url": "/community/issues/02484-gateway-one-slow-timeout-vote-holds-up-every-other-vote-of-i/",
+      "file": "02484-gateway-one-slow-timeout-vote-holds-up-every-other-vote-of-i.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gateway: one slow timeout vote holds up every other vote of its escrow\n    <span class=\"issues-number\">#2484</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-17 17:31 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px"
+    },
+    "ai_description": "A new issue has been opened by @vitaly-andr highlighting a bottleneck in the Gateway where a single slow timeout vote can stall all other votes in the same escrow. This is a critical scalability and reliability concern for the network, as it directly impacts how efficiently inference tasks are processed. The community should weigh in on potential solutions to decouple vote timeouts."
+  },
+  {
+    "id": "evt_20261217212442_cb56af0b",
+    "timestamp": "2026-12-17T21:24:42.084466+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2423 — Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group",
+      "url": "/community/issues/02423-devshard-settlement-fails-with-group-must-not-be-empty-when-/",
+      "file": "02423-devshard-settlement-fails-with-group-must-not-be-empty-when-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  ",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group\n    <span class=\"issues-number\">#2423</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:13 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  "
+    },
+    "ai_description": "Issue #2423 on devshard settlement now has a fourth comment. The discussion continues around the edge case where settlement fails with a \"group must not be empty\" error when it invalidates the last weighted member of an epoch group."
+  },
+  {
     "id": "evt_20261217172921_480845ff",
     "timestamp": "2026-12-17T17:29:21.536478+00:00",
     "section": "gonka_docs",
@@ -8296,37 +8328,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `application.db` growth / pruning\n    <span class=\"issues-number\">#819</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-27 21:08 UTC</span>\n    <span class=\"issues-meta-item\">10 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa"
     },
     "ai_description": "Issue #819 on application.db growth and pruning has been closed. The discussion addressed the database's unbounded size over time and the need for a cleanup strategy. This matters because unchecked growth can degrade node performance and increase storage costs across the network. Thanks to everyone who contributed to the resolution.Issue #819 on application.db growth and pruning has been closed after 10 comments. The discussion tackled the unbounded expansion of the database and the need for a cleanup strategy, which is critical for keeping node storage costs and performance in check as the network scales. Thanks to @tcharchian for raising this and to all who weighed in on the fix."
-  },
-  {
-    "id": "evt_20261022192049_02fd8ed6",
-    "timestamp": "2026-10-22T19:20:49.446857+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#821 — Continuous PoC design + implementation",
-      "url": "/community/issues/00821-continuous-poc-design-implementation/",
-      "file": "00821-continuous-poc-design-implementation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Continuous PoC design + implementation\n    <span class=\"issues-number\">#821</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-27 21:16 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-label\" style="
-    },
-    "ai_description": "New issue #821 is now open, proposing the design and implementation of a continuous Proof of Contribution (PoC) system for our network. This is a key step toward automating and streamlining how contributions are verified, which should make the inference process more reliable and transparent for everyone. Check it out and share your thoughts.New issue #821 is now open, laying out the design and implementation plan for a continuous Proof of Contribution system. This is a key step toward automating how contributions are verified and rewarded, which should make our network more efficient and transparent for all participants. Jump in and share your feedback on the proposal."
-  },
-  {
-    "id": "evt_20261022192049_9b4c30c1",
-    "timestamp": "2026-10-22T19:20:49.446870+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#823 — Bridge: Weak Dealer Approval Enables Threshold Signing DoS",
-      "url": "/community/issues/00823-bridge-weak-dealer-approval-enables-threshold-signing-dos/",
-      "file": "00823-bridge-weak-dealer-approval-enables-threshold-signing-dos.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bridge: Weak Dealer Approval Enables Threshold Signing DoS\n    <span class=\"issues-number\">#823</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-27 22:24 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style"
-    },
-    "ai_description": "A new issue (#823) has been logged detailing a potential denial-of-service vector in the bridge's threshold signing process, where weak dealer approval could allow malicious actors to disrupt operations. The issue is now closed, indicating the team has reviewed and resolved it. This highlights our ongoing commitment to hardening the network against targeted attacks."
   }
 ]

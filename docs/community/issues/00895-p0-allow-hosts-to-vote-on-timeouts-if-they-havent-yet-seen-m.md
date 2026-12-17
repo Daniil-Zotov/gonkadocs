@@ -2,7 +2,7 @@
 title: "#895 — [P0] Allow hosts to vote on timeouts if they haven't yet seen `MsgStartInference`"
 source: https://github.com/gonka-ai/gonka/issues/895
 issue_number: 895
-synced_at: 2026-12-17T16:45:36Z
+synced_at: 2026-12-17T21:23:11Z
 template: issues-main.html
 ---
 

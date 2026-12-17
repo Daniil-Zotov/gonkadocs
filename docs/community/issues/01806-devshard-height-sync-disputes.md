@@ -2,7 +2,7 @@
 title: "#1806 — `devshard`: Height-sync disputes"
 source: https://github.com/gonka-ai/gonka/issues/1806
 issue_number: 1806
-synced_at: 2026-12-17T16:43:22Z
+synced_at: 2026-12-17T21:21:31Z
 template: issues-main.html
 ---
 

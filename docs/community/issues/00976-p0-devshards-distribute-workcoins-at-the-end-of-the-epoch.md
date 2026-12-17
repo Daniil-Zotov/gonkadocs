@@ -2,7 +2,7 @@
 title: "#976 — [P0] `devshards`: Distribute `WorkCoins` at the end of the epoch"
 source: https://github.com/gonka-ai/gonka/issues/976
 issue_number: 976
-synced_at: 2026-12-17T16:45:02Z
+synced_at: 2026-12-17T21:22:58Z
 template: issues-main.html
 ---
 

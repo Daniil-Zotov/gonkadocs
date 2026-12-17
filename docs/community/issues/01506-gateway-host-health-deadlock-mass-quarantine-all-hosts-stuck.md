@@ -2,7 +2,7 @@
 title: "#1506 — Gateway host-health deadlock: mass quarantine → all hosts stuck as no-winner/suspicious"
 source: https://github.com/gonka-ai/gonka/issues/1506
 issue_number: 1506
-synced_at: 2026-12-17T16:42:52Z
+synced_at: 2026-12-17T21:21:01Z
 template: issues-main.html
 ---
 

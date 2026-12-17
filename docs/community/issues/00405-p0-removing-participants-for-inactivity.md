@@ -2,7 +2,7 @@
 title: "#405 — [P0] Removing participants for inactivity"
 source: https://github.com/gonka-ai/gonka/issues/405
 issue_number: 405
-synced_at: 2026-12-17T16:46:54Z
+synced_at: 2026-12-17T21:24:10Z
 template: issues-main.html
 ---
 
