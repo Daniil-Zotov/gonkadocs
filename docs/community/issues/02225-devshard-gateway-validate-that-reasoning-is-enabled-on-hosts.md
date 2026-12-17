@@ -2,7 +2,7 @@
 title: "#2225 — `devshard` / `gateway`: validate that reasoning is enabled on hosts"
 source: https://github.com/gonka-ai/gonka/issues/2225
 issue_number: 2225
-synced_at: 2026-12-17T02:33:29Z
+synced_at: 2026-12-17T10:06:01Z
 template: issues-main.html
 ---
 

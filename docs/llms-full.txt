@@ -23438,7 +23438,7 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 ## Overview
 
 123Total Proposals
-82Passed (67%)
+83Passed (67%)
 39Rejected (32%)
 1Failed (1%)
 
@@ -23458,8 +23458,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
 
   
     #124 – Upgrade Proposal: v0.2.17
-    
-    Voting
+    Passed
   
   
     Submitted 2026-12-15
@@ -24890,7 +24889,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-123 proposals across 6 quarters. Last updated: 2026-12-17 09:22 UTC
+123 proposals across 6 quarters. Last updated: 2026-12-17 10:01 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74319,7 +74318,7 @@ Contract Details
 ## 2026-Q4 Summary
 
 15Total Proposals
-10Passed (67%)
+11Passed (73%)
 4Rejected (27%)
 
 Funding / Grants9
@@ -74334,8 +74333,7 @@ Governance Parameters1
 
   
     #124 – Upgrade Proposal: v0.2.17
-    
-    Voting
+    Passed
   
   
     Submitted 2026-12-15
@@ -77291,7 +77289,7 @@ Contract Details
 
 # #124 – Upgrade Proposal: v0.2.17
 
-Voting
+Passed
 
 **Proposal ID:** `124`
 

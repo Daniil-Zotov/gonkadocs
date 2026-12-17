@@ -2,7 +2,7 @@
 title: "#1529 — devshard v4: epoch prune leaves zombie in-memory Hosts → AppendDiff session not found"
 source: https://github.com/gonka-ai/gonka/issues/1529
 issue_number: 1529
-synced_at: 2026-12-17T02:35:23Z
+synced_at: 2026-12-17T10:07:49Z
 template: issues-main.html
 ---
 

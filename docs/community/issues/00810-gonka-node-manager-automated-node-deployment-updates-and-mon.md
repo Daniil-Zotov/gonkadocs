@@ -2,7 +2,7 @@
 title: "#810 — Gonka Node Manager — Automated Node Deployment, Updates, and Monitoring"
 source: https://github.com/gonka-ai/gonka/issues/810
 issue_number: 810
-synced_at: 2026-12-17T02:37:12Z
+synced_at: 2026-12-17T10:09:30Z
 template: issues-main.html
 ---
 

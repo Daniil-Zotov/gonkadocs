@@ -2,7 +2,7 @@
 title: "#597 — PoC params on-chain"
 source: https://github.com/gonka-ai/gonka/issues/597
 issue_number: 597
-synced_at: 2026-12-17T02:38:00Z
+synced_at: 2026-12-17T10:10:15Z
 template: issues-main.html
 ---
 
