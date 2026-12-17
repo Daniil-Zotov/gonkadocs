@@ -1,5 +1,45 @@
 [
   {
+    "id": "evt_20261217151751_c31bd79b",
+    "timestamp": "2026-12-17T15:17:51.734198+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Passed: #124 – Upgrade Proposal: v0.2.17",
+      "url": "/proposals/proposals/2026-q4/124/",
+      "file": "a7e212f98b29c6f29ad6b07d670e643923031ce51dcd99e9c22591fda5831733"
+    },
+    "details": {
+      "status": null,
+      "content": "Upgrade Proposal: v0.2.17\n\nThe v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…",
+      "date": "2026-12-17",
+      "time": "09:28 UTC",
+      "event_type": "proposal_report",
+      "url": "/proposals/proposals/2026-q4/124/"
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261217151751_cd73339d",
+    "timestamp": "2026-12-17T15:17:51.734221+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
+      "url": "/proposals/proposals/2026-q4/125/",
+      "file": "c4550e8b420b82bb7b2b09878f1811f5fa8d88bd6025e2d10ab523a08bd64b57"
+    },
+    "details": {
+      "status": null,
+      "content": "Epoch 481 restitution\n\nWHAT HAPPENED\nOn 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…",
+      "date": "2026-12-19",
+      "time": "13:19 UTC",
+      "event_type": "proposal_vote_end",
+      "url": "/proposals/proposals/2026-q4/125/"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261217023836_99e5eba3",
     "timestamp": "2026-12-17T02:38:36.890786+00:00",
     "section": "issues",
@@ -8288,37 +8328,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bug: ManagedStorage silently skips failed epoch pruning — minPruned advanced before goroutines complete\n    <span class=\"issues-number\">#850</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Mayveskii\">@Mayveskii</a> opened 2026-03-03 12:04 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n "
     },
     "ai_description": "New issue #850 has been opened by @Mayveskii, flagging a bug where ManagedStorage advances minPruned before epoch pruning goroutines actually complete, silently skipping failed pruning attempts. This is a critical data integrity concern for the network, as it could lead to storage inconsistencies going unnoticed. The issue is now closed with one comment, so check the thread for the resolution details."
-  },
-  {
-    "id": "evt_20261022192049_0b05509d",
-    "timestamp": "2026-10-22T19:20:49.446949+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#857 — Test voting delegation",
-      "url": "/community/issues/00857-test-voting-delegation/",
-      "file": "00857-test-voting-delegation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Test voting delegation\n    <span class=\"issues-number\">#857</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-03-03 18:30 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div"
-    },
-    "ai_description": "Issue #857 \"Test voting delegation\" by @maria-mitina is now closed. This test confirmed that delegating voting power works correctly, an important step for ensuring community members can participate in governance without needing to be online at all times. Thanks to everyone who reviewed and commented on the proposal.Issue #857 \"Test voting delegation\" by @maria-mitina has been closed, marking the successful validation of the delegation mechanism. This confirms that community members can securely transfer their voting power, a key step for more flexible and accessible governance participation."
-  },
-  {
-    "id": "evt_20261022192049_1a8846ec",
-    "timestamp": "2026-10-22T19:20:49.446961+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#863 — Potential RCE via `torch.load()` in ML Training Pipeline",
-      "url": "/community/issues/00863-potential-rce-via-torchload-in-ml-training-pipeline/",
-      "file": "00863-potential-rce-via-torchload-in-ml-training-pipeline.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Potential RCE via `torch.load()` in ML Training Pipeline\n    <span class=\"issues-number\">#863</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/VVSMEN\">@VVSMEN</a> opened 2026-03-05 10:44 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
-    },
-    "ai_description": "A new security issue (#863) has been filed by @VVSMEN highlighting a potential remote code execution risk via torch.load() in the ML training pipeline. The issue has been closed, meaning the team has likely already addressed or mitigated the vulnerability, but the report is a critical reminder to review how untrusted model files are handled. Community members should check their own training workflows for similar unsafe deserialization patterns."
   }
 ]
