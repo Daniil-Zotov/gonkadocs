@@ -2,7 +2,7 @@
 title: "#2264 — Gateway allowlist request - self-hosted developer gateway"
 source: https://github.com/gonka-ai/gonka/issues/2264
 issue_number: 2264
-synced_at: 2026-12-16T21:50:26Z
+synced_at: 2026-12-17T02:33:39Z
 template: issues-main.html
 ---
 

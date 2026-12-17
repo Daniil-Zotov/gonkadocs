@@ -2,7 +2,7 @@
 title: "#1135 — PoC-decode proposal"
 source: https://github.com/gonka-ai/gonka/issues/1135
 issue_number: 1135
-synced_at: 2026-12-16T21:50:08Z
+synced_at: 2026-12-17T02:33:17Z
 template: issues-main.html
 ---
 

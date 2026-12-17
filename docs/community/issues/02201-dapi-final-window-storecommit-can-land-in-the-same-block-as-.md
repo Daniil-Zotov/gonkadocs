@@ -2,7 +2,7 @@
 title: "#2201 — dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)"
 source: https://github.com/gonka-ai/gonka/issues/2201
 issue_number: 2201
-synced_at: 2026-12-16T21:49:56Z
+synced_at: 2026-12-17T02:33:01Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-11-02 17:18 UTC</span>
-    <span class="issues-meta-item">3 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-16 19:56 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-16 23:48 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -58,7 +58,7 @@ In the final window, still skip a model that has a pending commit in the mempool
 
 ---
 
-## 💬 Comments (3)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -76,18 +76,6 @@ In the final window, still skip a model that has a pending commit in the mempool
   </div>
   <div class="issues-comment-body issues-content">
     <p>Fixed in #2428 (merged into upgrade-v0.2.18-sdk). Final-window and boundary StoreCommits now expire instead of landing in the same block, so the second one is no longer rejected.</p>
-  </div>
-</div>
-<div class="issues-comment">
-  <div class="issues-comment-header">
-    <span><a href="https://github.com/tcharchian">@tcharchian</a></span>
-    <span class="issues-meta-item">commented 2026-12-16 19:56 UTC</span>
-  </div>
-  <div class="issues-comment-body issues-content">
-    <p>@Alias1177 </p>
-<p>Let’s follow this workflow going forward - once the PR is merged into the upgrade branch, please create a QA sub-issue and tag @maria-mitina and @ppdevart-a11y @pavel-millcreek. Alternatively, feel free to tag me, and I’ll create it myself.
-Most importantly, please keep the parent issue open until QA testing is complete and the upgrade has been rolled out.</p>
-<p>I’m always open to suggestions on how we can improve, simplify, or streamline our processes. We’re flexible, so let’s figure out together what works best for everyone. The goal is to make our work easier, not to create processes for the sake of it.</p>
   </div>
 </div>
 

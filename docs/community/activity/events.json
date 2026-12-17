@@ -1,5 +1,85 @@
 [
   {
+    "id": "evt_20261217023836_99e5eba3",
+    "timestamp": "2026-12-17T02:38:36.890786+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2469 — v0.2.18: \"PEX request too soon\" disconnects isolate validators and halt the chain: QA",
+      "url": "/community/issues/02469-v0218-pex-request-too-soon-disconnects-isolate-validators-an/",
+      "file": "02469-v0218-pex-request-too-soon-disconnects-isolate-validators-an.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    v0.2.18: \"PEX request too soon\" disconnects isolate validators and halt the chain: QA\n    <span class=\"issues-number\">#2469</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-12-16 21:56 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div"
+    },
+    "ai_description": "A new QA issue has been filed for v0.2.18, flagging that \"PEX request too soon\" errors can disconnect and isolate validators, potentially halting the chain. The issue is now closed, so the team has already acknowledged and addressed this critical validator stability concern. Keep an eye on the next release notes to confirm the fix lands safely."
+  },
+  {
+    "id": "evt_20261217023836_277e91d2",
+    "timestamp": "2026-12-17T02:38:36.891002+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1671 — chore(deps): rebase forked cosmos-sdk onto v0.53.8 (base is v0.53.3, ~5 patch releases behind)",
+      "url": "/community/issues/01671-choredeps-rebase-forked-cosmos-sdk-onto-v0538-base-is-v0533-/",
+      "file": "01671-choredeps-rebase-forked-cosmos-sdk-onto-v0538-base-is-v0533-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    chore(deps): rebase forked cosmos-sdk onto v0.53.8 (base is v0.53.3, ~5 patch releases behind)\n    <span class=\"issues-number\">#1671</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-08-28 20:22 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    chore(deps): rebase forked cosmos-sdk onto v0.53.8 (base is v0.53.3, ~5 patch releases behind)\n    <span class=\"issues-number\">#1671</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-08-28 20:22 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  "
+    },
+    "ai_description": "Issue #1671 has been closed after proposing a rebase of the forked cosmos-sdk from v0.53.3 to v0.53.8, catching up on roughly five patch releases. This update brings the fork in line with the latest upstream fixes, which should improve stability and security for the network."
+  },
+  {
+    "id": "evt_20261217023836_48737c21",
+    "timestamp": "2026-12-17T02:38:36.891066+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2201 — dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)",
+      "url": "/community/issues/02201-dapi-final-window-storecommit-can-land-in-the-same-block-as-/",
+      "file": "02201-dapi-final-window-storecommit-can-land-in-the-same-block-as-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)\n    <span class=\"issues-number\">#2201</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-02 17:18 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)\n    <span class=\"issues-number\">#2201</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-02 17:18 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>"
+    },
+    "ai_description": "Issue #2201 on dapi remains open, with the comment count dropping from 3 to 2. One comment was likely removed or consolidated, but the core problem stands: a final-window StoreCommit can land in the same block as a previous one and get rejected due to the one-commit-per-block rule. This is a key edge case for the community to track, as it affects transaction reliability in tight block windows."
+  },
+  {
+    "id": "evt_20261217023836_9cc66270",
+    "timestamp": "2026-12-17T02:38:36.891090+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2467 — dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed): QA",
+      "url": "/community/issues/02467-dapi-final-window-storecommit-can-land-in-the-same-block-as-/",
+      "file": "02467-dapi-final-window-storecommit-can-land-in-the-same-block-as-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed): QA\n    <span class=\"issues-number\">#2467</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-12-16 19:56 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed): QA\n    <span class=\"issues-number\">#2467</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-12-16 19:56 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span "
+    },
+    "ai_description": "Issue #2467 on the dapi StoreCommit timing problem has been closed. The issue, which flagged that a final-window StoreCommit could be rejected when landing in the same block as the previous one, now has two comments and is resolved. Thanks to everyone who helped clarify the constraints around the one-commit-per-block rule."
+  },
+  {
+    "id": "evt_20261217023836_a65c3870",
+    "timestamp": "2026-12-17T02:38:36.891105+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2468 — chore: move commit timing notes to spec, add comment guidelines: QA",
+      "url": "/community/issues/02468-chore-move-commit-timing-notes-to-spec-add-comment-guideline/",
+      "file": "02468-chore-move-commit-timing-notes-to-spec-add-comment-guideline.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    chore: move commit timing notes to spec, add comment guidelines: QA\n    <span class=\"issues-number\">#2468</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-12-16 20:20 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    chore: move commit timing notes to spec, add comment guidelines: QA\n    <span class=\"issues-number\">#2468</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-12-16 20:20 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labe"
+    },
+    "ai_description": "Issue #2468 on commit timing documentation and QA comment guidelines has been closed after receiving one comment. The resolution wraps up the chore of moving notes into the spec, giving the community clearer standards for commit scheduling and QA feedback."
+  },
+  {
     "id": "evt_20261217003110_4ce5a95f",
     "timestamp": "2026-12-17T00:31:10.454698+00:00",
     "section": "calendar",
@@ -8240,85 +8320,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Potential RCE via `torch.load()` in ML Training Pipeline\n    <span class=\"issues-number\">#863</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/VVSMEN\">@VVSMEN</a> opened 2026-03-05 10:44 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
     },
     "ai_description": "A new security issue (#863) has been filed by @VVSMEN highlighting a potential remote code execution risk via torch.load() in the ML training pipeline. The issue has been closed, meaning the team has likely already addressed or mitigated the vulnerability, but the report is a critical reminder to review how untrusted model files are handled. Community members should check their own training workflows for similar unsafe deserialization patterns."
-  },
-  {
-    "id": "evt_20261022192049_d5df9aa9",
-    "timestamp": "2026-10-22T19:20:49.446974+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#865 — Hard‑coded dummy TLS key/certs used for Gloo transport in training manager Body",
-      "url": "/community/issues/00865-hardcoded-dummy-tls-keycerts-used-for-gloo-transport-in-trai/",
-      "file": "00865-hardcoded-dummy-tls-keycerts-used-for-gloo-transport-in-trai.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Hard‑coded dummy TLS key/certs used for Gloo transport in training manager Body\n    <span class=\"issues-number\">#865</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/VVSMEN\">@VVSMEN</a> opened 2026-03-05 13:09 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-"
-    },
-    "ai_description": "Issue #865 has been filed by @VVSMEN highlighting that the training manager uses hard-coded dummy TLS keys and certificates for Gloo transport, which poses a security risk. The issue is now closed, meaning the maintainers have likely addressed it or are tracking it for a fix — worth reviewing if you rely on secure Gloo communication."
-  },
-  {
-    "id": "evt_20261022192049_402ed557",
-    "timestamp": "2026-10-22T19:20:49.446987+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#876 — Signed /v1/chat/completions still panics on all three documented mainnet transfer-agent endpoints",
-      "url": "/community/issues/00876-signed-v1chatcompletions-still-panics-on-all-three-documente/",
-      "file": "00876-signed-v1chatcompletions-still-panics-on-all-three-documente.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Signed /v1/chat/completions still panics on all three documented mainnet transfer-agent endpoints\n    <span class=\"issues-number\">#876</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/junior2wnw\">@junior2wnw</a> opened 2026-03-10 20:30 UTC</span>\n    <span class=\"issues-meta-item\">13 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  <"
-    },
-    "ai_description": "Issue #876 has been closed after confirming that signed requests to /v1/chat/completions still cause panics on all three documented mainnet transfer-agent endpoints. The issue, opened by @junior2wnw with 13 comments, highlights a persistent bug that remains unresolved despite prior attention, so the community should be aware this critical path is still not safe for production use."
-  },
-  {
-    "id": "evt_20261022192049_0f59cd04",
-    "timestamp": "2026-10-22T19:20:49.446999+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#883 — Minor safety issues: non-deterministic query, unhandled error continuation, uint64 overflow",
-      "url": "/community/issues/00883-minor-safety-issues-non-deterministic-query-unhandled-error-/",
-      "file": "00883-minor-safety-issues-non-deterministic-query-unhandled-error-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Minor safety issues: non-deterministic query, unhandled error continuation, uint64 overflow\n    <span class=\"issues-number\">#883</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-03-13 17:49 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n"
-    },
-    "ai_description": "A new issue #883 has been filed by @unameisfine highlighting three minor safety concerns in the codebase: a non-deterministic query, unhandled error continuation, and a potential uint64 overflow. While the issue is already closed, it's worth reviewing to understand these edge cases and ensure similar patterns are avoided in future development."
-  },
-  {
-    "id": "evt_20261022192049_933611ab",
-    "timestamp": "2026-10-22T19:20:49.447011+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#885 — Non-deterministic queries, unhandled settlement errors, epoch stats underflow",
-      "url": "/community/issues/00885-non-deterministic-queries-unhandled-settlement-errors-epoch-/",
-      "file": "00885-non-deterministic-queries-unhandled-settlement-errors-epoch-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Non-deterministic queries, unhandled settlement errors, epoch stats underflow\n    <span class=\"issues-number\">#885</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/unameisfine\">@unameisfine</a> opened 2026-03-13 19:29 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\""
-    },
-    "ai_description": "Issue #885 has been closed after addressing three critical bugs: non-deterministic queries causing inconsistent results, unhandled settlement errors, and an epoch stats underflow. Thanks to @unameisfine for flagging these issues that could have impacted network reliability and data accuracy. This fix strengthens the integrity of our inference network for everyone."
-  },
-  {
-    "id": "evt_20261022192049_2c3f0082",
-    "timestamp": "2026-10-22T19:20:49.447029+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#891 — [P0] Proxy server for `devshards`: timeout handling",
-      "url": "/community/issues/00891-p0-proxy-server-for-devshards-timeout-handling/",
-      "file": "00891-p0-proxy-server-for-devshards-timeout-handling.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] Proxy server for `devshards`: timeout handling\n    <span class=\"issues-number\">#891</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-16 13:45 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
-    },
-    "ai_description": "Issue #891 has been closed: a P0 bug in the devshards proxy server related to timeout handling. The fix addresses a critical reliability gap, ensuring requests don't hang indefinitely and the network stays responsive. Thanks to @dcastro for flagging and driving this one to resolution.Issue #891 has been closed, resolving a P0 timeout handling bug in the devshards proxy server. This fix removes a critical reliability risk, ensuring requests no longer hang indefinitely and keeping the network responsive under load. Thanks to @dcastro for reporting and driving it to resolution."
   }
 ]
