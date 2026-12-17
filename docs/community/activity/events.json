@@ -1,5 +1,29 @@
 [
   {
+    "id": "evt_20261217003110_4ce5a95f",
+    "timestamp": "2026-12-17T00:31:10.454698+00:00",
+    "section": "calendar",
+    "action": "daily_reminder",
+    "item": {
+      "title": "Today: 1 events — Voting ends: #124 – Upgrade Proposal: v0.2.17",
+      "url": "/community/calendar/",
+      "file": null
+    },
+    "details": {
+      "today": [
+        {
+          "title": "Voting ends: #124 – Upgrade Proposal: v0.2.17",
+          "date": "2026-12-17",
+          "time": "09:28 UTC",
+          "event_type": "proposal_vote_end",
+          "url": "/proposals/proposals/2026-q4/124/"
+        }
+      ],
+      "count": 1
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261216234047_a4fdcc91",
     "timestamp": "2026-12-16T23:40:47.110319+00:00",
     "section": "gonka_docs",
@@ -8296,21 +8320,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] Proxy server for `devshards`: timeout handling\n    <span class=\"issues-number\">#891</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-16 13:45 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
     },
     "ai_description": "Issue #891 has been closed: a P0 bug in the devshards proxy server related to timeout handling. The fix addresses a critical reliability gap, ensuring requests don't hang indefinitely and the network stays responsive. Thanks to @dcastro for flagging and driving this one to resolution.Issue #891 has been closed, resolving a P0 timeout handling bug in the devshards proxy server. This fix removes a critical reliability risk, ensuring requests no longer hang indefinitely and keeping the network responsive under load. Thanks to @dcastro for reporting and driving it to resolution."
-  },
-  {
-    "id": "evt_20261022192049_13bb8b4c",
-    "timestamp": "2026-10-22T19:20:49.447045+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#892 — [P0] `devshards`: add end-to-end tests for timeout mechanisms",
-      "url": "/community/issues/00892-p0-devshards-add-end-to-end-tests-for-timeout-mechanisms/",
-      "file": "00892-p0-devshards-add-end-to-end-tests-for-timeout-mechanisms.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] `devshards`: add end-to-end tests for timeout mechanisms\n    <span class=\"issues-number\">#892</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/dcastro\">@dcastro</a> opened 2026-03-16 13:48 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m"
-    },
-    "ai_description": "New issue #892 is now open, tagged P0, calling for end-to-end tests on devshards timeout mechanisms. This is a critical gap — without solid coverage, timeout behavior can silently break under real network conditions. Closed with 2 comments, so the community has already weighed in; worth a look if you rely on devshards reliability."
   }
 ]
