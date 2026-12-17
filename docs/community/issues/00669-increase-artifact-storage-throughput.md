@@ -2,7 +2,7 @@
 title: "#669 — Increase artifact storage throughput"
 source: https://github.com/gonka-ai/gonka/issues/669
 issue_number: 669
-synced_at: 2026-12-17T10:09:45Z
+synced_at: 2026-12-17T16:46:30Z
 template: issues-main.html
 ---
 

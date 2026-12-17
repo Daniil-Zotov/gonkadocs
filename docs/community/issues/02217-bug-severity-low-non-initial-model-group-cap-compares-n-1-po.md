@@ -2,7 +2,7 @@
 title: "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution"
 source: https://github.com/gonka-ai/gonka/issues/2217
 issue_number: 2217
-synced_at: 2026-12-17T10:05:41Z
+synced_at: 2026-12-17T16:42:05Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>
-    <span class="issues-meta-item">6 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-12 12:55 UTC</span>
+    <span class="issues-meta-item">7 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-17 15:05 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -84,7 +84,7 @@ A non-initial group whose members all had zero N-1 weight, for example after eve
 
 ---
 
-## 💬 Comments (6)
+## 💬 Comments (7)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -199,6 +199,21 @@ INF weight_pipeline epoch=881 addr=…2f3a2y modes=7B:DELEGATE,4B:DIRECT consens
     <p>@zpoken a data point for the fix: since my earlier comment the GLM group cap has bound four more times on mainnet, in epochs 470, 472, 473 and 483.</p>
 <p>The pattern is the same as 451: every GLM member's GLM part gets the same factor, the other models are untouched. Epoch 473 is the worst so far: factor 0.812, about 199k weight (9.5% of the epoch) taken from the GLM hosts, GLM's share fell from 50.6% to 45.4%. The other three cut 2.9-5.7%.</p>
 <p>So it's now 4 binds in the last 17 epochs instead of one in forty. Any epoch can be checked by comparing root <code>total_weight</code> with the sum of <code>effective_coefficient × weight</code> over the <code>?model_id=</code> subgroups.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/zpoken">@zpoken</a></span>
+    <span class="issues-meta-item">commented 2026-12-17 15:05 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I think this issue mixes two things.</p>
+<p><strong>Testnet: a bug.</strong> The group cap base (N-1 confirmed weight) already has collateral and the 30% power cap applied, but the value being capped (<code>ConsensusKoeff × PoC</code>) has neither. So each one shrinks the next epoch's cap. Without collateral, a non-initial group settles near <code>cap_factor × base_weight_ratio</code> (15% on testnet). This is present in v0.2.17 and v0.2.18.</p>
+<p><strong>Mainnet working as designed.</strong> In epoch 450 the confirmed base fell from 1,944,980 to 978,415. Most of that came from three participants removed for <code>failed_confirmation_poc</code> (−772,961) and five that failed the miss-rate test (−177,294). The confirmation discount was only −16,310. <code>previous-epoch-weight-cap</code> uses confirmed weight on purpose. A raw N-1 base would still bind in 451, 470, 473 and 483.</p>
+<p>**Proposed fix (#2479 ** : at epoch formation, record each participant's weight after the group cap and before collateral (<code>pre_collateral_weight</code>). The next epoch's group cap uses that weight, with the same confirmed fraction and exclusions as today. Eligibility and <code>CapWeight</code> don't change. The first epoch after the upgrade falls back to the current formula. In a 3-epoch formation test with <code>base_weight_ratio = 0.2</code>, the group's weight before collateral shrinks 569 → 484 → 465 today, and gets its full 1,100 with the fix. This is a consensus change, so the PR targets <code>upgrade-v0.2.18</code>.</p>
+<p>The cap budget gets larger, because collateral and the power cap no longer reduce it. One group can approach 3× the rest of the network at <code>cap_factor = 0.75</code>. The trust path (<code>CapWeight ≤ P_N</code>) is unchanged. Is that bound acceptable?</p>
+<p>The confirmed fraction is per participant, not per model. When a participant's final weight is held down by the power cap, unconfirmed capacity it adds in the initial model can still raise its contribution to the next cap. Is that acceptable, or should confirmation be tracked per model?</p>
+<p>Should the mainnet binds also go away? That would be a policy change. For example, a separate economic share cap computed from the current epoch's raw weights, with its own parameter.</p>
   </div>
 </div>
 

@@ -1,5 +1,69 @@
 [
   {
+    "id": "evt_20261217164734_ea59690c",
+    "timestamp": "2026-12-17T16:47:34.745955+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2477 — [BUG] devshard v7: a host gets misses for nonces the gateway skipped and never sent to it",
+      "url": "/community/issues/02477-bug-devshard-v7-a-host-gets-misses-for-nonces-the-gateway-sk/",
+      "file": "02477-bug-devshard-v7-a-host-gets-misses-for-nonces-the-gateway-sk.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] devshard v7: a host gets misses for nonces the gateway skipped and never sent to it\n    <span class=\"issues-number\">#2477</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-17 13:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
+    },
+    "ai_description": "A new bug report (#2477) has been opened by @vitaly-andr regarding devshard v7, where hosts are incorrectly penalized with misses for nonces that the gateway skipped and never actually sent to them. This is an important issue for network fairness, as it could lead to inaccurate host reputation scores. The issue is currently open for community discussion and investigation."
+  },
+  {
+    "id": "evt_20261217164734_7353f4a1",
+    "timestamp": "2026-12-17T16:47:34.745981+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2481 — devshard v7 gateway: deploy compose doesn't set DEVSHARD_NODE_MANAGER_ADDR",
+      "url": "/community/issues/02481-devshard-v7-gateway-deploy-compose-doesnt-set-devshard-node-/",
+      "file": "02481-devshard-v7-gateway-deploy-compose-doesnt-set-devshard-node-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard v7 gateway: deploy compose doesn't set DEVSHARD_NODE_MANAGER_ADDR\n    <span class=\"issues-number\">#2481</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-17 15:49 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
+    },
+    "ai_description": "New issue #2481 is open, filed by @maria-mitina, flagging that the devshard v7 gateway deploy compose file is missing the DEVSHARD_NODE_MANAGER_ADDR environment variable. This is a critical configuration gap that could break node manager connectivity in production deployments, so community input on the fix is welcome."
+  },
+  {
+    "id": "evt_20261217164734_535471aa",
+    "timestamp": "2026-12-17T16:47:34.746179+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution",
+      "url": "/community/issues/02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po/",
+      "file": "02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n "
+    },
+    "ai_description": "Issue #2217 on the non-initial model group cap bug received a new comment, bringing the total to 7. The discussion continues on this low-severity issue where collateral weight is compared inconsistently across model groups."
+  },
+  {
+    "id": "evt_20261217164734_0bf5f606",
+    "timestamp": "2026-12-17T16:47:34.746223+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18",
+      "url": "/community/issues/02300-gas-simulation-misses-24k-gas-on-paid-msgvote-gas-adjustment/",
+      "file": "02300-gas-simulation-misses-24k-gas-on-paid-msgvote-gas-adjustment.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" ",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" "
+    },
+    "ai_description": "Issue #2300 on the gas simulation discrepancy for paid MsgVote transactions now has a fourth comment. The discussion continues around the ~24k gas shortfall that causes --gas-adjustment 1.5 votes to fail on v0.2.18, so check the thread for the latest input."
+  },
+  {
     "id": "evt_20261217151751_c31bd79b",
     "timestamp": "2026-12-17T15:17:51.734198+00:00",
     "section": "calendar",
@@ -8264,69 +8328,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    We could not send vesting to many users in one proposal\n    <span class=\"issues-number\">#834</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/huxuxuya\">@huxuxuya</a> opened 2026-03-01 22:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margi"
     },
     "ai_description": "A new issue #834 has been opened by @huxuxuya and already closed, highlighting a limitation where vesting cannot be sent to multiple users within a single proposal. This matters because batch vesting is critical for efficient treasury operations, and the community should keep an eye on potential workarounds or future fixes. No comments were left, so the discussion is open if you have insights to share."
-  },
-  {
-    "id": "evt_20261022192049_7f783ff2",
-    "timestamp": "2026-10-22T19:20:49.446896+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#839 — LogInfo tests on testnet for StartInference and FinishInference",
-      "url": "/community/issues/00839-loginfo-tests-on-testnet-for-startinference-and-finishinfere/",
-      "file": "00839-loginfo-tests-on-testnet-for-startinference-and-finishinfere.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    LogInfo tests on testnet for StartInference and FinishInference\n    <span class=\"issues-number\">#839</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-03-02 15:50 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labe"
-    },
-    "ai_description": "Issue #839 has been closed after adding LogInfo tests on testnet for the StartInference and FinishInference endpoints. This helps verify that inference lifecycle events are properly logged in a real network environment, improving observability for node operators and developers. Thanks to @maria-mitina for opening and driving this testing effort."
-  },
-  {
-    "id": "evt_20261022192049_82c3ab82",
-    "timestamp": "2026-10-22T19:20:49.446909+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#848 — Security: BLS group key validation falls back to self-validation when previous epoch data is missing",
-      "url": "/community/issues/00848-security-bls-group-key-validation-falls-back-to-self-validat/",
-      "file": "00848-security-bls-group-key-validation-falls-back-to-self-validat.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Security: BLS group key validation falls back to self-validation when previous epoch data is missing\n    <span class=\"issues-number\">#848</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Mayveskii\">@Mayveskii</a> opened 2026-03-03 12:03 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  <"
-    },
-    "ai_description": "Issue #848 has been closed: the BLS group key validation could fall back to self-validation when previous epoch data was missing, a potential security gap. The fix ensures proper validation is enforced, tightening the network's cryptographic integrity. Thanks to @Mayveskii for flagging this important hardening step.Issue #848 is now closed: a security flaw where BLS group key validation could silently fall back to self-validation when previous epoch data was absent has been addressed. This fix removes a potential weak point in the network's cryptographic checks, ensuring stronger trust assumptions. Thanks to @Mayveskii for surfacing this critical hardening opportunity."
-  },
-  {
-    "id": "evt_20261022192049_e29b878c",
-    "timestamp": "2026-10-22T19:20:49.446923+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#849 — Bug: DKG permanent failure — dealer consensus uses unweighted participant votes but quorum uses slot weights",
-      "url": "/community/issues/00849-bug-dkg-permanent-failure-dealer-consensus-uses-unweighted-p/",
-      "file": "00849-bug-dkg-permanent-failure-dealer-consensus-uses-unweighted-p.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bug: DKG permanent failure — dealer consensus uses unweighted participant votes but quorum uses slot weights\n    <span class=\"issues-number\">#849</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Mayveskii\">@Mayveskii</a> opened 2026-03-03 12:04 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></s"
-    },
-    "ai_description": "New issue #849 from @Mayveskii highlights a critical bug in DKG where dealer consensus votes are counted equally while quorum decisions use slot weights, potentially causing permanent failures. The issue is now closed, meaning the team has acknowledged or resolved the discrepancy. This matters because it ensures fairer voting aligns with staked influence in the network."
-  },
-  {
-    "id": "evt_20261022192049_eb16ea3a",
-    "timestamp": "2026-10-22T19:20:49.446935+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#850 — Bug: ManagedStorage silently skips failed epoch pruning — minPruned advanced before goroutines complete",
-      "url": "/community/issues/00850-bug-managedstorage-silently-skips-failed-epoch-pruning-minpr/",
-      "file": "00850-bug-managedstorage-silently-skips-failed-epoch-pruning-minpr.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bug: ManagedStorage silently skips failed epoch pruning — minPruned advanced before goroutines complete\n    <span class=\"issues-number\">#850</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Mayveskii\">@Mayveskii</a> opened 2026-03-03 12:04 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n "
-    },
-    "ai_description": "New issue #850 has been opened by @Mayveskii, flagging a bug where ManagedStorage advances minPruned before epoch pruning goroutines actually complete, silently skipping failed pruning attempts. This is a critical data integrity concern for the network, as it could lead to storage inconsistencies going unnoticed. The issue is now closed with one comment, so check the thread for the resolution details."
   }
 ]

@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-17T10:10:49.434069+00:00",
+  "snapshot_time": "2026-12-17T16:47:43.066913+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4602,17 +4602,18 @@
     "02217-bug-severity-low-non-initial-model-group-cap-compares-n-1-po.md": {
       "title": "#2217 — BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
-      "comment_checksum": "056d8587fdaf53f4c4154e78d4fcbdca343654c71437275c91fb508eb0ed3c7f",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    BUG: Severity Low: Non-initial model group cap compares N-1 post-collateral weight against pre-collateral contribution\n    <span class=\"issues-number\">#2217</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-04 19:18 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n ",
+      "comment_checksum": "d531310de28263a4c81b734a3764ffaf5c409b2d854d42f5931d90dab988190b",
       "comment_bodies": [
         "@GLiberman, let's fix it in 0.2.18, please.",
         "Chain logs from testnet (epoch 881 formation) These are from v0.2.17-testnet-1, and the same pattern repeats in epochs 879, 880 and 882. Addresses are shortened. INF Collateral grace period has ended. Adjusting weights by collateral. current_epoch=881 INF Universal power capping applied to epoch powers originalTotalPower=6943 cappedTotalPower=1714 participantCount=7 INF weight_group epoch=881 mode",
         "This already happened on mainnet once, so \"Mainnet impact today: None\" no longer holds. In epoch 451 the GLM-5.3-Flash group held 37% of the epoch's weight and was still cut by the 75% cap: all 8 members got the same 0.917 of their GLM part, so GLM's share of that epoch's rewards fell from 37.4% to 35.4%. Collateral and the 30% cap played no part. The cap came out at about 734k because the N-1 con",
         "hey @zpoken, are you ready to take this issue?",
         "@tcharchian yes, I will pick up this task.",
-        "@zpoken a data point for the fix: since my earlier comment the GLM group cap has bound four more times on mainnet, in epochs 470, 472, 473 and 483. The pattern is the same as 451: every GLM member's GLM part gets the same factor, the other models are untouched. Epoch 473 is the worst so far: factor 0.812, about 199k weight (9.5% of the epoch) taken from the GLM hosts, GLM's share fell from 50.6% t"
+        "@zpoken a data point for the fix: since my earlier comment the GLM group cap has bound four more times on mainnet, in epochs 470, 472, 473 and 483. The pattern is the same as 451: every GLM member's GLM part gets the same factor, the other models are untouched. Epoch 473 is the worst so far: factor 0.812, about 199k weight (9.5% of the epoch) taken from the GLM hosts, GLM's share fell from 50.6% t",
+        "I think this issue mixes two things. Testnet: a bug. The group cap base (N-1 confirmed weight) already has collateral and the 30% power cap applied, but the value being capped (ConsensusKoeff × PoC) has neither. So each one shrinks the next epoch's cap. Without collateral, a non-initial group settles near cap_factor × base_weight_ratio (15% on testnet). This is present in v0.2.17 and v0.2.18. Main"
       ],
-      "checksum": "c1e7dd7709211bd349473ee36db9d9adf1466179674c74f66fa7cf57c540a5c8"
+      "checksum": "9043011820450abcd83655c4a77c3cf8f82c75fa1581e109184af5da7ceed131"
     },
     "02219-bug-decentralized-api-admin-api-cannot-disable-enable-or-del.md": {
       "title": "#2219 — [BUG] decentralized-api: admin API cannot disable, enable or delete a node whose id contains \"/\"",
@@ -4895,14 +4896,15 @@
     "02300-gas-simulation-misses-24k-gas-on-paid-msgvote-gas-adjustment.md": {
       "title": "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" ",
-      "comment_checksum": "9bca8854638be708e083222415e1758681165b4a7035f81878ec09cf4d99a285",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18\n    <span class=\"issues-number\">#2300</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" ",
+      "comment_checksum": "70c676f26a9efb9c41f3b68168e8ccfa6d5626757c25a771d795ed9ceeb29787",
       "comment_bodies": [
         "@tcharchian fyi, minor",
         "Hey @zpoken, do you want to check what was already doen for this issue or finalise fix yourself?",
-        "@tcharchian yes, I will pick up this task."
+        "@tcharchian yes, I will pick up this task.",
+        "Fix: #2482 (base upgrade-v0.2.18-sdk). It adds an ante decorator that runs only in simulate mode. It charges the params read and meters a 1-unit fee transfer in a discarded cache, plus padding for the larger fee encoding. It only does this when the tx is expected to pay. That means either explicit zero coins with gas 0 (CLI --gas-prices), or a fee group that requires a price. Genuinely free txs ar"
       ],
-      "checksum": "fe8eb49c422280d242339b29b64b528ccc329dbb48d58ac9a6e8325c98e8c7be"
+      "checksum": "626e49c82b5bb2a7eee11af0f1dab5aa4d66e8f7a29de0348aaf793571662bb5"
     },
     "02310-bug-dapi-the-last-poc-storecommit-often-misses-the-deadline-.md": {
       "title": "#2310 — [BUG] dapi: the last PoC StoreCommit often misses the deadline block, so the stage keeps a count one block short",
@@ -5150,6 +5152,24 @@
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
       "checksum": "466bf3dbb592ddc0360d009061e6a768ca350db3dcf6cfb969c3fc28bd85c891"
+    },
+    "02477-bug-devshard-v7-a-host-gets-misses-for-nonces-the-gateway-sk.md": {
+      "title": "#2477 — [BUG] devshard v7: a host gets misses for nonces the gateway skipped and never sent to it",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] devshard v7: a host gets misses for nonces the gateway skipped and never sent to it\n    <span class=\"issues-number\">#2477</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-17 13:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl",
+      "comment_checksum": "091ba2f5f6c3d4755be60df834e2516971e16f25ac3b414285561c33978ea100",
+      "comment_bodies": [
+        "lets wait until the whole inference counting feature will be merged into devshard/v7 and then we will back to this issue"
+      ],
+      "checksum": "db199f02e265ed1359f3092673096b5b16cdc0868bd8005b18c21c0314ddbb63"
+    },
+    "02481-devshard-v7-gateway-deploy-compose-doesnt-set-devshard-node-.md": {
+      "title": "#2481 — devshard v7 gateway: deploy compose doesn't set DEVSHARD_NODE_MANAGER_ADDR",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard v7 gateway: deploy compose doesn't set DEVSHARD_NODE_MANAGER_ADDR\n    <span class=\"issues-number\">#2481</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/maria-mitina\">@maria-mitina</a> opened 2026-12-17 15:49 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "ee42b878db9965933c58e501583e48bb1d81bc7db460bb45dce7fb33841ce63d"
     }
   }
 }

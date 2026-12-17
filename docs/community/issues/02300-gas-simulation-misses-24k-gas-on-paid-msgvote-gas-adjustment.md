@@ -2,7 +2,7 @@
 title: "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18"
 source: https://github.com/gonka-ai/gonka/issues/2300
 issue_number: 2300
-synced_at: 2026-12-17T10:05:42Z
+synced_at: 2026-12-17T16:42:04Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-11-20 09:41 UTC</span>
-    <span class="issues-meta-item">3 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-12 10:05 UTC</span>
+    <span class="issues-meta-item">4 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-17 16:07 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -58,7 +58,7 @@ Any script, guide or wallet that votes, or sends other small paid txs, with `--g
 
 ---
 
-## 💬 Comments (3)
+## 💬 Comments (4)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -85,6 +85,17 @@ Any script, guide or wallet that votes, or sends other small paid txs, with `--g
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian yes, I will pick up this task.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/zpoken">@zpoken</a></span>
+    <span class="issues-meta-item">commented 2026-12-17 16:07 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Fix: #2482 (base upgrade-v0.2.18-sdk). </p>
+<p>It adds an ante decorator that runs only in simulate mode. It charges the params read and meters a 1-unit fee transfer in a discarded cache, plus padding for the larger fee encoding. It only does this when the tx is expected to pay. That means either explicit zero coins with gas 0 (CLI --gas-prices), or a fee group that requires a price. Genuinely free txs aren't overcharged. CheckTx and FinalizeBlock are unaffected. After the fix, a voluntarily paid vote simulates at 69,935 against 67,564 used. It fits at adjustment 1.0.</p>
+<p>Workaround until the fix is released: use --gas-adjustment 1.7, or set a fixed gas such as --gas 100000.</p>
   </div>
 </div>
 

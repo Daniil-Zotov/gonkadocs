@@ -2,7 +2,7 @@
 title: "#928 — [P1] Open Questions: Block Gas Limits, Fees, Cost per Participant, and System TX Prioritization"
 source: https://github.com/gonka-ai/gonka/issues/928
 issue_number: 928
-synced_at: 2026-12-17T10:08:04Z
+synced_at: 2026-12-17T16:44:24Z
 template: issues-main.html
 ---
 

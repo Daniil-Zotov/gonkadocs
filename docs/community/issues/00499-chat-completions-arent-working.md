@@ -2,7 +2,7 @@
 title: "#499 — Chat Completions aren't working"
 source: https://github.com/gonka-ai/gonka/issues/499
 issue_number: 499
-synced_at: 2026-12-17T10:09:37Z
+synced_at: 2026-12-17T16:46:22Z
 template: issues-main.html
 ---
 
