@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261217172921_480845ff",
+    "timestamp": "2026-12-17T17:29:21.536478+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Announcements",
+      "url": "/gonka/docs/network-updates/",
+      "file": "network-updates.md"
+    },
+    "details": {
+      "content_before": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 16, 2026\n\n**Gonka v0.2.17 is ready for voting!**\n\n[Proposal 124, Upgrade Proposal: v0.2.17](https://node3.gonka.ai/dashboard/gonka/gov/124)\n\n**Main feature: Decode PoC**\n\nToday, Proof of Compute measures only prefill, the phase where the model r",
+      "content_after": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 17, 2026\n\n**Upgrade v0.2.17: Pre-download binaries**\n\nThe v0.2.17 upgrade proposal has passed on-chain governance and the upgrade is now scheduled.\n\n- Upgrade height: 7585000\n- Estimated upgrade time: December 17, 2026 at ~13:40 UTC / December 1"
+    },
+    "ai_description": "The v0.2.17 upgrade has officially passed on-chain governance and is now scheduled, with binaries available for pre-download ahead of the activation at block height 7585000, estimated for December 17 at ~13:40 UTC. This milestone moves the network one step closer to the Decode PoC feature, which will expand Proof of Compute beyond prefill measurement. Be sure to update your nodes before the upgrade window to stay in sync."
+  },
+  {
     "id": "evt_20261217164734_ea59690c",
     "timestamp": "2026-12-17T16:47:34.745955+00:00",
     "section": "issues",
@@ -8312,21 +8328,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bridge: Weak Dealer Approval Enables Threshold Signing DoS\n    <span class=\"issues-number\">#823</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-27 22:24 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style"
     },
     "ai_description": "A new issue (#823) has been logged detailing a potential denial-of-service vector in the bridge's threshold signing process, where weak dealer approval could allow malicious actors to disrupt operations. The issue is now closed, indicating the team has reviewed and resolved it. This highlights our ongoing commitment to hardening the network against targeted attacks."
-  },
-  {
-    "id": "evt_20261022192049_6de65877",
-    "timestamp": "2026-10-22T19:20:49.446883+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#834 — We could not send vesting to many users in one proposal",
-      "url": "/community/issues/00834-we-could-not-send-vesting-to-many-users-in-one-proposal/",
-      "file": "00834-we-could-not-send-vesting-to-many-users-in-one-proposal.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    We could not send vesting to many users in one proposal\n    <span class=\"issues-number\">#834</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/huxuxuya\">@huxuxuya</a> opened 2026-03-01 22:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margi"
-    },
-    "ai_description": "A new issue #834 has been opened by @huxuxuya and already closed, highlighting a limitation where vesting cannot be sent to multiple users within a single proposal. This matters because batch vesting is critical for efficient treasury operations, and the community should keep an eye on potential workarounds or future fixes. No comments were left, so the discussion is open if you have insights to share."
   }
 ]
