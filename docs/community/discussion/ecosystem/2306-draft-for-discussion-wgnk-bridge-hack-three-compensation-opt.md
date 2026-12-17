@@ -3,14 +3,14 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-16T21:39:16Z
+synced_at: 2026-12-17T02:15:43Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-16 13:05 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-16 23:52 UTC
 
 ---
 
@@ -325,3 +325,12 @@ Thank you for considering this safeguard so that refunds reach the actual victim
 > From your description, if the transfer of your WGNK to the separate wallet was made by your original address itself before that block, your case is the one this mechanism is meant for. Please keep the key of the new wallet safe. Never type a private key or seed phrase into any website: the only thing you will ever be asked to sign is a text starting with "Gonka WGNK bridge compensation".
 >
 > A note on my role: I prepare this proposal as a community member and take no decisions; the rules, including this one, are decided by the network's governance vote. I will post the details here when v0.4 is published.
+
+**↳ Ответ от [@KEITA-yy](https://github.com/KEITA-yy)** · *2026-12-16 23:52 UTC*
+
+> Thank you very much for presenting such a wonderful, highly professional, and precise proposal for a solution.
+> I am truly grateful.
+>
+> I hope that this will open the door to relief for other hacking victims, including myself.
+>
+> Once again, thank you very much.

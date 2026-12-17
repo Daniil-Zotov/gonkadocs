@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-16T21:40:05.775749+00:00",
+  "snapshot_time": "2026-12-17T02:16:21.115316+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -84,7 +84,7 @@
       "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff",
-      "checksum": "8be8c157539f80727034380b3b18fc0d4668d1a903f279cf30ac826a1298ea1f"
+      "checksum": "66fcad33c9e713ff08cd9f956eae3c827f59822afc03ba28ce2dce6b84799a62"
     },
     "ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md": {
       "title": "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka",

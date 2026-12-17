@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **129**. Обновлено: `2026-12-16 21:39 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **129**. Обновлено: `2026-12-17 02:16 UTC`.
 
 ## 📂 Категории
 
@@ -22,9 +22,9 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-16 |
 | [2466](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | [Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | :jigsaw: Ecosystem | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |
 | [2455](ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [[Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka](ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | :jigsaw: Ecosystem | [@mustafa8907-png](https://github.com/mustafa8907-png) | 2026-12-16 |
-| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-16 |
 | [2462](governance-proposal-reports/2462-proposal-49-gonka-media-dominance-in-techlai-with-5-ai-influ.md) | [Proposal #49: Gonka Media Dominance in TechL/AI with 5 AI Influencers](governance-proposal-reports/2462-proposal-49-gonka-media-dominance-in-techlai-with-5-ai-influ.md) | :bookmark_tabs: Governance Proposal Reports | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |
 | [1304](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | [APS for delegated wallets and agent accounts (Track 2, Project 3)](general/1304-aps-for-delegated-wallets-and-agent-accounts-track-2-project.md) | :speech_balloon: General | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
 | [1230](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | [Proposal: optional signed agent request envelope for Gonka inference](protocol-improvements/1230-proposal-optional-signed-agent-request-envelope-for-gonka-in.md) | :gear: Protocol Improvements | [@aeoess](https://github.com/aeoess) | 2026-12-13 |
