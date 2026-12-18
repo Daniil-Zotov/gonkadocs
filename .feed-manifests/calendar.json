@@ -1,6 +1,6 @@
 {
   "section": "calendar",
-  "snapshot_time": "2026-12-18T13:13:07.964250+00:00",
+  "snapshot_time": "2026-12-18T18:18:10.890420+00:00",
   "files": {
     "1b608f38bcf9c2f73348e483c535a7b3f0d6bda283a50d79dbdc278ec8e7bdbe": {
       "title": "AMA: Работа маркетинг-комитета",
@@ -2827,6 +2827,15 @@
       "url": "/proposals/proposals/2026-q4/125/",
       "content_preview": "Epoch 481 restitution\n\nWHAT HAPPENED\nOn 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…",
       "checksum": "ddb9f334170cf611aa7a32a999441f2bb7244576d734d615b606cb9e3fa637f1"
+    },
+    "395f8d95cfe38073f42514dd42b0920c3a0acc6467d1d0b8e0cd0262680ba2af": {
+      "title": "Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network",
+      "date": "2026-12-20",
+      "time": "15:52 UTC",
+      "event_type": "proposal_vote_end",
+      "url": "/proposals/proposals/2026-q4/126/",
+      "content_preview": "We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.\n\nPhase 1…",
+      "checksum": "0b6871c0d6a25b6e8a9adc37ffc9eeff75648be377f5631677df10d18d8caed9"
     }
   }
 }
