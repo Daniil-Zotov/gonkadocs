@@ -1678,5 +1678,17 @@
     "tags": [
       "voting"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "category": "governance",
+    "type": "proposal_vote_end",
+    "title": "Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network",
+    "url": "/proposals/proposals/2026-q4/126/",
+    "time": "15:52 UTC",
+    "description": "We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.\n\nPhase 1…",
+    "tags": [
+      "voting"
+    ]
   }
 ]

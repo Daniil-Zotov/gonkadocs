@@ -34,15 +34,15 @@ hide:
 ## 2026-Q4 Summary
 
 <div class="qs-stats">
-<div class="qs-stat total"><span class="qs-num">16</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (69%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (25%)</span></div>
+<div class="qs-stat total"><span class="qs-num">17</span><span class="qs-desc">Total Proposals</span></div>
+<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (65%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (24%)</span></div>
 
 </div>
 
 <div class="qs-categories">
-<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:56%"></span></span><span class="qs-value">9</span></div>
-<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:19%"></span></span><span class="qs-value">3</span></div>
+<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:59%"></span></span><span class="qs-value">10</span></div>
+<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:18%"></span></span><span class="qs-value">3</span></div>
 <div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:12%"></span></span><span class="qs-value">2</span></div>
 <div class="qs-row"><span class="qs-label">GRC / Restitution</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:6%"></span></span><span class="qs-value">1</span></div>
 <div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:6%"></span></span><span class="qs-value">1</span></div>
@@ -55,7 +55,21 @@ hide:
 
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
-<p>16 proposals</p>
+<p>17 proposals</p>
+<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-20T15:52:57.618853172Z">
+  <div class="prop-card-header">
+    <a href="126/" class="prop-card-title">#126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network</a>
+    <span class="prop-vote-countdown" data-deadline="2026-12-20T15:52:57.618853172Z"></span>
+    <span class="prop-badge prop-voting">Voting</span>
+  </div>
+  <div class="prop-card-meta">
+    <span>Submitted 2026-12-18</span>
+    <span>Voting ends 2026-12-20</span>
+  </div>
+  <div class="prop-card-desc">We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…</div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">$45,000 · Community Sale</span></div>
+</div>
+
 <div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-19T13:19:55.987261539Z">
   <div class="prop-card-header">
     <a href="125/" class="prop-card-title">#125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC</a>
