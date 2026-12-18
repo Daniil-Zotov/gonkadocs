@@ -23,6 +23,28 @@
   },
   {
     "proposal_id": "125",
+    "voter": "gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst",
+    "options": [
+      {
+        "option": "VOTE_OPTION_NO",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "125",
+    "voter": "gonka147qfckm9hpdzd9dgfvfj2r5rsv0eeunj4gpvz8",
+    "options": [
+      {
+        "option": "VOTE_OPTION_NO",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "125",
     "voter": "gonka1h4dwny80l64ckjuum6lwqnyutnakk4q83v7pfs",
     "options": [
       {
