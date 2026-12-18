@@ -2,7 +2,7 @@
 title: "#1970 — Design question: who should be allowed to open a PoC challenge that waives devshard misses?"
 source: https://github.com/gonka-ai/gonka/issues/1970
 issue_number: 1970
-synced_at: 2026-12-18T06:46:32Z
+synced_at: 2026-12-18T14:02:34Z
 template: issues-main.html
 ---
 

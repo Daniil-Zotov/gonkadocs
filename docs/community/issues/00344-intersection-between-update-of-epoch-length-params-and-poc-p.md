@@ -2,7 +2,7 @@
 title: "#344 — Intersection between update of `epoch_length` params and PoC procedure can lead to consensus failure"
 source: https://github.com/gonka-ai/gonka/issues/344
 issue_number: 344
-synced_at: 2026-12-18T06:48:17Z
+synced_at: 2026-12-18T14:01:13Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 2025-09-05 17:52 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-02-28 00:31 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-18 13:25 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -36,7 +36,7 @@ node      | 1:53AM INF service stop impl=baseWAL module=consensus msg="Stopping 
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -54,6 +54,31 @@ node      | 1:53AM INF service stop impl=baseWAL module=consensus msg="Stopping 
   </div>
   <div class="issues-comment-body issues-content">
     <p>@patimen please give more details for this task</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/yaUrich">@yaUrich</a></span>
+    <span class="issues-meta-item">commented 2026-12-18 13:25 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Community DevNet halted on this path on 2026-10-17 at 19:56 UTC. Chain <code>v0.2.16-post1</code> (<code>136041c</code>).</p>
+<p>Observed:
+- Epoch 9595 was effective: PoC start <code>813230</code>, <code>epoch_length</code> 360. Epoch 9596 started PoC at <code>813590</code>, and its validator switch was due at <code>813715</code>.
+- <code>epoch_length</code> changed 360 → 1080 at <code>813698</code> and 1080 → 1500 at <code>813845</code>.
+- The switch at <code>813715</code> never ran. Epoch 9596 kept <code>effective_block_height</code> 0, and 9595 stayed effective.
+- At <code>814730</code> (<code>813230 + 1500</code>) the PoC start fired again. Log: <code>CreateEpochGroup: Root epoch group data already exists epochIndex=9596</code>. <code>FinalizeBlock</code> returned <code>epoch group data already exists for the given poc start block height and model id</code>.
+- The application stopped at <code>814729</code>. Nine validators report the same app hash at that height.</p>
+<p>Code reading, not a test run:
+- <code>EndBlock</code> builds the epoch context from the effective epoch and the current params (<a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/module/module.go#L426-L432">module.go#L426-L432</a>).
+- With length 1080, <code>813715</code> falls inside epoch 9595 again (next PoC start <code>813230 + 1080</code>). The switch of 9596 is never matched (<a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/types/epoch_context.go#L26-L52">epoch_context.go#L26-L52</a>, <a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/types/epoch_context.go#L169-L174">#L169-L174</a>, <a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/types/epoch_context.go#L187-L192">#L187-L192</a>).
+- The next PoC start creates epoch 9596 from 9595 a second time (<a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/module/module.go#L517-L544">module.go#L517-L544</a>, <a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/keeper/power.go#L50-L54">power.go#L50-L54</a>).
+- <code>UpdateParams</code> applies the change at once, with no timing check (<a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/inference-chain/x/inference/keeper/msg_server_update_params.go#L12-L33">msg_server_update_params.go#L12-L33</a>).
+- This code is the same in tag <code>release/v0.2.17</code> (<code>f808d83</code>) and <code>main</code> (<code>92cde29</code>). No reproduction was run on <code>v0.2.17</code>.</p>
+<p>Suggestions:
+- #2283 would reject the first change: <code>813698</code> is past the old next PoC start <code>813590</code>. These heights fit as a regression case in its <code>epoch_timing_change_test.go</code>.
+- The guard from #2283 is not in <code>release/v0.2.17</code>, <code>upgrade-v0.2.18</code> or <code>main</code> yet.</p>
+<p>Details: paranjko/external-test-lab#267</p>
   </div>
 </div>
 

@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-18T06:49:18.618728+00:00",
+  "snapshot_time": "2026-12-18T14:05:54.509194+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -300,13 +300,14 @@
     "00344-intersection-between-update-of-epoch-length-params-and-poc-p.md": {
       "title": "#344 — Intersection between update of `epoch_length` params and PoC procedure can lead to consensus failure",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Intersection between update of `epoch_length` params and PoC procedure can lead to consensus failure\n    <span class=\"issues-number\">#344</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2025-09-05 17:52 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-lab",
-      "comment_checksum": "ed6abc3978c9104115e4b23c66ef9dfeb403f99195644c1fad239c195b1c0fc2",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Intersection between update of `epoch_length` params and PoC procedure can lead to consensus failure\n    <span class=\"issues-number\">#344</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2025-09-05 17:52 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-lab",
+      "comment_checksum": "e34e1a0b2c0a9a6d574f73d7d3d973304a46763f641c5397598c4486467c0c35",
       "comment_bodies": [
         "@DimaOrekhovPS or @patimen please give more details for this task",
-        "@patimen please give more details for this task"
+        "@patimen please give more details for this task",
+        "Community DevNet halted on this path on 2026-10-17 at 19:56 UTC. Chain v0.2.16-post1 (136041c). Observed: - Epoch 9595 was effective: PoC start 813230, epoch_length 360. Epoch 9596 started PoC at 813590, and its validator switch was due at 813715. - epoch_length changed 360 → 1080 at 813698 and 1080 → 1500 at 813845. - The switch at 813715 never ran. Epoch 9596 kept effective_block_height 0, and 9"
       ],
-      "checksum": "09a63f23aef8b5d923e7d2e8db1b796b0d2d3aa100d19c3ddaccc92f1a8a0b7a"
+      "checksum": "0ee61fad9fc6d05157f1dc982c38d62deb008e74d3f23e54ef7eab1871dce215"
     },
     "00348-p0-add-ssl-https-for-our-dashboard-and-api-we-need-it-to-add.md": {
       "title": "#348 — [P0]: Add SSL (https) for our dashboard and API (we need it to add us to wallets)",
@@ -3929,12 +3930,13 @@
     "01823-under-poc-challenge-load-the-host-accepts-inference-and-retu.md": {
       "title": "#1823 — Under PoC challenge load the host accepts inference and returns an empty stream instead of rejecting it",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Under PoC challenge load the host accepts inference and returns an empty stream instead of rejecting it\n    <span class=\"issues-number\">#1823</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-09-23 01:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-",
-      "comment_checksum": "c1d70742bc4b5898e8d4b01a6adebf5867f6742ff8b6aa116a23d018b02cbe46",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Under PoC challenge load the host accepts inference and returns an empty stream instead of rejecting it\n    <span class=\"issues-number\">#1823</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-09-23 01:05 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues",
+      "comment_checksum": "8d23e661ab87987f5e64848fbfeffa04d1b1a44b31696a6fa7a23a50abb39307",
       "comment_bodies": [
-        "@qdanik But why gateway at all sends inferences to PoC challenged hosts?"
+        "@qdanik But why gateway at all sends inferences to PoC challenged hosts?",
+        "Same outcome on Community DevNet during regular PoC. The host takes the receipt, gets no free ML node and closes an empty stream. Host devshard/v6.1.0-rc3, gateway v6.1.0-rc3, chain v0.2.17, model Qwen/Qwen3-8B. During PoC the only 8B ML node still serving was one of the two ML nodes of node8. Observed: - 2026-12-16 15:45–21:44 UTC: node8 left 7517 requests unfinished after no nodes available ... "
       ],
-      "checksum": "312acd7915128b4b25a9af5abc699a8cd1e02e293216f73704374770d33fef31"
+      "checksum": "f0e93002be0ff72a9f9343fccd45383a5c3769ea997c21f13a58ff0dd4c9409b"
     },
     "01824-gateway-allowlist-request.md": {
       "title": "#1824 — Gateway allowlist request",
@@ -4502,13 +4504,14 @@
     "02180-devshard-mlnode-capacity-is-released-before-streaming-respon.md": {
       "title": "#2180 — devshard: MLNode capacity is released before streaming response consumption",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
-      "comment_checksum": "838fc61630fe5ca22e78560620400c213b7da24081fcec95665116dd37742109",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
+      "comment_checksum": "c977fedb1e58113acbdd9c4791f23106cb07ef5d36359f66551cdf942d47fc7b",
       "comment_bodies": [
         "This still reproduces on devshard/v7 (860cd69d5): the test from #2183 fails there with releases=1, and engine.go is the same as on v6. Planned fix: -doWithLockedNode keeps the slot after a 2xx/4xx response and wraps resp.Body. The wrapper releases the slot once, when the body -is closed. Both callers already close it after reading the stream. -Transport errors and 5xx still release right away. -A ",
-        "Is any unclaimed, separately rewarded work still available on #2180 now that #2213 includes the lifecycle fix and the follow-up from Ryanchen911/gonka#5? If maintainers need independent integration/regression validation, I can take a bounded task covering delayed streams, capacity-one concurrent admission, completion/read-error/cancellation cleanup, and known/unknown passive fallback against the c"
+        "Is any unclaimed, separately rewarded work still available on #2180 now that #2213 includes the lifecycle fix and the follow-up from Ryanchen911/gonka#5? If maintainers need independent integration/regression validation, I can take a bounded task covering delayed streams, capacity-one concurrent admission, completion/read-error/cancellation cleanup, and known/unknown passive fallback against the c",
+        "Data from Community DevNet on what the early release does to the node choice inside one participant. Setup: participant API 0.2.15-post3, DevShard v6.0.0, node2 with two ML nodes (its own and node13), Qwen/Qwen3-4B-Thinking-2507, ML node 4.0.0-sigma3. The release point is unchanged in tag devshard/v6.1.0 (engine.go L232–L257), and so is the node choice in release/v0.2.17 (broker.go L630–L640). The"
       ],
-      "checksum": "557c2d2bcc5d123e1f51f167e43ecb6d59737f97802761908221a3c6ed0b8e46"
+      "checksum": "41263995639fe7ba46bf7673f34809df91c39661d02c7a016ca5fc6b03977ecb"
     },
     "02182-openbroker-registration-fails-post-apiauthsend-code-500-fail.md": {
       "title": "#2182 — OpenBroker registration fails: POST /api/auth/send-code → 500 failed to send email",
@@ -5180,6 +5183,16 @@
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
       "checksum": "c79a62cbff036fb3b6813fa9dcf84e6fc44d0ba551a6270f5760582f3a394d06"
+    },
+    "02500-bug-dapi-one-timed-out-health-check-marks-a-serving-ml-node-.md": {
+      "title": "#2500 — [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it\n    <span class=\"issues-number\">#2500</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to",
+      "comment_checksum": "fdced7e670a02db53b784a2c960240b0b55f774ea6fa4e3091558c165fffca5f",
+      "comment_bodies": [
+        "@tcharchian, is it worth picking up?"
+      ],
+      "checksum": "e64247b91b926251597cfe00891cf5b5d51225a619a742345d6c00f0cdebc48b"
     }
   }
 }

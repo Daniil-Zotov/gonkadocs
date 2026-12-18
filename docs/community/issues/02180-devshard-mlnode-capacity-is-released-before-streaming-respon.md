@@ -2,7 +2,7 @@
 title: "#2180 — devshard: MLNode capacity is released before streaming response consumption"
 source: https://github.com/gonka-ai/gonka/issues/2180
 issue_number: 2180
-synced_at: 2026-12-18T06:45:55Z
+synced_at: 2026-12-18T14:01:14Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ilyar">@ilyar</a> opened 2026-10-30 07:01 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-11-06 18:12 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-18 13:25 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -62,7 +62,7 @@ The finding is separate from [gateway quarantine recovery](https://github.com/go
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -89,6 +89,24 @@ Planned fix:
     <p>Is any unclaimed, separately rewarded work still available on #2180 now that #2213 includes the lifecycle fix and the follow-up from Ryanchen911/gonka#5?</p>
 <p>If maintainers need independent integration/regression validation, I can take a bounded task covering delayed streams, capacity-one concurrent admission, completion/read-error/cancellation cleanup, and known/unknown passive fallback against the current fix. This is an offer to cover an agreed remaining task, not a claim that those tests are missing from #2213.</p>
 <p>Before I start, please confirm the remaining deliverable and acceptance criteria, target branch, and stablecoin reward amount with its review and Host-approval conditions. If the existing PR covers all available work and no additional paid scope remains, please confirm that so duplicate work can be avoided.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/yaUrich">@yaUrich</a></span>
+    <span class="issues-meta-item">commented 2026-12-18 13:25 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Data from Community DevNet on what the early release does to the node choice inside one participant.</p>
+<p>Setup: participant API <code>0.2.15-post3</code>, DevShard <code>v6.0.0</code>, node2 with two ML nodes (its own and node13), <code>Qwen/Qwen3-4B-Thinking-2507</code>, ML node <code>4.0.0-sigma3</code>. The release point is unchanged in tag <code>devshard/v6.1.0</code> (<a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/cmd/devshardd/inference/engine.go#L232-L257"><code>engine.go</code> L232–L257</a>), and so is the node choice in <code>release/v0.2.17</code> (<a href="https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/decentralized-api/broker/broker.go#L630-L640"><code>broker.go</code> L630–L640</a>).</p>
+<ul>
+<li>The lock was held for 0.1 to 0.2 s per request while answers took 15 to 50 s. The API log shows <code>lockCount=0</code> at almost every choice, so both nodes tie.</li>
+<li>At a tie, <code>getLeastBusyNode</code> takes the first node of the <code>b.nodes</code> map walk. In a map of up to 8 entries, Go 1.24 and later start the walk at a random one of 8 slots, and keys sit in insertion order. So the node added first wins 7 of 8 ties, not half. A simulation with two keys gave 87.5 %.</li>
+<li>On 2026-12-03, node2's own ML node got 1422 requests and node13 got 430 (77 %), with no errors. In a ramp on 2026-12-04, node13 got 8 % of the generated tokens at 1 rps and 13 % at 2 rps. From 3 rps, when vLLM on the first node queued and headers came later, it got 45 % and 55 %.</li>
+<li>Not explained: at another participant (node8, <code>Qwen/Qwen3-8B</code>) the split was close to even, 2124 requests to its own ML node and 2382 to node5.</li>
+</ul>
+<p>With #2213 the lock count would carry the load. A random pick among tied nodes in <code>getLeastBusyNode</code> would also remove the insertion-order bias.</p>
+<p>Details: paranjko/external-test-lab#420.</p>
   </div>
 </div>
 

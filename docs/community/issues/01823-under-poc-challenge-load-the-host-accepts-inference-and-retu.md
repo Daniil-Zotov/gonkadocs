@@ -2,7 +2,7 @@
 title: "#1823 — Under PoC challenge load the host accepts inference and returns an empty stream instead of rejecting it"
 source: https://github.com/gonka-ai/gonka/issues/1823
 issue_number: 1823
-synced_at: 2026-12-18T06:46:24Z
+synced_at: 2026-12-18T14:01:13Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 2026-09-23 01:05 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-10-12 20:54 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-18 13:25 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -28,7 +28,7 @@ During the long-running PoC test #1811 by @maria-mitina, a host under challenge 
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -37,6 +37,29 @@ During the long-running PoC test #1811 by @maria-mitina, a host under challenge 
   </div>
   <div class="issues-comment-body issues-content">
     <p>@qdanik But why gateway at all sends inferences to PoC challenged hosts?</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/yaUrich">@yaUrich</a></span>
+    <span class="issues-meta-item">commented 2026-12-18 13:25 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Same outcome on Community DevNet during regular PoC. The host takes the receipt, gets no free ML node and closes an empty stream. Host <code>devshard/v6.1.0-rc3</code>, gateway <code>v6.1.0-rc3</code>, chain <code>v0.2.17</code>, model <code>Qwen/Qwen3-8B</code>. During PoC the only 8B ML node still serving was one of the two ML nodes of node8.</p>
+<p>Observed:
+- 2026-12-16 15:45–21:44 UTC: node8 left 7517 requests unfinished after <code>no nodes available ... ResourceExhausted</code>. The gateway recorded 7540 empty streams from node8, about 20 s each.
+- PoC of epoch 618, blocks 909409–909469, 2026-12-17 07:42–07:48 UTC: node8 got 2582 of 2638 8B attempts. 1368 ended <code>acquire_err</code> / <code>execution_no_finish</code> on the host and <code>empty_stream</code> on the gateway. Receipt in about 19 ms, stream closed after 20.0 s (p50).
+- In that PoC 406 of 1679 client 8B requests failed before the first byte.
+- Escrows 15354 and 15362 settled at block 909829 with 1193 and 382 node8 slot misses. The host log has the same counts of unfinished node8 requests in them.</p>
+<p>Code, tag <code>devshard/v6.1.0</code> (same in <code>main</code>; <code>devshard/v7</code> keeps the same order):
+- No ML node check runs before the receipt. The gate there covers only <code>ErrRequestsDisabled</code> (<a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/host/host.go#L668-L681">host.go#L668-L681</a>, receipt at <a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/host/host.go#L714-L715">#L714-L715</a>).
+- The ML node is acquired later, in 10 attempts 2 s apart. The comment there ties this limit to an epoch phase change (<a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/cmd/devshardd/inference/engine.go#L27-L31">engine.go#L27-L31</a>, <a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/cmd/devshardd/inference/engine.go#L198-L226">#L198-L226</a>).
+- <code>ErrRequestsDisabled</code> already maps to a no-receipt 503 with <code>X-Devshard-Error</code> (<a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/transport/inference.go#L98-L103">inference.go#L98-L103</a>).</p>
+<p>Suggestions:
+- Reserve the ML node before <code>signReceipt</code>. With none free, return a no-receipt 503 with its own <code>X-Devshard-Error</code> code. The nonce then ends as a refusal, not an execution timeout.
+- <code>host-health.md</code> quarantines a host for 60 min on 503 (<a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/docs/host-health.md#L21">#L21</a>). This refusal needs an exemption: with one serving host, a quarantine removes the model for an hour.</p>
+<h1>2107 reports the same host outcome, <code>acquire_err</code> after the receipt, during confirmation PoC.</h1>
+<p>Details: paranjko/external-test-lab#414, paranjko/external-test-lab#410</p>
   </div>
 </div>
 

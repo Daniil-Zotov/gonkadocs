@@ -2,7 +2,7 @@
 title: "#1385 — Gateway allowlist request - dev server personal gateway"
 source: https://github.com/gonka-ai/gonka/issues/1385
 issue_number: 1385
-synced_at: 2026-12-18T06:47:09Z
+synced_at: 2026-12-18T14:03:14Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1019 — subnetctl: inference error handling"
 source: https://github.com/gonka-ai/gonka/issues/1019
 issue_number: 1019
-synced_at: 2026-12-18T06:47:16Z
+synced_at: 2026-12-18T14:03:21Z
 template: issues-main.html
 ---
 
