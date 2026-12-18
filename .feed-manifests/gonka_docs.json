@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-17T21:40:29.940473+00:00",
+  "snapshot_time": "2026-12-18T01:07:23.032504+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -54,7 +54,7 @@
       "title": "Bridge via dashboard (UI guide)",
       "status": null,
       "content_preview": "!!! warning \"Bridge temporarily unavailable\"\n    The Gonka–Ethereum bridge has been paused following an incident that is under investigation. Do not use the bridge until further notice. Follow official announcements for updates.\n\n!!! warning\n    Always start with a small test transaction. Bridge transfers are irreversible, so before moving large amounts, send a small amount first and confirm it arrives as expected.\n\nThe dedicated Bridge smart contract, controlled by the Gonka consensus, is deployed on Ethereum at the address:\n\n```text\n0x972a7a92d92796a98801a8818bcf91f1648f2f68\n```\n\n## Deposit tokens to Gonka\n\nThis section walks you through depositing tokens to Gonka using the bridge widget. Select the token from the **Token** dropdown — the widget detects the bridge type automatically:\n\n* ",
-      "checksum": "67eaa5cadac067d4e57c923dc5244be932af7c5916943f7f26827b65195b67ac"
+      "checksum": "16067531c1725dee7e7c6914232a0a1bc912d55f08acd90e2814c031aacf4c2d"
     },
     "cross-chain-transfers/ethereum-bridge/deposit-gnk.md": {
       "title": "Deposit GNK (Gonka → Ethereum)",
@@ -66,7 +66,7 @@
       "title": "Deposit USDT (Ethereum → Gonka)",
       "status": null,
       "content_preview": "!!! warning \"Bridge temporarily unavailable\"\n    The Gonka–Ethereum bridge has been paused following an incident that is under investigation. Do not use the bridge until further notice. Follow official announcements for updates.\n\n!!! warning\n    Always start with a small test transaction. Bridge transfers are irreversible, so before moving large amounts, send a small amount first and confirm it arrives as expected.\n\nThe dedicated Bridge smart contract, controlled by the Gonka consensus, is deployed on Ethereum at the address:\n\n```text\n0x972a7a92d92796a98801a8818bcf91f1648f2f68\n```\n\n---\n\n# Deposit USDT (Ethereum → Gonka)\n\nTo use an existing Ethereum address that already holds USDT, generate a Gonka address from the same private key. This Gonka address will receive the wrapped token.\n\nIf ins",
-      "checksum": "53686cd479fc0805ed4e6b542b1795f2239d68ed612369cecabddd460b3b81b8"
+      "checksum": "6481c11e9fd9d59df75f333b6c89e25ee98fcfe1066f88fedf3a0067aef25a13"
     },
     "cross-chain-transfers/ethereum-bridge/multisig-signer-guide.md": {
       "title": "Multisig signer guide",
@@ -114,7 +114,7 @@
       "title": "Technical Integration Guide: Exchange & Bridge Widget",
       "status": null,
       "content_preview": "!!! warning \"Bridge temporarily unavailable\"\n    The Gonka–Ethereum bridge has been paused following an incident that is under investigation. Do not use the bridge until further notice. Follow official announcements for updates.\n\n# Technical Integration Guide: Exchange & Bridge Widget\n\nThis guide provides technical specifications, architectural designs, and implementation steps for community developers who want to recreate the Exchange & Bridge Widget within their own custom dashboards.\n\n## 2. Deposit Functionality\n\n### A. IBC Deposits (Cosmos to Gonka)\nIBC deposits transfer assets directly from Cosmos source chains (e.g. Osmosis, Cosmos Hub, Injective) to Gonka.\n\n1. **Enable & Connect Source Chain**: Query Keplr for the source chain credentials.\n    ```typescript\n    async function connec",
-      "checksum": "db7a22669a52834976bd46e2e008dc64d5cef2fad51a491b62481708cd8539b8"
+      "checksum": "e942edea457a65121a11d1c620af2fdeccfa8a558220f8e99db31d952cdb025c"
     },
     "dashboard-maintainer-memo-h100-equivalent.md": {
       "title": "H100 equivalent for Gonka dashboards",
