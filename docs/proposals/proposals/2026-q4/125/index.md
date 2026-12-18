@@ -61,18 +61,18 @@ Full calculation, evidence and all 13 amounts: <https://pastebin.com/ZjT58fg0>
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:0.0%"></div>
+    <div class="prop-tally-yes" style="width:30.2%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
-    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (1)</span>
+    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (300,635)</span>
     <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
-    <span class="prop-tally-total-text">Total 1 votes</span>
-    <span class="prop-tally-veto-text">✗ Turnout <strong>0.0%</strong> (1 / 995,238) · Quorum <strong>25%</strong> (248,809)</span>
+    <span class="prop-tally-total-text">Total 300,635 votes</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>30.2%</strong> (300,635 / 995,238) · Quorum <strong>25%</strong> (248,809)</span>
   </div>
 </div>
 
@@ -85,6 +85,9 @@ Full calculation, evidence and all 13 amounts: <https://pastebin.com/ZjT58fg0>
 <thead><tr><th>Voter</th><th>Vote</th></tr></thead>
 <tbody>
 <tr><td><a href="https://gonka.gg/address/gonka1rqm2u7lxzn7r68y0drcyhag6xnckpsnfmgd53t" target="_blank" class="prop-voter-addr">gonka1rqm2u7…mgd53t</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
+<tr><td><a href="https://gonka.gg/address/gonka1g0guvdkl08x58lv0xemjeejfakc89ttwex0gz9" target="_blank" class="prop-voter-addr">gonka1g0guvd…ex0gz9</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
+<tr><td><a href="https://gonka.gg/address/gonka1h4dwny80l64ckjuum6lwqnyutnakk4q83v7pfs" target="_blank" class="prop-voter-addr">gonka1h4dwny…3v7pfs</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
+<tr><td><a href="https://gonka.gg/address/gonka1u7s3mpw4654l30vwzlzsxkhfrmscl6p4p80asy" target="_blank" class="prop-voter-addr">gonka1u7s3mp…p80asy</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 </tbody>
 </table>
 </div>
