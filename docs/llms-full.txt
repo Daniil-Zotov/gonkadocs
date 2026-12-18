@@ -8935,7 +8935,7 @@ Gonka is a network of hosts that serve LLM inference. Three facts about it shape
   *mismatch* when the validator disagrees with a claimed point by more than the model's tolerance τ, and a
   binomial test over the sample decides whether the host is honest. A host's weight in the network grows
   with the number of valid nonces it computes in the PoC window. The scheme is described in
-  [`docs/gonka_poc_decode.md`](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.17/docs/gonka_poc_decode.md) on the `upgrade-v0.2.17` branch.
+  [`docs/gonka_poc_decode.md`](https://github.com/gonka-ai/gonka/blob/main/docs/gonka_poc_decode.md).
 - **Served inference is spot-checked.** Another host replays a response through its own model with the
   response's tokens enforced. Since devshard v6.1 the vote is cast by the seeded-sampling check, "the
   tape": devshard pins the sampling seed of every request, the validator recomputes the sampling noise of
@@ -9066,9 +9066,9 @@ the arguments of the release profile.
 ### Stage 5. PoC on the network model
 
 Validate the committed decode reference of the model on the device: 200 nonces computed on CUDA
-(`mlnode/packages/benchmarks/scripts/poc_validation/artifacts/-decode.json` on `upgrade-v0.2.17`).
+(`mlnode/packages/benchmarks/scripts/poc_validation/artifacts/-decode.json`).
 Count the mismatches at the chain's τ for the model (`decodePoCTemplates` in
-`inference-chain/app/upgrades/v0_2_17/poc_decode.go` on the same branch), not only at the tolerance stored
+`inference-chain/app/upgrades/v0_2_17/poc_decode.go`), not only at the tolerance stored
 in the reference.
 With 200 nonces the test reports fraud from 31 mismatches; an honest device should be far below that.
 
@@ -9141,8 +9141,7 @@ it can bound concurrency before compute does.
   `mlnode/packages/api/Dockerfile`.
 - `deploy/join/node-config--.json` with the settings of stage 6.
 - Driver and vendor software versions, the cold start time.
-- The end-to-end check through MLNode, `skills/mlnode-validate` (the decode option is on
-  `upgrade-v0.2.17`):
+- The end-to-end check through MLNode, `skills/mlnode-validate`:
 
 ```text
 python3 mlnode/packages/benchmarks/scripts/poc_validation/validate.py \
@@ -9286,7 +9285,7 @@ The network needs four things from a model, and every experiment below serves on
   the model's tolerance τ; a binomial test with the expected honest rate `p_mismatch` decides between
   honest and fraud. τ has to be loose enough for honest hosts on different GPUs and tight enough to catch a
   cheaper substitute of the model. See
-  [`docs/gonka_poc_decode.md`](https://github.com/gonka-ai/gonka/blob/upgrade-v0.2.17/docs/gonka_poc_decode.md) on `upgrade-v0.2.17` and
+  [`docs/gonka_poc_decode.md`](https://github.com/gonka-ai/gonka/blob/main/docs/gonka_poc_decode.md) and
   [`binom-stattest.md`](https://github.com/gonka-ai/gonka/blob/main/docs/binom-stattest.md).
 - **Served inference is spot-checked.** Another host replays a response through its own model with the
   response's tokens enforced. Since devshard v6.1 the vote is cast by the seeded-sampling check, "the
@@ -9344,7 +9343,7 @@ release manager; MiniMax M2.7 was registered with 10000, 320 and 5000.
 
 Code to copy from: the model record and its PoC block in `inference-chain/app/upgrades/v0_2_13/upgrades.go`
 (`minimaxGovernanceModel`, `minimaxPoCModelConfig`); the decode parameters of the three current models in
-`v0_2_17/poc_decode.go` on `upgrade-v0.2.17` (`decodePoCTemplates`).
+`v0_2_17/poc_decode.go` (`decodePoCTemplates`).
 
 ## Hardware
 
@@ -9408,8 +9407,7 @@ Why: it sets the PoC batch of every profile and is the input of the coefficient.
 
 How: nonces per minute over PoC batches up to what the KV cache holds, after a warm-up, per vLLM instance
 and with all instances of a server running at once. The script reads the PoC parameters from a reference,
-so compute a first reference on one host with the command of E10 before measuring. The decode option of
-the scripts is on `upgrade-v0.2.17`.
+so compute a first reference on one host with the command of E10 before measuring.
 
 ```text
 python3 mlnode/packages/benchmarks/scripts/poc_validation/validate.py \
@@ -15699,7 +15697,7 @@ For the wider context of multi-model PoC mechanics, see [Multi-Model PoC](./mult
     From epoch **394**, hosts without an explicit choice for `zai-org/GLM-5.3-Flash` risk the 15% `no_participation_penalty` each epoch. If you will serve it, submit `PoCIntent` and deploy. If you will not, submit **delegation** (preferred if you trust a GLM host) or **refusal**. Refusal avoids the 15% miss but still applies the 10% `refusal_penalty`. Hosts that already chose DIRECT, DELEGATE, or REFUSE do not need to resubmit.
 
 > **Current MLNode image and node configs**
-    Deploy GLM-5.3-Flash from the [`deploy/mlnode-4.0.0-sigma3`](https://github.com/gonka-ai/gonka/tree/deploy/mlnode-4.0.0-sigma3/deploy/join) branch: it pins MLNode `ghcr.io/gonka-ai/mlnode:4.0.0-sigma3` (`4.0.0-sigma3-cu12` for NVIDIA drivers older than 580) and ships the `node-config-glm53flash-*.json` files. See [Quickstart](./quickstart.md#server-download-deployment-files). The `feat/glm-5-3-flash-release` branch and the `3.1.0` images named in the original bootstrap ([gonka-ai/gonka#1734](https://github.com/gonka-ai/gonka/pull/1734)) are no longer the current deployment path.
+    Deploy GLM-5.3-Flash from the [`main`](https://github.com/gonka-ai/gonka/tree/main/deploy/join) branch: it pins MLNode `ghcr.io/gonka-ai/mlnode:4.0.0-sigma5` (`4.0.0-sigma5-cu12` for NVIDIA drivers older than 580) and ships the `node-config-glm53flash-*.json` files. See [Quickstart](./quickstart.md#server-download-deployment-files). The `feat/glm-5-3-flash-release` branch and the `3.1.0` images named in the original bootstrap ([gonka-ai/gonka#1734](https://github.com/gonka-ai/gonka/pull/1734)) are no longer the current deployment path.
 
 ## Governance context (proposal 101)
 
@@ -17192,7 +17190,7 @@ The skill is implemented by two Python scripts under `mlnode/packages/benchmarks
 1. **`[1/4] download`** — ensures the requested HuggingFace repo is cached on the ML Node. Uses `POST /api/v1/models/status`, then `POST /api/v1/models/download` and polls `/models/status` until `DOWNLOADED`.
 2. **`[2/4] deploy`** — starts vLLM if it is not already running. `POST /api/v1/inference/up/async {model, dtype, additional_args}`, polls `GET /api/v1/inference/up/status` until `is_running == true`.
 3. **`[3/4] throughput`** — measures full-system PoC throughput. `POST /api/v1/inference/pow/init/generate` (params from the reference); the proxy fans out to every healthy vLLM replica with a different `group_id`. Samples `GET /api/v1/inference/pow/status` every `--sample-interval` for `--measure-seconds`. Reports per-replica `nonces_per_second` and the sum across replicas, then `POST /api/v1/inference/pow/stop`.
-4. **`[4/4] validate`** — `POST /api/v1/inference/pow/generate` with `wait=true`, `nonces=[...]`, `validation.artifacts=`, and the full `stat_test` block (`dist_threshold`, `p_mismatch`, `fraud_threshold`). The MLNode recomputes the same nonces, runs the L2 per-nonce mismatch test, then the binomial fraud test. Returns `{n_total, n_mismatch, mismatch_nonces, p_value, fraud_detected}`.
+4. **`[4/4] validate`** — `POST /api/v1/inference/pow/generate` with `wait=true`, `nonces=[...]`, `validation.artifacts=`, and the full `stat_test` block (`dist_threshold`, `p_mismatch`, `fraud_threshold`). The MLNode recomputes the same nonces, runs the L2 per-nonce mismatch test, then the binomial fraud test. Returns `{n_total, n_mismatch, mismatch_nonces, p_value, fraud_detected}`. With a decode reference (`--scheme decode`) the MLNode teacher-forces each nonce's recorded trajectory instead and counts a nonce as a mismatch when its claimed margin exceeds `dist_threshold` (the decode tau).
 
 Each phase can be skipped via `--skip-download`, `--skip-deploy`, `--skip-throughput`, `--skip-validate`.
 
@@ -17254,13 +17252,15 @@ The "Recording context" column describes the server that generated the vectors (
 | `Qwen/Qwen3-235B-A22B-Instruct-2507-FP8` (extended) | `qwen-qwen3-235b-a22b-instruct-2507-fp8-deepgemm.json` | 2000 | tp=2, DeepGEMM MoE backend (`VLLM_USE_DEEP_GEMM=1`, `VLLM_MOE_USE_DEEP_GEMM=1`), recorded on 4xB200. Pass with `--reference`. |
 | `moonshotai/Kimi-K2.6` (default lookup) | `moonshotai-kimi-k2.6.json` | 200 | Historical. tp=4 + expert-parallel, FLASHINFER_MLA attention, gpu-mem 0.95, max-model-len 240000, kimi_k2 tool/reasoning parsers, `--disable-custom-all-reduce`, `--trust-remote-code`. Recorded on 4xB200. Kimi is not a PoC model after [proposal 101](../network-updates.md#proposal-101). |
 | `deepseek-ai/DeepSeek-V4-Flash-0731` (default lookup) | `deepseek-ai-deepseek-v4-flash-0731.json` | 1000 | tp=1, fp8 kv-cache, max-model-len 400000, `--tokenizer-mode deepseek_v4`, deepseek_v4 tool/reasoning parsers, `--trust-remote-code`. Recorded on 1xB300 (vLLM 0.25.1). On the [`vllm-0.25.1-upgrade`](https://github.com/gonka-ai/gonka/tree/vllm-0.25.1-upgrade/mlnode/packages/benchmarks/scripts/poc_validation/artifacts) branch. |
-| `zai-org/GLM-5.3-Flash` (default lookup) | `zai-org-glm-5.3-flash.json` | — | tp=4, fp8 kv-cache, `--block-size 2304`, glm47 / glm45 parsers, `--trust-remote-code`. Recorded on 4×H200 (vLLM 0.28 / MLNode 3.1.0). On the [`feat/glm-5-3-flash-release`](https://github.com/gonka-ai/gonka/tree/feat/glm-5-3-flash-release/mlnode/packages/benchmarks/scripts/poc_validation/artifacts) branch ([gonka-ai/gonka#1734](https://github.com/gonka-ai/gonka/pull/1734)). |
+| `deepseek-ai/DeepSeek-V4-Flash-0731` (decode) | `deepseek-ai-deepseek-v4-flash-0731-decode.json` | 200 | Decode scheme, run with `--scheme decode`. tp=2, FP8, recorded on 2×B200 with MLNode `4.0.0-sigma5`; tau 0.05. |
+| `MiniMaxAI/MiniMax-M2.7` (decode) | `minimaxai-minimax-m2.7-decode.json` | 200 | Decode scheme. tp=2, triton MoE, recorded on 2×B200 with MLNode `4.0.0-sigma5`; tau 0.05. |
+| `zai-org/GLM-5.3-Flash` (decode) | `zai-org-glm-5.3-flash-decode.json` | 200 | Decode scheme. tp=4, recorded on 4×B200 with MLNode `4.0.0-sigma5`; tau 0.025. |
 
 For Qwen3-235B the same model id has multiple references, exercising different code paths (tp-size, MoE backend) — see SKILL.md for the recommended multi-run pattern. That model is not on mainnet; use this only if you are reproducing a historical or local validation.
 
 ## Ready-made deploy configs in `deploy/join/`
 
-The repo ships `node-config-*.json` files matching common GPU classes. The current set, together with MLNode `4.0.0-sigma3`, is on the [`deploy/mlnode-4.0.0-sigma3`](https://github.com/gonka-ai/gonka/tree/deploy/mlnode-4.0.0-sigma3/deploy/join) branch:
+The repo ships `node-config-*.json` files matching common GPU classes. The current set, together with MLNode `4.0.0-sigma5`, is on the [`main`](https://github.com/gonka-ai/gonka/tree/main/deploy/join) branch:
 
 - `deploy/join/node-config-qwen235B-B200.json` (historical Qwen3-235B layout; that model is not on mainnet)
 - `deploy/join/node-config-kimik26-B200.json` (Kimi K2.6; not a PoC model)
@@ -17282,7 +17282,7 @@ The repo ships `node-config-*.json` files matching common GPU classes. The curre
 - `deploy/join/node-config-glm53flash-B200.json`
 - `deploy/join/node-config-glm53flash-B300.json`
 
-The same branch also ships `decode-max` and `prefill-max` variants of these files; see [`docs/mlnode-configs.md`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/docs/mlnode-configs.md).
+The same branch also ships `decode-max` and `prefill-max` variants of these files; see [`docs/mlnode-configs.md`](https://github.com/gonka-ai/gonka/blob/main/docs/mlnode-configs.md).
 
 These configs are also reproduced inline in the [Host Quickstart](./quickstart.md).
 
@@ -17794,10 +17794,10 @@ On the other servers, we run only the inference node, and for that, follow the i
 
 Clone the repository with the base deploy scripts:
 ```
-git clone https://github.com/gonka-ai/gonka.git -b deploy/mlnode-4.0.0-sigma3
+git clone https://github.com/gonka-ai/gonka.git -b main
 ```
 
-The [`deploy/mlnode-4.0.0-sigma3`](https://github.com/gonka-ai/gonka/tree/deploy/mlnode-4.0.0-sigma3/deploy/join) branch pins MLNode `ghcr.io/gonka-ai/mlnode:4.0.0-sigma3` and ships the `node-config-*.json` files for MiniMax M2.7, DeepSeek V4 Flash, and GLM-5.3-Flash. See the [Host Quickstart](./quickstart.md#server-download-deployment-files) for the CUDA 12 image tag and `POC_BATCH_SIZE_DEFAULT` values.
+The [`main`](https://github.com/gonka-ai/gonka/tree/main/deploy/join) branch pins MLNode `ghcr.io/gonka-ai/mlnode:4.0.0-sigma5` and ships the `node-config-*.json` files for MiniMax M2.7, DeepSeek V4 Flash, and GLM-5.3-Flash. See the [Host Quickstart](./quickstart.md#server-download-deployment-files) for the CUDA 12 image tag and `POC_BATCH_SIZE_DEFAULT` values.
 
 **1.2. (Optional) Pre-download Model Weights to Hugging Face Cache (HF_HOME)**
 
@@ -18693,14 +18693,14 @@ pyramid sweet dumb critic lamp various remove token talent drink announce tiny l
 Clone the repository with the base deploy scripts:
 
 ```bash
-git clone https://github.com/gonka-ai/gonka.git -b deploy/mlnode-4.0.0-sigma3 && \
+git clone https://github.com/gonka-ai/gonka.git -b main && \
 cd gonka/deploy/join
 ```
 
 > **MLNode image and node configs**
-    The [`deploy/mlnode-4.0.0-sigma3`](https://github.com/gonka-ai/gonka/tree/deploy/mlnode-4.0.0-sigma3/deploy/join) branch pins MLNode `ghcr.io/gonka-ai/mlnode:4.0.0-sigma3` in `docker-compose.mlnode.yml` and ships the `node-config-*.json` files for all three PoC models: MiniMax M2.7, DeepSeek V4 Flash, and GLM-5.3-Flash. If the NVIDIA driver on the host is older than 580 (CUDA 12.x), use the `4.0.0-sigma3-cu12` tag noted in the same compose file.
+    The [`main`](https://github.com/gonka-ai/gonka/tree/main/deploy/join) branch pins MLNode `ghcr.io/gonka-ai/mlnode:4.0.0-sigma5` in `docker-compose.mlnode.yml` and ships the `node-config-*.json` files for all three PoC models: MiniMax M2.7, DeepSeek V4 Flash, and GLM-5.3-Flash. If the NVIDIA driver on the host is older than 580 (CUDA 12.x), use the `4.0.0-sigma5-cu12` tag noted in the same compose file.
 
-    `POC_BATCH_SIZE_DEFAULT` defaults to 32. For GLM-5.3-Flash set it to 16 on 8×H100 and on H200; for DeepSeek V4 Flash set it to 16 on 4×H100. Preset-specific images, batch sizes, and environment variables are listed in [`docs/mlnode-configs.md`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/docs/mlnode-configs.md) on the same branch.
+    `POC_BATCH_SIZE_DEFAULT` defaults to 32. For GLM-5.3-Flash set it to 16 on 8×H100 and on H200; for DeepSeek V4 Flash set it to 16 on 4×H100. Preset-specific images, batch sizes, and environment variables are listed in [`docs/mlnode-configs.md`](https://github.com/gonka-ai/gonka/blob/main/docs/mlnode-configs.md) on the same branch.
 
 And copy `config` file template:
 ```
@@ -18883,7 +18883,7 @@ source config.env
 
     Use this vLLM argument set for **MiniMax M2.7** on **4×A100**. A100 cannot use the FP8 FlashInfer MoE path, so this config uses the `marlin` MoE backend. Also set the env var `VLLM_USE_FLASHINFER_MOE_FP8=0` for the `mlnode-308` service.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-A100.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-minimaxm27-A100.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-A100.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-minimaxm27-A100.json).
 
     !!! note "edit node-config.json"
         ```
@@ -18922,7 +18922,7 @@ source config.env
 
     Use this vLLM argument set for **MiniMax M2.7** on **4×H100**. Uses the `FLASHINFER` attention backend with FP8 kv-cache.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-H100.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-minimaxm27-H100.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-H100.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-minimaxm27-H100.json).
 
     !!! note "edit node-config.json"
         ```
@@ -18963,7 +18963,7 @@ source config.env
 
     Use this vLLM argument set for **MiniMax M2.7** on **2×H200** (Hopper reference class for MiniMax). Uses the `FLASHINFER` attention backend with FP8 kv-cache and `tensor_parallel_size=2`.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-H200.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-minimaxm27-H200.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-H200.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-minimaxm27-H200.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19004,7 +19004,7 @@ source config.env
 
     Use this vLLM argument set for **MiniMax M2.7** on **2×B200** (Blackwell reference class for MiniMax). Uses the `flashinfer_trtllm` MoE backend with FP8 kv-cache and `tensor_parallel_size=2`.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-B200.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-minimaxm27-B200.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-minimaxm27-B200.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-minimaxm27-B200.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19045,7 +19045,7 @@ source config.env
 
     Use this vLLM argument set for **DeepSeek V4 Flash** on **4×H100**. Set `POC_BATCH_SIZE_DEFAULT=16`.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-H100.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-deepseekv4flash0731-H100.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-H100.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-deepseekv4flash0731-H100.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19084,7 +19084,7 @@ source config.env
 
     Use this vLLM argument set for **DeepSeek V4 Flash** on **2×H200**. Set `VLLM_MEMORY_PROFILER_ESTIMATE_CUDAGRAPHS=0` for the `mlnode-308` service on this hardware.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-H200.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-deepseekv4flash0731-H200.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-H200.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-deepseekv4flash0731-H200.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19123,7 +19123,7 @@ source config.env
 
     Use this vLLM argument set for **DeepSeek V4 Flash** on **2×B200**. For better performance on Blackwell, use the nvfp4 variant `node-config-deepseekv4flash0731-B200-nvfp4.json` (`model_override` to `MJPansa/DeepSeek-V4-Flash-0731-NVFP4`).
 
-    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-B200.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-deepseekv4flash0731-B200.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-B200.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-deepseekv4flash0731-B200.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19162,7 +19162,7 @@ source config.env
 
     Use this vLLM argument set for **DeepSeek V4 Flash** on **1×B300**. For better performance, use the nvfp4 variant `node-config-deepseekv4flash0731-B300-nvfp4.json` (`model_override` to `MJPansa/DeepSeek-V4-Flash-0731-NVFP4`).
 
-    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-B300.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-deepseekv4flash0731-B300.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-deepseekv4flash0731-B300.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-deepseekv4flash0731-B300.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19201,7 +19201,7 @@ source config.env
 
     Use this vLLM argument set for **GLM-5.3-Flash** on **8×H100**. Set `POC_BATCH_SIZE_DEFAULT=16`.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-H100.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-glm53flash-H100.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-H100.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-glm53flash-H100.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19240,7 +19240,7 @@ source config.env
 
     Use this vLLM argument set for **GLM-5.3-Flash** on **4×H200**. Set `POC_BATCH_SIZE_DEFAULT=16`. For 8×H200, run two 4-GPU instances (`node-config-glm53flash-8xH200.json`).
 
-    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-H200.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-glm53flash-H200.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-H200.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-glm53flash-H200.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19279,7 +19279,7 @@ source config.env
 
     Use this vLLM argument set for **GLM-5.3-Flash** on **4×B200**. Keep `POC_BATCH_SIZE_DEFAULT=32`. On NVSwitch VMs set `NCCL_NVLS_ENABLE=0`.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-B200.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-glm53flash-B200.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-B200.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-glm53flash-B200.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19318,7 +19318,7 @@ source config.env
 
     Use this vLLM argument set for **GLM-5.3-Flash** on **2×B300**. Keep `POC_BATCH_SIZE_DEFAULT=32`. On NVSwitch VMs set `NCCL_NVLS_ENABLE=0`.
 
-    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-B300.json`](https://github.com/gonka-ai/gonka/blob/deploy/mlnode-4.0.0-sigma3/deploy/join/node-config-glm53flash-B300.json).
+    Reference deploy config in the repo: [`deploy/join/node-config-glm53flash-B300.json`](https://github.com/gonka-ai/gonka/blob/main/deploy/join/node-config-glm53flash-B300.json).
 
     !!! note "edit node-config.json"
         ```
@@ -19356,7 +19356,7 @@ source config.env
 For more details on the optimal deployment configuration, please refer to [this link](https://gonka.ai/host/benchmark-to-choose-optimal-deployment-config-for-llms/).
 
 > **Validate the deployment**
-    The [`gonka` repo](https://github.com/gonka-ai/gonka) ships an agent skill, `mlnode-validate`, that validates an ML Node against pre-computed honest PoC vectors for a specific model. Use the golden reference that matches the model you deploy; the references for MiniMax M2.7, DeepSeek V4 Flash, and GLM-5.3-Flash are in the [`artifacts`](https://github.com/gonka-ai/gonka/tree/deploy/mlnode-4.0.0-sigma3/mlnode/packages/benchmarks/scripts/poc_validation/artifacts) directory on `deploy/mlnode-4.0.0-sigma3`. Qwen3-0.6B / Qwen3-235B artifacts are historical and **not** mainnet models. See [Validate ML Node Deployment](./mlnode-validation.md).
+    The [`gonka` repo](https://github.com/gonka-ai/gonka) ships an agent skill, `mlnode-validate`, that validates an ML Node against pre-computed honest PoC vectors for a specific model. Use the golden reference that matches the model you deploy; the references for MiniMax M2.7, DeepSeek V4 Flash, and GLM-5.3-Flash are in the [`artifacts`](https://github.com/gonka-ai/gonka/tree/main/mlnode/packages/benchmarks/scripts/poc_validation/artifacts) directory on `main`. Qwen3-0.6B / Qwen3-235B artifacts are historical and **not** mainnet models. See [Validate ML Node Deployment](./mlnode-validation.md).
 
 ### [Server] Pre-download Model Weights to Hugging Face Cache (HF_HOME)
 Inference nodes download model weights from Hugging Face.
@@ -19654,45 +19654,6 @@ Launch all containers with manual SSL certificates:
 source config.env && \
 docker compose -f docker-compose.yml -f docker-compose.mlnode.yml up -d
 ```
-
-## Install the v0.2.16-post5 node patch {#install-v0216-post5}
-
-> **Temporary step, until the v0.2.17 upgrade**
-    Mainnet nodes run `v0.2.16-post5`, a security patch of the chain node. The `node` image in `docker-compose.yml` is an earlier v0.2.16 build, so install the patch by hand once the containers are up.
-
-Make sure you are in the `gonka/deploy/join` folder, the one that contains `.inference`.
-
-Download the binary and verify it:
-
-```bash
-sudo mkdir -p .inference/cosmovisor/upgrades/v0.2.16-post5/bin/
-
-wget -q -O inferenced-amd64.zip \
-'https://github.com/millcreek-rd/gonka-public/releases/download/release%2Fv0.2.16-post5/inferenced-amd64.zip' && \
-echo "b72076aedf021870d8095ed8ef21766757370232a00e9aa9d7ba67cce209e716 inferenced-amd64.zip" | sha256sum --check && \
-sudo unzip -o -j inferenced-amd64.zip -d .inference/cosmovisor/upgrades/v0.2.16-post5/bin/ && \
-sudo chmod 755 .inference/cosmovisor/upgrades/v0.2.16-post5/bin/inferenced && \
-echo "9d6d8a4f0abaee37218097a3ea618d37f9d3dc4c557cc4f056369ad5f6316dfe .inference/cosmovisor/upgrades/v0.2.16-post5/bin/inferenced" | sudo sha256sum --check
-```
-
-Continue only if both checks print `OK`. Then switch the node to the new binary:
-
-```bash
-docker stop node && \
-sudo rm -f .inference/data/upgrade-info.json && \
-sudo rm -rf .inference/cosmovisor/current && \
-sudo ln -sf upgrades/v0.2.16-post5 .inference/cosmovisor/current && \
-docker start node
-```
-
-Check the result:
-
-```bash
-readlink .inference/cosmovisor/current   # upgrades/v0.2.16-post5
-docker logs --tail 50 node               # blocks keep advancing, no errors
-```
-
-The binary and its checksums are published in the [v0.2.16-post5 release](https://github.com/millcreek-rd/gonka-public/releases/tag/release/v0.2.16-post5).
 
 ## Verify Node Status {#verify-node-status}
 
@@ -24991,7 +24952,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-124 proposals across 6 quarters. Last updated: 2026-12-18 13:42 UTC
+124 proposals across 6 quarters. Last updated: 2026-12-18 14:22 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
