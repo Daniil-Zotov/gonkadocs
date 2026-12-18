@@ -6,7 +6,7 @@
 When answering questions about Gonka internals, use this map to find the relevant
 files, then fetch the raw source from the /gonka-code/ URLs below.
 
-- Source files: 3033 (Go/proto: 1705, markdown design docs: 356)
+- Source files: 3107 (Go/proto: 1742, markdown design docs: 359)
 
 ## Inference Chain (Cosmos SDK blockchain)
 
@@ -16,19 +16,25 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/Dockerfile` → https://gonkadocs.com/gonka-code/inference-chain/Dockerfile
 - `inference-chain/Makefile` → https://gonkadocs.com/gonka-code/inference-chain/Makefile
 - `inference-chain/app/ante.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante.go
+- `inference-chain/app/ante_bls_dealer.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_bls_dealer.go
 - `inference-chain/app/ante_bridge_exchange.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_bridge_exchange.go
 - `inference-chain/app/ante_count_tx.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_count_tx.go
 - `inference-chain/app/ante_fee.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_fee.go
 - `inference-chain/app/ante_msg_exec.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_msg_exec.go
 - `inference-chain/app/ante_poc_period.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_poc_period.go
+- `inference-chain/app/ante_signer_account_size.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_signer_account_size.go
 - `inference-chain/app/ante_unordered_sim_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_unordered_sim_gas.go
 - `inference-chain/app/app.go` → https://gonkadocs.com/gonka-code/inference-chain/app/app.go
 - `inference-chain/app/app_config.go` → https://gonkadocs.com/gonka-code/inference-chain/app/app_config.go
 - `inference-chain/app/export.go` → https://gonkadocs.com/gonka-code/inference-chain/app/export.go
 - `inference-chain/app/genesis.go` → https://gonkadocs.com/gonka-code/inference-chain/app/genesis.go
 - `inference-chain/app/genesis_account.go` → https://gonkadocs.com/gonka-code/inference-chain/app/genesis_account.go
+- `inference-chain/app/group_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/app/group_gas.go
+- `inference-chain/app/group_gas_proposal.go` → https://gonkadocs.com/gonka-code/inference-chain/app/group_gas_proposal.go
+- `inference-chain/app/group_gas_simulation.go` → https://gonkadocs.com/gonka-code/inference-chain/app/group_gas_simulation.go
 - `inference-chain/app/legacy.go` → https://gonkadocs.com/gonka-code/inference-chain/app/legacy.go
 - `inference-chain/app/maintenance_slashing_adapter.go` → https://gonkadocs.com/gonka-code/inference-chain/app/maintenance_slashing_adapter.go
+- `inference-chain/app/sign_modes.go` → https://gonkadocs.com/gonka-code/inference-chain/app/sign_modes.go
 - `inference-chain/app/testnet_init.go` → https://gonkadocs.com/gonka-code/inference-chain/app/testnet_init.go
 - `inference-chain/app/upgrade_handler_primer.md` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrade_handler_primer.md
 - `inference-chain/app/upgrade_tracking.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrade_tracking.go
@@ -47,6 +53,14 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/app/upgrades/v0_2_16/bounties.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/bounties.go
 - `inference-chain/app/upgrades/v0_2_16/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/constants.go
 - `inference-chain/app/upgrades/v0_2_16/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/upgrades.go
+- `inference-chain/app/upgrades/v0_2_17/ante_bypass_routes.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/ante_bypass_routes.go
+- `inference-chain/app/upgrades/v0_2_17/bls_quorum.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/bls_quorum.go
+- `inference-chain/app/upgrades/v0_2_17/bridge_void.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/bridge_void.go
+- `inference-chain/app/upgrades/v0_2_17/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/constants.go
+- `inference-chain/app/upgrades/v0_2_17/poc_decode.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/poc_decode.go
+- `inference-chain/app/upgrades/v0_2_17/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/upgrades.go
+- `inference-chain/app/upgrades/v0_2_18/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/constants.go
+- `inference-chain/app/upgrades/v0_2_18/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/upgrades.go
 - `inference-chain/app/upgrades/v0_2_2/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/constants.go
 - `inference-chain/app/upgrades/v0_2_2/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/upgrades.go
 - `inference-chain/app/upgrades/v0_2_3/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_3/constants.go
@@ -67,6 +81,7 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/app/upgrades/v2test/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v2test/upgrades.go
 - `inference-chain/app/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades.go
 - `inference-chain/app/upgrades_enabled.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades_enabled.go
+- `inference-chain/app/wasm_contract_message_filter.go` → https://gonkadocs.com/gonka-code/inference-chain/app/wasm_contract_message_filter.go
 - `inference-chain/app_overrides.toml` → https://gonkadocs.com/gonka-code/inference-chain/app_overrides.toml
 - `inference-chain/buf.work.yaml` → https://gonkadocs.com/gonka-code/inference-chain/buf.work.yaml
 - `inference-chain/cmd/inferenced/cmd/commands.go` → https://gonkadocs.com/gonka-code/inference-chain/cmd/inferenced/cmd/commands.go
@@ -325,14 +340,18 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/x/inference/keeper/bitcoin_rewards.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bitcoin_rewards.go
 - `inference-chain/x/inference/keeper/bridge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge.go
 - `inference-chain/x/inference/keeper/bridge_exchange_validate.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_exchange_validate.go
+- `inference-chain/x/inference/keeper/bridge_key_link.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_key_link.go
 - `inference-chain/x/inference/keeper/bridge_native.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_native.go
 - `inference-chain/x/inference/keeper/bridge_pending_refund.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_pending_refund.go
+- `inference-chain/x/inference/keeper/bridge_recheck.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_recheck.go
 - `inference-chain/x/inference/keeper/bridge_transaction.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_transaction.go
 - `inference-chain/x/inference/keeper/bridge_utils.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_utils.go
+- `inference-chain/x/inference/keeper/bridge_void.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_void.go
 - `inference-chain/x/inference/keeper/bridge_wrapped_token.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_wrapped_token.go
 - `inference-chain/x/inference/keeper/claim_recipient_schedule.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/claim_recipient_schedule.go
 - `inference-chain/x/inference/keeper/collateral.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/collateral.go
 - `inference-chain/x/inference/keeper/commitstore.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/commitstore.go
+- `inference-chain/x/inference/keeper/confirmation_poc_cleanup.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/confirmation_poc_cleanup.go
 - `inference-chain/x/inference/keeper/confirmation_poc_event.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/confirmation_poc_event.go
 - `inference-chain/x/inference/keeper/delegation_reward_transfer.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/delegation_reward_transfer.go
 - `inference-chain/x/inference/keeper/developer_stats_aggregation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/developer_stats_aggregation.go
@@ -349,7 +368,10 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/x/inference/keeper/epoch_group_validations.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_group_validations.go
 - `inference-chain/x/inference/keeper/epoch_models.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_models.go
 - `inference-chain/x/inference/keeper/epoch_performance_summary.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_performance_summary.go
+- `inference-chain/x/inference/keeper/epoch_validation_audit.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_validation_audit.go
+- `inference-chain/x/inference/keeper/epoch_validation_audit_delegation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_validation_audit_delegation.go
 - `inference-chain/x/inference/keeper/fee_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/fee_gas.go
+- `inference-chain/x/inference/keeper/fee_group_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/fee_group_gas.go
 - `inference-chain/x/inference/keeper/fee_params_migrate.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/fee_params_migrate.go
 - `inference-chain/x/inference/keeper/finished_inference_queue.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/finished_inference_queue.go
 - `inference-chain/x/inference/keeper/genesis_only_params.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/genesis_only_params.go
@@ -391,6 +413,7 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/x/inference/keeper/msg_server_poc_validations_v2.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_poc_validations_v2.go
 - `inference-chain/x/inference/keeper/msg_server_put_devshard_approved_version.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_put_devshard_approved_version.go
 - `inference-chain/x/inference/keeper/msg_server_register_bridge_addresses.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_bridge_addresses.go
+- `inference-chain/x/inference/keeper/msg_server_register_bridge_key_link.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_bridge_key_link.go
 - `inference-chain/x/inference/keeper/msg_server_register_ibc_token_metadata.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_ibc_token_metadata.go
 - `inference-chain/x/inference/keeper/msg_server_register_liquidity_pool.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_liquidity_pool.go
 - `inference-chain/x/inference/keeper/msg_server_register_model.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_model.go
@@ -421,6 +444,7 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/x/inference/keeper/poc_challenge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_challenge.go
 - `inference-chain/x/inference/keeper/poc_delegation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_delegation.go
 - `inference-chain/x/inference/keeper/poc_period_validation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_period_validation.go
+- `inference-chain/x/inference/keeper/poc_stage_recipe.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_stage_recipe.go
 - `inference-chain/x/inference/keeper/poc_v2.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_v2.go
 - `inference-chain/x/inference/keeper/poc_v2_enabled_epoch.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_v2_enabled_epoch.go
 - `inference-chain/x/inference/keeper/poc_validation_snapshot.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_validation_snapshot.go
@@ -432,6 +456,7 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/x/inference/keeper/query_active_confirmation_poc_event.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_active_confirmation_poc_event.go
 - `inference-chain/x/inference/keeper/query_bitcoin_reward_estimate.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bitcoin_reward_estimate.go
 - `inference-chain/x/inference/keeper/query_bridge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge.go
+- `inference-chain/x/inference/keeper/query_bridge_key_link.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge_key_link.go
 - `inference-chain/x/inference/keeper/query_bridge_token.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge_token.go
 - `inference-chain/x/inference/keeper/query_bridge_transaction.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge_transaction.go
 - `inference-chain/x/inference/keeper/query_confirmation_poc_events.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_confirmation_poc_events.go
@@ -479,6 +504,7 @@ Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 - `inference-chain/x/inference/keeper/query_poc_batches_for_stage.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_batches_for_stage.go
 - `inference-chain/x/inference/keeper/query_poc_challenge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_challenge.go
 - `inference-chain/x/inference/keeper/query_poc_delegation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_delegation.go
+- `inference-chain/x/inference/keeper/query_poc_stage_recipe.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_stage_recipe.go
 - `inference-chain/x/inference/keeper/query_poc_v2.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_v2.go
 - `inference-chain/x/inference/keeper/query_poc_v2_commit.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_v2_commit.go
 - `inference-chain/x/inference/keeper/query_poc_validation_snapshot.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_validation_snapshot.go
@@ -595,14 +621,18 @@ Proof of Compute, inference lifecycle, validation. keeper/ holds the business lo
 - `inference-chain/x/inference/keeper/bitcoin_rewards.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bitcoin_rewards.go
 - `inference-chain/x/inference/keeper/bridge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge.go
 - `inference-chain/x/inference/keeper/bridge_exchange_validate.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_exchange_validate.go
+- `inference-chain/x/inference/keeper/bridge_key_link.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_key_link.go
 - `inference-chain/x/inference/keeper/bridge_native.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_native.go
 - `inference-chain/x/inference/keeper/bridge_pending_refund.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_pending_refund.go
+- `inference-chain/x/inference/keeper/bridge_recheck.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_recheck.go
 - `inference-chain/x/inference/keeper/bridge_transaction.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_transaction.go
 - `inference-chain/x/inference/keeper/bridge_utils.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_utils.go
+- `inference-chain/x/inference/keeper/bridge_void.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_void.go
 - `inference-chain/x/inference/keeper/bridge_wrapped_token.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/bridge_wrapped_token.go
 - `inference-chain/x/inference/keeper/claim_recipient_schedule.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/claim_recipient_schedule.go
 - `inference-chain/x/inference/keeper/collateral.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/collateral.go
 - `inference-chain/x/inference/keeper/commitstore.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/commitstore.go
+- `inference-chain/x/inference/keeper/confirmation_poc_cleanup.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/confirmation_poc_cleanup.go
 - `inference-chain/x/inference/keeper/confirmation_poc_event.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/confirmation_poc_event.go
 - `inference-chain/x/inference/keeper/delegation_reward_transfer.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/delegation_reward_transfer.go
 - `inference-chain/x/inference/keeper/developer_stats_aggregation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/developer_stats_aggregation.go
@@ -619,7 +649,10 @@ Proof of Compute, inference lifecycle, validation. keeper/ holds the business lo
 - `inference-chain/x/inference/keeper/epoch_group_validations.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_group_validations.go
 - `inference-chain/x/inference/keeper/epoch_models.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_models.go
 - `inference-chain/x/inference/keeper/epoch_performance_summary.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_performance_summary.go
+- `inference-chain/x/inference/keeper/epoch_validation_audit.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_validation_audit.go
+- `inference-chain/x/inference/keeper/epoch_validation_audit_delegation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/epoch_validation_audit_delegation.go
 - `inference-chain/x/inference/keeper/fee_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/fee_gas.go
+- `inference-chain/x/inference/keeper/fee_group_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/fee_group_gas.go
 - `inference-chain/x/inference/keeper/fee_params_migrate.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/fee_params_migrate.go
 - `inference-chain/x/inference/keeper/finished_inference_queue.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/finished_inference_queue.go
 - `inference-chain/x/inference/keeper/genesis_only_params.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/genesis_only_params.go
@@ -661,6 +694,7 @@ Proof of Compute, inference lifecycle, validation. keeper/ holds the business lo
 - `inference-chain/x/inference/keeper/msg_server_poc_validations_v2.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_poc_validations_v2.go
 - `inference-chain/x/inference/keeper/msg_server_put_devshard_approved_version.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_put_devshard_approved_version.go
 - `inference-chain/x/inference/keeper/msg_server_register_bridge_addresses.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_bridge_addresses.go
+- `inference-chain/x/inference/keeper/msg_server_register_bridge_key_link.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_bridge_key_link.go
 - `inference-chain/x/inference/keeper/msg_server_register_ibc_token_metadata.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_ibc_token_metadata.go
 - `inference-chain/x/inference/keeper/msg_server_register_liquidity_pool.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_liquidity_pool.go
 - `inference-chain/x/inference/keeper/msg_server_register_model.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/msg_server_register_model.go
@@ -691,6 +725,7 @@ Proof of Compute, inference lifecycle, validation. keeper/ holds the business lo
 - `inference-chain/x/inference/keeper/poc_challenge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_challenge.go
 - `inference-chain/x/inference/keeper/poc_delegation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_delegation.go
 - `inference-chain/x/inference/keeper/poc_period_validation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_period_validation.go
+- `inference-chain/x/inference/keeper/poc_stage_recipe.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_stage_recipe.go
 - `inference-chain/x/inference/keeper/poc_v2.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_v2.go
 - `inference-chain/x/inference/keeper/poc_v2_enabled_epoch.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_v2_enabled_epoch.go
 - `inference-chain/x/inference/keeper/poc_validation_snapshot.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/poc_validation_snapshot.go
@@ -702,6 +737,7 @@ Proof of Compute, inference lifecycle, validation. keeper/ holds the business lo
 - `inference-chain/x/inference/keeper/query_active_confirmation_poc_event.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_active_confirmation_poc_event.go
 - `inference-chain/x/inference/keeper/query_bitcoin_reward_estimate.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bitcoin_reward_estimate.go
 - `inference-chain/x/inference/keeper/query_bridge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge.go
+- `inference-chain/x/inference/keeper/query_bridge_key_link.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge_key_link.go
 - `inference-chain/x/inference/keeper/query_bridge_token.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge_token.go
 - `inference-chain/x/inference/keeper/query_bridge_transaction.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_bridge_transaction.go
 - `inference-chain/x/inference/keeper/query_confirmation_poc_events.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_confirmation_poc_events.go
@@ -749,6 +785,7 @@ Proof of Compute, inference lifecycle, validation. keeper/ holds the business lo
 - `inference-chain/x/inference/keeper/query_poc_batches_for_stage.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_batches_for_stage.go
 - `inference-chain/x/inference/keeper/query_poc_challenge.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_challenge.go
 - `inference-chain/x/inference/keeper/query_poc_delegation.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_delegation.go
+- `inference-chain/x/inference/keeper/query_poc_stage_recipe.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_stage_recipe.go
 - `inference-chain/x/inference/keeper/query_poc_v2.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_v2.go
 - `inference-chain/x/inference/keeper/query_poc_v2_commit.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_v2_commit.go
 - `inference-chain/x/inference/keeper/query_poc_validation_snapshot.go` → https://gonkadocs.com/gonka-code/inference-chain/x/inference/keeper/query_poc_validation_snapshot.go
@@ -925,19 +962,25 @@ Genesis account transfers.
 app.go, ante handlers, upgrade_tracking, upgrades registry.
 
 - `inference-chain/app/ante.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante.go
+- `inference-chain/app/ante_bls_dealer.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_bls_dealer.go
 - `inference-chain/app/ante_bridge_exchange.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_bridge_exchange.go
 - `inference-chain/app/ante_count_tx.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_count_tx.go
 - `inference-chain/app/ante_fee.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_fee.go
 - `inference-chain/app/ante_msg_exec.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_msg_exec.go
 - `inference-chain/app/ante_poc_period.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_poc_period.go
+- `inference-chain/app/ante_signer_account_size.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_signer_account_size.go
 - `inference-chain/app/ante_unordered_sim_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante_unordered_sim_gas.go
 - `inference-chain/app/app.go` → https://gonkadocs.com/gonka-code/inference-chain/app/app.go
 - `inference-chain/app/app_config.go` → https://gonkadocs.com/gonka-code/inference-chain/app/app_config.go
 - `inference-chain/app/export.go` → https://gonkadocs.com/gonka-code/inference-chain/app/export.go
 - `inference-chain/app/genesis.go` → https://gonkadocs.com/gonka-code/inference-chain/app/genesis.go
 - `inference-chain/app/genesis_account.go` → https://gonkadocs.com/gonka-code/inference-chain/app/genesis_account.go
+- `inference-chain/app/group_gas.go` → https://gonkadocs.com/gonka-code/inference-chain/app/group_gas.go
+- `inference-chain/app/group_gas_proposal.go` → https://gonkadocs.com/gonka-code/inference-chain/app/group_gas_proposal.go
+- `inference-chain/app/group_gas_simulation.go` → https://gonkadocs.com/gonka-code/inference-chain/app/group_gas_simulation.go
 - `inference-chain/app/legacy.go` → https://gonkadocs.com/gonka-code/inference-chain/app/legacy.go
 - `inference-chain/app/maintenance_slashing_adapter.go` → https://gonkadocs.com/gonka-code/inference-chain/app/maintenance_slashing_adapter.go
+- `inference-chain/app/sign_modes.go` → https://gonkadocs.com/gonka-code/inference-chain/app/sign_modes.go
 - `inference-chain/app/testnet_init.go` → https://gonkadocs.com/gonka-code/inference-chain/app/testnet_init.go
 - `inference-chain/app/upgrade_handler_primer.md` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrade_handler_primer.md
 - `inference-chain/app/upgrade_tracking.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrade_tracking.go
@@ -956,6 +999,14 @@ app.go, ante handlers, upgrade_tracking, upgrades registry.
 - `inference-chain/app/upgrades/v0_2_16/bounties.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/bounties.go
 - `inference-chain/app/upgrades/v0_2_16/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/constants.go
 - `inference-chain/app/upgrades/v0_2_16/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/upgrades.go
+- `inference-chain/app/upgrades/v0_2_17/ante_bypass_routes.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/ante_bypass_routes.go
+- `inference-chain/app/upgrades/v0_2_17/bls_quorum.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/bls_quorum.go
+- `inference-chain/app/upgrades/v0_2_17/bridge_void.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/bridge_void.go
+- `inference-chain/app/upgrades/v0_2_17/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/constants.go
+- `inference-chain/app/upgrades/v0_2_17/poc_decode.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/poc_decode.go
+- `inference-chain/app/upgrades/v0_2_17/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/upgrades.go
+- `inference-chain/app/upgrades/v0_2_18/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/constants.go
+- `inference-chain/app/upgrades/v0_2_18/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/upgrades.go
 - `inference-chain/app/upgrades/v0_2_2/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/constants.go
 - `inference-chain/app/upgrades/v0_2_2/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/upgrades.go
 - `inference-chain/app/upgrades/v0_2_3/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_3/constants.go
@@ -976,6 +1027,7 @@ app.go, ante handlers, upgrade_tracking, upgrades registry.
 - `inference-chain/app/upgrades/v2test/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v2test/upgrades.go
 - `inference-chain/app/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades.go
 - `inference-chain/app/upgrades_enabled.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades_enabled.go
+- `inference-chain/app/wasm_contract_message_filter.go` → https://gonkadocs.com/gonka-code/inference-chain/app/wasm_contract_message_filter.go
 
 ### app/upgrades — upgrade handlers
 
@@ -996,6 +1048,14 @@ One dir per protocol version (v0_2_2 .. v0_2_15). Each upgrades.go contains the 
 - `inference-chain/app/upgrades/v0_2_16/bounties.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/bounties.go
 - `inference-chain/app/upgrades/v0_2_16/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/constants.go
 - `inference-chain/app/upgrades/v0_2_16/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/upgrades.go
+- `inference-chain/app/upgrades/v0_2_17/ante_bypass_routes.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/ante_bypass_routes.go
+- `inference-chain/app/upgrades/v0_2_17/bls_quorum.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/bls_quorum.go
+- `inference-chain/app/upgrades/v0_2_17/bridge_void.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/bridge_void.go
+- `inference-chain/app/upgrades/v0_2_17/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/constants.go
+- `inference-chain/app/upgrades/v0_2_17/poc_decode.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/poc_decode.go
+- `inference-chain/app/upgrades/v0_2_17/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/upgrades.go
+- `inference-chain/app/upgrades/v0_2_18/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/constants.go
+- `inference-chain/app/upgrades/v0_2_18/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/upgrades.go
 - `inference-chain/app/upgrades/v0_2_2/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/constants.go
 - `inference-chain/app/upgrades/v0_2_2/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/upgrades.go
 - `inference-chain/app/upgrades/v0_2_3/constants.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_3/constants.go
@@ -1873,6 +1933,7 @@ OpenAI-compatible API layer, broker, event listener, node manager.
 - `decentralized-api/broker/node_lock.go` → https://gonkadocs.com/gonka-code/decentralized-api/broker/node_lock.go
 - `decentralized-api/broker/node_worker.go` → https://gonkadocs.com/gonka-code/decentralized-api/broker/node_worker.go
 - `decentralized-api/broker/node_worker_commands.go` → https://gonkadocs.com/gonka-code/decentralized-api/broker/node_worker_commands.go
+- `decentralized-api/broker/poc_node_numbers.go` → https://gonkadocs.com/gonka-code/decentralized-api/broker/poc_node_numbers.go
 - `decentralized-api/broker/state_commands.go` → https://gonkadocs.com/gonka-code/decentralized-api/broker/state_commands.go
 - `decentralized-api/chainphase/phase_tracker.go` → https://gonkadocs.com/gonka-code/decentralized-api/chainphase/phase_tracker.go
 - `decentralized-api/config-docker.yaml` → https://gonkadocs.com/gonka-code/decentralized-api/config-docker.yaml
@@ -1940,6 +2001,7 @@ OpenAI-compatible API layer, broker, event listener, node manager.
 - `decentralized-api/internal/server/admin/validation_recovery_handler.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/admin/validation_recovery_handler.go
 - `decentralized-api/internal/server/middleware/error_handler.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/middleware/error_handler.go
 - `decentralized-api/internal/server/middleware/middleware.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/middleware/middleware.go
+- `decentralized-api/internal/server/mlnode/post_artifacts_v3_handler.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/mlnode/post_artifacts_v3_handler.go
 - `decentralized-api/internal/server/mlnode/post_generated_artifacts_v2_handler.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/mlnode/post_generated_artifacts_v2_handler.go
 - `decentralized-api/internal/server/mlnode/server.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/mlnode/server.go
 - `decentralized-api/internal/server/public/app_info_handlers.go` → https://gonkadocs.com/gonka-code/decentralized-api/internal/server/public/app_info_handlers.go
@@ -2269,6 +2331,7 @@ Kotlin testing framework for the chain (consensus, PoC).
 - `testermint/mock_server/src/main/resources/logback.xml` → https://gonkadocs.com/gonka-code/testermint/mock_server/src/main/resources/logback.xml
 - `testermint/mock_server/src/test/kotlin/com/productscience/mockserver/ApplicationTest.kt` → https://gonkadocs.com/gonka-code/testermint/mock_server/src/test/kotlin/com/productscience/mockserver/ApplicationTest.kt
 - `testermint/mock_server/src/test/kotlin/com/productscience/mockserver/VersionedRoutingTest.kt` → https://gonkadocs.com/gonka-code/testermint/mock_server/src/test/kotlin/com/productscience/mockserver/VersionedRoutingTest.kt
+- `testermint/mock_server/src/test/kotlin/com/productscience/mockserver/service/PocSchemeWebhookTest.kt` → https://gonkadocs.com/gonka-code/testermint/mock_server/src/test/kotlin/com/productscience/mockserver/service/PocSchemeWebhookTest.kt
 - `testermint/mock_server/src/test/kotlin/com/productscience/mockserver/service/TokenizationServiceTest.kt` → https://gonkadocs.com/gonka-code/testermint/mock_server/src/test/kotlin/com/productscience/mockserver/service/TokenizationServiceTest.kt
 - `testermint/parallel-local.md` → https://gonkadocs.com/gonka-code/testermint/parallel-local.md
 - `testermint/run-parallel-tests.sh` → https://gonkadocs.com/gonka-code/testermint/run-parallel-tests.sh
@@ -2402,6 +2465,7 @@ Kotlin testing framework for the chain (consensus, PoC).
 - `testermint/src/test/kotlin/PoCChallengePassTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/PoCChallengePassTests.kt
 - `testermint/src/test/kotlin/PoCChallengeRotateIsolationTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/PoCChallengeRotateIsolationTests.kt
 - `testermint/src/test/kotlin/PoCOffChainTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/PoCOffChainTests.kt
+- `testermint/src/test/kotlin/PoCSchemeTransitionTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/PoCSchemeTransitionTests.kt
 - `testermint/src/test/kotlin/PromptHashingTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/PromptHashingTests.kt
 - `testermint/src/test/kotlin/PruningTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/PruningTests.kt
 - `testermint/src/test/kotlin/RestrictionsTests.kt` → https://gonkadocs.com/gonka-code/testermint/src/test/kotlin/RestrictionsTests.kt
@@ -2770,18 +2834,47 @@ Deployment scripts and configs.
 - `deploy/join/docker-compose.versiond3.yml` → https://gonkadocs.com/gonka-code/deploy/join/docker-compose.versiond3.yml
 - `deploy/join/docker-compose.yml` → https://gonkadocs.com/gonka-code/deploy/join/docker-compose.yml
 - `deploy/join/nginx.conf` → https://gonkadocs.com/gonka-code/deploy/join/nginx.conf
+- `deploy/join/node-config-deepseekv4flash0731-B200-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B200-decode-max.json
 - `deploy/join/node-config-deepseekv4flash0731-B200-nvfp4.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B200-nvfp4.json
+- `deploy/join/node-config-deepseekv4flash0731-B200-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B200-prefill-max.json
 - `deploy/join/node-config-deepseekv4flash0731-B200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B200.json
+- `deploy/join/node-config-deepseekv4flash0731-B300-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B300-decode-max.json
 - `deploy/join/node-config-deepseekv4flash0731-B300-nvfp4.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B300-nvfp4.json
+- `deploy/join/node-config-deepseekv4flash0731-B300-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B300-prefill-max.json
 - `deploy/join/node-config-deepseekv4flash0731-B300.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-B300.json
+- `deploy/join/node-config-deepseekv4flash0731-H100-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-H100-decode-max.json
+- `deploy/join/node-config-deepseekv4flash0731-H100-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-H100-prefill-max.json
 - `deploy/join/node-config-deepseekv4flash0731-H100.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-H100.json
+- `deploy/join/node-config-deepseekv4flash0731-H200-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-H200-decode-max.json
+- `deploy/join/node-config-deepseekv4flash0731-H200-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-H200-prefill-max.json
 - `deploy/join/node-config-deepseekv4flash0731-H200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-deepseekv4flash0731-H200.json
+- `deploy/join/node-config-glm53flash-8xH200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-8xH200.json
+- `deploy/join/node-config-glm53flash-B200-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-B200-decode-max.json
+- `deploy/join/node-config-glm53flash-B200-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-B200-prefill-max.json
+- `deploy/join/node-config-glm53flash-B200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-B200.json
+- `deploy/join/node-config-glm53flash-B300-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-B300-decode-max.json
+- `deploy/join/node-config-glm53flash-B300-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-B300-prefill-max.json
+- `deploy/join/node-config-glm53flash-B300.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-B300.json
+- `deploy/join/node-config-glm53flash-H100-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-H100-decode-max.json
+- `deploy/join/node-config-glm53flash-H100-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-H100-prefill-max.json
+- `deploy/join/node-config-glm53flash-H100.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-H100.json
+- `deploy/join/node-config-glm53flash-H200-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-H200-decode-max.json
+- `deploy/join/node-config-glm53flash-H200-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-H200-prefill-max.json
+- `deploy/join/node-config-glm53flash-H200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-glm53flash-H200.json
 - `deploy/join/node-config-kimik26-B200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-kimik26-B200.json
 - `deploy/join/node-config-kimik26-H200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-kimik26-H200.json
 - `deploy/join/node-config-minimaxm27-A100.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-A100.json
+- `deploy/join/node-config-minimaxm27-B200-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-B200-decode-max.json
+- `deploy/join/node-config-minimaxm27-B200-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-B200-prefill-max.json
 - `deploy/join/node-config-minimaxm27-B200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-B200.json
+- `deploy/join/node-config-minimaxm27-B300-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-B300-decode-max.json
+- `deploy/join/node-config-minimaxm27-B300-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-B300-prefill-max.json
 - `deploy/join/node-config-minimaxm27-B300.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-B300.json
+- `deploy/join/node-config-minimaxm27-H100-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-H100-decode-max.json
+- `deploy/join/node-config-minimaxm27-H100-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-H100-prefill-max.json
 - `deploy/join/node-config-minimaxm27-H100.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-H100.json
+- `deploy/join/node-config-minimaxm27-H200-decode-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-H200-decode-max.json
+- `deploy/join/node-config-minimaxm27-H200-prefill-max.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-H200-prefill-max.json
 - `deploy/join/node-config-minimaxm27-H200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-minimaxm27-H200.json
 - `deploy/join/node-config-qwen235B-B200.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config-qwen235B-B200.json
 - `deploy/join/node-config.json` → https://gonkadocs.com/gonka-code/deploy/join/node-config.json
@@ -2849,6 +2942,7 @@ Local testnet bootstrap scripts.
 - `local-test-net/docker-compose.join.yml` → https://gonkadocs.com/gonka-code/local-test-net/docker-compose.join.yml
 - `local-test-net/docker-compose.postgres.yml` → https://gonkadocs.com/gonka-code/local-test-net/docker-compose.postgres.yml
 - `local-test-net/docker-compose.proxy-ssl.yml` → https://gonkadocs.com/gonka-code/local-test-net/docker-compose.proxy-ssl.yml
+- `local-test-net/docker-compose.testermint-genesis.yml` → https://gonkadocs.com/gonka-code/local-test-net/docker-compose.testermint-genesis.yml
 - `local-test-net/docker-compose.tmkms.yml` → https://gonkadocs.com/gonka-code/local-test-net/docker-compose.tmkms.yml
 - `local-test-net/docker-compose.versiond.yml` → https://gonkadocs.com/gonka-code/local-test-net/docker-compose.versiond.yml
 - `local-test-net/ensure-chain-public.sh` → https://gonkadocs.com/gonka-code/local-test-net/ensure-chain-public.sh
@@ -2872,6 +2966,7 @@ Local testnet bootstrap scripts.
 - `local-test-net/stop-rebuild.sh` → https://gonkadocs.com/gonka-code/local-test-net/stop-rebuild.sh
 - `local-test-net/stop.sh` → https://gonkadocs.com/gonka-code/local-test-net/stop.sh
 - `local-test-net/test_build.sh` → https://gonkadocs.com/gonka-code/local-test-net/test_build.sh
+- `local-test-net/testermint-genesis-init.sh` → https://gonkadocs.com/gonka-code/local-test-net/testermint-genesis-init.sh
 
 ## Test Net Cloud
 
@@ -2998,9 +3093,11 @@ Additional design docs and papers (whitepaper, tokenomics).
 - `docs/devshard-0.2.13-optimizations.md` → https://gonkadocs.com/gonka-code/docs/devshard-0.2.13-optimizations.md
 - `docs/devshard-host-ha-setup.md` → https://gonkadocs.com/gonka-code/docs/devshard-host-ha-setup.md
 - `docs/gonka_poc.md` → https://gonkadocs.com/gonka-code/docs/gonka_poc.md
+- `docs/gonka_poc_decode.md` → https://gonkadocs.com/gonka-code/docs/gonka_poc_decode.md
 - `docs/gonka_poc_inference.md` → https://gonkadocs.com/gonka-code/docs/gonka_poc_inference.md
 - `docs/join_chain.md` → https://gonkadocs.com/gonka-code/docs/join_chain.md
 - `docs/manual-recover.md` → https://gonkadocs.com/gonka-code/docs/manual-recover.md
+- `docs/mlnode-configs.md` → https://gonkadocs.com/gonka-code/docs/mlnode-configs.md
 - `docs/observability/observability-overview.md` → https://gonkadocs.com/gonka-code/docs/observability/observability-overview.md
 - `docs/observability.md` → https://gonkadocs.com/gonka-code/docs/observability.md
 - `docs/papers/Gonka_white_paper.pdf` → https://gonkadocs.com/gonka-code/docs/papers/Gonka_white_paper.pdf
@@ -3087,6 +3184,7 @@ Protocol design docs and governance artifacts — one dir per feature/upgrade. G
 - `proposals/governance-artifacts/update-v0.2.16-devshard-v6/release-0.2.16-v6.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16-devshard-v6/release-0.2.16-v6.md
 - `proposals/governance-artifacts/update-v0.2.16-devshard-v6/v6-bounty-estimation.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16-devshard-v6/v6-bounty-estimation.md
 - `proposals/governance-artifacts/update-v0.2.16-devshard-v6.1/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.16-devshard-v6.1/README.md
+- `proposals/governance-artifacts/update-v0.2.17/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.17/README.md
 - `proposals/governance-artifacts/update-v0.2.2/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.2/README.md
 - `proposals/governance-artifacts/update-v0.2.3/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.3/README.md
 - `proposals/governance-artifacts/update-v0.2.4/README.md` → https://gonkadocs.com/gonka-code/proposals/governance-artifacts/update-v0.2.4/README.md
@@ -3250,6 +3348,8 @@ On-chain bounty distributions live in `app/upgrades/v0_2_*/upgrades.go` as
 - `inference-chain/app/upgrades/v0_2_14/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_14/upgrades.go
 - `inference-chain/app/upgrades/v0_2_15/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_15/upgrades.go
 - `inference-chain/app/upgrades/v0_2_16/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_16/upgrades.go
+- `inference-chain/app/upgrades/v0_2_17/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_17/upgrades.go
+- `inference-chain/app/upgrades/v0_2_18/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_18/upgrades.go
 - `inference-chain/app/upgrades/v0_2_2/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_2/upgrades.go
 - `inference-chain/app/upgrades/v0_2_3/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_3/upgrades.go
 - `inference-chain/app/upgrades/v0_2_4/upgrades.go` → https://gonkadocs.com/gonka-code/inference-chain/app/upgrades/v0_2_4/upgrades.go
