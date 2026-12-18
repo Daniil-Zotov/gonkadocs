@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-18T14:34:48.926314+00:00",
+  "snapshot_time": "2026-12-18T19:24:35.396926+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -12,7 +12,7 @@
       "title": "FAQ",
       "status": null,
       "content_preview": "# FAQ\n\n## Overview\n\n### What is Gonka?\nGonka is a decentralized network for high‑efficiency AI compute — run by those who run it. It functions as a cost-effective and efficient alternative to centralized cloud services for AI model training and inference. As a protocol, it's not a company or a start-up.\n\n- In terms of Blockchain, Gonka is the foundational ledger and coordination layer (L1) of the decentralized AI network. It records balances, transactions and cryptographic artifacts that prove Hosts have correctly performed AI work, while all actual computations (such as inference and training) happen off-chain.\n- In terms of Network, Gonka is a comprehensive ecosystem of participants, including Hosts and Developers that interact through a decentralized infrastructure. Powered by the Gonka",
-      "checksum": "74425ad808770d9a6c0f7dadc054866683a951fa8296fc4694203bdbb12802da"
+      "checksum": "ebe7ccdcd51a74c8db20ea3b572aa8b23cbf85af283ac8756082a25a1658f26e"
     },
     "architecture.md": {
       "title": "Architecture",
@@ -186,7 +186,7 @@
       "title": "How to Create and Submit a Governance Proposal on Gonka",
       "status": null,
       "content_preview": "# How to Create and Submit a Governance Proposal on Gonka\n\nStep-by-step for submitting Proposal with `inferenced`.\nAligned with Gonka Transactions & Governance.\nReplace every placeholder with your own values before running commands.\n\n## Placeholders\n\n| Placeholder | Meaning |\n|---|---|\n| `<COLD_KEY_NAME>` | Your key name in the keyring (not your `gonka1...` address) |\n| `<PATH_TO_PROPOSAL_JSON>` | Path to the proposal JSON file, e.g. `./proposal.json` |\n| `<NODE_URL>` | Node base URL without `/chain-rpc/`, e.g. `http://node1.gonka.ai:8000` |\n| `<CHAIN_ID>` | e.g. `gonka-mainnet` for mainnet |\n\nIf a command fails with `connection` or `parse`, check that every RPC command uses `<NODE_URL>/chain-rpc/` with exactly one `/chain-rpc/`.\n\n## Prerequisites\n### 1. Install CLI\n\nDownload a build for y",
-      "checksum": "6c65beb84628bfc263c53c64ff3730736334a0d3cf5859f5fd12e702e4af0583"
+      "checksum": "fa7ab8e34c965a079e7117121f9182a09943c35a250749c7280a52b9c51c05ff"
     },
     "governance/transactions-and-governance.md": {
       "title": "Transactions & Governance",
@@ -336,7 +336,7 @@
       "title": "Set up a Gonka host",
       "status": null,
       "content_preview": "# Set up a Gonka host\n\n**Host** (**hardware provider** or **node**) contributes computational resources to the network and is rewarded based on the amount and quality of resources they provide.\n\nTo join the network, you need to deploy two services:\n\n- **Network Node** – a service consisting of two nodes: a **Chain Node** and an **API Node**. This service handles all communication. The **Chain Node** connects to the blockchain, while the **API Node** manages user requests.\n- **Inference (ML) node** – a service that performs inference of large language models (LLMs) on GPU(s). You need at least one **ML Node** to join the network.\n\nThe guide describes a scenario in which both services are deployed on the same machine, and each Host has one ML Node. Services are deployed as Docker containers.",
-      "checksum": "db6adff16ea2d100788fc38ab76a6af9136c66d078a361c6a80f1ce85b975d61"
+      "checksum": "e3cb158d615019c1808f6c8d162b44678b78a5b3cc81b8936e64c87cc5c7d931"
     },
     "introduction.md": {
       "title": "introduction",

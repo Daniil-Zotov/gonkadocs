@@ -1395,7 +1395,7 @@ The chain logic checks whether your Host (participant) already exists:
 
 All other fields are preserved automatically.
 
-This means updating `inference_url` is a safe, non-destructive operation.
+This means updating `inference_url` is a safe, non-destructive operation. Creating a participant charges a one-time **500,000 gas** onboarding fee; an update of URL or keys does **not** pay that creation fee again — only ordinary transaction gas (still pass `--gas-prices 1ngonka` when the `onboarding` group is enabled).
 
     When a Node updates its execution URL, the new URL becomes active immediately for inference requests coming from other Nodes. However, the URL recorded in `ActiveParticipants` is not updated until the next epoch because modifying it earlier would invalidate the cryptographic proof associated with the participant set. To avoid service disruption, it is recommended to keep both the previous and the new URLs operational until the next epoch completes.
 
@@ -1408,6 +1408,8 @@ This means updating `inference_url` is a safe, non-destructive operation.
         --unordered \
         --from  \
         --timeout-duration 1m \
+        --gas auto --gas-adjustment 1.5 \
+        --gas-prices 1ngonka \
         --node http:///chain-rpc/ \
         --chain-id gonka-mainnet
     ```
@@ -12931,10 +12933,10 @@ If a command fails with `connection` or `parse`, check that every RPC command us
 
 | Task | Variable |
 |---|---|
-| `inferenced query / tx` | `/chain-rpc/` (must include `/chain-rpc/`) |
-| `create-client` (HTTP `.../v1/participants` on the seed) | `` (no `/chain-rpc/`) |
+| `inferenced query / tx` (including participant registration from **v0.2.17**, see step 4) | `/chain-rpc/` (must include `/chain-rpc/`) |
+| HTTP API calls (`curl /v2/participants/...`, `create-client` on chain **before v0.2.17**) | `` (no `/chain-rpc/`) |
 
-Using `/chain-rpc/` for `--node-address` in `create-client` is incorrect and will fail or hit the wrong service.
+Using `/chain-rpc/` for an HTTP API call (or `` without `/chain-rpc/` for `query`/`tx`) is incorrect and will fail or hit the wrong service.
 
 ---
 
@@ -13029,18 +13031,49 @@ Use that address as `authority` where the message type requires it.
 
 If the `jq` line prints nothing, run the same query without `jq` once and locate the gov module entry manually. The output shape can differ slightly by SDK version.
 
-### 4. Optional: new key + register participant (`create-client`)
+### 4. Optional: new key + register participant
 
-This creates a key and calls the seed HTTP API (participant registration).
-Use `` only:
+If you already have a funded, registered key for governance, skip this step and avoid double registration.
+
+From **v0.2.17**, participant registration is an on-chain transaction signed by your own key. The seed HTTP route used by `inferenced create-client` (`POST /v1/participants`) is removed and returns `410 … POST /v1/participants is deprecated; fund your account and register on-chain with MsgSubmitNewParticipant`.
+
+**4.1 Create the key** (store the mnemonic safely):
 
 ```bash
-./inferenced create-client "" \
-  --node-address ""
+./inferenced keys add "" --keyring-backend file
+./inferenced keys show "" -a --keyring-backend file   # your gonka1... address
 ```
 
-Store the mnemonic safely.
-If you already have a funded key for governance, skip this and avoid double registration.
+**4.2 Fund the address.** The chain only knows accounts that have received coins; an unfunded key cannot sign (`account … not found`). Send GNK to the address (enough for the proposal deposit plus fees), then confirm:
+
+```bash
+./inferenced query bank balances "" \
+  --node "/chain-rpc/" --chain-id ""
+```
+
+**4.3 Register on-chain.** A governance-only participant has no inference URL or validator key, so pass an empty URL:
+
+```bash
+./inferenced tx inference submit-new-participant "" \
+  --from "" \
+  --keyring-backend file \
+  --chain-id "" \
+  --node "/chain-rpc/" \
+  --gas auto --gas-adjustment 1.5 --gas-prices 1ngonka \
+  --unordered --timeout-duration 1m
+```
+
+`MsgSubmitNewParticipant` is in the `onboarding` fee group. Creating a participant charges a one-time **500,000 gas** fee (1 ngonka per gas when that group is enabled); use `--gas auto` or a limit of at least ~700,000 so the create does not fail with `out of gas`. Confirm:
+
+```bash
+curl -s "/v2/participants/" | jq '.participant | {address, inference_url, status}'
+```
+
+On chains **before v0.2.17** the old one-step command still works and uses `` without `/chain-rpc/`:
+
+```bash
+./inferenced create-client "" --node-address ""
+```
 
 Use the same `--keyring-backend` everywhere (e.g. `file`) for `keys show`, `tx gov submit-proposal`, and `tx gov vote`.
 
@@ -18682,6 +18715,8 @@ pyramid sweet dumb critic lamp various remove token talent drink announce tiny l
 
 **CRITICAL**: Write this mnemonic phrase down and store it in a secure, offline location. This phrase is the **only** way to recover your Account Key.
 
+Keep the `gonka1…` address at hand: from **v0.2.17** you must fund it before registering your Host ([step 3.0](#30-local-machine-fund-your-account-key)).
+
 > **Hardware Wallet Support**
     **Current Status**: Hardware wallets are not yet supported at network launch.
     
@@ -19428,13 +19463,29 @@ We start these specific containers first because:
     - Block validation and network consensus participation
     - Can be rotated by Account Key or authorized delegates
     
-    During the registration command on [step 3.2.](https://gonka.ai/host/quickstart/#32-server-register-host) (`inferenced register-new-participant`), the Consensus Key is linked to your Account Key (Cold Key) on-chain, establishing your node as a valid participant in the network.
+    During the registration transaction on [step 3.2.](https://gonka.ai/host/quickstart/#32-register-host-on-chain-account-key) (`inferenced tx inference submit-new-participant`), the Consensus Key is linked to your Account Key (Cold Key) on-chain, establishing your node as a valid participant in the network.
     
     If you delete or overwrite the `.tmkms` folder, your Consensus Key will be lost. This key is what links your node to the blockchain’s validator set. Once `.tmkms` is gone, you must start the entire setup from scratch, including generating a new Consensus Key (via `tmkms`) (see “[I Cleared or Overwrote My Consensus Key](https://gonka.ai/FAQ/#i-cleared-or-overwrote-my-consensus-key)” on the FAQ page). 
 
 ### 3. Complete Key Setup and Host Registration
 
-Now we need to complete the key management setup by creating the warm key, registering the Host, and granting permissions:
+Now we need to complete the key management setup by funding the Account Key, creating the warm key, registering the Host on-chain, and granting permissions:
+
+#### 3.0. [Local machine] Fund your Account Key
+
+From **v0.2.17**, Host registration (3.2) is a transaction signed by your Account Key. The chain only knows accounts that have received coins, so an unfunded Account Key cannot sign anything (`account … not found`). Fund it before continuing — the same balance later pays your operational fees (see [Fund your Account Key](#fund-account-fees) for sizing).
+
+Get the address on your **local machine**:
+
+```bash
+./inferenced keys show gonka-account-key -a --keyring-backend file
+```
+
+Send at least **10 GNK** to that address (any wallet or exchange withdrawal; `tx bank send` from another account needs `--gas-prices 1ngonka`). Confirm it arrived:
+
+```bash
+curl -s "http://node2.gonka.ai:8000/v2/accounts/" | jq '.balance, .denom'
+```
 
 #### 3.1. [Server] Create ML Operational Key
 
@@ -19476,80 +19527,60 @@ It is the only way to recover your account if you ever forget your password.
 again plastic athlete arrow first measure danger drastic wolf coyote work memory already inmate sorry path tackle custom write result west tray rabbit jeans
 ```
 
-#### 3.2. [Server] Register Host
+#### 3.2. Register Host on-chain (Account Key)
 
-From the same container, register the Host — this links your URL, Account Key, and Consensus Key (fetched automatically) on-chain:
+From **v0.2.17**, registering a Host is an on-chain transaction signed by your **Account Key**. The previous API-side route (`inferenced register-new-participant`, `POST /v1/participants`) is removed and responds with:
 
-```
-inferenced register-new-participant \
-    $DAPI_API__PUBLIC_URL \
-    $ACCOUNT_PUBKEY \
-    --node-address $DAPI_CHAIN_NODE__SEED_API_URL
+```text
+server returned status 410: {"error":"deprecated","message":"POST /v1/participants is deprecated; fund your account and register on-chain with MsgSubmitNewParticipant"}
 ```
 
-**Expected output:**
+Registration links your public URL, Account Key, and Consensus Key on-chain.
+
+**Step 1. [Server]** While still in the `api` container from step 3.1, read the values you will need and note them down:
+
+```bash
+echo "$DAPI_API__PUBLIC_URL"
+curl -s $DAPI_CHAIN_NODE__URL/status | jq -r '.result.validator_info.pub_key.value'
 ```
-...
-Found participant: gonka1rk52j24xj9ej87jas4zqpvjuhrgpnd7h3feqmm (url: http://36.189.234.237:19250, status: ACTIVE)
-Participant is now available at http://36.189.234.237:19250/v2/participants/gonka1rk52j24xj9ej87jas4zqpvjuhrgpnd7h3feqmm
-Account balance: 0
-```
 
-> **Account already has GNK but has not sent any transactions**
-    
-    In most cases, `inferenced register-new-participant` can register your Host directly from inside the `api` container.
+The second line is your Consensus Key (base64). Then exit the container:
 
-    However, there is a known edge case: if your Account Key address has already received GNK but has never sent a transaction itself, registration from inside the container may fail with an error similar to:
-
-    ```text
-    rpc error: code = Unknown desc = runtime error: invalid memory address or nil pointer dereference: panic
-    ```
-
-    This can happen when the account has a balance, but its on-chain transaction sequence is still `0`.
-
-    If the command above fails with this error, you can check the account balance and sequence from your **local machine**:
-
-    ```bash
-    ./inferenced query auth account  \
-      --node /chain-rpc/ \
-      --output json | jq -r '.account.value.sequence // .sequence // "0"'
-    ```
-
-    If the account has a non-zero `ngonka` balance and the sequence command returns `0`, use the manual registration flow below.
-
-    **Step 1.** While still in the container from step 3.1, get your Consensus Key and note it down:
-    ```bash
-    curl -s $DAPI_CHAIN_NODE__URL/status | jq -r '.result.validator_info.pub_key.value'
-    ```
-
-    **Step 2.** Exit the container, then run this command on your **local machine** (where your Account Key is stored):
-    ```bash
-    ./inferenced tx inference submit-new-participant \
-         \
-        --validator-key  \
-        --keyring-backend file \
-        --from  \
-        --timeout-duration 1m \
-        --unordered \
-        --node /chain-rpc/ \
-        --chain-id gonka-mainnet
-    ```
-
-    `` — any already-running node on the network (e.g. `http://node2.gonka.ai:8000`). Do not use your own node's URL — it is not fully started yet at this step.
-
-    If you created your Account Key with a custom `--keyring-dir`, add `--keyring-dir ` to the command.
-
-    The command will prompt `confirm transaction before signing and broadcasting [y/N]:` — type `y` to proceed.
-
-    Registration stays free on mainnet. The onboarding fee group is disabled, so this command does not spend GNK on gas.
-
-> **Per-Node Account Key Configuration**
-    Always generate a unique `ACCOUNT_PUBKEY` for each Network Node to ensure proper separation of Hosts.
-
-Then we can exit the container:
 ```bash
 exit
 ```
+
+**Step 2. [Local machine]** On the machine where your Account Key is stored, submit the registration:
+
+```bash
+./inferenced tx inference submit-new-participant \
+     \
+    --validator-key  \
+    --keyring-backend file \
+    --from gonka-account-key \
+    --timeout-duration 1m \
+    --unordered \
+    --gas auto --gas-adjustment 1.5 \
+    --gas-prices 1ngonka \
+    --node /chain-rpc/ \
+    --chain-id gonka-mainnet
+```
+
+- `` — the value printed in Step 1 (your `DAPI_API__PUBLIC_URL`).
+- `` — any already-running node on the network (e.g. `http://node2.gonka.ai:8000`). Do not use your own node's URL — it is not fully started yet at this step.
+- If you created your Account Key with a custom `--keyring-dir`, add `--keyring-dir ` to the command.
+- The command will prompt `confirm transaction before signing and broadcasting [y/N]:` — type `y` to proceed.
+
+Creating a participant charges a one-time **500,000 gas** fee from the `onboarding` fee group (1 ngonka per gas from **v0.2.17**). Use `--gas auto` (or a limit of at least ~700,000) so the create does not fail with `out of gas`. Updating an existing participant's URL or keys does **not** charge that creation gas again. The Account Key must already hold GNK ([step 3.0](#30-local-machine-fund-your-account-key)) or the transaction fails with `account … not found`.
+
+**Step 3.** Confirm the participant exists:
+
+```bash
+curl -s "http://node2.gonka.ai:8000/v2/participants/" | jq '.participant | {address, inference_url, status}'
+```
+
+> **Per-Node Account Key Configuration**
+    Always generate a unique `ACCOUNT_PUBKEY` for each Network Node to ensure proper separation of Hosts.
 
 #### 3.3. [Local machine] Grant Permissions to ML Operational Key
 **IMPORTANT: Perform this step on your secure local machine where you created the Account Key**
@@ -19668,7 +19699,7 @@ Open this URL, replacing `` with your address:
 http://node2.gonka.ai:8000/v2/participants/
 ```
 
-You should see participant data in JSON (`participant.address`, `participant.inferenceUrl`, `participant.status`).
+You should see participant data in JSON (`participant.address`, `participant.inference_url`, `participant.status`).
 
 To check account data (`pubkey`, `balance`, `denom`), use:
 ```
@@ -19707,9 +19738,9 @@ Once your node is visible in the Dashboard, you may also want to update your pub
 
 **IMPORTANT: Fees are paid from your cold wallet. Perform transfers and fee-bearing transactions on your secure local machine.**
 
-Starting with upgrade **v0.2.16**, Gonka charges on-chain fees for a defined set of host transactions. Registration alone is not enough to join Proof of Compute or an epoch: your cold account must hold a liquid GNK balance so those messages can be included on-chain.
+Starting with upgrade **v0.2.16**, Gonka charges on-chain fees for a defined set of host transactions; **v0.2.17** extends this to CosmWasm contract calls (the `wasm` group). Registration alone is not enough to join Proof of Compute or an epoch: your cold account must hold a liquid GNK balance so those messages can be included on-chain.
 
-Fund your Account Key address before the next PoC window. Keep this balance separate from collateral you will lock in [§5 Deposit Collateral](#5-local-machine-deposit-collateral) — fees are spent from the free balance; collateral is deposited into the collateral module.
+You already funded the Account Key in [step 3.0](#30-local-machine-fund-your-account-key) (from v0.2.17 that is required before registration). This section explains what the balance pays for and how to size it; top it up before the next PoC window. Keep this balance separate from collateral you will lock in [§5 Deposit Collateral](#5-local-machine-deposit-collateral) — fees are spent from the free balance; collateral is deposited into the collateral module.
 
 Fees currently apply to the following message types:
 
@@ -19723,7 +19754,9 @@ Fees currently apply to the following message types:
 | `MsgDepositCollateral` | Depositing collateral (this section’s follow-up step) |
 | `MsgWithdrawCollateral` | Withdrawing collateral after the unbonding period |
 
-Other protocol-duty traffic (for example routine inference, PoC validation, seed submission, reward claims, and BLS) stays free. Bank sends, authz grants, and feegrant revoke/grant are in the `cosmos` group and cost 1 ngonka per gas. Governance votes stay free. Always use the `ngonka` denomination for balances and fees.
+Contract calls (`MsgExecuteContract`, `MsgStoreCode`, `MsgInstantiateContract`, `MsgMigrateContract`) are charged through the `wasm` group from **v0.2.17**. They are not host duties and are not part of the epoch fee budget below.
+
+Other protocol-duty traffic (for example routine inference, PoC validation, seed submission, reward claims, and BLS) stays free. Bank sends, authz grants, and feegrant revoke/grant are in the `cosmos` group and cost 1 ngonka per gas. CosmWasm transactions (withdrawals of bridged ERC-20 tokens, community-sale purchases, any `tx wasm execute/store/instantiate`) are in the `wasm` group and cost 1,000 ngonka per gas: a call with a 300,000 gas limit costs 0.3 GNK. Use `--gas-prices 1000ngonka` for them. Bridging GNK to Ethereum (`MsgRequestBridgeMint`) stays free. The only fee-free contract call is buying GNK from the liquidity pool (`purchase_with_native` paid with an approved IBC token, or a cw20 `send` from a bridge-wrapped token into the pool) with a gas limit of at most `500000`; any other message sent to the pool pays. Governance votes stay free. Always use the `ngonka` denomination for balances and fees.
 
 The chain withdraws `gas limit × price` for a paid transaction. `--gas 2000000` at 1 ngonka per gas is 0.002 GNK. Keep a manual limit in that range. A limit of billions of gas withdraws billions of ngonka from the account, even when the transaction uses little gas. The chain rejects a fee above **100 GNK**. Any fee under that cap is still charged in full.
 
@@ -19736,7 +19769,7 @@ curl -s http://node2.gonka.ai:8000/chain-api/productscience/inference/inference/
   | jq '.params.fee_params | {enabled_fee_groups, groups: [.groups[] | {name, min_gas_price}]}'
 ```
 
-On mainnet, `enabled_fee_groups` is `epoch` and `cosmos`, each at 1 ngonka per gas. A group that is absent from that list stays free.
+On mainnet, `enabled_fee_groups` is `epoch` and `cosmos` up to v0.2.16. **v0.2.17** adds `wasm`, `ibc`, `onboarding`, `devshard` and `vesting`. The price is 1 ngonka per gas for `epoch`, `cosmos`, `onboarding` and `devshard`, 100 for `vesting`, and 1,000 for `wasm` and `ibc`. `onboarding` covers `MsgSubmitNewParticipant` (one-time 500,000 gas on create). A group that is absent from that list stays free.
 
 Get your cold account address on your **local machine**:
 
@@ -19788,7 +19821,7 @@ Example response:
 curl -s "http://127.0.0.1:9200/admin/v1/epoch-fee-budget?count=100" | jq
 ```
 
-This check does **not** include collateral or one-time setup messages from the table above — only recurring PoC/hardware traffic for the current epoch.
+This check does **not** include collateral or one-time setup messages from the table above — only recurring PoC/hardware traffic (the `epoch` group) for the current epoch. Transactions you sign from cold in the `cosmos` or `wasm` groups (bank sends, grants, bridge or other contract calls) come on top of this estimate.
 
 ### Planning for many epochs
 
@@ -23528,8 +23561,8 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-19
   
   Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
-  Yes 100.0% (300,635) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
-  ✓ Turnout 30.2% (300,635 / 995,238) · Quorum 25% (248,809)
+  Yes 55.5% (300,635) · No 44.5% (241,059) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
+  ✓ Turnout 54.4% (541,694 / 995,238) · Quorum 25% (248,809)
 
   
     #124 – Upgrade Proposal: v0.2.17
@@ -24964,7 +24997,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-125 proposals across 6 quarters. Last updated: 2026-12-18 18:23 UTC
+125 proposals across 6 quarters. Last updated: 2026-12-18 19:03 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74583,8 +74616,8 @@ Governance Parameters1
     Voting ends 2026-12-19
   
   Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
-  Yes 100.0% (300,635) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
-  ✓ Turnout 30.2% (300,635 / 995,238) · Quorum 25% (248,809)
+  Yes 55.5% (300,635) · No 44.5% (241,059) · Veto 0.0% (0) · Abstain 0.0% (0)87,923 GNK · Gov Module
+  ✓ Turnout 54.4% (541,694 / 995,238) · Quorum 25% (248,809)
 
   
     #124 – Upgrade Proposal: v0.2.17
@@ -77702,12 +77735,12 @@ Full calculation, evidence and all 13 amounts:
     
   
   
-    Yes 100.0% (300,635)
-    No 0.0% (0)
+    Yes 55.5% (300,635)
+    No 44.5% (241,059)
     Veto 0.0% (0)
     Abstain 0.0% (0)
-    Total 300,635 votes
-    ✓ Turnout 30.2% (300,635 / 995,238) · Quorum 25% (248,809)
+    Total 541,694 votes
+    ✓ Turnout 54.4% (541,694 / 995,238) · Quorum 25% (248,809)
   
 
 Voters
@@ -77716,6 +77749,8 @@ VoterVote
 
 gonka1rqm2u7…mgd53tYes 100.0%
 gonka1g0guvd…ex0gz9Yes 100.0%
+gonka1nurzpp…9rggstNo 100.0%
+gonka147qfck…4gpvz8No 100.0%
 gonka1h4dwny…3v7pfsYes 100.0%
 gonka1u7s3mp…p80asyYes 100.0%
 
