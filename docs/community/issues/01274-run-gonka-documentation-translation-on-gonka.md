@@ -2,7 +2,7 @@
 title: "#1274 — Run Gonka documentation translation on Gonka"
 source: https://github.com/gonka-ai/gonka/issues/1274
 issue_number: 1274
-synced_at: 2026-12-18T00:49:14Z
+synced_at: 2026-12-18T06:47:26Z
 template: issues-main.html
 ---
 

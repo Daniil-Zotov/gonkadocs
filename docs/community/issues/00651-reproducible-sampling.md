@@ -2,7 +2,7 @@
 title: "#651 — Reproducible sampling"
 source: https://github.com/gonka-ai/gonka/issues/651
 issue_number: 651
-synced_at: 2026-12-18T00:50:06Z
+synced_at: 2026-12-18T06:48:05Z
 template: issues-main.html
 ---
 

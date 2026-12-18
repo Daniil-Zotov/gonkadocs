@@ -2,7 +2,7 @@
 title: "#592 — Fix gov tests"
 source: https://github.com/gonka-ai/gonka/issues/592
 issue_number: 592
-synced_at: 2026-12-18T00:51:11Z
+synced_at: 2026-12-18T06:48:54Z
 template: issues-main.html
 ---
 

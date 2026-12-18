@@ -2,7 +2,7 @@
 title: "#893 — [P0] Remove float math from `devshards` consensus"
 source: https://github.com/gonka-ai/gonka/issues/893
 issue_number: 893
-synced_at: 2026-12-18T00:49:20Z
+synced_at: 2026-12-18T06:47:31Z
 template: issues-main.html
 ---
 

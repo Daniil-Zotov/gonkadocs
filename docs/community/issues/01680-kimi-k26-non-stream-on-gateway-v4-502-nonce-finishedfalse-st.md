@@ -2,7 +2,7 @@
 title: "#1680 — Kimi-K2.6 non-stream on gateway v4: 502 nonce_finished=false (stream OK)"
 source: https://github.com/gonka-ai/gonka/issues/1680
 issue_number: 1680
-synced_at: 2026-12-18T00:48:31Z
+synced_at: 2026-12-18T06:46:50Z
 template: issues-main.html
 ---
 
