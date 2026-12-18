@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261218080209_35066bfe",
+    "timestamp": "2026-12-18T08:02:09.405331+00:00",
+    "section": "discussions",
+    "action": "updated",
+    "item": {
+      "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
+      "url": "/community/discussion/ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt/",
+      "file": "ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md"
+    },
+    "details": {
+      "content_before": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff",
+      "content_after": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 18 Dec 2026 — version 0.4 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20503577) · [release v0.4-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.4-draft). Version 0.3: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261218073546_6f162632",
     "timestamp": "2026-12-18T07:35:46.916686+00:00",
     "section": "gonka_docs",
@@ -8312,21 +8328,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Punish TA on signature/component mismatch\n    <span class=\"issues-number\">#803</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/DimaOrekhovPS\">@DimaOrekhovPS</a> opened 2026-02-25 20:47 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
     },
     "ai_description": "New issue #803 has been opened by @DimaOrekhovPS proposing to penalize Trusted Attestations when a signature doesn't match its corresponding component. This is an important safety measure to keep the network honest, and it's already been closed, so the team is clearly acting on it. Keep an eye out for the implementation details."
-  },
-  {
-    "id": "evt_20261022192049_54ef1c30",
-    "timestamp": "2026-10-22T19:20:49.446799+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#804 — [P0?] Extend dev and TA signature payloads",
-      "url": "/community/issues/00804-p0-extend-dev-and-ta-signature-payloads/",
-      "file": "00804-p0-extend-dev-and-ta-signature-payloads.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0?] Extend dev and TA signature payloads\n    <span class=\"issues-number\">#804</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/DimaOrekhovPS\">@DimaOrekhovPS</a> opened 2026-02-25 20:49 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-t"
-    },
-    "ai_description": "Issue #804 on extending dev and TA signature payloads has been closed. The proposal aimed to broaden the data included in these signatures, which is important for improving verification and trust in our network's AI inference processes. Thanks to @DimaOrekhovPS for raising it and to everyone who weighed in. Keep an eye out for the next steps on this."
   }
 ]

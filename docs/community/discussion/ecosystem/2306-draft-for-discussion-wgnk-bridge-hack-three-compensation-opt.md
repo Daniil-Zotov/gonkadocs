@@ -3,21 +3,21 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-18T01:25:01Z
+synced_at: 2026-12-18T08:01:27Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-16 23:52 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-18 03:55 UTC
 
 ---
 
 ## 📝 Описание
 
 > [!NOTE]
-> **Update, 11 Dec 2026 — version 0.3 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.2-draft). The text below describes v0.1 and is left as it was; its links point to the v0.1 commit and keep working.
+> **Update, 18 Dec 2026 — version 0.4 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20503577) · [release v0.4-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.4-draft). Version 0.3: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.3-draft). Version 0.2: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20261765) · [release v0.2-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.2-draft). The text below describes v0.1 and is left as it was; its links point to the v0.1 commit and keep working.
 
 > [!IMPORTANT]
 > **Draft for community discussion — not an official position of Gonka or its Core Team.** I am Sergey Konyakov, a community member acting in a personal capacity. The research was done with Claude Code (Fable 5.2); I have not yet independently verified every address and amount. **I ask community members and the Core Team to re-check the logic of the calculation and the listed addresses and amounts.** A shared position on compensation should be reached here, in discussion.
@@ -114,7 +114,7 @@ Published content will not be rewritten; any correction will be a new tagged ver
 
 ---
 
-## 💬 Комментарии (4)
+## 💬 Комментарии (5)
 
 ### Комментарий 1 — [@Konyakoff](https://github.com/Konyakoff)
 
@@ -334,3 +334,121 @@ Thank you for considering this safeguard so that refunds reach the actual victim
 > I hope that this will open the door to relief for other hacking victims, including myself.
 >
 > Once again, thank you very much.
+
+### Комментарий 5 — [@Konyakoff](https://github.com/Konyakoff)
+
+*2026-12-18 03:55 UTC*
+
+## Version 0.4 of the draft is published
+
+> [!IMPORTANT]
+> Still a draft for community discussion — not an official position of Gonka or its Core Team. I am a community member acting in a personal capacity and I take no decisions: I prepare the calculation and put it up for discussion; only the network's governance vote decides. The research was done with Claude Code (Fable 5.2 and Opus 5.5), and I have not yet independently verified every address and amount.
+
+**Fingerprints of `v0.4-draft`**
+
+- commit: `feafe3ea3790143c3db15a1cecaf140cd4ec33d2` — https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/feafe3ea3790143c3db15a1cecaf140cd4ec33d2
+- release archive `gonka-wgnk-bridge-compensation-v0.4-draft.zip`: SHA-256 `9450358acb3173d2781a9a3cfe7a4e3b511357cbffc96e37f7d4c8171146ca81` — https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.4-draft
+- Software Heritage: `swh:1:rev:feafe3ea3790143c3db15a1cecaf140cd4ec33d2`
+
+The release is immutable: GitHub locks its tag and its archive, and they cannot be changed or deleted, not even by me. Versions 0.3, 0.2 and 0.1 stay available unchanged (`v0.3-draft`, `v0.2-draft`, `v0.1-draft`); the text at the top of this thread describes v0.1.
+
+**What changed since v0.3 — three things**
+
+**1. Smart contracts among the payees (the answer to the third community review).** A community member re-checked the 17 contracts that v0.3 left without a payout (956.24 WGNK v2) and named addresses behind most of them. I checked every statement on chain; the facts were confirmed. But paying “the address behind a contract” needs a judgement for each contract, so the rule is replaced as a whole.
+
+- **A contract is paid at its own address — as the holder of record.** The debt is owed to the address where the asset lay at the snapshot and is paid by one transfer to that address. No verification of each address, no claim procedure. 14 of the 17 contracts are now paid this way: 517.14 WGNK v2.
+- **The only exception: the contract's own books.** Where the published code shows that a token sent to the address would reach nobody, the amount goes by the contract's own accounting: a liquidity pool — by net position; an order-book market — to the makers of the offers; a fee vault — by its accounts (2.01 WGNK v2); a bridge — to the holders of the wrapped token on the destination network at the snapshot time, at the same address on Ethereum if it is a key address (239.79 WGNK v2 credited to 6 addresses, 239.78 of it paid to 4 of them).
+- **What cannot be delivered is not issued.** 1,323.13 WGNK v2 (about 189 USD) in 14 rows: 193.00 is wrapped WGNK on Solana, whose holders have no Ethereum address, and 1,125.83 are balances of the Uniswap pools above their positions, for which the pools name no address. Each part stays a row with its reason in [`registers/contract_amounts_not_issued.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/contract_amounts_not_issued.csv). There is no reserve. The right is kept: a payout can be set by an ordinary governance vote, and the right is proved by a signature with the key of the address recorded in the list.
+- **No redirection by inference.** A payout is not moved to another address by `owner()`, by a “treasury” or by a chain of calls. Row by row: [`reviews/community_review_2026-12c/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/reviews/community_review_2026-12c).
+- **Found by ourselves.** A pool of another protocol was split by its share token alone, although the larger holder had borrowed liquidity from the pool; it is now split by net position. The settlement contract of an exchange protocol held 706.90 WGNK of its own at the snapshot but stood in no row; it is now paid at its address.
+
+**2. Two facts that happened after the first data collection.**
+
+- **All the GNK came back.** The 99,599 GNK that the attacker had sent to 18 other Gonka addresses were paid into the community pool by recipients of that GNK on 23–25 Nov 2026 (18 contributions by 17 of those addresses; [`registers/gnk_returned_to_pool.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/gnk_returned_to_pool.csv)). My data had been collected ten hours before the first of them, and v0.1 – v0.3 said that this GNK was not returned. That was wrong, and it is corrected. I state only what the chain records about these addresses: they received a transfer, and the GNK was paid into the pool.
+- **The network upgrade v0.2.17 was executed** (governance proposal 124, 17 Dec 2026). The bridge itself paid the 8 burns made before the hack — 6,048.59 GNK to 4 owners — so these burns left the register (3 recipients fewer). The bridge paid 4,090.78 GNK more than my formula would have given them; the register cannot change that. The upgrade also voided the 72 records of WGNK burned during the incident. It pays no compensation: “No incident token distribution is included in this upgrade.”
+
+**3. The rules are now written out in full.** Before publication an earlier, unpublished build was reviewed internally against its own rules. Most of its points are about wording: the calculation did something that the rules did not say, or said in two ways.
+
+- **Rule 1 covers the bridge reserve:** “everything the bridge and the contracts that keep their own books had recorded for an address before the attacker's first action on that asset”. The reserve has its own snapshot block (26,443,609).
+- **The two windows are counted separately:** a gain is always deducted, a loss after the warning counts only in the share of the chosen option. No amount changed.
+- **One rule says whose a trade is:** the address that received or gave the WGNK. The money of a contract's row follows the same rule: it goes to the contract that received the WGNK (4 addresses change, the totals do not).
+- **The end of window B is a rule:** block 26,476,573 (23 Nov 2026 08:15:11 UTC), the last block not later than the first publication of the compensation rules — the first push of draft v0.1. Before it, no trade could have been made in reliance on the rules. Option 3 is “in full, up to the first publication of these rules”. The old token cannot be stopped and is still traded; trades after the boundary count in no option.
+- **One payout threshold of 0.01 USD:** a row is paid if its GNK part is worth at least 0.01 USD at the pre-hack price or its money together is more than 0.01 USD. 39 more addresses are paid. Amounts below the threshold are not paid and not reserved.
+- **No objection window with a term and no “separate review”.** Nobody could say what such a term would be counted from. Every version is published in the open repository, and a calculation error can be reported at any time, by an issue there. A report is accepted if it names a transaction of the calculation set that was misread or missed; a payment made by a separate transaction, a second wallet or an off-chain arrangement does not change a payout. A payout requires neither consent nor a waiver.
+- **The old token.** WGNK burned on the bridge after block 26,443,612 gives no right to GNK, whenever the burn is made. WGNK v2 is issued only to the addresses and in the amounts of the register; the old token is not exchanged for the new one. “Stop the old contract” was wrong: the contract has no pause; the bridge is moved to an administrative mode, the old token stays transferable and gives no rights.
+- **For information only:** 276,751 USDT of the bridge reserve belong to the governance-controlled community-sale contract. It is a separate line; I make no proposal about the order of payouts.
+
+**A new rule: if the key of your payee address was stolen.** By default nothing has to be registered. A payee whose key is also in someone else's hands may name another delivery address if the payee address itself sent at least 1 WGNK to the new address by a direct `transfer` call not later than block 26,476,573, and the request is signed off chain with the keys of both addresses; the new address must be an ordinary key address. Two different requests — the payout is not issued and stays listed. No deadlines. Accepted requests are public in [`redirects/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/redirects), and anyone can re-check them. 139 of the 1,029 payees have an eligible second address. Lost keys are not covered. The form: https://konyakoff.github.io/gonka-wgnk-bridge-compensation/; its description and the code that verifies every request: [`redirect_form/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/redirect_form). The form never asks for a private key, a seed phrase, a transaction or an approval.
+
+**Totals.** Recipients 982 / 1,021 / 1,029 (options 1 / 2 / 3; were 929 / 968 / 976); protocol top-up at the ETH price of the first data collection 152,884 / 156,013 / 169,425 USD (were 158,643 / 162,118 / 175,735). 71 addresses change, 213 amounts; each with its reason: [`registers/changes_vs_v0.3.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/changes_vs_v0.3.csv).
+
+**Weak points, named by myself** (`CRITIQUE.md`). Option 3 costs 16,540 USD more than option 1, and the refunds it adds are concentrated: 49% of them go to four addresses, and of the 23,137 USD paid for WGNK after the warning, 9,093 USD was received directly by one address whose gain stays with it; I found no on-chain link between that address and its buyers in the transfers I read, and the limits of that search are stated (section 3.3). 15 of the contracts paid at their own address have no published code, and a new token may stay there unmoved (3.8). 259 payee addresses carry an EIP-7702 delegation; ETH has to be sent to them with a gas allowance, in a batch that one failing recipient cannot revert (3.8). The change of the delivery address helps few payees and adds risks of its own (3.9).
+
+**Checked independently** (by separate AI reviewers with their own code; I have not yet checked every address myself). A separate reviewer — an AI agent with its own code, without the code of the model — rebuilt the register of this build (16 Dec 2026): 20,340 of 20,355 cells match (3 options × 5 currencies for each of 1,357 addresses), the paid flags in 4,071 of 4,071 cells, and the same 213 amounts changed against v0.3 at 71 addresses. It found no error in the amounts. 15 payout cells of five liquidity providers differ in the last digits: 12 by 2 to 847 base units of WGNK (at most 0.00000085 WGNK, about 0.0000001 USD) and 3 by one base unit of USDT (0.000001). The model computes the content of liquidity positions in floating-point arithmetic, the reviewer in exact integer arithmetic; the same values were already in v0.3, and no paid flag, recipient count or top-up changes. The report: [`reviews/independent_recheck_v0.4/round4_final_build/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/reviews/independent_recheck_v0.4/round4_final_build).
+
+**The largest open question is still not in the register: the ETH price.** The attacker's return is held in ETH and is worth about 258,000 USD less than on the day it arrived (as of 2026-12-16). Claims in ETH are paid in ETH; the stablecoin claims (235,000 USD to people and the 885,000 USD bridge reserve) have to be bought with ETH. Besides the returned ETH the protocol holds no free stablecoins and no ETH. Who bears the difference is for the community to decide; the figures are in `CRITIQUE.md` section 3.6.
+
+**Where to look**
+
+- find your address: [`registers/register.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/register.csv) (a searchable table), or one list per option in `registers/`
+- the proposal in words: [PROPOSAL.md](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/PROPOSAL.md) · slides: [EN](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/presentations/Gonka_Compensation_3_Options_EN.pdf) · [RU](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/presentations/Gonka_Compensation_3_Options_RU.pdf)
+- the method: [METHODOLOGY.md](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/METHODOLOGY.md) · the weak points, named by ourselves: [CRITIQUE.md](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/CRITIQUE.md)
+- the contracts among the payees, with the decision and the evidence for each: [`model/critique/contract_payees.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/model/critique/contract_payees.csv)
+- check it yourself, one command, no network: [`verify/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/verify); for AI assistants: [AGENTS.md](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/AGENTS.md)
+- to reach me: Telegram `@Konyakoff`
+
+Please keep checking the logic, the addresses and the amounts.
+
+---
+
+## Опубликована версия 0.4 проекта
+
+**Отпечатки `v0.4-draft`** — те же, что выше: коммит `feafe3ea3790143c3db15a1cecaf140cd4ec33d2`, SHA-256 архива выпуска `9450358acb3173d2781a9a3cfe7a4e3b511357cbffc96e37f7d4c8171146ca81`. Выпуск неизменяемый: метку и архив GitHub запирает, изменить или удалить их не могу даже я. Версии 0.3, 0.2 и 0.1 остаются доступными без изменений; текст в начале этой ветки описывает v0.1. Это по-прежнему проект для обсуждения, а не официальная позиция Gonka. Я член сообщества и решений не принимаю: готовлю расчёт и выношу его на обсуждение, а решает только голосование сети.
+
+**Что изменилось по сравнению с v0.3 — три вещи**
+
+**1. Смарт-контракты среди получателей (ответ на третью проверку членом сообщества).** Член сообщества перепроверил 17 контрактов, которым в v0.3 выплата не производилась (956,24 WGNK v2), и назвал адреса, стоящие за большинством из них. Я проверил каждое утверждение по блокчейну; факты подтвердились. Но выплата «адресу за контрактом» требует отдельного суждения по каждому контракту, поэтому правило заменено целиком.
+
+- **Контракт получает выплату на свой адрес — как держатель по реестру.** Долг существует перед адресом, на котором актив лежал на снимке, и исполняется одним переводом на этот адрес. Без проверки каждого адреса и без процедуры заявок. Так теперь получают выплату 14 из 17 контрактов: 517,14 WGNK v2.
+- **Единственное исключение — собственный учёт контракта.** Если опубликованный код показывает, что присланный на адрес токен не достанется никому, сумма идёт по учёту самого контракта: пул ликвидности — по чистой позиции; площадка с заявками — авторам заявок; хранилище комиссий — по счетам (2,01 WGNK v2); мост — держателям обёрнутого токена в сети назначения на момент снимка, на тот же адрес в Ethereum, если это адрес с ключом (записано 239,79 WGNK v2 на 6 адресов, выплату — 239,78 WGNK v2 — получают 4).
+- **Что доставить нельзя, не выпускается.** 1 323,13 WGNK v2 (около 189 USD) в 14 строках: 193,00 — обёрнутые WGNK в Solana, у держателей которых нет адреса Ethereum, а 1 125,83 — остатки пулов Uniswap сверх позиций, для которых пулы не называют адреса. Каждая часть остаётся строкой с причиной в [`registers/contract_amounts_not_issued.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/contract_amounts_not_issued.csv). Резерва нет. Право сохраняется: выплату может назначить обычное голосование сети, а право подтверждается подписью ключа того адреса, который записан в списке.
+- **Никакого перенаправления по догадке.** Выплата не переносится на другой адрес ни по `owner()`, ни по «казне», ни по цепочке вызовов. Построчно: [`reviews/community_review_2026-12c/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/reviews/community_review_2026-12c).
+- **Нашли сами.** Пул другого протокола делился только по токену долей, хотя крупный держатель занял у пула ликвидность; теперь он делится по чистой позиции. Расчётный контракт обменного протокола держал на снимке собственные 706,90 WGNK, но не стоял ни в одной строке; теперь он получает выплату на свой адрес.
+
+**2. Два факта, случившиеся после первого сбора данных.**
+
+- **GNK вернулись все.** 99 599 GNK, которые атакующий разослал на 18 других адресов сети Gonka, получатели этих GNK внесли в комьюнити-пул 23–25.11.2026 (взносов: 18, вносили 17 из этих адресов; [`registers/gnk_returned_to_pool.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/gnk_returned_to_pool.csv)). Мои данные были собраны за десять часов до первого из них, и v0.1 – v0.3 говорили, что эти GNK не возвращены. Это было неверно и исправлено. Об этих адресах я утверждаю только то, что записано в блокчейне: они получили перевод, и эти GNK внесены в пул.
+- **Обновление сети v0.2.17 исполнено** (предложение сети №124, 17.12.2026). Мост сам выплатил сжигания, сделанные до взлома (записей: 8), — 6 048,59 GNK (владельцев: 4), — поэтому эти сжигания из реестра ушли (получателей меньше на 3). Мост выплатил на 4 090,78 GNK больше, чем дала бы им моя формула; изменить это реестр не может. Обновление также аннулировало записи о WGNK, сожжённых во время взлома (72). Компенсаций оно не выплачивает: «No incident token distribution is included in this upgrade».
+
+**3. Правила теперь записаны полностью.** До публикации более ранняя, неопубликованная сборка прошла внутреннюю проверку на соответствие собственным правилам. Большинство её пунктов — о формулировках: расчёт делал то, чего правила не говорили или говорили двумя способами.
+
+- **Правило 1 охватывает резерв моста:** «всё, что мост и контракты, ведущие свой учёт, записали за адресом перед первым действием атакующего над этим активом». У резерва свой блок снимка (26 443 609).
+- **Два окна считаются раздельно:** прибыль вычитается всегда, убыток после предупреждения входит только в доле выбранного варианта. Ни одна сумма не изменилась.
+- **Одно правило говорит, чья сделка:** адреса, который получил или отдал WGNK. Деньги строки контракта подчиняются тому же правилу: они идут контракту, получившему WGNK (меняются 4 адреса, итоги — нет).
+- **Конец окна Б — правило:** блок 26 476 573 (23.11.2026 08:15:11 UTC), последний блок не позже первой публикации правил компенсации — первой отправки черновика v0.1. До неё ни одна сделка не могла быть совершена в расчёте на правила. Вариант 3 — «полностью, до первой публикации этих правил». Старый токен остановить нельзя, и им торгуют до сих пор; сделки после границы не учитываются ни в одном варианте.
+- **Один порог выплаты 0,01 USD:** строка выплачивается, если её GNK-часть стоит не меньше 0,01 USD по курсу до взлома или деньги строки вместе больше 0,01 USD. Выплату получают ещё 39 адресов. Суммы ниже порога не выплачиваются и не резервируются.
+- **Окна возражений со сроком и «отдельного разбора» нет.** От чего отсчитывать такой срок, сказать было некому. Каждая версия публикуется в открытом репозитории, и об ошибке расчёта можно сообщить в любое время — обращением там же. Сообщение принимается, если оно называет транзакцию из набора расчёта, прочитанную неверно или пропущенную; платёж отдельной транзакцией, второй кошелёк и договорённости вне сети выплату не меняют. Согласия и отказа от претензий выплата не требует.
+- **Старый токен.** WGNK, сожжённые в мост после блока 26 443 612, права на GNK не дают, когда бы сжигание ни было сделано. WGNK v2 выпускается только адресам и в суммах реестра; старый токен на новый не обменивается. «Остановить старый контракт» было неверно: паузы у контракта нет; мост переводится в административный режим, старый токен продолжает переводиться и прав не даёт.
+- **Только для сведения:** 276 751 USDT резерва моста принадлежат контракту продажи сообществу, которым управляет голосование сети. Это отдельная строка; о порядке выплат я ничего не предлагаю.
+
+**Новое правило: если ключ вашего адреса получателя украден.** По умолчанию регистрировать ничего не нужно. Получатель, ключ которого оказался ещё и в чужих руках, может указать другой адрес доставки, если его адрес сам, прямым вызовом `transfer`, отправил не меньше 1 WGNK на новый адрес не позже блока 26 476 573, а заявка подписана вне блокчейна ключами обоих адресов; новый адрес — обычный адрес с ключом. Две разные заявки — выплата не выпускается и остаётся в списке. Сроков нет. Принятые заявки открыты в [`redirects/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/redirects), перепроверить их может любой. Подходящий второй адрес есть у 139 получателей из 1 029. Потерянные ключи правило не покрывает. Форма: https://konyakoff.github.io/gonka-wgnk-bridge-compensation/; её описание и код, который проверяет каждую заявку: [`redirect_form/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/redirect_form). Форма никогда не просит приватный ключ, сид-фразу, транзакцию или разрешение.
+
+**Итоги.** Получателей 982 / 1 021 / 1 029 (варианты 1 / 2 / 3; было 929 / 968 / 976); доплата протокола по курсу ETH на первый сбор данных — 152 884 / 156 013 / 169 425 USD (было 158 643 / 162 118 / 175 735). Меняются значения у 71 адреса, 213 сумм; каждая с причиной: [`registers/changes_vs_v0.3.csv`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/blob/v0.4-draft/registers/changes_vs_v0.3.csv).
+
+**Слабые места — называю сам** (`CRITIQUE.ru.md`). Вариант 3 стоит на 16 540 USD больше варианта 1, и возвраты, которые он добавляет, сконцентрированы: 49% достаётся четырём адресам, а из 23 137 USD, уплаченных за WGNK после предупреждения, 9 093 USD напрямую получил один адрес, прибыль которого остаётся у него; связи в блокчейне между этим адресом и его покупателями в прочитанных переводах я не нашёл, пределы этого поиска названы (раздел 3.3). У 15 контрактов, получающих выплату на свой адрес, код не опубликован, и новый токен может остаться там без движения (3.8). У 259 адресов получателей стоит делегирование EIP-7702; ETH им нужно отправлять с запасом газа, пакетом, который не срывается из-за сбоя одного получателя (3.8). Смена адреса выплаты помогает немногим и приносит свои риски (3.9).
+
+**Независимая проверка** (отдельные ИИ-проверяющие со своим кодом; каждый адрес я сам ещё не проверил). Отдельный проверяющий — ИИ-агент со своим кодом, без кода модели — заново собрал реестр этой сборки (16.12.2026): совпали 20 340 ячеек из 20 355 (3 варианта × 5 валют по каждому из 1 357 адресов), флаги выплаты — в 4 071 ячейке из 4 071, к v0.3 изменились те же 213 сумм у 71 адреса. Ошибок в суммах он не нашёл. 15 ячеек выплат у пяти поставщиков ликвидности отличаются в последних знаках: 12 — на 2–847 минимальных единиц WGNK (не больше 0,00000085 WGNK, около 0,0000001 USD) и 3 — на одну минимальную единицу USDT (0,000001). Модель считает содержимое позиций ликвидности в числах с плавающей точкой, проверяющий — в точной целочисленной арифметике; те же значения были уже в v0.3, флаги выплаты, число получателей и доплата не меняются. Отчёт: [`reviews/independent_recheck_v0.4/round4_final_build/`](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/tree/v0.4-draft/reviews/independent_recheck_v0.4/round4_final_build).
+
+**Самый крупный открытый вопрос по-прежнему в реестр не входит — курс ETH.** Возврат атакующего лежит в ETH и стоит примерно на 258 тыс. USD меньше, чем в день поступления (на 16.12.2026). Требования в ETH выплачиваются в ETH; требования в стейблкоинах (235 тыс. USD людям и резерв моста 885 тыс. USD) нужно покупать за ETH. Кроме возвращённых ETH, свободных стейблкоинов и ETH у протокола нет. Кто несёт разницу — решает сообщество; цифры — в `CRITIQUE.ru.md`, раздел 3.6.
+
+Просим продолжать проверку: свой адрес (`registers/register.csv` или список по каждому варианту), методику (`METHODOLOGY.ru.md`), слабые места (`CRITIQUE.ru.md`). Связаться со мной: Telegram `@Konyakoff`.
+
+---
+
+**Thanks · Спасибо**
+
+- Members of the Gonka community who checked their addresses in the register and questioned the method · членам сообщества Gonka, которые проверяли свои адреса в реестре и спорили с методикой.
+- [Sqwero](https://github.com/Sqwero) — remarks on v0.1, v0.2 and v0.3, some of which are taken into v0.3 and v0.4 · замечания к v0.1, v0.2 и v0.3, часть которых вошла в v0.3 и v0.4.
+
+Being thanked does not mean endorsing the proposal; the work and every remaining error are mine. · Благодарность не означает согласия с предложением; работа и все оставшиеся ошибки — мои.
+
