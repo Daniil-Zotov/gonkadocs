@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-17T21:07:53.832678+00:00",
+  "snapshot_time": "2026-12-18T01:25:56.278973+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -589,6 +589,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2387](https://github.com/gonka-ai/gonka/discussions/2387) every hour. \n\n# Independent Protocol & Infrastructure Testing | FinTech Association × Gonka\n\n**Автор:** [@Kwaskoff](https://github.com/Kwaskoff) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-05 17:12 UTC · \n\n---\n\n## 📝 Описание\n\nI would like to propose a collaboration between the Gonka community and FinTech Association to provide independent protocol and infrastructure testing, building upon the experience of Proposal [#82](https://github.com/gonka-ai/gonka/discussions/1388) External Test Lab & Community DevNet.\n\nThe preliminary operating budget is estimated at 15,000–18,000 USDT per month. No funding is requested at this stage. I would first like to explore community intere",
       "checksum": "628e838ee34edc5a5b6adcada873bd44b5532b85e00bc8471633656c1643596a"
+    },
+    "protocol-improvements/2489-post-quantum-cryptography-in-gonka.md": {
+      "title": "#2489 — Post-Quantum Cryptography in Gonka",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2489](https://github.com/gonka-ai/gonka/discussions/2489) every hour. \n\n# Post-Quantum Cryptography in Gonka\n\n**Автор:** [@heitor-lassarote](https://github.com/heitor-lassarote) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-17 21:38 UTC · \n\n---\n\n## 📝 Описание\n\n## Why does Gonka need post-quantum cryptography?\n\nOn December 2, 2026, the USA's Office of the National Cyber Director, NSA, and CISA released [a joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities), which, to summarize, asks organizations to upgrade to post-quantum cryptography (PQC) sooner rather than later. The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, a",
+      "checksum": "f9c457400986a848ad2f1c0b82946ea738240548d5d18efe4848f48fd91ff26c"
     },
     "q-a/0796-are-there-plans-to-add-prompt-level-confidentiality-for-host.md": {
       "title": "#796 — Are there plans to add prompt-level confidentiality for hosts?",

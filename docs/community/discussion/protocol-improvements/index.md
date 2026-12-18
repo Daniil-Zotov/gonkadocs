@@ -4,12 +4,13 @@ title: ":gear: Protocol Improvements"
 
 # :gear: Protocol Improvements
 
-Дискуссии в категории **:gear: Protocol Improvements**. Всего: **55**. Обновлено: `2026-12-17 21:07 UTC`.
+Дискуссии в категории **:gear: Protocol Improvements**. Всего: **56**. Обновлено: `2026-12-18 01:25 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
+| [2489](2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](2489-post-quantum-cryptography-in-gonka.md) | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
 | [2387](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |
 | [2322](2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [Proposal #120 (Quorint): Independent Security Review for the Bridge Relaunch, plus Attack Registry, Economic Attack Simulator and Upgrade Audits](2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [@quorint](https://github.com/quorint) | 2026-11-24 |
 | [2308](2308-proposal-from-ancapex-decision-models-for-modest-hardware.md) | [Proposal from Ancapex: Decision Models for Modest Hardware](2308-proposal-from-ancapex-decision-models-for-modest-hardware.md) | [@alancapex](https://github.com/alancapex) | 2026-11-27 |

@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **129**. Обновлено: `2026-12-17 21:07 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **130**. Обновлено: `2026-12-18 01:25 UTC`.
 
 ## 📂 Категории
 
@@ -14,7 +14,7 @@ title: "GitHub Discussions"
 | [:jigsaw: Ecosystem](ecosystem/index.md) | 15 |
 | [:speech_balloon: General](general/index.md) | 8 |
 | [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 19 |
-| [:gear: Protocol Improvements](protocol-improvements/index.md) | 55 |
+| [:gear: Protocol Improvements](protocol-improvements/index.md) | 56 |
 | [:interrobang: Q&A](q-a/index.md) | 5 |
 | [:raised_hands: Show and Tell](show-and-tell/index.md) | 26 |
 
@@ -22,6 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2489](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | :gear: Protocol Improvements | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
 | [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-16 |
 | [2466](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | [Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | :jigsaw: Ecosystem | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |
 | [2455](ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [[Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka](ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | :jigsaw: Ecosystem | [@mustafa8907-png](https://github.com/mustafa8907-png) | 2026-12-16 |
@@ -41,4 +42,3 @@ title: "GitHub Discussions"
 | [2216](governance-proposal-reports/2216-proposal-77-input-global-monthly-report-october.md) | [Proposal #77: INPUT Global - Monthly Report \|\| October](governance-proposal-reports/2216-proposal-77-input-global-monthly-report-october.md) | :bookmark_tabs: Governance Proposal Reports | [@apakhtina](https://github.com/apakhtina) | 2026-11-04 |
 | [2195](show-and-tell/2195-qun-gonka-exploring-collaboration-on-accessible-distributed-.md) | [**QUN × Gonka — exploring collaboration on accessible distributed compute**](show-and-tell/2195-qun-gonka-exploring-collaboration-on-accessible-distributed-.md) | :raised_hands: Show and Tell | [@PavelNovikovU](https://github.com/PavelNovikovU) | 2026-10-31 |
 | [1648](ecosystem/1648-running-our-own-devshard-gateway-plan-economics-and-what-hos.md) | [Running our own devshard gateway — plan, economics, and what hosts want to see for allowlisting](ecosystem/1648-running-our-own-devshard-gateway-plan-economics-and-what-hos.md) | :jigsaw: Ecosystem | [@theaungmyatmoe](https://github.com/theaungmyatmoe) | 2026-10-28 |
-| [1636](protocol-improvements/1636-proposal-cache-served-token-pricing.md) | [Proposal: Cache-Served Token Pricing](protocol-improvements/1636-proposal-cache-served-token-pricing.md) | :gear: Protocol Improvements | [@theaungmyatmoe](https://github.com/theaungmyatmoe) | 2026-10-28 |
