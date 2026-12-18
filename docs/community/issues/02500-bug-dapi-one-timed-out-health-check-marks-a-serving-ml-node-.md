@@ -2,7 +2,7 @@
 title: "#2500 — [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it"
 source: https://github.com/gonka-ai/gonka/issues/2500
 issue_number: 2500
-synced_at: 2026-12-18T19:00:43Z
+synced_at: 2026-12-18T22:53:10Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-18 13:04 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-18 19:39 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -68,7 +68,7 @@ Details: paranjko/external-test-lab#398.
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -77,6 +77,26 @@ Details: paranjko/external-test-lab#398.
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian, is it worth picking up? </p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tcharchian">@tcharchian</a></span>
+    <span class="issues-meta-item">commented 2026-12-18 19:18 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@yaUrich what the severity is?</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/qdanik">@qdanik</a></span>
+    <span class="issues-meta-item">commented 2026-12-18 19:39 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>But why this health check has failed?
+Do we see a reason in dapi logs?</p>
+<p>Please, collect logs from the involved containers and share it here  </p>
   </div>
 </div>
 

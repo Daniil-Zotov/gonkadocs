@@ -2,7 +2,7 @@
 title: "#1822 — `devshard`: Missing Finish"
 source: https://github.com/gonka-ai/gonka/issues/1822
 issue_number: 1822
-synced_at: 2026-12-18T19:01:49Z
+synced_at: 2026-12-18T22:54:19Z
 template: issues-main.html
 ---
 

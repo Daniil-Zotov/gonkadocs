@@ -2,7 +2,7 @@
 title: "#1223 — [P1] Clean up the state"
 source: https://github.com/gonka-ai/gonka/issues/1223
 issue_number: 1223
-synced_at: 2026-12-18T19:00:54Z
+synced_at: 2026-12-18T22:53:24Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1688 — Decode PoC: integration support"
 source: https://github.com/gonka-ai/gonka/issues/1688
 issue_number: 1688
-synced_at: 2026-12-18T19:01:39Z
+synced_at: 2026-12-18T22:54:08Z
 template: issues-main.html
 ---
 

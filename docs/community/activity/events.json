@@ -1,5 +1,53 @@
 [
   {
+    "id": "evt_20261218225716_08df9880",
+    "timestamp": "2026-12-18T22:57:16.371171+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2507 — admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges",
+      "url": "/community/issues/02507-admin-epoch-fee-budget-storecommit-period-base-taken-from-a-/",
+      "file": "02507-admin-epoch-fee-budget-storecommit-period-base-taken-from-a-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges\n    <span class=\"issues-number\">#2507</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-18 20:08 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" "
+    },
+    "ai_description": "New issue #2507 has been opened by @kaileido, flagging a potential mismatch in the admin epoch-fee-budget tool where the StoreCommit period base is pulled from a different rule than what the chain actually charges. This is an important catch for keeping admin tooling aligned with on-chain behavior, so community devs should take a look and weigh in."
+  },
+  {
+    "id": "evt_20261218225716_28101e00",
+    "timestamp": "2026-12-18T22:57:16.371202+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2508 — [BUG] Testermint starts multiple devshardctl proxies on the first escrow",
+      "url": "/community/issues/02508-bug-testermint-starts-multiple-devshardctl-proxies-on-the-fi/",
+      "file": "02508-bug-testermint-starts-multiple-devshardctl-proxies-on-the-fi.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Testermint starts multiple devshardctl proxies on the first escrow\n    <span class=\"issues-number\">#2508</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/EazyHood\">@EazyHood</a> opened 2026-12-18 21:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><"
+    },
+    "ai_description": "A new bug report (#2508) has been opened by @EazyHood, flagging that Testermint launches multiple devshardctl proxies during the first escrow. This is worth a look as it could cause resource duplication in early escrow flows, so check it out if you're working on that area."
+  },
+  {
+    "id": "evt_20261218225716_9bc84fdc",
+    "timestamp": "2026-12-18T22:57:16.371465+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2500 — [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it",
+      "url": "/community/issues/02500-bug-dapi-one-timed-out-health-check-marks-a-serving-ml-node-/",
+      "file": "02500-bug-dapi-one-timed-out-health-check-marks-a-serving-ml-node-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it\n    <span class=\"issues-number\">#2500</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it\n    <span class=\"issues-number\">#2500</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-t"
+    },
+    "ai_description": "Issue #2500 on the dapi bug has gained two new comments, bringing the total to three. The discussion is growing around how a single timed-out health check can wrongly mark a healthy ML node as failed and trigger an unnecessary restart, so check it out if you are affected by this behavior."
+  },
+  {
     "id": "evt_20261218190448_2c9d1420",
     "timestamp": "2026-12-18T19:04:48.243075+00:00",
     "section": "issues",
@@ -8284,53 +8332,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Slashed coins should not be burned\n    <span class=\"issues-number\">#772</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-18 01:36 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
     },
     "ai_description": "A new issue has been opened and closed proposing that slashed coins should not be burned, arguing they should instead be redistributed or kept in the system. This matters because it touches on tokenomics and how penalties for misbehavior affect the network's supply. The discussion is now open for community input on the best way to handle slashed funds."
-  },
-  {
-    "id": "evt_20261022192049_0624aad1",
-    "timestamp": "2026-10-22T19:20:49.446656+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#776 — HA infrastructure",
-      "url": "/community/issues/00776-ha-infrastructure/",
-      "file": "00776-ha-infrastructure.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    HA infrastructure\n    <span class=\"issues-number\">#776</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Laboltus\">@Laboltus</a> opened 2026-02-18 09:41 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class="
-    },
-    "ai_description": "New issue #776 \"HA infrastructure\" has been opened by @Laboltus and is already closed, with one comment on the record. The quick closure suggests the topic was resolved or deemed out of scope, so check the thread if you want the reasoning behind it. Keep an eye on the feed for any follow-up proposals on high-availability setup."
-  },
-  {
-    "id": "evt_20261022192049_b08a19c2",
-    "timestamp": "2026-10-22T19:20:49.446669+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#780 — [1/4] `StartInference` and `FinishInference`",
-      "url": "/community/issues/00780-14-startinference-and-finishinference/",
-      "file": "00780-14-startinference-and-finishinference.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [1/4] `StartInference` and `FinishInference`\n    <span class=\"issues-number\">#780</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-20 22:20 UTC</span>\n    <span class=\"issues-meta-item\">10 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
-    },
-    "ai_description": "New issue #780 from @tcharchian kicks off a four-part series on inference lifecycle tracking, focusing on the StartInference and FinishInference events. The issue is already closed with 10 comments, meaning the community has weighed in and the first milestone is settled. This matters because clean event definitions are foundational to accurate billing and usage metrics on the network."
-  },
-  {
-    "id": "evt_20261022192049_ad3a28be",
-    "timestamp": "2026-10-22T19:20:49.446681+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#781 — [2/4] `StartInference` and `FinishInference`",
-      "url": "/community/issues/00781-24-startinference-and-finishinference/",
-      "file": "00781-24-startinference-and-finishinference.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [2/4] `StartInference` and `FinishInference`\n    <span class=\"issues-number\">#781</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-20 22:26 UTC</span>\n    <span class=\"issues-meta-item\">13 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
-    },
-    "ai_description": "Issue #781 on the StartInference and FinishInference protocol steps has been closed, marking the second of four planned milestones for this work. This means the core logic for starting and completing inference tasks is now settled, which is a key step toward making the network more reliable. Great progress for the community, stay tuned for the remaining pieces."
   }
 ]
