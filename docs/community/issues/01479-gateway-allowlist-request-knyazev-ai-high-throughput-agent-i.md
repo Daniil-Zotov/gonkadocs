@@ -2,7 +2,7 @@
 title: "#1479 — Gateway allowlist request: Knyazev AI high-throughput agent infrastructure"
 source: https://github.com/gonka-ai/gonka/issues/1479
 issue_number: 1479
-synced_at: 2026-12-17T21:22:13Z
+synced_at: 2026-12-18T00:48:46Z
 template: issues-main.html
 ---
 

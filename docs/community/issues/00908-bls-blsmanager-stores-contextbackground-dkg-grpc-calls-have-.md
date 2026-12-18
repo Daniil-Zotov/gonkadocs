@@ -2,7 +2,7 @@
 title: "#908 — bls: BlsManager stores context.Background() — DKG gRPC calls have no cancellation or timeout"
 source: https://github.com/gonka-ai/gonka/issues/908
 issue_number: 908
-synced_at: 2026-12-17T21:22:51Z
+synced_at: 2026-12-18T00:49:27Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#344 — Intersection between update of `epoch_length` params and PoC procedure can lead to consensus failure"
 source: https://github.com/gonka-ai/gonka/issues/344
 issue_number: 344
-synced_at: 2026-12-17T21:23:36Z
+synced_at: 2026-12-18T00:50:22Z
 template: issues-main.html
 ---
 

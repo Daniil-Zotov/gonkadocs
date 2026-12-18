@@ -2,7 +2,7 @@
 title: "#654 — Optimize mlnode: reduce mlnode image size, refactor api service (proxy part for the start)"
 source: https://github.com/gonka-ai/gonka/issues/654
 issue_number: 654
-synced_at: 2026-12-17T21:23:19Z
+synced_at: 2026-12-18T00:50:02Z
 template: issues-main.html
 ---
 

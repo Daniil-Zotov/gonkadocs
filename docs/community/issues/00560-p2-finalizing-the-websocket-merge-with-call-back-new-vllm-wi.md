@@ -2,7 +2,7 @@
 title: "#560 — [P2] Finalizing the WebSocket (merge with `call_Back`, new vLLM will require python side implementation)"
 source: https://github.com/gonka-ai/gonka/issues/560
 issue_number: 560
-synced_at: 2026-12-17T21:22:02Z
+synced_at: 2026-12-18T00:48:35Z
 template: issues-main.html
 ---
 

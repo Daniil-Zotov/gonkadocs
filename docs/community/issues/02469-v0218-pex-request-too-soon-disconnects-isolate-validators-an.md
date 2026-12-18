@@ -2,7 +2,7 @@
 title: "#2469 — v0.2.18: "PEX request too soon" disconnects isolate validators and halt the chain: QA"
 source: https://github.com/gonka-ai/gonka/issues/2469
 issue_number: 2469
-synced_at: 2026-12-17T21:20:15Z
+synced_at: 2026-12-18T00:46:45Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#883 — Minor safety issues: non-deterministic query, unhandled error continuation, uint64 overflow"
 source: https://github.com/gonka-ai/gonka/issues/883
 issue_number: 883
-synced_at: 2026-12-17T21:22:52Z
+synced_at: 2026-12-18T00:49:29Z
 template: issues-main.html
 ---
 

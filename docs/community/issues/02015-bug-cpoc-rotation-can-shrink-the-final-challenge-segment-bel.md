@@ -2,7 +2,7 @@
 title: "#2015 — [BUG] cPoC rotation can shrink the final challenge segment below the punishable minimum"
 source: https://github.com/gonka-ai/gonka/issues/2015
 issue_number: 2015
-synced_at: 2026-12-17T21:21:18Z
+synced_at: 2026-12-18T00:47:48Z
 template: issues-main.html
 ---
 
