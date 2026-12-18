@@ -2,7 +2,7 @@
 title: "#1714 — `devshard` bind the gateway stream to `MsgFinishInference` with a second hash"
 source: https://github.com/gonka-ai/gonka/issues/1714
 issue_number: 1714
-synced_at: 2026-12-18T14:02:32Z
+synced_at: 2026-12-18T19:01:57Z
 template: issues-main.html
 ---
 

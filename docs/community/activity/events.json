@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261218190448_2c9d1420",
+    "timestamp": "2026-12-18T19:04:48.243075+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2502 — proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write",
+      "url": "/community/issues/02502-proxy-router-exits-1-in-nginx-modehttpsboth-when-privatekey-/",
+      "file": "02502-proxy-router-exits-1-in-nginx-modehttpsboth-when-privatekey-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write\n    <span class=\"issues-number\">#2502</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-18 16:53 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-ite"
+    },
+    "ai_description": "New issue #2502 reports that proxy-router crashes with exit code 1 in HTTPS or both modes when the private key file has restrictive root:root 0600 permissions, which conflicts with the setup-ssl.sh script and README certbot hook defaults. This is a deployment blocker for anyone following the documented SSL setup, so please weigh in if you have hit this or know the right permission fix."
+  },
+  {
     "id": "evt_20261218181810_88b2080f",
     "timestamp": "2026-12-18T18:18:10.867630+00:00",
     "section": "calendar",
@@ -8316,21 +8332,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [2/4] `StartInference` and `FinishInference`\n    <span class=\"issues-number\">#781</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-20 22:26 UTC</span>\n    <span class=\"issues-meta-item\">13 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
     },
     "ai_description": "Issue #781 on the StartInference and FinishInference protocol steps has been closed, marking the second of four planned milestones for this work. This means the core logic for starting and completing inference tasks is now settled, which is a key step toward making the network more reliable. Great progress for the community, stay tuned for the remaining pieces."
-  },
-  {
-    "id": "evt_20261022192049_908703d6",
-    "timestamp": "2026-10-22T19:20:49.446694+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#782 — [3/4] `StartInference` and `FinishInference`",
-      "url": "/community/issues/00782-34-startinference-and-finishinference/",
-      "file": "00782-34-startinference-and-finishinference.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [3/4] `StartInference` and `FinishInference`\n    <span class=\"issues-number\">#782</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-20 22:37 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: "
-    },
-    "ai_description": "Issue #782, covering the StartInference and FinishInference steps, has been closed. This wraps up the third of four milestones in the inference lifecycle implementation, bringing the network closer to fully automated task handling. Thanks to all who contributed to the discussion. Stay tuned for the final piece. 🚀\nIssue #782, covering the StartInference and FinishInference steps, has been closed. This completes the third of four milestones in the inference lifecycle implementation, bringing the network closer to fully automated task handling. Thanks to everyone who contributed to the discussion — stay tuned for the final installment. 🚀"
   }
 ]

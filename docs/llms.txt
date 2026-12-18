@@ -21,6 +21,7 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 
 - [All Calendar Events](/community/calendar/events/): Every event (AMAs, committee calls, proposal milestones, network updates) — machine-readable page, also indexed by search
 - 2026-12-19 13:19 UTC — Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC: https://gonkadocs.com/proposals/proposals/2026-q4/125/
+- 2026-12-20 15:52 UTC — Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network: https://gonkadocs.com/proposals/proposals/2026-q4/126/
 
 ## Protocol Documentation
 
@@ -197,6 +198,7 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 - [#115 – Activate full range Dynamic Coeff](/proposals/proposals/2026-q4/115/): Auto-synced content
 - [#117 – Bitfury buys another tranche of GNK for 1.75M USDT as part of previously approved 12M USDT smart contract: 1.14M to Community Pool, 0.6M reimbursement of expenditures paid by Bitfury directly to vendors for bug bounty program and security audit](/proposals/proposals/2026-q4/117/): Auto-synced content
 - [#122 – Ancapex: A DePIN-Native Tokenomics Mechanism for GNK](/proposals/proposals/2026-q4/122/): Auto-synced content
+- [#126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network](/proposals/proposals/2026-q4/126/): Auto-synced content
 - [#125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC](/proposals/proposals/2026-q4/125/): Auto-synced content
 - [#124 – Upgrade Proposal: v0.2.17](/proposals/proposals/2026-q4/124/): Auto-synced content
 - [#121 – Ancapex: Decision Models for Modest Hardware](/proposals/proposals/2026-q4/121/): Auto-synced content
