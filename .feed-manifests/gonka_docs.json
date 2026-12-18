@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-18T01:07:23.032504+00:00",
+  "snapshot_time": "2026-12-18T07:36:49.843789+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -359,8 +359,8 @@
     "network-updates.md": {
       "title": "Announcements",
       "status": null,
-      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 17, 2026\n\n**Upgrade v0.2.17: Pre-download binaries**\n\nThe v0.2.17 upgrade proposal has passed on-chain governance and the upgrade is now scheduled.\n\n- Upgrade height: 7585000\n- Estimated upgrade time: December 17, 2026 at ~13:40 UTC / December 1",
-      "checksum": "86cdb957c00174fdd7e54f8fe0fb6504fe6aee6743ffb94a8b2f0b5f84b33c00"
+      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 17, 2026\n\n**UPGRADE EXECUTED: v0.2.17 is now live on mainnet**\n\nThe on-chain governance vote for [Upgrade Proposal v0.2.17](https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/proposals/governance-artifacts/update-v0.",
+      "checksum": "f886fa5f65279605f7e47af929b855c32722c6b012338c0d7e1ba5abdc1cef49"
     },
     "participant/README.md": {
       "title": "Redirecting to Host Section",
