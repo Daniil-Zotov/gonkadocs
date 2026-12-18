@@ -72,7 +72,7 @@ Full calculation, evidence and all 13 amounts: <https://pastebin.com/ZjT58fg0>
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 1 votes</span>
-    <span class="prop-tally-veto-text">✗ Turnout <strong>0.0%</strong> (1 / 1,128,267) · Quorum <strong>25%</strong> (282,066)</span>
+    <span class="prop-tally-veto-text">✗ Turnout <strong>0.0%</strong> (1 / 987,557) · Quorum <strong>25%</strong> (246,889)</span>
   </div>
 </div>
 
