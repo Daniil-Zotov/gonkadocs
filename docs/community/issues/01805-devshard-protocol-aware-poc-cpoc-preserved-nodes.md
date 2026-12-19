@@ -2,7 +2,7 @@
 title: "#1805 — `devshard`: Protocol-aware PoC / cPoC (preserved nodes)"
 source: https://github.com/gonka-ai/gonka/issues/1805
 issue_number: 1805
-synced_at: 2026-12-19T02:20:18Z
+synced_at: 2026-12-19T08:06:49Z
 template: issues-main.html
 ---
 
