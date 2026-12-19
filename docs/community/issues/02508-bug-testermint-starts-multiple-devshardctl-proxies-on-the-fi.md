@@ -2,7 +2,7 @@
 title: "#2508 — [BUG] Testermint starts multiple devshardctl proxies on the first escrow"
 source: https://github.com/gonka-ai/gonka/issues/2508
 issue_number: 2508
-synced_at: 2026-12-19T18:34:41Z
+synced_at: 2026-12-19T22:18:42Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/EazyHood">@EazyHood</a> opened 2026-12-18 21:05 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-18 21:05 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-19 18:38 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -44,6 +44,20 @@ This can also stop [the PostgreSQL pruning test](https://github.com/EazyHood/gon
 I reproduced the six identical IDs with the gateway code in one Go test process and the project’s mock chain. After I marked escrow 1 settled and reopened the second store, the empty gateway returned 502. With `DEVSHARD_STORAGE_MODE=sqlite` scoped to the test gateways, the IDs became `1, 2, 3, 4, 5, 6`. Reopening the second store still gave escrow 2. In a separate host storage test, sessions, diffs and signatures stayed in PostgreSQL and only the selected epoch was pruned. I haven’t run the full suite with the change.
 
 I can take this on if the team agrees. I’d also check the active escrow ID before declaring each proxy ready.
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/qdanik">@qdanik</a></span>
+    <span class="issues-meta-item">commented 2026-12-19 18:38 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>devshardctl has been removed in devshard/v7</p>
+  </div>
 </div>
 
 ---

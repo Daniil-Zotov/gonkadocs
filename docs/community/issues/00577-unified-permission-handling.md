@@ -2,7 +2,7 @@
 title: "#577 — Unified Permission handling"
 source: https://github.com/gonka-ai/gonka/issues/577
 issue_number: 577
-synced_at: 2026-12-19T18:39:37Z
+synced_at: 2026-12-19T22:23:31Z
 template: issues-main.html
 ---
 

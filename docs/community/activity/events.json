@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261219222346_40cb5e0a",
+    "timestamp": "2026-12-19T22:23:46.077493+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2508 — [BUG] Testermint starts multiple devshardctl proxies on the first escrow",
+      "url": "/community/issues/02508-bug-testermint-starts-multiple-devshardctl-proxies-on-the-fi/",
+      "file": "02508-bug-testermint-starts-multiple-devshardctl-proxies-on-the-fi.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Testermint starts multiple devshardctl proxies on the first escrow\n    <span class=\"issues-number\">#2508</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/EazyHood\">@EazyHood</a> opened 2026-12-18 21:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Testermint starts multiple devshardctl proxies on the first escrow\n    <span class=\"issues-number\">#2508</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/EazyHood\">@EazyHood</a> opened 2026-12-18 21:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></"
+    },
+    "ai_description": "Issue #2508 on Testermint's duplicate devshardctl proxies now has a new comment from the community. The bug report remains open, so check it out if you have insights on why multiple proxies spin up on the first escrow."
+  },
+  {
     "id": "evt_20261219194501_8e367bd4",
     "timestamp": "2026-12-19T19:45:01.985806+00:00",
     "section": "discussions",
@@ -8328,21 +8344,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Centralization [Priority 2]\n    <span class=\"issues-number\">#754</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:27 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>"
     },
     "ai_description": "A new issue has been opened by @tcharchian regarding a Certik preliminary report flagging centralization in the Ethereum Bridge as Priority 2. The issue is already closed, suggesting the team quickly addressed the concern. This highlights ongoing security review efforts for the bridge. #754 [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Centralization [Priority 2]"
-  },
-  {
-    "id": "evt_20261022192049_c39cec4b",
-    "timestamp": "2026-10-22T19:20:49.446575+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#755 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Major [Priority 3]",
-      "url": "/community/issues/00755-p1-certik-ethereum-bridge-preliminary-report-v1-severity-maj/",
-      "file": "00755-p1-certik-ethereum-bridge-preliminary-report-v1-severity-maj.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Major [Priority 3]\n    <span class=\"issues-number\">#755</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:29 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
-    },
-    "ai_description": "New issue #755 has been opened by @tcharchian, flagging a major severity finding from Certik's preliminary audit of the Ethereum Bridge, marked as Priority 3. The issue is already closed, which suggests the team has acknowledged or resolved the concern. This is a reminder that external audits are surfacing actionable items, so keep an eye on the bridge's security posture."
   }
 ]

@@ -2,7 +2,7 @@
 title: "#1222 — [P1] Int overflow"
 source: https://github.com/gonka-ai/gonka/issues/1222
 issue_number: 1222
-synced_at: 2026-12-19T18:36:28Z
+synced_at: 2026-12-19T22:20:27Z
 template: issues-main.html
 ---
 

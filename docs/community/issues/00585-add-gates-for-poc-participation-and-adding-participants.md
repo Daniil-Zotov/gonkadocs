@@ -2,7 +2,7 @@
 title: "#585 — Add gates for PoC participation and adding participants"
 source: https://github.com/gonka-ai/gonka/issues/585
 issue_number: 585
-synced_at: 2026-12-19T18:39:24Z
+synced_at: 2026-12-19T22:23:18Z
 template: issues-main.html
 ---
 

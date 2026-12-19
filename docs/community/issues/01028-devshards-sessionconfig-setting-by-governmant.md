@@ -2,7 +2,7 @@
 title: "#1028 — `devshards` `SessionConfig` setting by governmant"
 source: https://github.com/gonka-ai/gonka/issues/1028
 issue_number: 1028
-synced_at: 2026-12-19T18:37:19Z
+synced_at: 2026-12-19T22:21:17Z
 template: issues-main.html
 ---
 
