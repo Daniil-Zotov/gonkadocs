@@ -62,7 +62,7 @@ Phase 1 report: <https://github.com/gonka-ai/gonka/discussions/2462>
     <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (286,350)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 286,350 votes</span>
-    <span class="prop-tally-veto-text">✗ Turnout <strong>16.7%</strong> (286,350 / 1,712,434) · Quorum <strong>25%</strong> (428,108)</span>
+    <span class="prop-tally-veto-text">✗ Turnout <strong>16.7%</strong> (286,350 / 1,710,636) · Quorum <strong>25%</strong> (427,659)</span>
   </div>
 </div>
 
