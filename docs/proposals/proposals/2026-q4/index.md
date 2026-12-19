@@ -68,7 +68,7 @@ hide:
   </div>
   <div class="prop-card-desc">We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…</div>
   <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (241,059)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">$45,000 · Community Sale</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>24.2%</strong> (241,059 / 995,238) · Quorum <strong>25%</strong> (248,809)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>24.4%</strong> (241,059 / 988,750) · Quorum <strong>25%</strong> (247,187)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-19T13:19:55.987261539Z">
@@ -83,7 +83,7 @@ hide:
   </div>
   <div class="prop-card-desc">Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…</div>
   <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>55.5%</strong> (300,635)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>44.5%</strong> (241,059)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">87,923 GNK · Gov Module</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>54.4%</strong> (541,694 / 995,238) · Quorum <strong>25%</strong> (248,809)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>54.8%</strong> (541,694 / 988,750) · Quorum <strong>25%</strong> (247,187)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-passed">

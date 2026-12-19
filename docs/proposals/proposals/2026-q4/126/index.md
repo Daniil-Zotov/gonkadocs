@@ -53,7 +53,7 @@ Phase 1 report: <https://github.com/gonka-ai/gonka/discussions/2462>
   <div class="prop-tally-bar">
     <div class="prop-tally-yes" style="width:0.0%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
-    <div class="prop-tally-veto" style="width:24.2%"></div>
+    <div class="prop-tally-veto" style="width:24.4%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
@@ -62,7 +62,7 @@ Phase 1 report: <https://github.com/gonka-ai/gonka/discussions/2462>
     <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (241,059)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 241,059 votes</span>
-    <span class="prop-tally-veto-text">✗ Turnout <strong>24.2%</strong> (241,059 / 995,238) · Quorum <strong>25%</strong> (248,809)</span>
+    <span class="prop-tally-veto-text">✗ Turnout <strong>24.4%</strong> (241,059 / 988,750) · Quorum <strong>25%</strong> (247,187)</span>
   </div>
 </div>
 

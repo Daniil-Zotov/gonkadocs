@@ -61,9 +61,9 @@ Full calculation, evidence and all 13 amounts: <https://pastebin.com/ZjT58fg0>
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:30.2%"></div>
+    <div class="prop-tally-yes" style="width:30.4%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
-    <div class="prop-tally-veto" style="width:24.2%"></div>
+    <div class="prop-tally-veto" style="width:24.4%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
@@ -72,7 +72,7 @@ Full calculation, evidence and all 13 amounts: <https://pastebin.com/ZjT58fg0>
     <span class="prop-tally-veto-text">Veto <strong>44.5%</strong> (241,059)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 541,694 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>54.4%</strong> (541,694 / 995,238) · Quorum <strong>25%</strong> (248,809)</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>54.8%</strong> (541,694 / 988,750) · Quorum <strong>25%</strong> (247,187)</span>
   </div>
 </div>
 
