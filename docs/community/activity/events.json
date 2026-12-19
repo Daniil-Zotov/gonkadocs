@@ -17,7 +17,7 @@
       "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/125/"
     },
-    "ai_description": null
+    "ai_description": "The community calendar now includes a rejected proposal for epoch 481 restitution, which sought compensation for rewards lost to the HTTP flood that disrupted the confirmation-PoC event on December 7th. Rejection means this request for reimbursement did not pass, so no funding will be allocated for those losses. This outcome clarifies the network’s stance on handling infrastructure-related disruptions."
   },
   {
     "id": "evt_20261219142458_f54579b3",
