@@ -1,5 +1,29 @@
 [
   {
+    "id": "evt_20261219013208_e12d8fda",
+    "timestamp": "2026-12-19T01:32:08.299553+00:00",
+    "section": "calendar",
+    "action": "daily_reminder",
+    "item": {
+      "title": "Today: 1 events — Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
+      "url": "/community/calendar/",
+      "file": null
+    },
+    "details": {
+      "today": [
+        {
+          "title": "Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
+          "date": "2026-12-19",
+          "time": "13:19 UTC",
+          "event_type": "proposal_vote_end",
+          "url": "/proposals/proposals/2026-q4/125/"
+        }
+      ],
+      "count": 1
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261218225716_08df9880",
     "timestamp": "2026-12-18T22:57:16.371171+00:00",
     "section": "issues",
@@ -8316,21 +8340,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Epoch 158 reward underpayment after v0.2.9: preserved inference-slot weight was reset\n    <span class=\"issues-number\">#764</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/huxuxuya\">@huxuxuya</a> opened 2026-02-14 16:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class"
     },
     "ai_description": "Issue #764 has been closed after documenting a reward underpayment bug in Epoch 158 caused by v0.2.9 resetting preserved inference-slot weights. This matters for node operators because it directly impacted payout accuracy, and the fix ensures fair compensation going forward. Thanks to @huxuxuya for flagging it and keeping the network accountable."
-  },
-  {
-    "id": "evt_20261022192049_af110217",
-    "timestamp": "2026-10-22T19:20:49.446642+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#772 — Slashed coins should not be burned",
-      "url": "/community/issues/00772-slashed-coins-should-not-be-burned/",
-      "file": "00772-slashed-coins-should-not-be-burned.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Slashed coins should not be burned\n    <span class=\"issues-number\">#772</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-18 01:36 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
-    },
-    "ai_description": "A new issue has been opened and closed proposing that slashed coins should not be burned, arguing they should instead be redistributed or kept in the system. This matters because it touches on tokenomics and how penalties for misbehavior affect the network's supply. The discussion is now open for community input on the best way to handle slashed funds."
   }
 ]
