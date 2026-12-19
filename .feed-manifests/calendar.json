@@ -1,6 +1,6 @@
 {
   "section": "calendar",
-  "snapshot_time": "2026-12-19T08:24:58.007956+00:00",
+  "snapshot_time": "2026-12-19T14:29:25.065694+00:00",
   "files": {
     "1b608f38bcf9c2f73348e483c535a7b3f0d6bda283a50d79dbdc278ec8e7bdbe": {
       "title": "AMA: Работа маркетинг-комитета",
@@ -2819,14 +2819,14 @@
       "content_preview": "Upgrade Proposal: v0.2.17\n\nThe v0.2.17 upgrade introduces decode-based Proof of Compute (PoC), which measures how fast hosts generate tokens. The first Confirmation PoC of each epoch runs a trial with…",
       "checksum": "6c0d36ed8a691f79c27c6451f332b9aa92b25b6b241de4041abb3fe3dcad9b1e"
     },
-    "c4550e8b420b82bb7b2b09878f1811f5fa8d88bd6025e2d10ab523a08bd64b57": {
-      "title": "Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
+    "e149ed59fa85ffe020a084d5d0a649dba8c744835baed0dce8e75d89702c920a": {
+      "title": "Rejected: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
       "date": "2026-12-19",
       "time": "13:19 UTC",
-      "event_type": "proposal_vote_end",
+      "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/125/",
       "content_preview": "Epoch 481 restitution\n\nWHAT HAPPENED\nOn 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…",
-      "checksum": "ddb9f334170cf611aa7a32a999441f2bb7244576d734d615b606cb9e3fa637f1"
+      "checksum": "df8db71f0cafcc93676477af4e5a050e58947eb4394e378ae8d48e9ecd135628"
     },
     "395f8d95cfe38073f42514dd42b0920c3a0acc6467d1d0b8e0cd0262680ba2af": {
       "title": "Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network",

@@ -1,5 +1,25 @@
 [
   {
+    "id": "evt_20261219142925_ab7da14a",
+    "timestamp": "2026-12-19T14:29:25.027256+00:00",
+    "section": "calendar",
+    "action": "new",
+    "item": {
+      "title": "Rejected: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
+      "url": "/proposals/proposals/2026-q4/125/",
+      "file": "e149ed59fa85ffe020a084d5d0a649dba8c744835baed0dce8e75d89702c920a"
+    },
+    "details": {
+      "status": null,
+      "content": "Epoch 481 restitution\n\nWHAT HAPPENED\nOn 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…",
+      "date": "2026-12-19",
+      "time": "13:19 UTC",
+      "event_type": "proposal_report",
+      "url": "/proposals/proposals/2026-q4/125/"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261219142458_f54579b3",
     "timestamp": "2026-12-19T14:24:58.013254+00:00",
     "section": "issues",
@@ -8324,21 +8344,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Medium [Priority 4]\n    <span class=\"issues-number\">#756</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:32 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
     },
     "ai_description": "New issue #756 has been added, reporting a medium-severity finding from Certik's preliminary audit of the Ethereum Bridge. The issue is now closed, meaning the team has already addressed or triaged the concern, which is a positive step for network security. Keep an eye on the full report for details on how this impacts bridge operations."
-  },
-  {
-    "id": "evt_20261022192049_c2d4540d",
-    "timestamp": "2026-10-22T19:20:49.446603+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#757 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Minor [Priority 5]",
-      "url": "/community/issues/00757-p1-certik-ethereum-bridge-preliminary-report-v1-severity-min/",
-      "file": "00757-p1-certik-ethereum-bridge-preliminary-report-v1-severity-min.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Minor [Priority 5]\n    <span class=\"issues-number\">#757</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:39 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
-    },
-    "ai_description": "A new issue has been logged from the Certik preliminary report on the Ethereum Bridge, flagged as minor severity with priority 5. The issue is now closed with no comments, meaning it was triaged and resolved without further discussion. This keeps our audit findings transparent and ensures all reported items are tracked through completion. Great work by the team on addressing this promptly."
   }
 ]
