@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261219194501_8e367bd4",
+    "timestamp": "2026-12-19T19:45:01.985806+00:00",
+    "section": "discussions",
+    "action": "new",
+    "item": {
+      "title": "#2515 — Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report",
+      "url": "/community/discussion/governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo/",
+      "file": "governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md"
+    },
+    "details": {
+      "status": null,
+      "content": "> 🔄 **Auto-sync:** from [Discussion #2515](https://github.com/gonka-ai/gonka/discussions/2515) every hour. \n\n# Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report\n\n**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · \n\n---\n\n## 📝 Описание\n\n<img width=\"1920\" height=\"1080\" alt=\"fpsp\" src=\"https://github.com/user-attachments/assets/ba4ce708-5564-407f-99c9-5ca531fa1be2\" />\n\nHey! Gonka Labs here.\n\nOn June 12 the community passed [Proposal #74](https://gonka.gg/network/proposals/74). Six months of infra, ops, and products, through December 13. We posted a report each month. This one concludes the proposal window.\n\n**Past Reports:** [July 18](https://github.com/gonka-ai/gonka/discu"
+    },
+    "ai_description": "Gonka Labs has posted the final report for Proposal #74, wrapping up a six-month infrastructure and product cycle that the community approved back in June. This sixth monthly report closes out the proposal window, so it's the last chance to review what was delivered before the full summary is considered. Head over to the discussion to see how the project landed."
+  },
+  {
     "id": "evt_20261219142925_ab7da14a",
     "timestamp": "2026-12-19T14:29:25.027256+00:00",
     "section": "calendar",
@@ -8328,21 +8344,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Major [Priority 3]\n    <span class=\"issues-number\">#755</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:29 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
     },
     "ai_description": "New issue #755 has been opened by @tcharchian, flagging a major severity finding from Certik's preliminary audit of the Ethereum Bridge, marked as Priority 3. The issue is already closed, which suggests the team has acknowledged or resolved the concern. This is a reminder that external audits are surfacing actionable items, so keep an eye on the bridge's security posture."
-  },
-  {
-    "id": "evt_20261022192049_a4ad4f57",
-    "timestamp": "2026-10-22T19:20:49.446588+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#756 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Medium [Priority 4]",
-      "url": "/community/issues/00756-p1-certik-ethereum-bridge-preliminary-report-v1-severity-med/",
-      "file": "00756-p1-certik-ethereum-bridge-preliminary-report-v1-severity-med.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Medium [Priority 4]\n    <span class=\"issues-number\">#756</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:32 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
-    },
-    "ai_description": "New issue #756 has been added, reporting a medium-severity finding from Certik's preliminary audit of the Ethereum Bridge. The issue is now closed, meaning the team has already addressed or triaged the concern, which is a positive step for network security. Keep an eye on the full report for details on how this impacts bridge operations."
   }
 ]

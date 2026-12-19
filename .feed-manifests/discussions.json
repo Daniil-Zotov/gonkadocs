@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-19T15:50:24.458612+00:00",
+  "snapshot_time": "2026-12-19T19:45:05.058225+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -259,6 +259,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2462](https://github.com/gonka-ai/gonka/discussions/2462) every hour. \n\n# Proposal #49: Gonka Media Dominance in TechL/AI with 5 AI Influencers\n\n**Автор:** [@ICGAgency](https://github.com/ICGAgency) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-16 12:41 UTC · \n\n---\n\n## 📝 Описание\n\n# ICG × Gonka: report on proposal #⁠49\n\nA report on the work done under proposal #⁠49, \"Gonka Media Dominance in Tech/AI with 5 AI Influencers\". We compare against the offer text in Notion that the proposal links to. Data as of 11.12.2026; publications counted as of 13.12.2026 (dates are DD.MM.YYYY).\n\nIn short. Content volume exceeded the plan 1.8 times (181%), and followers have passed the lower end of the forecast. We have published 180 ",
       "checksum": "f6a1f3c0fbeb9f555b888ce06c49841d7f7aea871ec4f62bf9d780e2beff20cb"
+    },
+    "governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md": {
+      "title": "#2515 — Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2515](https://github.com/gonka-ai/gonka/discussions/2515) every hour. \n\n# Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report\n\n**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · \n\n---\n\n## 📝 Описание\n\n<img width=\"1920\" height=\"1080\" alt=\"fpsp\" src=\"https://github.com/user-attachments/assets/ba4ce708-5564-407f-99c9-5ca531fa1be2\" />\n\nHey! Gonka Labs here.\n\nOn June 12 the community passed [Proposal #74](https://gonka.gg/network/proposals/74). Six months of infra, ops, and products, through December 13. We posted a report each month. This one concludes the proposal window.\n\n**Past Reports:** [July 18](https://github.com/gonka-ai/gonka/discu",
+      "checksum": "a4e06224d4f1ea9b592de7b01a6b9ef0798026bdbb35eafb1c3e41d400117f03"
     },
     "protocol-improvements/0795-welcome-to-proposals.md": {
       "title": "#795 — Welcome to Proposals 👋",
