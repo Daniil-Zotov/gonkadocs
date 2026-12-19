@@ -2,7 +2,7 @@
 title: "#1801 — Gateway allowlist request: icezoneproject"
 source: https://github.com/gonka-ai/gonka/issues/1801
 issue_number: 1801
-synced_at: 2026-12-19T14:21:53Z
+synced_at: 2026-12-19T18:36:39Z
 template: issues-main.html
 ---
 

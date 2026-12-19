@@ -2,7 +2,7 @@
 title: "#1352 — Bridge: auto-refund does not run when BLS signing expires (EXPIRED)"
 source: https://github.com/gonka-ai/gonka/issues/1352
 issue_number: 1352
-synced_at: 2026-12-19T14:20:21Z
+synced_at: 2026-12-19T18:35:01Z
 template: issues-main.html
 ---
 
