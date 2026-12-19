@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-19T19:45:05.058225+00:00",
+  "snapshot_time": "2026-12-19T22:57:19.090389+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -264,7 +264,7 @@
       "title": "#2515 — Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report",
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2515](https://github.com/gonka-ai/gonka/discussions/2515) every hour. \n\n# Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report\n\n**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · \n\n---\n\n## 📝 Описание\n\n<img width=\"1920\" height=\"1080\" alt=\"fpsp\" src=\"https://github.com/user-attachments/assets/ba4ce708-5564-407f-99c9-5ca531fa1be2\" />\n\nHey! Gonka Labs here.\n\nOn June 12 the community passed [Proposal #74](https://gonka.gg/network/proposals/74). Six months of infra, ops, and products, through December 13. We posted a report each month. This one concludes the proposal window.\n\n**Past Reports:** [July 18](https://github.com/gonka-ai/gonka/discu",
-      "checksum": "a4e06224d4f1ea9b592de7b01a6b9ef0798026bdbb35eafb1c3e41d400117f03"
+      "checksum": "6bdb86e0e871790902212e2a158e6c40e813ba487cfdb861f6f9581afcae2782"
     },
     "protocol-improvements/0795-welcome-to-proposals.md": {
       "title": "#795 — Welcome to Proposals 👋",

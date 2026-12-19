@@ -3,14 +3,14 @@ title: "#2515 — Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal
 source: https://github.com/gonka-ai/gonka/discussions/2515
 discussion_number: 2515
 category: governance-proposal-reports
-synced_at: 2026-12-19T19:44:25Z
+synced_at: 2026-12-19T22:56:29Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2515](https://github.com/gonka-ai/gonka/discussions/2515) every hour. 
 
 # Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report
 
-**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · **Обновлено:** 2026-12-19 19:40 UTC
+**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · **Обновлено:** 2026-12-19 19:51 UTC
 
 ---
 
@@ -125,16 +125,16 @@ proxy.gonka.gg, 12 June–19 December 2026 (UTC).
 
 **Tokens and requests:**
 
-| Period    |         Billed tokens | Finished requests |
-| --------- | --------------------: | ----------------: |
-| June      |        35,243,228,534 |         5,432,901 |
-| July      |        75,126,289,503 |         9,792,865 |
-| August    |       194,653,623,895 |        21,655,543 |
-| September |       530,877,782,306 |        37,062,700 |
-| October   |     1,851,106,263,480 |        70,324,904 |
-| November  |     1,448,489,634,576 |        63,346,805 |
-| December  |       628,513,710,698 |        37,083,707 |
-| **Total** | **4,764,010,532,992** |   **244,699,425** |
+| Month     |        Requests | Tokens in |  Tokens out |
+| --------- | --------------: | --------: | ----------: |
+| Jun 12–30 |       8,874,311 |    18.74B |       4.73B |
+| July      |      32,123,681 |    69.21B |      17.69B |
+| August    |      32,201,527 |   128.40B |      10.95B |
+| September |      76,946,680 |   328.39B |      15.84B |
+| October   |      95,396,799 |   744.68B |      26.55B |
+| November  |     122,689,286 |   881.32B |      39.14B |
+| Dec 1–19  |      86,911,432 |   633.85B |      41.43B |
+| **Total** | **455,143,716** | **2.80T** | **156.34B** |
 
 
 
