@@ -1670,13 +1670,13 @@
   {
     "date": "2026-12-19",
     "category": "governance",
-    "type": "proposal_vote_end",
-    "title": "Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
+    "type": "proposal_report",
+    "title": "Rejected: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC",
     "url": "/proposals/proposals/2026-q4/125/",
     "time": "13:19 UTC",
     "description": "Epoch 481 restitution\n\nWHAT HAPPENED\nOn 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…",
     "tags": [
-      "voting"
+      "rejected"
     ]
   },
   {

@@ -36,7 +36,7 @@ hide:
 <div class="qs-stats">
 <div class="qs-stat total"><span class="qs-num">17</span><span class="qs-desc">Total Proposals</span></div>
 <div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (65%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">4</span><span class="qs-desc">Rejected (24%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">5</span><span class="qs-desc">Rejected (29%)</span></div>
 
 </div>
 
@@ -71,18 +71,17 @@ hide:
   <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>16.7%</strong> (286,350 / 1,712,434) · Quorum <strong>25%</strong> (428,108)</span></div>
 </div>
 
-<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-19T13:19:55.987261539Z">
+<div class="prop-card" data-status="prop-rejected">
   <div class="prop-card-header">
     <a href="125/" class="prop-card-title">#125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC</a>
-    <span class="prop-vote-countdown" data-deadline="2026-12-19T13:19:55.987261539Z"></span>
-    <span class="prop-badge prop-voting">Voting</span>
+    <span class="prop-badge prop-rejected">Rejected</span>
   </div>
   <div class="prop-card-meta">
     <span>Submitted 2026-12-17</span>
     <span>Voting ends 2026-12-19</span>
   </div>
   <div class="prop-card-desc">Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…</div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>31.1%</strong> (129,018)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>68.9%</strong> (286,350)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">87,923 GNK · Gov Module</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>31.1%</strong> (129,018)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>68.9%</strong> (286,350)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-rejected">87,923 GNK · Gov Module</span></div>
   <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>24.3%</strong> (415,368 / 1,712,434) · Quorum <strong>25%</strong> (428,108)</span></div>
 </div>
 

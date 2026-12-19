@@ -11,7 +11,7 @@ template: proposals-proposals-main.html
 
 <div class="prop-detail-header" markdown="1">
 
-<div class="prop-badge-row"><span class="prop-badge prop-voting">Voting</span><span class="prop-vote-countdown prop-vote-countdown-detail" data-deadline="2026-12-19T13:19:55.987261539Z"></span></div>
+<span class="prop-badge prop-rejected">Rejected</span>
 
 **Proposal ID:** `125`
 
@@ -25,7 +25,9 @@ template: proposals-proposals-main.html
 
 **Metadata:** [https://pastebin.com/ZjT58fg0](https://pastebin.com/ZjT58fg0)
 
-<div class="prop-funding-line prop-funding-line-voting">87,923 GNK · Gov Module</div>
+**Failed reason:** proposal did not get enough votes to pass
+
+<div class="prop-funding-line prop-funding-line-rejected">87,923 GNK · Gov Module</div>
 
 
 [View on gonka.gg](https://gonka.gg/network/proposals/125){:target="_blank"}
