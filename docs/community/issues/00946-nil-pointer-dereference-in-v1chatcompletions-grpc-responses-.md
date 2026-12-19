@@ -2,7 +2,7 @@
 title: "#946 — Nil pointer dereference in /v1/chat/completions — gRPC responses not nil-checked"
 source: https://github.com/gonka-ai/gonka/issues/946
 issue_number: 946
-synced_at: 2026-12-19T08:08:46Z
+synced_at: 2026-12-19T14:23:22Z
 template: issues-main.html
 ---
 

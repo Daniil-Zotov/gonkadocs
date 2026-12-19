@@ -2,7 +2,7 @@
 title: "#2244 — [Discussion] Tx fees: enable the remaining groups?"
 source: https://github.com/gonka-ai/gonka/issues/2244
 issue_number: 2244
-synced_at: 2026-12-19T08:06:10Z
+synced_at: 2026-12-19T14:20:43Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#340 — [P0] Security: Training"
 source: https://github.com/gonka-ai/gonka/issues/340
 issue_number: 340
-synced_at: 2026-12-19T08:10:22Z
+synced_at: 2026-12-19T14:24:53Z
 template: issues-main.html
 ---
 

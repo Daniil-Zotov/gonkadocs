@@ -23084,7 +23084,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-19 07:22 UTC
+2026-12-19 13:47 UTC
 
 ---
 
@@ -23150,7 +23150,7 @@ curl -s "https://node3.gonka.ai/chain-api/cosmwasm/wasm/v1/contract/gonka15ggwj9
 
 **Address:** [`gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33`](https://gonka.gg/address/gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33)
 
-Current balance: 9,530,749 GNK
+Current balance: 9,551,884 GNK
 
 The Gov Module authority is the only address permitted to execute `MsgCommunityPoolSpend` transfers from the Community Pool. When a governance proposal passes, this address signs and sends the requested funds to the specified recipient.
 
@@ -23522,7 +23522,7 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 
 125Total Proposals
 83Passed (66%)
-39Rejected (31%)
+40Rejected (32%)
 1Failed (1%)
 
 Funding / Grants54
@@ -23549,21 +23549,20 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-20
   
   We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…
-  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (241,059) · Abstain 0.0% (0)$45,000 · Community Sale
-  ✗ Turnout 24.4% (241,059 / 988,750) · Quorum 25% (247,187)
+  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (286,350) · Abstain 0.0% (0)$45,000 · Community Sale
+  ✗ Turnout 16.7% (286,350 / 1,712,434) · Quorum 25% (428,108)
 
   
     #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
-    
-    Voting
+    Rejected
   
   
     Submitted 2026-12-17
     Voting ends 2026-12-19
   
   Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
-  Yes 55.5% (300,635) · No 0.0% (0) · Veto 44.5% (241,059) · Abstain 0.0% (0)87,923 GNK · Gov Module
-  ✓ Turnout 54.8% (541,694 / 988,750) · Quorum 25% (247,187)
+  Yes 31.1% (129,018) · No 0.0% (0) · Veto 68.9% (286,350) · Abstain 0.0% (0)87,923 GNK · Gov Module
+  ✗ Turnout 24.3% (415,368 / 1,712,434) · Quorum 25% (428,108)
 
   
     #124 – Upgrade Proposal: v0.2.17
@@ -24998,7 +24997,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-125 proposals across 6 quarters. Last updated: 2026-12-19 10:22 UTC
+125 proposals across 6 quarters. Last updated: 2026-12-19 14:02 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74582,7 +74581,7 @@ Contract Details
 
 17Total Proposals
 11Passed (65%)
-4Rejected (24%)
+5Rejected (29%)
 
 Funding / Grants10
 Other3
@@ -74605,21 +74604,20 @@ Governance Parameters1
     Voting ends 2026-12-20
   
   We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…
-  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (241,059) · Abstain 0.0% (0)$45,000 · Community Sale
-  ✗ Turnout 24.4% (241,059 / 988,750) · Quorum 25% (247,187)
+  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (286,350) · Abstain 0.0% (0)$45,000 · Community Sale
+  ✗ Turnout 16.7% (286,350 / 1,712,434) · Quorum 25% (428,108)
 
   
     #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
-    
-    Voting
+    Rejected
   
   
     Submitted 2026-12-17
     Voting ends 2026-12-19
   
   Epoch 481 restitution  WHAT HAPPENED On 2026-12-07 at 13:25 UTC an HTTP flood on /v1/poc/proofs hit public API ports in the same minute confirmation-PoC event 3 started (trigger block 7426087). Five m…
-  Yes 55.5% (300,635) · No 0.0% (0) · Veto 44.5% (241,059) · Abstain 0.0% (0)87,923 GNK · Gov Module
-  ✓ Turnout 54.8% (541,694 / 988,750) · Quorum 25% (247,187)
+  Yes 31.1% (129,018) · No 0.0% (0) · Veto 68.9% (286,350) · Abstain 0.0% (0)87,923 GNK · Gov Module
+  ✗ Turnout 24.3% (415,368 / 1,712,434) · Quorum 25% (428,108)
 
   
     #124 – Upgrade Proposal: v0.2.17
@@ -77686,7 +77684,7 @@ Contract Details
 
 # #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
 
-Voting
+Rejected
 
 **Proposal ID:** `125`
 
@@ -77699,6 +77697,8 @@ Voting
 **Proposer:** [`gonka1n5s55fj0stwuku5a0ar5zcfzs6u5zpyeevtpyz`](https://gonka.gg/address/gonka1n5s55fj0stwuku5a0ar5zcfzs6u5zpyeevtpyz){:target="_blank"}
 
 **Metadata:** [https://pastebin.com/ZjT58fg0](https://pastebin.com/ZjT58fg0)
+
+**Failed reason:** proposal did not get enough votes to pass
 
 87,923 GNK · Gov Module
 
@@ -77737,12 +77737,12 @@ Full calculation, evidence and all 13 amounts:
     
   
   
-    Yes 55.5% (300,635)
+    Yes 31.1% (129,018)
     No 0.0% (0)
-    Veto 44.5% (241,059)
+    Veto 68.9% (286,350)
     Abstain 0.0% (0)
-    Total 541,694 votes
-    ✓ Turnout 54.8% (541,694 / 988,750) · Quorum 25% (247,187)
+    Total 415,368 votes
+    ✗ Turnout 24.3% (415,368 / 1,712,434) · Quorum 25% (428,108)
   
 
 Voters
@@ -77944,10 +77944,10 @@ Phase 1 report:
   
     Yes 0.0% (0)
     No 0.0% (0)
-    Veto 100.0% (241,059)
+    Veto 100.0% (286,350)
     Abstain 0.0% (0)
-    Total 241,059 votes
-    ✗ Turnout 24.4% (241,059 / 988,750) · Quorum 25% (247,187)
+    Total 286,350 votes
+    ✗ Turnout 16.7% (286,350 / 1,712,434) · Quorum 25% (428,108)
   
 
 Voters

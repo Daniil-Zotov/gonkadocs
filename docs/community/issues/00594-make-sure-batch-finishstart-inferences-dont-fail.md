@@ -2,7 +2,7 @@
 title: "#594 — Make sure batch finish/start inferences don't fail"
 source: https://github.com/gonka-ai/gonka/issues/594
 issue_number: 594
-synced_at: 2026-12-19T08:09:54Z
+synced_at: 2026-12-19T14:24:28Z
 template: issues-main.html
 ---
 

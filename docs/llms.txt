@@ -20,7 +20,7 @@ Key facts: Gonka uses Proof of Compute (PoC) consensus where ~100% of compute go
 ## Community Calendar
 
 - [All Calendar Events](/community/calendar/events/): Every event (AMAs, committee calls, proposal milestones, network updates) — machine-readable page, also indexed by search
-- 2026-12-19 13:19 UTC — Voting ends: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC: https://gonkadocs.com/proposals/proposals/2026-q4/125/
+- 2026-12-19 13:19 UTC — Rejected: #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC: https://gonkadocs.com/proposals/proposals/2026-q4/125/
 - 2026-12-20 15:52 UTC — Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network: https://gonkadocs.com/proposals/proposals/2026-q4/126/
 
 ## Protocol Documentation
