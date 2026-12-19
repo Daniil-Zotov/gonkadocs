@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261219022338_cd175e1e",
+    "timestamp": "2026-12-19T02:23:38.733190+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2510 — [BUG] dapi /v1/versions caches the ML node poc_validation_inference flag for 5 minutes",
+      "url": "/community/issues/02510-bug-dapi-v1versions-caches-the-ml-node-poc-validation-infere/",
+      "file": "02510-bug-dapi-v1versions-caches-the-ml-node-poc-validation-infere.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi /v1/versions caches the ML node poc_validation_inference flag for 5 minutes\n    <span class=\"issues-number\">#2510</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-18 23:42 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margi"
+    },
+    "ai_description": "New issue #2510 has been opened by @kaileido, flagging that the dapi /v1/versions endpoint caches the ML node's poc_validation_inference flag for five minutes. This delay could cause the network to act on stale validation settings, so it's worth tracking for anyone relying on real-time inference status."
+  },
+  {
     "id": "evt_20261219013208_e12d8fda",
     "timestamp": "2026-12-19T01:32:08.299553+00:00",
     "section": "calendar",
@@ -21,7 +37,7 @@
       ],
       "count": 1
     },
-    "ai_description": "Voting closes today on proposal #125 to restore rewards lost to the HTTP flood during the confirmation proof-of-concept. If passed, the community will recover funds for that disruption, helping to keep the network fair and resilient. Make sure your vote is in before the deadline."
+    "ai_description": "Voting closes today on proposal #125, which seeks to restitute rewards lost to the HTTP flood during the confirmation proof-of-concept for Epoch 481. Head over to cast your vote before the deadline to help decide how the network addresses this disruption."
   },
   {
     "id": "evt_20261218225716_08df9880",
@@ -8324,21 +8340,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Informational [Priority 6]\n    <span class=\"issues-number\">#758</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:41 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n"
     },
     "ai_description": "A new issue has been filed by @tcharchian regarding the Certik preliminary report on the Ethereum Bridge. The finding is marked as Informational severity with Priority 6, and the issue has already been closed. This documents a low-risk observation from the audit, keeping the community informed without requiring immediate action.New issue #758 has been opened by @tcharchian, documenting the preliminary Certik audit report on the Ethereum Bridge. The finding is rated as Informational severity with Priority 6, and the issue has already been closed, meaning no immediate action is required. This keeps the community informed about audit results while confirming the low-risk nature of the observation."
-  },
-  {
-    "id": "evt_20261022192049_7391f7e5",
-    "timestamp": "2026-10-22T19:20:49.446629+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#764 — Epoch 158 reward underpayment after v0.2.9: preserved inference-slot weight was reset",
-      "url": "/community/issues/00764-epoch-158-reward-underpayment-after-v029-preserved-inference/",
-      "file": "00764-epoch-158-reward-underpayment-after-v029-preserved-inference.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Epoch 158 reward underpayment after v0.2.9: preserved inference-slot weight was reset\n    <span class=\"issues-number\">#764</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/huxuxuya\">@huxuxuya</a> opened 2026-02-14 16:52 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class"
-    },
-    "ai_description": "Issue #764 has been closed after documenting a reward underpayment bug in Epoch 158 caused by v0.2.9 resetting preserved inference-slot weights. This matters for node operators because it directly impacted payout accuracy, and the fix ensures fair compensation going forward. Thanks to @huxuxuya for flagging it and keeping the network accountable."
   }
 ]
