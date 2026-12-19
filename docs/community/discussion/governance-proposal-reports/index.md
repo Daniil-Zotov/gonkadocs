@@ -4,7 +4,7 @@ title: ":bookmark_tabs: Governance Proposal Reports"
 
 # :bookmark_tabs: Governance Proposal Reports
 
-Дискуссии в категории **:bookmark_tabs: Governance Proposal Reports**. Всего: **19**. Обновлено: `2026-12-19 04:57 UTC`.
+Дискуссии в категории **:bookmark_tabs: Governance Proposal Reports**. Всего: **19**. Обновлено: `2026-12-19 10:39 UTC`.
 
 [← ко всем категориям](../index.md)
 
