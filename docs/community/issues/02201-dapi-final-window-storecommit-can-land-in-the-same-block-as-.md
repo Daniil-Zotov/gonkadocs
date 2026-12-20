@@ -2,7 +2,7 @@
 title: "#2201 — dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)"
 source: https://github.com/gonka-ai/gonka/issues/2201
 issue_number: 2201
-synced_at: 2026-12-20T18:36:12Z
+synced_at: 2026-12-20T22:33:17Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 2026-11-02 17:18 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-16 23:48 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-20 20:30 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -58,7 +58,7 @@ In the final window, still skip a model that has a pending commit in the mempool
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -76,6 +76,15 @@ In the final window, still skip a model that has a pending commit in the mempool
   </div>
   <div class="issues-comment-body issues-content">
     <p>Fixed in #2428 (merged into upgrade-v0.2.18-sdk). Final-window and boundary StoreCommits now expire instead of landing in the same block, so the second one is no longer rejected.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/a-kuprin">@a-kuprin</a></span>
+    <span class="issues-meta-item">commented 2026-12-20 20:30 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Now it is here: https://github.com/gonka-ai/gonka/pull/2476</p>
   </div>
 </div>
 

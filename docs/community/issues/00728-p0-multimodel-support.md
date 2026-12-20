@@ -2,7 +2,7 @@
 title: "#728 — [P0] Multimodel support"
 source: https://github.com/gonka-ai/gonka/issues/728
 issue_number: 728
-synced_at: 2026-12-20T18:38:59Z
+synced_at: 2026-12-20T22:36:21Z
 template: issues-main.html
 ---
 
