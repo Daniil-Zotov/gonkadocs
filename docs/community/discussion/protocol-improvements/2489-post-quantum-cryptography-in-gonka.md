@@ -3,7 +3,7 @@ title: "#2489 — Post-Quantum Cryptography in Gonka"
 source: https://github.com/gonka-ai/gonka/discussions/2489
 discussion_number: 2489
 category: protocol-improvements
-synced_at: 2026-12-20T01:49:00Z
+synced_at: 2026-12-20T07:55:38Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2489](https://github.com/gonka-ai/gonka/discussions/2489) every hour. 
