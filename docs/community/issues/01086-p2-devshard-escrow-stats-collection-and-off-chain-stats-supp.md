@@ -2,7 +2,7 @@
 title: "#1086 — [P2] Devshard escrow stats collection and off chain stats support"
 source: https://github.com/gonka-ai/gonka/issues/1086
 issue_number: 1086
-synced_at: 2026-12-20T01:08:34Z
+synced_at: 2026-12-20T06:37:12Z
 template: issues-main.html
 ---
 

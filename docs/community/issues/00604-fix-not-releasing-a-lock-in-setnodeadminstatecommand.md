@@ -2,7 +2,7 @@
 title: "#604 — Fix not releasing a lock in SetNodeAdminStateCommand"
 source: https://github.com/gonka-ai/gonka/issues/604
 issue_number: 604
-synced_at: 2026-12-20T01:12:22Z
+synced_at: 2026-12-20T06:40:31Z
 template: issues-main.html
 ---
 

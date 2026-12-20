@@ -1,5 +1,117 @@
 [
   {
+    "id": "evt_20261220064118_413bde42",
+    "timestamp": "2026-12-20T06:41:18.706077+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2517 — [BUG] Devshard docs misstate when validation credits reset and when they are spent",
+      "url": "/community/issues/02517-bug-devshard-docs-misstate-when-validation-credits-reset-and/",
+      "file": "02517-bug-devshard-docs-misstate-when-validation-credits-reset-and.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Devshard docs misstate when validation credits reset and when they are spent\n    <span class=\"issues-number\">#2517</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-20 01:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"mar"
+    },
+    "ai_description": "New issue #2517 has been opened by @vitaly-andr flagging that the Devshard documentation inaccurately describes when validation credits reset and when they are actually spent. This is an important documentation bug for anyone relying on credit timing, so please review the docs and confirm the correct behavior."
+  },
+  {
+    "id": "evt_20261220064118_0a146153",
+    "timestamp": "2026-12-20T06:41:18.706107+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2518 — [BUG] A devshard validator can vote against an answer when its own node returns HTTP 404",
+      "url": "/community/issues/02518-bug-a-devshard-validator-can-vote-against-an-answer-when-its/",
+      "file": "02518-bug-a-devshard-validator-can-vote-against-an-answer-when-its.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] A devshard validator can vote against an answer when its own node returns HTTP 404\n    <span class=\"issues-number\">#2518</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-20 01:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
+    },
+    "ai_description": "A new bug report (#2518) from @vitaly-andr highlights a flaw where a devshard validator can vote against an answer if its own node returns an HTTP 404 error. This could skew consensus and undermine trust in validation results. Worth a look for anyone running validators."
+  },
+  {
+    "id": "evt_20261220064118_47aac4f2",
+    "timestamp": "2026-12-20T06:41:18.706121+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2519 — [BUG] Three devshard test targets skip tests because their filters use old names",
+      "url": "/community/issues/02519-bug-three-devshard-test-targets-skip-tests-because-their-fil/",
+      "file": "02519-bug-three-devshard-test-targets-skip-tests-because-their-fil.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Three devshard test targets skip tests because their filters use old names\n    <span class=\"issues-number\">#2519</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-20 01:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margi"
+    },
+    "ai_description": "A new bug report (#2519) has been opened by @vitaly-andr, flagging that three devshard test targets are silently skipping tests because their filters still reference outdated names. This is important for the community because those tests may not be running at all, potentially hiding regressions. Head over to the issue to help confirm the fix and get those tests back on track."
+  },
+  {
+    "id": "evt_20261220064118_eb71e260",
+    "timestamp": "2026-12-20T06:41:18.706136+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2520 — [BUG] A participant without a seed can stay active but miss the new epoch group",
+      "url": "/community/issues/02520-bug-a-participant-without-a-seed-can-stay-active-but-miss-th/",
+      "file": "02520-bug-a-participant-without-a-seed-can-stay-active-but-miss-th.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] A participant without a seed can stay active but miss the new epoch group\n    <span class=\"issues-number\">#2520</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-20 01:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin"
+    },
+    "ai_description": "A new bug report (#2520) has been opened by @vitaly-andr highlighting an edge case where a participant without a seed can remain marked as active but fail to join the new epoch group. This is important for the network's reliability, as it could lead to inconsistencies in group formation and validator participation. We encourage the community to review the issue and share insights on a fix."
+  },
+  {
+    "id": "evt_20261220064118_d829ec0a",
+    "timestamp": "2026-12-20T06:41:18.706148+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2521 — [BUG] The host event feed misses all but the first escrow or maintenance event of each kind",
+      "url": "/community/issues/02521-bug-the-host-event-feed-misses-all-but-the-first-escrow-or-m/",
+      "file": "02521-bug-the-host-event-feed-misses-all-but-the-first-escrow-or-m.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] The host event feed misses all but the first escrow or maintenance event of each kind\n    <span class=\"issues-number\">#2521</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-20 01:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" s"
+    },
+    "ai_description": "A new bug report (#2521) has been opened by @vitaly-andr, highlighting that the host event feed only displays the first escrow or maintenance event of each type, missing subsequent ones. This is a critical visibility issue for tracking recurring host operations, and the community should weigh in on the root cause and potential fix."
+  },
+  {
+    "id": "evt_20261220064118_56fcb622",
+    "timestamp": "2026-12-20T06:41:18.706162+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2522 — [BUG] Devshard tests have data races and can time out between connection attempts",
+      "url": "/community/issues/02522-bug-devshard-tests-have-data-races-and-can-time-out-between-/",
+      "file": "02522-bug-devshard-tests-have-data-races-and-can-time-out-between-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Devshard tests have data races and can time out between connection attempts\n    <span class=\"issues-number\">#2522</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-20 01:24 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"marg"
+    },
+    "ai_description": "New bug report #2522 is open from @vitaly-andr, flagging that Devshard tests suffer from data races and can time out between connection attempts. This is a reliability issue that could affect test stability for the community, so it’s worth tracking until a fix lands."
+  },
+  {
+    "id": "evt_20261220064118_160a7929",
+    "timestamp": "2026-12-20T06:41:18.706189+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2523 — v0.2.18 upgrade fails on IBC state that any account can create",
+      "url": "/community/issues/02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create/",
+      "file": "02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</"
+    },
+    "ai_description": "A new issue has been opened by @gafrustam reporting that the v0.2.18 upgrade fails on IBC state that any account can create. This is a critical blocker for the upgrade path, so the community should prioritize reviewing and testing this scenario before proceeding."
+  },
+  {
     "id": "evt_20261220012223_5bf3df13",
     "timestamp": "2026-12-20T01:22:23.163301+00:00",
     "section": "calendar",
@@ -8240,117 +8352,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] Multimodel support\n    <span class=\"issues-number\">#728</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-11 00:43 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"iss"
     },
     "ai_description": "Issue #728 for P0 multimodel support has been closed. The proposal to enable running multiple AI models on the Gonka network has been resolved, which is a key step toward making the platform more flexible for diverse inference workloads. Thanks to @tcharchian for raising this priority item. Stay tuned for the implementation details."
-  },
-  {
-    "id": "evt_20261022192049_5d7d8c93",
-    "timestamp": "2026-10-22T19:20:49.446473+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#729 — Off-chain inference transaction primitives (experimental)",
-      "url": "/community/issues/00729-off-chain-inference-transaction-primitives-experimental/",
-      "file": "00729-off-chain-inference-transaction-primitives-experimental.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Off-chain inference transaction primitives (experimental)\n    <span class=\"issues-number\">#729</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-11 00:48 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style="
-    },
-    "ai_description": "Issue #729 \"Off-chain inference transaction primitives (experimental)\" has been closed by @tcharchian without any comments. This signals that the proposal was either withdrawn or deemed unnecessary, but the closure itself keeps the experimental concept off the active roadmap for now. Community members interested in off-chain inference should watch for future iterations or related discussions."
-  },
-  {
-    "id": "evt_20261022192049_073e63f3",
-    "timestamp": "2026-10-22T19:20:49.446486+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#730 — [P0] vLLM 0.15.1 Compatibility Experiments",
-      "url": "/community/issues/00730-p0-vllm-0151-compatibility-experiments/",
-      "file": "00730-p0-vllm-0151-compatibility-experiments.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] vLLM 0.15.1 Compatibility Experiments\n    <span class=\"issues-number\">#730</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-11 01:26 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p"
-    },
-    "ai_description": "New issue #730 has been added, tracking P0 compatibility experiments for vLLM 0.15.1. This is a closed issue opened by @tcharchian with two comments, signaling that the investigation into this critical version has wrapped up. Keep an eye on the related comments to see what was learned from these experiments."
-  },
-  {
-    "id": "evt_20261022192049_b5d6c5e5",
-    "timestamp": "2026-10-22T19:20:49.446499+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#731 — Define changes in the API container for smooth migration",
-      "url": "/community/issues/00731-define-changes-in-the-api-container-for-smooth-migration/",
-      "file": "00731-define-changes-in-the-api-container-for-smooth-migration.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Define changes in the API container for smooth migration\n    <span class=\"issues-number\">#731</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-11 01:28 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\""
-    },
-    "ai_description": "New issue #731 from @tcharchian is now closed: it lays out the exact API container changes needed for a smooth migration. The community can use this as a clear reference point for what adjustments are required and why they matter. Check it out if you're planning an upgrade.New issue #731 from @tcharchian, now closed, outlines the specific API container changes needed for a smooth migration. This gives the community a clear roadmap for what to adjust and why, helping everyone align on the upgrade path. Worth a look if you're planning the transition."
-  },
-  {
-    "id": "evt_20261022192049_aef695e5",
-    "timestamp": "2026-10-22T19:20:49.446512+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#742 — [P2] Deleting PoC v1 + Extend state endpoint with PoC metadata",
-      "url": "/community/issues/00742-p2-deleting-poc-v1-extend-state-endpoint-with-poc-metadata/",
-      "file": "00742-p2-deleting-poc-v1-extend-state-endpoint-with-poc-metadata.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P2] Deleting PoC v1 + Extend state endpoint with PoC metadata\n    <span class=\"issues-number\">#742</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/IgnatovFedor\">@IgnatovFedor</a> opened 2026-02-12 15:06 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-label"
-    },
-    "ai_description": "Issue #742 has been closed: it proposes removing the old Proof of Concept v1 code and extending the state endpoint to include PoC metadata. This cleanup and API enhancement will simplify the codebase and give the community richer, more reliable network data going forward. A solid step toward a leaner and more transparent system."
-  },
-  {
-    "id": "evt_20261022192049_24787161",
-    "timestamp": "2026-10-22T19:20:49.446525+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#744 — [P1] Don’t require developers to register as Participants to run inference",
-      "url": "/community/issues/00744-p1-dont-require-developers-to-register-as-participants-to-ru/",
-      "file": "00744-p1-dont-require-developers-to-register-as-participants-to-ru.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P1] Don’t require developers to register as Participants to run inference\n    <span class=\"issues-number\">#744</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-13 01:16 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issu"
-    },
-    "ai_description": "Issue #744 has been closed. The proposal to remove the requirement for developers to register as Participants before running inference has been resolved, simplifying the developer experience on Gonka. This change matters because it lowers the barrier to entry for running inference tasks, making the network more accessible and efficient for all contributors. Great step forward for community usability."
-  },
-  {
-    "id": "evt_20261022192049_2526a6f5",
-    "timestamp": "2026-10-22T19:20:49.446537+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#746 — Vested payouts in x/inference ignore caller funding module and always debit inference account",
-      "url": "/community/issues/00746-vested-payouts-in-xinference-ignore-caller-funding-module-an/",
-      "file": "00746-vested-payouts-in-xinference-ignore-caller-funding-module-an.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Vested payouts in x/inference ignore caller funding module and always debit inference account\n    <span class=\"issues-number\">#746</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Schwartz10\">@Schwartz10</a> opened 2026-02-13 06:15 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>"
-    },
-    "ai_description": "New issue #746 has been filed by @Schwartz10, highlighting a bug where vested payouts in the x/inference module always debit the inference account instead of respecting the caller's funding module. This is an important correctness fix for how funds are allocated in the network. The issue is now closed with two comments, so the team has likely addressed it."
-  },
-  {
-    "id": "evt_20261022192049_5ead2ddd",
-    "timestamp": "2026-10-22T19:20:49.446550+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#753 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Discussion [Priority 1]",
-      "url": "/community/issues/00753-p1-certik-ethereum-bridge-preliminary-report-v1-severity-dis/",
-      "file": "00753-p1-certik-ethereum-bridge-preliminary-report-v1-severity-dis.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Discussion [Priority 1]\n    <span class=\"issues-number\">#753</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:23 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <"
-    },
-    "ai_description": "A new issue #753 has been opened by @tcharchian flagging the Certik preliminary report on the Ethereum Bridge for discussion at Priority 1 severity. The issue is already closed, which suggests the team has reviewed and addressed the findings, but it's worth checking the report details to understand what was flagged and how it impacts bridge security."
   }
 ]

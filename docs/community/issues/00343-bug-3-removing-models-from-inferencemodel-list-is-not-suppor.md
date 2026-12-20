@@ -2,7 +2,7 @@
 title: "#343 — BUG-3: Removing models from inference/model_list is not supported"
 source: https://github.com/gonka-ai/gonka/issues/343
 issue_number: 343
-synced_at: 2026-12-20T01:12:09Z
+synced_at: 2026-12-20T06:40:19Z
 template: issues-main.html
 ---
 

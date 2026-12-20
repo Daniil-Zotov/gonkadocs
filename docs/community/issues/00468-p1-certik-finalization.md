@@ -2,7 +2,7 @@
 title: "#468 — [P1] Certik (finalization)"
 source: https://github.com/gonka-ai/gonka/issues/468
 issue_number: 468
-synced_at: 2026-12-20T01:10:51Z
+synced_at: 2026-12-20T06:39:12Z
 template: issues-main.html
 ---
 
