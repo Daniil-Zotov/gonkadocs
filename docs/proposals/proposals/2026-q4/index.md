@@ -68,7 +68,7 @@ hide:
   </div>
   <div class="prop-card-desc">We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…</div>
   <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (286,350)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">$45,000 · Community Sale</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>16.7%</strong> (286,350 / 1,710,636) · Quorum <strong>25%</strong> (427,659)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>16.7%</strong> (286,350 / 1,710,039) · Quorum <strong>25%</strong> (427,509)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-rejected">
