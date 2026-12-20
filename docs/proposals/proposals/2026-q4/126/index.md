@@ -10,7 +10,7 @@ template: proposals-proposals-main.html
 
 <div class="prop-detail-header" markdown="1">
 
-<div class="prop-badge-row"><span class="prop-badge prop-voting">Voting</span><span class="prop-vote-countdown prop-vote-countdown-detail" data-deadline="2026-12-20T15:52:57.618853172Z"></span></div>
+<span class="prop-badge prop-rejected">Rejected</span>
 
 **Proposal ID:** `126`
 
@@ -24,7 +24,9 @@ template: proposals-proposals-main.html
 
 **Metadata:** [https://app.notion.com/p/Gonka-AI-AI-Influencer-Lab-Proposal-Phase-2-EN-4384ff1f5a9a817c8ab8c0b5fff93ef9](https://app.notion.com/p/Gonka-AI-AI-Influencer-Lab-Proposal-Phase-2-EN-4384ff1f5a9a817c8ab8c0b5fff93ef9)
 
-<div class="prop-funding-line prop-funding-line-voting">$45,000 · Community Sale</div>
+**Failed reason:** proposal did not get enough votes to pass
+
+<div class="prop-funding-line prop-funding-line-rejected">$45,000 · Community Sale</div>
 
 
 [View on gonka.gg](https://gonka.gg/network/proposals/126){:target="_blank"}

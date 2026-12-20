@@ -36,7 +36,7 @@ hide:
 <div class="qs-stats">
 <div class="qs-stat total"><span class="qs-num">125</span><span class="qs-desc">Total Proposals</span></div>
 <div class="qs-stat passed"><span class="qs-num">83</span><span class="qs-desc">Passed (66%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">40</span><span class="qs-desc">Rejected (32%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">41</span><span class="qs-desc">Rejected (33%)</span></div>
 <div class="qs-stat failed"><span class="qs-num">1</span><span class="qs-desc">Failed (1%)</span></div>
 </div>
 
@@ -60,18 +60,17 @@ hide:
 
 *17 proposals*
 
-<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-20T15:52:57.618853172Z">
+<div class="prop-card" data-status="prop-rejected">
   <div class="prop-card-header">
     <a href="2026-q4/126/" class="prop-card-title">#126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network</a>
-    <span class="prop-vote-countdown" data-deadline="2026-12-20T15:52:57.618853172Z"></span>
-    <span class="prop-badge prop-voting">Voting</span>
+    <span class="prop-badge prop-rejected">Rejected</span>
   </div>
   <div class="prop-card-meta">
     <span>Submitted 2026-12-18</span>
     <span>Voting ends 2026-12-20</span>
   </div>
   <div class="prop-card-desc">We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…</div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (291,114)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-voting">$45,000 · Community Sale</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>0.0%</strong> (0)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>100.0%</strong> (291,114)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span><span class="prop-card-funding prop-card-funding-rejected">$45,000 · Community Sale</span></div>
   <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>13.6%</strong> (291,114 / 2,142,126) · Quorum <strong>25%</strong> (535,531)</span></div>
 </div>
 
@@ -1780,7 +1779,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>125 proposals across 6 quarters. Last updated: 2026-12-20 15:42 UTC</em>
+<em>125 proposals across 6 quarters. Last updated: 2026-12-20 16:04 UTC</em>
 </div>
 
 <script>
