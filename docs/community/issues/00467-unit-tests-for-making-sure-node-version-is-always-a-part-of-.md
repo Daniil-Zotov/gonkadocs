@@ -2,7 +2,7 @@
 title: "#467 — Unit tests for making sure node version is always a part of endpoint and it's updated when version changes on chain"
 source: https://github.com/gonka-ai/gonka/issues/467
 issue_number: 467
-synced_at: 2026-12-19T22:22:42Z
+synced_at: 2026-12-20T01:11:54Z
 template: issues-main.html
 ---
 

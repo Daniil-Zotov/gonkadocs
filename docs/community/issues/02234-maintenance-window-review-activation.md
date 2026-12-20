@@ -2,7 +2,7 @@
 title: "#2234 — Maintenance window: Review & activation"
 source: https://github.com/gonka-ai/gonka/issues/2234
 issue_number: 2234
-synced_at: 2026-12-19T22:19:12Z
+synced_at: 2026-12-20T01:07:29Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#784 — [P2] Possible underfunded issues"
 source: https://github.com/gonka-ai/gonka/issues/784
 issue_number: 784
-synced_at: 2026-12-19T22:21:53Z
+synced_at: 2026-12-20T01:10:52Z
 template: issues-main.html
 ---
 

@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: Bug
 
 Issues with label **Bug**. Total: **48**.
-Updated: `2026-12-19 22:23 UTC`.
+Updated: `2026-12-20 01:13 UTC`.
 
 [← All Issues](../../index.md)
 

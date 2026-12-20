@@ -2,7 +2,7 @@
 title: "#1749 — x/bls hooks are never installed: InvokeSetBlsHooks asks depinject for a pointer the module never provides"
 source: https://github.com/gonka-ai/gonka/issues/1749
 issue_number: 1749
-synced_at: 2026-12-19T22:19:49Z
+synced_at: 2026-12-20T01:08:16Z
 template: issues-main.html
 ---
 

@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: up-for-grabs
 
 Issues with label **up-for-grabs**. Total: **22**.
-Updated: `2026-12-19 22:23 UTC`.
+Updated: `2026-12-20 01:13 UTC`.
 
 [← All Issues](../../index.md)
 

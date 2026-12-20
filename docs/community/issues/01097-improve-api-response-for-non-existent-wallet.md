@@ -2,7 +2,7 @@
 title: "#1097 — Improve API response for non-existent wallet"
 source: https://github.com/gonka-ai/gonka/issues/1097
 issue_number: 1097
-synced_at: 2026-12-19T22:21:47Z
+synced_at: 2026-12-20T01:10:45Z
 template: issues-main.html
 ---
 
