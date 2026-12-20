@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261220133718_a1c7ba0c",
+    "timestamp": "2026-12-20T13:37:18.446056+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected",
+      "url": "/community/issues/02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i/",
+      "file": "02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px"
+    },
+    "ai_description": "New issue #2528 has been filed by @yaUrich, reporting that a gateway host which pauses mid-answer and then resumes is never ejected from the pool. This is a reliability concern worth tracking, as it could let sluggish hosts linger and degrade response quality for the network."
+  },
+  {
     "id": "evt_20261220064118_413bde42",
     "timestamp": "2026-12-20T06:41:18.706077+00:00",
     "section": "issues",
@@ -8336,21 +8352,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bug Report: New Nodes Fail to Sign Transactions (Keyring Backend Mismatch)\n    <span class=\"issues-number\">#714</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/moro3one\">@moro3one</a> opened 2026-02-07 08:47 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-l"
     },
     "ai_description": "New bug report #714 is now closed: new nodes are failing to sign transactions due to a keyring backend mismatch, which likely disrupts core network operations for fresh participants. This matters because it highlights a critical onboarding flaw that could stall validator or node functionality. Check the issue for details and any proposed fixes. #Gonka"
-  },
-  {
-    "id": "evt_20261022192049_c5ba5e2c",
-    "timestamp": "2026-10-22T19:20:49.446460+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#728 — [P0] Multimodel support",
-      "url": "/community/issues/00728-p0-multimodel-support/",
-      "file": "00728-p0-multimodel-support.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] Multimodel support\n    <span class=\"issues-number\">#728</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-11 00:43 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"iss"
-    },
-    "ai_description": "Issue #728 for P0 multimodel support has been closed. The proposal to enable running multiple AI models on the Gonka network has been resolved, which is a key step toward making the platform more flexible for diverse inference workloads. Thanks to @tcharchian for raising this priority item. Stay tuned for the implementation details."
   }
 ]

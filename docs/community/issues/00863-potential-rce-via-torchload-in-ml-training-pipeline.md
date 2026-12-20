@@ -2,7 +2,7 @@
 title: "#863 — Potential RCE via `torch.load()` in ML Training Pipeline"
 source: https://github.com/gonka-ai/gonka/issues/863
 issue_number: 863
-synced_at: 2026-12-20T06:39:42Z
+synced_at: 2026-12-20T13:35:51Z
 template: issues-main.html
 ---
 

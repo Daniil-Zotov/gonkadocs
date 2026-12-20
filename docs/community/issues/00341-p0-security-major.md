@@ -2,7 +2,7 @@
 title: "#341 — [P0] Security: Major"
 source: https://github.com/gonka-ai/gonka/issues/341
 issue_number: 341
-synced_at: 2026-12-20T06:41:14Z
+synced_at: 2026-12-20T13:37:14Z
 template: issues-main.html
 ---
 

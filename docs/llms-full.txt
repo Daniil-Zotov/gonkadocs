@@ -23084,7 +23084,7 @@ decentralized mixture-of-experts."
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 Last updated: 
-2026-12-20 05:51 UTC
+2026-12-20 11:31 UTC
 
 ---
 
@@ -23150,7 +23150,7 @@ curl -s "https://node3.gonka.ai/chain-api/cosmwasm/wasm/v1/contract/gonka15ggwj9
 
 **Address:** [`gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33`](https://gonka.gg/address/gonka10d07y265gmmuvt4z0w9aw880jnsr700j2h5m33)
 
-Current balance: 9,551,884 GNK
+Current balance: 9,609,967 GNK
 
 The Gov Module authority is the only address permitted to execute `MsgCommunityPoolSpend` transfers from the Community Pool. When a governance proposal passes, this address signs and sends the requested funds to the specified recipient.
 
@@ -23549,8 +23549,8 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-20
   
   We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…
-  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (286,350) · Abstain 0.0% (0)$45,000 · Community Sale
-  ✗ Turnout 16.7% (286,350 / 1,710,039) · Quorum 25% (427,509)
+  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (291,114) · Abstain 0.0% (0)$45,000 · Community Sale
+  ✗ Turnout 13.6% (291,114 / 2,142,126) · Quorum 25% (535,531)
 
   
     #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
@@ -24997,7 +24997,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-125 proposals across 6 quarters. Last updated: 2026-12-20 07:45 UTC
+125 proposals across 6 quarters. Last updated: 2026-12-20 10:42 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74604,8 +74604,8 @@ Governance Parameters1
     Voting ends 2026-12-20
   
   We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.  Phase 1…
-  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (286,350) · Abstain 0.0% (0)$45,000 · Community Sale
-  ✗ Turnout 16.7% (286,350 / 1,710,039) · Quorum 25% (427,509)
+  Yes 0.0% (0) · No 0.0% (0) · Veto 100.0% (291,114) · Abstain 0.0% (0)$45,000 · Community Sale
+  ✗ Turnout 13.6% (291,114 / 2,142,126) · Quorum 25% (535,531)
 
   
     #125 – Epoch 481 restitution: rewards lost to the HTTP flood during confirmation PoC
@@ -77944,10 +77944,10 @@ Phase 1 report:
   
     Yes 0.0% (0)
     No 0.0% (0)
-    Veto 100.0% (286,350)
+    Veto 100.0% (291,114)
     Abstain 0.0% (0)
-    Total 286,350 votes
-    ✗ Turnout 16.7% (286,350 / 1,710,039) · Quorum 25% (427,509)
+    Total 291,114 votes
+    ✗ Turnout 13.6% (291,114 / 2,142,126) · Quorum 25% (535,531)
   
 
 Voters

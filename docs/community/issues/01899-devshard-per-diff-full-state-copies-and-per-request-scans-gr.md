@@ -2,7 +2,7 @@
 title: "#1899 — devshard: per-diff full-state copies and per-request scans grow with the escrow's live set under load"
 source: https://github.com/gonka-ai/gonka/issues/1899
 issue_number: 1899
-synced_at: 2026-12-20T06:37:39Z
+synced_at: 2026-12-20T13:33:56Z
 template: issues-main.html
 ---
 
