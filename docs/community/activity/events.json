@@ -1,5 +1,29 @@
 [
   {
+    "id": "evt_20261220012223_5bf3df13",
+    "timestamp": "2026-12-20T01:22:23.163301+00:00",
+    "section": "calendar",
+    "action": "daily_reminder",
+    "item": {
+      "title": "Today: 1 events — Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network",
+      "url": "/community/calendar/",
+      "file": null
+    },
+    "details": {
+      "today": [
+        {
+          "title": "Voting ends: #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network",
+          "date": "2026-12-20",
+          "time": "15:52 UTC",
+          "event_type": "proposal_vote_end",
+          "url": "/proposals/proposals/2026-q4/126/"
+        }
+      ],
+      "count": 1
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261219222346_40cb5e0a",
     "timestamp": "2026-12-19T22:23:46.077493+00:00",
     "section": "issues",
@@ -8328,21 +8352,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Discussion [Priority 1]\n    <span class=\"issues-number\">#753</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:23 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <"
     },
     "ai_description": "A new issue #753 has been opened by @tcharchian flagging the Certik preliminary report on the Ethereum Bridge for discussion at Priority 1 severity. The issue is already closed, which suggests the team has reviewed and addressed the findings, but it's worth checking the report details to understand what was flagged and how it impacts bridge security."
-  },
-  {
-    "id": "evt_20261022192049_273b9a76",
-    "timestamp": "2026-10-22T19:20:49.446563+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#754 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Centralization [Priority 2]",
-      "url": "/community/issues/00754-p1-certik-ethereum-bridge-preliminary-report-v1-severity-cen/",
-      "file": "00754-p1-certik-ethereum-bridge-preliminary-report-v1-severity-cen.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n     [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Centralization [Priority 2]\n    <span class=\"issues-number\">#754</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-02-14 00:27 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>"
-    },
-    "ai_description": "A new issue has been opened by @tcharchian regarding a Certik preliminary report flagging centralization in the Ethereum Bridge as Priority 2. The issue is already closed, suggesting the team quickly addressed the concern. This highlights ongoing security review efforts for the bridge. #754 [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Centralization [Priority 2]"
   }
 ]
