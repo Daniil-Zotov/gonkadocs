@@ -2,7 +2,7 @@
 title: "#2104 — devshardctl: winner_served_without_finish records a not_finished host strike at stream end although the nonce finishes seconds later"
 source: https://github.com/gonka-ai/gonka/issues/2104
 issue_number: 2104
-synced_at: 2026-12-21T02:20:22Z
+synced_at: 2026-12-21T09:09:40Z
 template: issues-main.html
 ---
 
