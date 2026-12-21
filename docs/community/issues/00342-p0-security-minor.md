@@ -2,7 +2,7 @@
 title: "#342 — [P0] Security: Minor"
 source: https://github.com/gonka-ai/gonka/issues/342
 issue_number: 342
-synced_at: 2026-12-20T22:38:06Z
+synced_at: 2026-12-21T02:23:57Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#571 — Improve performance of MLNode, support Blackwell "
 source: https://github.com/gonka-ai/gonka/issues/571
 issue_number: 571
-synced_at: 2026-12-20T22:37:50Z
+synced_at: 2026-12-21T02:23:43Z
 template: issues-main.html
 ---
 

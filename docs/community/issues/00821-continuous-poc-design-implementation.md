@@ -2,7 +2,7 @@
 title: "#821 — Continuous PoC design + implementation"
 source: https://github.com/gonka-ai/gonka/issues/821
 issue_number: 821
-synced_at: 2026-12-20T22:36:57Z
+synced_at: 2026-12-21T02:22:58Z
 template: issues-main.html
 ---
 

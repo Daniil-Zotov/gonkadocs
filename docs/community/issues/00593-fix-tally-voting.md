@@ -2,7 +2,7 @@
 title: "#593 — Fix tally voting"
 source: https://github.com/gonka-ai/gonka/issues/593
 issue_number: 593
-synced_at: 2026-12-20T22:37:41Z
+synced_at: 2026-12-21T02:23:35Z
 template: issues-main.html
 ---
 

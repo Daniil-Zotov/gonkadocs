@@ -2,7 +2,7 @@
 title: "#2180 — devshard: MLNode capacity is released before streaming response consumption"
 source: https://github.com/gonka-ai/gonka/issues/2180
 issue_number: 2180
-synced_at: 2026-12-20T22:33:26Z
+synced_at: 2026-12-21T02:19:50Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ilyar">@ilyar</a> opened 2026-10-30 07:01 UTC</span>
-    <span class="issues-meta-item">3 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-18 13:25 UTC</span>
+    <span class="issues-meta-item">4 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-21 00:14 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -62,7 +62,7 @@ The finding is separate from [gateway quarantine recovery](https://github.com/go
 
 ---
 
-## 💬 Comments (3)
+## 💬 Comments (4)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -107,6 +107,17 @@ Planned fix:
 </ul>
 <p>With #2213 the lock count would carry the load. A random pick among tied nodes in <code>getLeastBusyNode</code> would also remove the insertion-order bias.</p>
 <p>Details: paranjko/external-test-lab#420.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Ryanchen911">@Ryanchen911</a></span>
+    <span class="issues-meta-item">commented 2026-12-21 00:14 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Thanks @yaUrich for the DevNet measurements. The 0.1–0.2 s lock time versus 15–50 s of generation makes the impact clear.</p>
+<h1>2213 keeps the MLNode slot until the response stream ends, errors, is cancelled, or is closed. This covers both the dAPI lock and the local fallback slot. It leaves tie-breaking between equally loaded nodes unchanged.</h1>
+<p>Could a maintainer merge #2213 so @yaUrich can rerun the same workload on node2 and compare the results with the 77/23 request split?</p>
   </div>
 </div>
 

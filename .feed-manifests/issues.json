@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-20T22:39:11.220782+00:00",
+  "snapshot_time": "2026-12-21T02:24:05.113639+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4504,14 +4504,15 @@
     "02180-devshard-mlnode-capacity-is-released-before-streaming-respon.md": {
       "title": "#2180 — devshard: MLNode capacity is released before streaming response consumption",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
-      "comment_checksum": "c977fedb1e58113acbdd9c4791f23106cb07ef5d36359f66551cdf942d47fc7b",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
+      "comment_checksum": "c73610fdaf048b627fbf3fb29b617394f3c9676d6a0d0751410bb0e353822517",
       "comment_bodies": [
         "This still reproduces on devshard/v7 (860cd69d5): the test from #2183 fails there with releases=1, and engine.go is the same as on v6. Planned fix: -doWithLockedNode keeps the slot after a 2xx/4xx response and wraps resp.Body. The wrapper releases the slot once, when the body -is closed. Both callers already close it after reading the stream. -Transport errors and 5xx still release right away. -A ",
         "Is any unclaimed, separately rewarded work still available on #2180 now that #2213 includes the lifecycle fix and the follow-up from Ryanchen911/gonka#5? If maintainers need independent integration/regression validation, I can take a bounded task covering delayed streams, capacity-one concurrent admission, completion/read-error/cancellation cleanup, and known/unknown passive fallback against the c",
-        "Data from Community DevNet on what the early release does to the node choice inside one participant. Setup: participant API 0.2.15-post3, DevShard v6.0.0, node2 with two ML nodes (its own and node13), Qwen/Qwen3-4B-Thinking-2507, ML node 4.0.0-sigma3. The release point is unchanged in tag devshard/v6.1.0 (engine.go L232–L257), and so is the node choice in release/v0.2.17 (broker.go L630–L640). The"
+        "Data from Community DevNet on what the early release does to the node choice inside one participant. Setup: participant API 0.2.15-post3, DevShard v6.0.0, node2 with two ML nodes (its own and node13), Qwen/Qwen3-4B-Thinking-2507, ML node 4.0.0-sigma3. The release point is unchanged in tag devshard/v6.1.0 (engine.go L232–L257), and so is the node choice in release/v0.2.17 (broker.go L630–L640). The",
+        "Thanks @yaUrich for the DevNet measurements. The 0.1–0.2 s lock time versus 15–50 s of generation makes the impact clear. 2213 keeps the MLNode slot until the response stream ends, errors, is cancelled, or is closed. This covers both the dAPI lock and the local fallback slot. It leaves tie-breaking between equally loaded nodes unchanged. Could a maintainer merge #2213 so @yaUrich can rerun the sam"
       ],
-      "checksum": "41263995639fe7ba46bf7673f34809df91c39661d02c7a016ca5fc6b03977ecb"
+      "checksum": "0179cd906907813e5b792f2919c04e590860a3a951dac397b26ffbcb7503f128"
     },
     "02182-openbroker-registration-fails-post-apiauthsend-code-500-fail.md": {
       "title": "#2182 — OpenBroker registration fails: POST /api/auth/send-code → 500 failed to send email",

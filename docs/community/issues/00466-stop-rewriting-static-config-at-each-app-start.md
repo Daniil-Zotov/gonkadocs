@@ -2,7 +2,7 @@
 title: "#466 — Stop rewriting static config at each app start"
 source: https://github.com/gonka-ai/gonka/issues/466
 issue_number: 466
-synced_at: 2026-12-20T22:37:11Z
+synced_at: 2026-12-21T02:23:10Z
 template: issues-main.html
 ---
 
