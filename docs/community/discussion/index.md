@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **131**. Обновлено: `2026-12-21 05:19 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **131**. Обновлено: `2026-12-21 14:56 UTC`.
 
 ## 📂 Категории
 
@@ -22,7 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
-| [2515](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | [Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | :bookmark_tabs: Governance Proposal Reports | [@gonkalabs](https://github.com/gonkalabs) | 2026-12-19 |
+| [2515](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | [Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | :bookmark_tabs: Governance Proposal Reports | [@gonkalabs](https://github.com/gonkalabs) | 2026-12-21 |
 | [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-18 |
 | [2489](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | :gear: Protocol Improvements | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
 | [2466](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | [Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | :jigsaw: Ecosystem | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |

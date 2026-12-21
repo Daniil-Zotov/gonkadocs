@@ -3,14 +3,14 @@ title: "#2515 — Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal
 source: https://github.com/gonka-ai/gonka/discussions/2515
 discussion_number: 2515
 category: governance-proposal-reports
-synced_at: 2026-12-21T05:19:12Z
+synced_at: 2026-12-21T14:55:43Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2515](https://github.com/gonka-ai/gonka/discussions/2515) every hour. 
 
 # Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report
 
-**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · **Обновлено:** 2026-12-19 19:51 UTC
+**Автор:** [@gonkalabs](https://github.com/gonkalabs) · **Категория:** :bookmark_tabs: Governance Proposal Reports · **Создано:** 2026-12-19 18:32 UTC · **Обновлено:** 2026-12-21 13:31 UTC
 
 ---
 
@@ -113,7 +113,6 @@ Here is the December window (Nov 20 - Dec 19), product by product.
 | [gonka-chat](https://github.com/gonkalabs/gonka-chat) | September 1 - open-source repo for Chat's encrypted inbox |
 | [x402-gonka](https://github.com/gonkalabs/x402-gonka) | September 2 - open-source repo for the x402 facilitator |
 
-I moved GonkaPay to the first table because its repo was created June 11, the day before the proposal passed, and removed the GRC repos. The two September repos are listed next to the products they open-sourced, so they can fold into the Gonka Chat and x402 rows if you prefer.
 
 ## Proxy.gonka.gg
 
@@ -434,6 +433,35 @@ Chain v0.2.16 started charging 1 ngonka per gas on paid messages. The wallet was
 Keplr's Gonka export is a hex private key, not a 12- or 24-word phrase, and it cannot be turned back into one. Import accepts the hex and signs with it. The address matches the Keplr Gonka account. That wallet has no recovery phrase to reveal later. A phrase import still works the same way.
 
 Chat inside the extension is the October section above.
+
+# Total budget allocation breakdown
+
+## USDT — 70,000 total
+
+Infrastructure and operating expenses for 6 months
+
+| Category | Amount (USDT) |
+| --- | ---: |
+| **Server Infrastructure** | **40,000** |
+| Bare-metal + cloud compute (Gonka.gg, Proxy, RPC) | 18,850 |
+| Data egress + bandwidth | 9,500 |
+| CDN / Cloudflare / edge caching | 3,400 |
+| Managed storage, backups, disaster recovery | 4,700 |
+| Monitoring, observability, domains, SSL, emails | 3,550 |
+| **Development & Operations** | **30,000** |
+| Team Compensation | 18,300 |
+| AI coding tools + subscriptions | 4,500 |
+| QA, load testing, security | 3,500 |
+| Legal / compliance | 1,200 |
+| App Store / Play, communications, PM, docs | 2,500 |
+| **Total USDT** | **70,000** |
+
+## GNK — 330,000 total
+
+| Category | Amount (GNK) | Comment |
+| --- | ---: | --- |
+| Team Compensation | 208,000 | Linear vesting 180 days, on-chain |
+| Devshard escrow, product testing, promotions, free inference providing | 122,000 | Linear vesting 180 days, on-chain |
 
 Feedback is welcome in the thread.
 
