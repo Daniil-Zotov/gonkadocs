@@ -2,7 +2,7 @@
 title: "#1911 — Epoch model arguments can be overridden by equivalent local CLI spellings"
 source: https://github.com/gonka-ai/gonka/issues/1911
 issue_number: 1911
-synced_at: 2026-12-21T09:10:46Z
+synced_at: 2026-12-21T19:13:32Z
 template: issues-main.html
 ---
 

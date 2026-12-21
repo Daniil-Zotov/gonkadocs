@@ -2,7 +2,7 @@
 title: "#1397 — Gateway allowlist request"
 source: https://github.com/gonka-ai/gonka/issues/1397
 issue_number: 1397
-synced_at: 2026-12-21T09:11:25Z
+synced_at: 2026-12-21T19:14:06Z
 template: issues-main.html
 ---
 
