@@ -6,13 +6,14 @@
 When answering questions about Gonka internals, use this map to find the relevant
 files, then fetch the raw source from the /gonka-code/ URLs below.
 
-- Source files: 3107 (Go/proto: 1742, markdown design docs: 359)
+- Source files: 3115 (Go/proto: 1742, markdown design docs: 367)
 
 ## Inference Chain (Cosmos SDK blockchain)
 
 Core blockchain node (Go). Contains app/, x/ modules, proto/, contracts/.
 
 - `inference-chain/.golangci.yml` → https://gonkadocs.com/gonka-code/inference-chain/.golangci.yml
+- `inference-chain/AGENTS.md` → https://gonkadocs.com/gonka-code/inference-chain/AGENTS.md
 - `inference-chain/Dockerfile` → https://gonkadocs.com/gonka-code/inference-chain/Dockerfile
 - `inference-chain/Makefile` → https://gonkadocs.com/gonka-code/inference-chain/Makefile
 - `inference-chain/app/ante.go` → https://gonkadocs.com/gonka-code/inference-chain/app/ante.go
@@ -1213,6 +1214,7 @@ Solidity/Wasm contracts (community-sale, wrapped-token).
 
 Devshard protocol: short-lived escrow sessions for per-request inference billing. e2e/, testenv/.
 
+- `devshard/AGENTS.md` → https://gonkadocs.com/gonka-code/devshard/AGENTS.md
 - `devshard/Dockerfile` → https://gonkadocs.com/gonka-code/devshard/Dockerfile
 - `devshard/Dockerfile.host` → https://gonkadocs.com/gonka-code/devshard/Dockerfile.host
 - `devshard/Dockerfile.mock-chain` → https://gonkadocs.com/gonka-code/devshard/Dockerfile.mock-chain
@@ -1414,6 +1416,7 @@ Devshard protocol: short-lived escrow sessions for per-request inference billing
 - `devshard/cmd/devshardd/tx/manager.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/tx/manager.go
 - `devshard/cmd/devshardd/tx/submitter.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/tx/submitter.go
 - `devshard/cmd/devshardd/version.go` → https://gonkadocs.com/gonka-code/devshard/cmd/devshardd/version.go
+- `devshard/cmd/gateway/AGENTS.md` → https://gonkadocs.com/gonka-code/devshard/cmd/gateway/AGENTS.md
 - `devshard/cmd/mock-chain/main.go` → https://gonkadocs.com/gonka-code/devshard/cmd/mock-chain/main.go
 - `devshard/docker-compose.e2e.yml` → https://gonkadocs.com/gonka-code/devshard/docker-compose.e2e.yml
 - `devshard/docs/accounting-findings.md` → https://gonkadocs.com/gonka-code/devshard/docs/accounting-findings.md
@@ -1486,6 +1489,7 @@ Devshard protocol: short-lived escrow sessions for per-request inference billing
 - `devshard/e2e/mock-chain-timeout-config.yaml` → https://gonkadocs.com/gonka-code/devshard/e2e/mock-chain-timeout-config.yaml
 - `devshard/engine.go` → https://gonkadocs.com/gonka-code/devshard/engine.go
 - `devshard/escrowid.go` → https://gonkadocs.com/gonka-code/devshard/escrowid.go
+- `devshard/gatewayprotocol/AGENTS.md` → https://gonkadocs.com/gonka-code/devshard/gatewayprotocol/AGENTS.md
 - `devshard/go.mod` → https://gonkadocs.com/gonka-code/devshard/go.mod
 - `devshard/gossip/doc.go` → https://gonkadocs.com/gonka-code/devshard/gossip/doc.go
 - `devshard/gossip/gossip.go` → https://gonkadocs.com/gonka-code/devshard/gossip/gossip.go
@@ -1909,6 +1913,7 @@ Devshard protocol: short-lived escrow sessions for per-request inference billing
 
 OpenAI-compatible API layer, broker, event listener, node manager.
 
+- `decentralized-api/AGENTS.md` → https://gonkadocs.com/gonka-code/decentralized-api/AGENTS.md
 - `decentralized-api/Dockerfile` → https://gonkadocs.com/gonka-code/decentralized-api/Dockerfile
 - `decentralized-api/Makefile` → https://gonkadocs.com/gonka-code/decentralized-api/Makefile
 - `decentralized-api/apiconfig/accounts.go` → https://gonkadocs.com/gonka-code/decentralized-api/apiconfig/accounts.go
@@ -2102,6 +2107,7 @@ Inference node stack (Python): model serving, PoC validation scripts, benchmarks
 
 - `mlnode/.dockerignore` → https://gonkadocs.com/gonka-code/mlnode/.dockerignore
 - `mlnode/.gitignore` → https://gonkadocs.com/gonka-code/mlnode/.gitignore
+- `mlnode/AGENTS.md` → https://gonkadocs.com/gonka-code/mlnode/AGENTS.md
 - `mlnode/Makefile` → https://gonkadocs.com/gonka-code/mlnode/Makefile
 - `mlnode/README.md` → https://gonkadocs.com/gonka-code/mlnode/README.md
 - `mlnode/docs/FP16vsFP16.png` → https://gonkadocs.com/gonka-code/mlnode/docs/FP16vsFP16.png
@@ -2257,6 +2263,7 @@ Inference node stack (Python): model serving, PoC validation scripts, benchmarks
 Kotlin testing framework for the chain (consensus, PoC).
 
 - `testermint/.gitignore` → https://gonkadocs.com/gonka-code/testermint/.gitignore
+- `testermint/AGENTS.md` → https://gonkadocs.com/gonka-code/testermint/AGENTS.md
 - `testermint/Dockerfile` → https://gonkadocs.com/gonka-code/testermint/Dockerfile
 - `testermint/README.md` → https://gonkadocs.com/gonka-code/testermint/README.md
 - `testermint/build.gradle.kts` → https://gonkadocs.com/gonka-code/testermint/build.gradle.kts
