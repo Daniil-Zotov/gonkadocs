@@ -2,7 +2,7 @@
 title: "#2518 — [BUG] A devshard validator can vote against an answer when its own node returns HTTP 404"
 source: https://github.com/gonka-ai/gonka/issues/2518
 issue_number: 2518
-synced_at: 2026-12-22T09:09:32Z
+synced_at: 2026-12-22T16:58:06Z
 template: issues-main.html
 ---
 

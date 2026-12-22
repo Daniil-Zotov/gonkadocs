@@ -2,7 +2,7 @@
 title: "#335 — [P1] Check why we often see slashing in logs"
 source: https://github.com/gonka-ai/gonka/issues/335
 issue_number: 335
-synced_at: 2026-12-22T09:15:58Z
+synced_at: 2026-12-22T17:03:14Z
 template: issues-main.html
 ---
 

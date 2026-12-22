@@ -2,7 +2,7 @@
 title: "#2510 — [BUG] dapi /v1/versions caches the ML node poc_validation_inference flag for 5 minutes"
 source: https://github.com/gonka-ai/gonka/issues/2510
 issue_number: 2510
-synced_at: 2026-12-22T09:09:35Z
+synced_at: 2026-12-22T16:58:09Z
 template: issues-main.html
 ---
 

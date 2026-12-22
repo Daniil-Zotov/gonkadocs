@@ -2,7 +2,7 @@
 title: "#1407 — Question about project background: Mikhail Chudinov and Natalia"
 source: https://github.com/gonka-ai/gonka/issues/1407
 issue_number: 1407
-synced_at: 2026-12-22T09:13:12Z
+synced_at: 2026-12-22T17:01:13Z
 template: issues-main.html
 ---
 

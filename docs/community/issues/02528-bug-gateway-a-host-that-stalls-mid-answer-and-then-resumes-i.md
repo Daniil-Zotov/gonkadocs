@@ -2,7 +2,7 @@
 title: "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected"
 source: https://github.com/gonka-ai/gonka/issues/2528
 issue_number: 2528
-synced_at: 2026-12-22T09:09:28Z
+synced_at: 2026-12-22T16:57:58Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-20 14:45 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-22 15:26 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -69,6 +69,20 @@ Possible fix: record an unresponsive sample when the longest pause of a finished
 
 Related: #1798 covers the older `devshardctl` gateway and asks to cancel a stalled stream. This report is about the host's health record in `cmd/gateway`.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a></span>
+    <span class="issues-meta-item">commented 2026-12-22 15:26 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I'd like to take this. I have a fix with a regression test against devshard/v7 and will open a PR now.</p>
+  </div>
 </div>
 
 ---

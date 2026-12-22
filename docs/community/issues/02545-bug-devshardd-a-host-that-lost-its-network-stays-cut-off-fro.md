@@ -2,7 +2,7 @@
 title: "#2545 — [BUG] devshardd: a host that lost its network stays cut off from its peers for hours"
 source: https://github.com/gonka-ai/gonka/issues/2545
 issue_number: 2545
-synced_at: 2026-12-22T09:09:23Z
+synced_at: 2026-12-22T16:57:59Z
 template: issues-main.html
 ---
 
@@ -16,7 +16,7 @@ template: issues-main.html
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-22 08:30 UTC</span>
     <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-22 08:30 UTC</span>
+    <span class="issues-meta-item">Updated 2026-12-22 12:08 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -25,6 +25,8 @@ template: issues-main.html
 ## Summary
 
 After a host comes back from a network loss, its peers cannot attach to it for up to 2 h 48 min. Each peer first tries escrows that no longer exist, one by one. `versiond` on the host allows 2 such misses per minute per IP and answers every other Attach from that IP with `429`, `too many escrow lookups`.
+
+I track this and the check of the fix on DevNet in paranjko/external-test-lab#427.
 
 ## Motivation
 
@@ -39,7 +41,7 @@ The network is back and the host works, but its peers and the gateway cannot ope
 
 ## Detailed description
 
-Setup: Community DevNet, `versiond:0.2.16-devshard-v6`, `devshardd` `v6.0.0` and `v6.1.0-rc3` on every host.
+Setup: Community DevNet, `versiond:0.2.16-devshard-v6`, `devshardd` `v6.1.0-rc3`. The older `v6.0.0` is still approved and runs next to it on every host. It took under 1 % of the requests on the three hosts I checked.
 
 | UTC | Host | Peer | Old escrows tried | `429` answers | First to last `429` | Old escrows per minute |
 |---|---|---|---|---|---|---|
@@ -51,8 +53,9 @@ Setup: Community DevNet, `versiond:0.2.16-devshard-v6`, `devshardd` `v6.0.0` and
 
 - Host A had no network for about 55 min on 21.12. The table starts when the network was back. What broke the sessions on 19.12 was not checked.
 - The rate matches the limit of 2 per minute in every case, so the number of old escrows sets the delay.
+- Both versions share the limit. On 21.12 the almost idle `v6.0.0` held 488 of the 780 old escrows, so it delayed `v6.1.0-rc3` too.
 - Host A had the same problem with its own Attach calls to four peers: 224 to 291 old escrows each, 111 to 147 min.
-- The `devshardd` of each peer tried every old escrow once, and the host answered `escrow is not open on this host`. We looked up five of them on the chain: all are gone (`"found":false`).
+- The `devshardd` of each peer tried every old escrow once, and the host answered `escrow is not open on this host`. I looked up five of them on the chain: all are gone (`"found":false`).
 - A gateway on the same IP as peer 1 got 506 of the `429` answers. It had only 2 old escrows of its own.
 
 Log of peer 2, the first lines after the network was back:

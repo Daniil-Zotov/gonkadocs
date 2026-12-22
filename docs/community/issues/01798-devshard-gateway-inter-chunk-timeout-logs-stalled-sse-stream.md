@@ -2,7 +2,7 @@
 title: "#1798 — devshard gateway: inter-chunk timeout logs stalled SSE streams but does not cancel them"
 source: https://github.com/gonka-ai/gonka/issues/1798
 issue_number: 1798
-synced_at: 2026-12-22T09:11:52Z
+synced_at: 2026-12-22T16:59:55Z
 template: issues-main.html
 ---
 

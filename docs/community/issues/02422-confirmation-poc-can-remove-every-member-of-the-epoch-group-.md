@@ -2,7 +2,7 @@
 title: "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain"
 source: https://github.com/gonka-ai/gonka/issues/2422
 issue_number: 2422
-synced_at: 2026-12-22T09:10:13Z
+synced_at: 2026-12-22T16:57:59Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/pavel-millcreek">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-09 17:12 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-22 09:12 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -331,7 +331,7 @@ func (qaE2ENoopBank) LogSubAccountTransaction(context.Context, string, string, s
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -340,6 +340,18 @@ func (qaE2ENoopBank) LogSubAccountTransaction(context.Context, string, string, s
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian fyi</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/gafrustam">@gafrustam</a></span>
+    <span class="issues-meta-item">commented 2026-12-22 09:12 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Opened #2546 against <code>upgrade-v0.2.18</code> with a fix for this.</p>
+<p>It voids an event that no member of the group passes — when members had weight to measure and none got accepted weight, or when at least one remaining member fails <code>alpha_threshold</code> and none passes — and leaves confirmation weights, ratios and membership unchanged, the way the regular PoC fallback carries the current validators over. Members in maintenance or under a PoC challenge are left out of the decision.</p>
+<p>The regression test runs the confirmation events, then the next PoC and the epoch formation: without the fix six of its nine cases halt with <code>no eligible participants for upcoming epoch 2</code>, with the fix all nine form it. Replaying the five latest mainnet events as if no vote arrived, 2–5 of ~21 hosts would survive on preserved nodes alone and hold all the voting power, so the whole event is voided rather than only the empty case.</p>
+<p>Happy to reshape it (for instance a minimum weight that must remain) if you'd prefer a different rule.</p>
   </div>
 </div>
 

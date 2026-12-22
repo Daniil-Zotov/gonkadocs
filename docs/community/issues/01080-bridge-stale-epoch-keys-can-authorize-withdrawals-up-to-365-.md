@@ -2,7 +2,7 @@
 title: "#1080 — Bridge: Stale epoch keys can authorize withdrawals up to 365 epochs after rotation"
 source: https://github.com/gonka-ai/gonka/issues/1080
 issue_number: 1080
-synced_at: 2026-12-22T09:12:37Z
+synced_at: 2026-12-22T17:00:42Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2000 — devshard: executor-reported output tokens set the payment and are checked only on sampled replays"
 source: https://github.com/gonka-ai/gonka/issues/2000
 issue_number: 2000
-synced_at: 2026-12-22T09:11:05Z
+synced_at: 2026-12-22T16:59:18Z
 template: issues-main.html
 ---
 
