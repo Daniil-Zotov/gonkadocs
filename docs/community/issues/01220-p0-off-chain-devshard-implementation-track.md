@@ -2,7 +2,7 @@
 title: "#1220 — [P0] Off-chain / devshard implementation track"
 source: https://github.com/gonka-ai/gonka/issues/1220
 issue_number: 1220
-synced_at: 2026-12-21T19:13:50Z
+synced_at: 2026-12-22T01:37:52Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#925 — Bridge normalization issue"
 source: https://github.com/gonka-ai/gonka/issues/925
 issue_number: 925
-synced_at: 2026-12-21T19:14:35Z
+synced_at: 2026-12-22T01:38:39Z
 template: issues-main.html
 ---
 

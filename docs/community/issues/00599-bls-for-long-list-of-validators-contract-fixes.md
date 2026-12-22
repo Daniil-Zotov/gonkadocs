@@ -2,7 +2,7 @@
 title: "#599 — BLS for long list of validators & Contract fixes"
 source: https://github.com/gonka-ai/gonka/issues/599
 issue_number: 599
-synced_at: 2026-12-21T19:15:41Z
+synced_at: 2026-12-22T01:39:48Z
 template: issues-main.html
 ---
 

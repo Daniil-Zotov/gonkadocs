@@ -2,7 +2,7 @@
 title: "#1823 — Under PoC challenge load the host accepts inference and returns an empty stream instead of rejecting it"
 source: https://github.com/gonka-ai/gonka/issues/1823
 issue_number: 1823
-synced_at: 2026-12-21T19:12:12Z
+synced_at: 2026-12-22T01:36:04Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 2026-09-23 01:05 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-18 13:25 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-21 23:37 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -28,7 +28,7 @@ During the long-running PoC test #1811 by @maria-mitina, a host under challenge 
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -60,6 +60,15 @@ During the long-running PoC test #1811 by @maria-mitina, a host under challenge 
 - <code>host-health.md</code> quarantines a host for 60 min on 503 (<a href="https://github.com/gonka-ai/gonka/blob/f12526a671d838ea4c349accdaf7192caba78637/devshard/docs/host-health.md#L21">#L21</a>). This refusal needs an exemption: with one serving host, a quarantine removes the model for an hour.</p>
 <h1>2107 reports the same host outcome, <code>acquire_err</code> after the receipt, during confirmation PoC.</h1>
 <p>Details: paranjko/external-test-lab#414, paranjko/external-test-lab#410</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/qdanik">@qdanik</a></span>
+    <span class="issues-meta-item">commented 2026-12-21 23:37 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@yaUrich https://github.com/gonka-ai/gonka/pull/2538 - please, test it  </p>
   </div>
 </div>
 

@@ -2,7 +2,7 @@
 title: "#2502 — proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write"
 source: https://github.com/gonka-ai/gonka/issues/2502
 issue_number: 2502
-synced_at: 2026-12-21T19:12:12Z
+synced_at: 2026-12-22T01:36:12Z
 template: issues-main.html
 ---
 

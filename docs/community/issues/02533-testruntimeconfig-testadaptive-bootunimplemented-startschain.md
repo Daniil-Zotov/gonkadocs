@@ -2,7 +2,7 @@
 title: "#2533 — test(runtimeconfig): TestAdaptive_BootUnimplemented_StartsChain is flaky"
 source: https://github.com/gonka-ai/gonka/issues/2533
 issue_number: 2533
-synced_at: 2026-12-21T19:12:04Z
+synced_at: 2026-12-22T01:36:05Z
 template: issues-main.html
 ---
 

@@ -6,7 +6,7 @@ template: issues-main.html
 # Issues: requires own mainnet node
 
 Issues with label **requires own mainnet node**. Total: **2**.
-Updated: `2026-12-21 19:16 UTC`.
+Updated: `2026-12-22 01:40 UTC`.
 
 [← All Issues](../../index.md)
 

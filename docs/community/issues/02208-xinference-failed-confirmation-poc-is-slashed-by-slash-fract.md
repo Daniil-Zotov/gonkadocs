@@ -2,7 +2,7 @@
 title: "#2208 — x/inference: failed confirmation PoC is slashed by slash_fraction_downtime; confirmation_poc_params.slash_fraction is never read"
 source: https://github.com/gonka-ai/gonka/issues/2208
 issue_number: 2208
-synced_at: 2026-12-21T19:12:55Z
+synced_at: 2026-12-22T01:36:56Z
 template: issues-main.html
 ---
 

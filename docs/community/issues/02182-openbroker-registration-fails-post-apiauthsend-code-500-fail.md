@@ -2,7 +2,7 @@
 title: "#2182 — OpenBroker registration fails: POST /api/auth/send-code → 500 failed to send email"
 source: https://github.com/gonka-ai/gonka/issues/2182
 issue_number: 2182
-synced_at: 2026-12-21T19:12:55Z
+synced_at: 2026-12-22T01:36:56Z
 template: issues-main.html
 ---
 

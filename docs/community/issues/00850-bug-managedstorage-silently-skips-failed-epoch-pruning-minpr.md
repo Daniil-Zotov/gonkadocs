@@ -2,7 +2,7 @@
 title: "#850 — Bug: ManagedStorage silently skips failed epoch pruning — minPruned advanced before goroutines complete"
 source: https://github.com/gonka-ai/gonka/issues/850
 issue_number: 850
-synced_at: 2026-12-21T19:13:53Z
+synced_at: 2026-12-22T01:37:55Z
 template: issues-main.html
 ---
 
