@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-22T17:04:16.027543+00:00",
+  "snapshot_time": "2026-12-22T22:15:37.932178+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -5191,16 +5191,17 @@
     "02500-bug-dapi-one-timed-out-health-check-marks-a-serving-ml-node-.md": {
       "title": "#2500 — [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it\n    <span class=\"issues-number\">#2500</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-t",
-      "comment_checksum": "644664737b1facd68d6bffb1dd774036e8bc8a1090c7565de5799f52c07d2f53",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it\n    <span class=\"issues-number\">#2500</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-t",
+      "comment_checksum": "02ade9bfa199908526d0eef23c301885d7534d0f408f8daf683e11f93729b09a",
       "comment_bodies": [
         "@tcharchian, is it worth picking up?",
         "@yaUrich what the severity is?",
         "But why this health check has failed? Do we see a reason in dapi logs? Please, collect logs from the involved containers and share it here",
         "Severity: medium. Each case takes one serving ML node out for 5 to 10 minutes, and requests routed to it fail meanwhile. The chain, consensus and funds are not affected. It repeats after the upgrade: a sixth case came on 2026-12-19 with participant API v0.2.17 and mlnode:4.0.0-sigma5. Why the check failed: not found yet. The API log gives no reason beyond the timeout: Get \"http://&lt;ml-node-host&",
-        "@qdanik In short: most likely a network problem between the two hosts. The failed checks never reach the ML node, and the timeouts come only where the API and its ML node are on different servers. The network is outside dapi, but dapi can absorb it. We don't know how often such short drops happen between hosts on mainnet, and today one lost request takes a serving ML node out for 5 to 10 minutes. "
+        "@qdanik In short: most likely a network problem between the two hosts. The failed checks never reach the ML node, and the timeouts come only where the API and its ML node are on different servers. The network is outside dapi, but dapi can absorb it. We don't know how often such short drops happen between hosts on mainnet, and today one lost request takes a serving ML node out for 5 to 10 minutes. ",
+        "I'd like to take this. I have a fix with a regression test against upgrade-v0.2.18: a serving node is marked FAILED only after several consecutive failed health checks. I will open a PR."
       ],
-      "checksum": "ead6996c638462e45b3d1f4f4cf36051475e8d252d703795e36ee5238e1e93d9"
+      "checksum": "06774ba74e69f28250e4671eddb2444fcbc854c3b40cb5dd01c6abf7169ef59f"
     },
     "02502-proxy-router-exits-1-in-nginx-modehttpsboth-when-privatekey-.md": {
       "title": "#2502 — proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write",
@@ -5321,6 +5322,46 @@
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
       "checksum": "33d6669ecb3a744e2be09892590432a7c056941abe13bc855dbdb52345305942"
+    },
+    "02550-bug-the-v0218-upgrade-test-package-does-not-compile-on-upgra.md": {
+      "title": "#2550 — [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18\n    <span class=\"issues-number\">#2550</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "e1f1e037e0b3aa0a82ef364b163684a804d88182254c6ecaeb491d1d447ab011"
+    },
+    "02551-bug-dapi-exits-at-start-when-loading-the-config-takes-more-t.md": {
+      "title": "#2551 — [BUG] dapi exits at start when loading the config takes more than 5 seconds",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi exits at start when loading the config takes more than 5 seconds\n    <span class=\"issues-number\">#2551</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "9ae71ee7bdb22aeacf9aa98e4fdf959a6488533eb690ede0e3089086ccb7a470"
+    },
+    "02554-bug-dapi-writes-secrets-and-epoch-seeds-to-its-log.md": {
+      "title": "#2554 — [BUG] dapi writes secrets and epoch seeds to its log",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi writes secrets and epoch seeds to its log\n    <span class=\"issues-number\">#2554</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 18:58 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div c",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "263b64e67df61c2e65d34ebd3a32e935a1cb8b96cce8a09088a12a8f0e41868b"
+    },
+    "02556-bug-ml-node-the-watcher-blocks-its-event-loop-for-35-s-on-a-.md": {
+      "title": "#2556 — [BUG] ML node: the watcher blocks its event loop for 35 s on a vLLM failure, and a stopped load can end the next one",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node: the watcher blocks its event loop for 35 s on a vLLM failure, and a stopped load can end the next one\n    <span class=\"issues-number\">#2556</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 19:37 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div clas",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "adb8661f7c21230df20f6feca18a0d6acb7e358fa46500024a1e5a9add762b9c"
+    },
+    "02558-bug-devshard-v7-gateway-the-prompt-of-a-refusal-vote-stays-i.md": {
+      "title": "#2558 — [BUG] devshard v7 gateway: the prompt of a refusal vote stays in the database after the vote is over",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] devshard v7 gateway: the prompt of a refusal vote stays in the database after the vote is over\n    <span class=\"issues-number\">#2558</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/qdanik\">@qdanik</a> opened 2026-12-22 20:44 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" st",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "e84da19b90bc113091545ac80a972f9778582d0c44d4f88bf678bbab393a9fcc"
     }
   }
 }

@@ -2,7 +2,7 @@
 title: "#950 — Set up IBC channels"
 source: https://github.com/gonka-ai/gonka/issues/950
 issue_number: 950
-synced_at: 2026-12-22T17:02:08Z
+synced_at: 2026-12-22T22:12:57Z
 template: issues-main.html
 ---
 

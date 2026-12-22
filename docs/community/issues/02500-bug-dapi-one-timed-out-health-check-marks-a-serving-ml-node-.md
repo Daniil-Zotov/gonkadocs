@@ -2,7 +2,7 @@
 title: "#2500 — [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it"
 source: https://github.com/gonka-ai/gonka/issues/2500
 issue_number: 2500
-synced_at: 2026-12-22T16:58:08Z
+synced_at: 2026-12-22T22:09:34Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-18 12:52 UTC</span>
-    <span class="issues-meta-item">5 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-19 13:23 UTC</span>
+    <span class="issues-meta-item">6 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-22 17:25 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -68,7 +68,7 @@ Details: paranjko/external-test-lab#398.
 
 ---
 
-## 💬 Comments (5)
+## 💬 Comments (6)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -258,6 +258,15 @@ From 01:30:28 to 01:30:53 the API also logged 25 lines `ERROR Node failed ... re
     <p>@qdanik In short: most likely a network problem between the two hosts. The failed checks never reach the ML node, and the timeouts come only where the API and its ML node are on different servers.</p>
 <p>The network is outside dapi, but dapi can absorb it. We don't know how often such short drops happen between hosts on mainnet, and today one lost request takes a serving ML node out for 5 to 10 minutes.</p>
 <p>Proposal: mark the node FAILED only after several failed health checks in a row (for example 3), or keep it in INFERENCE while it has served inference requests since the previous check.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a></span>
+    <span class="issues-meta-item">commented 2026-12-22 17:25 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I'd like to take this. I have a fix with a regression test against upgrade-v0.2.18: a serving node is marked FAILED only after several consecutive failed health checks. I will open a PR.</p>
   </div>
 </div>
 

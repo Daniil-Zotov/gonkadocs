@@ -2,7 +2,7 @@
 title: "#596 — Batching for StartInference / FinishInference"
 source: https://github.com/gonka-ai/gonka/issues/596
 issue_number: 596
-synced_at: 2026-12-22T17:03:34Z
+synced_at: 2026-12-22T22:14:01Z
 template: issues-main.html
 ---
 

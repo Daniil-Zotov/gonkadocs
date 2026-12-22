@@ -2,7 +2,7 @@
 title: "#323 — [P0] Replace model with non-dynamic quantization to avoid quantization mismatch"
 source: https://github.com/gonka-ai/gonka/issues/323
 issue_number: 323
-synced_at: 2026-12-22T17:04:07Z
+synced_at: 2026-12-22T22:14:31Z
 template: issues-main.html
 ---
 
