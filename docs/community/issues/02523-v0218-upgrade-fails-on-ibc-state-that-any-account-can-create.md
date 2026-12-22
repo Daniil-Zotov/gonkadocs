@@ -2,7 +2,7 @@
 title: "#2523 — v0.2.18 upgrade fails on IBC state that any account can create"
 source: https://github.com/gonka-ai/gonka/issues/2523
 issue_number: 2523
-synced_at: 2026-12-22T01:36:07Z
+synced_at: 2026-12-22T09:09:24Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/gafrustam">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-20 04:46 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-22 04:07 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -68,6 +68,22 @@ How each state is created on v0.2.17 comes from reading the ibc-go v8.8.0 and wa
 
 #2524 handles all three in the handler before `RunMigrations`, with tests.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/gafrustam">@gafrustam</a></span>
+    <span class="issues-meta-item">commented 2026-12-22 04:07 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>A fourth way to halt this upgrade, in the same handler and the same spirit: state any account can create on v0.2.17.</p>
+<p>It is not an ibc-go migration. <code>sweepFeeIBCBalance</code> sends <code>GetAllBalances</code> of the <code>feeibc</code> module account to the community pool, but a bank transfer moves only unlocked coins. On v0.2.17 the <code>feeibc</code> address has no account and is not in <code>blockAccAddrs</code>, so any account can create a permanently locked account there with one <code>MsgCreatePermanentLockedAccount</code> (about 0.02 GNK). At the upgrade height the sweep returns <code>insufficient funds</code>, the handler returns the error and every node stops until a fixed binary is released.</p>
+<p>Verified on a build of the released v0.2.17 app (the message is accepted and creates the account) and on current mainnet (height 7657874: the address has no account). #2524 fixes it by sweeping <code>SpendableCoins</code>, which leaves a locked balance at the address and also helps if an account is already there.</p>
+  </div>
 </div>
 
 ---

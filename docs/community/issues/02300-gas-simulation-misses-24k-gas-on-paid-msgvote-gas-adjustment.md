@@ -2,7 +2,7 @@
 title: "#2300 — Gas simulation misses ~24k gas on paid MsgVote; --gas-adjustment 1.5 votes fail on v0.2.18"
 source: https://github.com/gonka-ai/gonka/issues/2300
 issue_number: 2300
-synced_at: 2026-12-22T01:36:15Z
+synced_at: 2026-12-22T09:09:42Z
 template: issues-main.html
 ---
 

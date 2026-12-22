@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261222091707_b511fa79",
+    "timestamp": "2026-12-22T09:17:07.290073+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2545 — [BUG] devshardd: a host that lost its network stays cut off from its peers for hours",
+      "url": "/community/issues/02545-bug-devshardd-a-host-that-lost-its-network-stays-cut-off-fro/",
+      "file": "02545-bug-devshardd-a-host-that-lost-its-network-stays-cut-off-fro.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] devshardd: a host that lost its network stays cut off from its peers for hours\n    <span class=\"issues-number\">#2545</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-22 08:30 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
+    },
+    "ai_description": "New bug report #2545 from @yaUrich: devshardd nodes can stay isolated from their peers for hours after a network disruption, instead of reconnecting. This is a serious reliability concern for the network, so if you have seen similar behavior please weigh in on the issue."
+  },
+  {
+    "id": "evt_20261222091707_11c39868",
+    "timestamp": "2026-12-22T09:17:07.290315+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2523 — v0.2.18 upgrade fails on IBC state that any account can create",
+      "url": "/community/issues/02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create/",
+      "file": "02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</d"
+    },
+    "ai_description": "Issue #2523 about the v0.2.18 upgrade failing on IBC state now has a new comment from the community. Head over to the thread to see the latest input on this upgrade blocker that any account can trigger."
+  },
+  {
     "id": "evt_20261222014017_ce58331e",
     "timestamp": "2026-12-22T01:40:17.498932+00:00",
     "section": "issues",
@@ -8324,37 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Short network drop makes the api crash\n    <span class=\"issues-number\">#660</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/x0152\">@x0152</a> opened 2026-01-28 16:31 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</d"
     },
     "ai_description": "New issue #660 reports that a brief network interruption can crash the API, a critical stability concern for our inference network. The issue is currently closed, suggesting it may have been addressed or is under review. Keep an eye on this one, as reliable uptime is key to keeping Gonka running smoothly. Thanks to @x0152 for flagging it."
-  },
-  {
-    "id": "evt_20261022192049_9f10535e",
-    "timestamp": "2026-10-22T19:20:49.446361+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#662 — How to try to locate the missing seed",
-      "url": "/community/issues/00662-how-to-try-to-locate-the-missing-seed/",
-      "file": "00662-how-to-try-to-locate-the-missing-seed.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    How to try to locate the missing seed\n    <span class=\"issues-number\">#662</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-29 05:19 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><"
-    },
-    "ai_description": "A new issue #662 has been opened by @tcharchian titled \"How to try to locate the missing seed,\" offering practical guidance for recovering a lost seed phrase. While the issue is now closed with no comments, it highlights the community's ongoing focus on user safety and asset recovery in decentralized networks. Worth a read if you've ever worried about misplaced credentials."
-  },
-  {
-    "id": "evt_20261022192049_571ef7a4",
-    "timestamp": "2026-10-22T19:20:49.446374+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#669 — Increase artifact storage throughput",
-      "url": "/community/issues/00669-increase-artifact-storage-throughput/",
-      "file": "00669-increase-artifact-storage-throughput.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Increase artifact storage throughput\n    <span class=\"issues-number\">#669</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/IgnatovFedor\">@IgnatovFedor</a> opened 2026-01-30 06:56 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\""
-    },
-    "ai_description": "New issue #669 is now closed, proposing a boost to artifact storage throughput to speed up data handling for inference workloads. The change targets reducing bottlenecks in the pipeline, which matters for smoother and faster community operations. Thanks to @IgnatovFedor for opening the discussion. (1 comment, closed) — the issue is resolved and ready for review."
   }
 ]

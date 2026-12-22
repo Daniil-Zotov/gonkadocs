@@ -2,7 +2,7 @@
 title: "#522 — Add support for text-to-video models and inference to the network"
 source: https://github.com/gonka-ai/gonka/issues/522
 issue_number: 522
-synced_at: 2026-12-22T01:40:07Z
+synced_at: 2026-12-22T09:16:52Z
 template: issues-main.html
 ---
 

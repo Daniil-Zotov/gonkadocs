@@ -2,7 +2,7 @@
 title: "#1169 — [BUG] A short, specific, searchable title."
 source: https://github.com/gonka-ai/gonka/issues/1169
 issue_number: 1169
-synced_at: 2026-12-22T01:38:27Z
+synced_at: 2026-12-22T09:13:44Z
 template: issues-main.html
 ---
 
