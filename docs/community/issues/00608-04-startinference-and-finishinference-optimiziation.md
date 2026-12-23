@@ -2,7 +2,7 @@
 title: "#608 — [0/4] `StartInference` and `FinishInference`: optimiziation"
 source: https://github.com/gonka-ai/gonka/issues/608
 issue_number: 608
-synced_at: 2026-12-22T22:13:21Z
+synced_at: 2026-12-23T02:38:56Z
 template: issues-main.html
 ---
 

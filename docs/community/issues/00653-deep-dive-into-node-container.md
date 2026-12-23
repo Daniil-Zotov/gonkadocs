@@ -2,7 +2,7 @@
 title: "#653 — Deep dive into node container"
 source: https://github.com/gonka-ai/gonka/issues/653
 issue_number: 653
-synced_at: 2026-12-22T22:13:33Z
+synced_at: 2026-12-23T02:39:12Z
 template: issues-main.html
 ---
 

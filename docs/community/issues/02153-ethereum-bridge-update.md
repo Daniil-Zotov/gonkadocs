@@ -2,7 +2,7 @@
 title: "#2153 — Ethereum bridge update"
 source: https://github.com/gonka-ai/gonka/issues/2153
 issue_number: 2153
-synced_at: 2026-12-22T22:10:35Z
+synced_at: 2026-12-23T02:36:01Z
 template: issues-main.html
 ---
 

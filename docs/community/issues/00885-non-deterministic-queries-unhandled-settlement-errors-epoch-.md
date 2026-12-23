@@ -2,7 +2,7 @@
 title: "#885 — Non-deterministic queries, unhandled settlement errors, epoch stats underflow"
 source: https://github.com/gonka-ai/gonka/issues/885
 issue_number: 885
-synced_at: 2026-12-22T22:12:44Z
+synced_at: 2026-12-23T02:38:11Z
 template: issues-main.html
 ---
 

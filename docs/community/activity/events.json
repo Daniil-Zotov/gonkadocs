@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261223024019_e61e5a12",
+    "timestamp": "2026-12-23T02:40:19.109278+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain",
+      "url": "/community/issues/02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-/",
+      "file": "02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
+    },
+    "ai_description": "Issue #2422 about the Confirmation PoC vulnerability gained a new comment, now totaling three. The discussion continues around how a malicious actor could wipe out the entire epoch group and stall the chain at the next formation. Worth keeping an eye on this one as the community digs deeper into the severity and potential fixes."
+  },
+  {
     "id": "evt_20261222221433_91ceca70",
     "timestamp": "2026-12-22T22:14:33.994646+00:00",
     "section": "issues",
@@ -8340,21 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Add message to transfer amount with vesting\n    <span class=\"issues-number\">#631</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 23:58 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8"
     },
     "ai_description": "A new issue #631 has been opened by @tcharchian proposing to add a message to transfer amounts that include vesting, which would clarify how vested tokens are handled during transfers. The issue is already closed after four comments, indicating the community quickly reached a conclusion on this feature request. This matters because transparent vesting details are key to keeping token movements clear and trustworthy on the network."
-  },
-  {
-    "id": "evt_20261022192049_862d07ea",
-    "timestamp": "2026-10-22T19:20:49.446246+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#632 — State sync snapshots corrupted - all snapshots fail on last 2 chunks (826-827/827)",
-      "url": "/community/issues/00632-state-sync-snapshots-corrupted-all-snapshots-fail-on-last-2-/",
-      "file": "00632-state-sync-snapshots-corrupted-all-snapshots-fail-on-last-2-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    State sync snapshots corrupted - all snapshots fail on last 2 chunks (826-827/827)\n    <span class=\"issues-number\">#632</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/baranskyi\">@baranskyi</a> opened 2026-01-24 15:11 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-t"
-    },
-    "ai_description": "A new issue reports that state sync snapshots are failing on the final two chunks, preventing full synchronization for all nodes. This is critical because it blocks network participants from catching up to the latest state, which can lead to stalled validators and reduced network resilience. The community should prioritize investigating snapshot integrity and the chunking logic to restore reliable sync paths."
   }
 ]

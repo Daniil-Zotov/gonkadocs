@@ -2,7 +2,7 @@
 title: "#422 — DAPI  nil pointer dereference crash when chain RPC is unavailable"
 source: https://github.com/gonka-ai/gonka/issues/422
 issue_number: 422
-synced_at: 2026-12-22T22:13:31Z
+synced_at: 2026-12-23T02:39:09Z
 template: issues-main.html
 ---
 
