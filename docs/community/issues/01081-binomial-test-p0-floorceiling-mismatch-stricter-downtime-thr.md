@@ -2,7 +2,7 @@
 title: "#1081 — Binomial test p0 floor/ceiling mismatch — stricter downtime threshold silently never enforced"
 source: https://github.com/gonka-ai/gonka/issues/1081
 issue_number: 1081
-synced_at: 2026-12-23T18:02:29Z
+synced_at: 2026-12-23T23:16:33Z
 template: issues-main.html
 ---
 

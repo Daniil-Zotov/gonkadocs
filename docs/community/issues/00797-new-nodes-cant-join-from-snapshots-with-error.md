@@ -2,7 +2,7 @@
 title: "#797 — New nodes can't join from snapshots with error"
 source: https://github.com/gonka-ai/gonka/issues/797
 issue_number: 797
-synced_at: 2026-12-23T18:03:26Z
+synced_at: 2026-12-23T23:17:04Z
 template: issues-main.html
 ---
 

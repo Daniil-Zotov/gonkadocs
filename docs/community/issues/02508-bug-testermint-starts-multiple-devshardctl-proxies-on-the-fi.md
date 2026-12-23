@@ -2,7 +2,7 @@
 title: "#2508 — [BUG] Testermint starts multiple devshardctl proxies on the first escrow"
 source: https://github.com/gonka-ai/gonka/issues/2508
 issue_number: 2508
-synced_at: 2026-12-23T17:58:20Z
+synced_at: 2026-12-23T23:14:10Z
 template: issues-main.html
 ---
 

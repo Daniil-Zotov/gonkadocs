@@ -2,7 +2,7 @@
 title: "#985 — [P0] Bug: unsupported OpenAI type input for the inference requests"
 source: https://github.com/gonka-ai/gonka/issues/985
 issue_number: 985
-synced_at: 2026-12-23T18:02:44Z
+synced_at: 2026-12-23T23:16:41Z
 template: issues-main.html
 ---
 
