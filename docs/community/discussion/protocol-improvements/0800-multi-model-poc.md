@@ -3,7 +3,7 @@ title: "#800 — Multi-Model PoC"
 source: https://github.com/gonka-ai/gonka/discussions/800
 discussion_number: 800
 category: protocol-improvements
-synced_at: 2026-12-23T00:22:38Z
+synced_at: 2026-12-23T07:06:43Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #800](https://github.com/gonka-ai/gonka/discussions/800) every hour. 
