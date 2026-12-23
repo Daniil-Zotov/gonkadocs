@@ -2,7 +2,7 @@
 title: "#1098 — `devshards` Postgres support for `devshard` storage"
 source: https://github.com/gonka-ai/gonka/issues/1098
 issue_number: 1098
-synced_at: 2026-12-23T10:28:22Z
+synced_at: 2026-12-23T18:02:02Z
 template: issues-main.html
 ---
 

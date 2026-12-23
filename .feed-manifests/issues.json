@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-23T10:30:34.975754+00:00",
+  "snapshot_time": "2026-12-23T18:06:07.590656+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -2397,14 +2397,15 @@
     "01026-vlm-inference-and-validation-in-gonka.md": {
       "title": "#1026 — VLM inference and validation in Gonka",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    VLM inference and validation in Gonka\n    <span class=\"issues-number\">#1026</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/fedor-konovalenko\">@fedor-konovalenko</a> opened 2026-04-07 12:47 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issue",
-      "comment_checksum": "22511d46a86b02275d4990e3a033c9d0a9bcd8399f9a9dc49a0edac75b580640",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    VLM inference and validation in Gonka\n    <span class=\"issues-number\">#1026</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/fedor-konovalenko\">@fedor-konovalenko</a> opened 2026-04-07 12:47 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"marg",
+      "comment_checksum": "3f17c4b56d8b5d154857a369753dc41107baee58a6dffa98652c97cca659d881",
       "comment_bodies": [
         "Here are the results for large model - /Qwen/Qwen3-VL-235B-A22B-Instruct link",
         "And here are the results with the latest version of Gonka-VLM notebook results The fraud detection accuracy is about 99%",
-        "Models Proposal This is a proposal to add the Qwen/Qwen3-VL-235B-A22B-Instruct-FP8 multimodal model to the Gonka inference network. Validation thresholds for all the models were computed using the standard procedure described in the inference validation scripts README. There is respective notebook with the details of experiments and gdrive folder with raw inference-validation data. For the inferen"
+        "Models Proposal This is a proposal to add the Qwen/Qwen3-VL-235B-A22B-Instruct-FP8 multimodal model to the Gonka inference network. Validation thresholds for all the models were computed using the standard procedure described in the inference validation scripts README. There is respective notebook with the details of experiments and gdrive folder with raw inference-validation data. For the inferen",
+        "Closing this issue, proof-of-concept and validation was done, but we need re-check and possibly implement the additional features, the next work would be done by another contibutor."
       ],
-      "checksum": "44eff552fc2333bf1728aa2e1551d3589a9c4d43b4469e94576a8d063e5098ea"
+      "checksum": "d16ef8e4d78e9dd59a9a978edbcfedf4e93f12cd9a1814ca48a5a65c0d70d9d7"
     },
     "01028-devshards-sessionconfig-setting-by-governmant.md": {
       "title": "#1028 — `devshards` `SessionConfig` setting by governmant",
@@ -2627,8 +2628,8 @@
     "01198-re-validate-vlm-inference-and-validation-results-from-1026.md": {
       "title": "#1198 — Re-validate VLM inference and validation results from #1026",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Re-validate VLM inference and validation results from #1026\n    <span class=\"issues-number\">#1198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:03 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span clas",
-      "comment_checksum": "1014d8d47f07b9399994a260b21dad327b3ead9a75160455d1836d1551113742",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Re-validate VLM inference and validation results from #1026\n    <span class=\"issues-number\">#1198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:03 UTC</span>\n    <span class=\"issues-meta-item\">8 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" sty",
+      "comment_checksum": "0950a60a6d2324391737ff25571480f2c40f7c598c39de507f8a9f5f50b75eda",
       "comment_bodies": [
         "hi Tania ,i plan to take this one",
         "cc @fedor-konovalenko @tcharchian Independent Re-Check of VLM Inference/Validation Results (#1026, PR #1150) Reviewer: @Ryanchen911 Scope: Static methodology review of PR #1150 and the Qwen3-VL-235B-FP8 threshold calibration in qwen3-VL-235B_thresholds-new.ipynb, plus the companion qwen2-2B-VL_thresholds.ipynb. I did not re-run inference/validation on GPUs (no access to 4×A100/H100), and the raw v",
@@ -2636,9 +2637,10 @@
         "Thanks for the thorough turnaround — this addresses almost everything, and the deferral of O3/O4/O8 to the integration stage is fine by me.",
         "Thanks! And here are results of fraud detection scenario: 7B VLM as 235B VLM. F1 score = 100% notebook",
         "Overall this looks good to me. Thanks for the thorough iterations. One tiny carryover in qwen3-VL-235B-vs-7B_thresholds.ipynb: the fraud cell still says \"99% of fraud samples\" (output is 1.0) and the honest cell says \"INT8 on both sides\" though the set here is FP8 — leftover template text, same as O1. Easy fix whenever.",
-        "Sorry, I really used old template :( Fixed"
+        "Sorry, I really used old template :( Fixed",
+        "This issue was done, thanks for the contribution!"
       ],
-      "checksum": "e652f289f55bb17cf04060be7e56c32b183d5e986f7968969459e30152039c2f"
+      "checksum": "513442cfb24568b78bf58b24331124b9e95bffa7c6e7aa69695c997433baa3c7"
     },
     "01199-reproducible-sampling-for-inference-validation.md": {
       "title": "#1199 — Reproducible sampling for inference validation",
@@ -4192,7 +4194,7 @@
         "4. a question for PR 2: which vLLM build is the reference? Every should be supported. I don't think we should limit users which vllm they use. What is practical differences between them for these changes? We force reasoning anyway",
         "Follow-up on the rendered-output check and the logit_bias case: the voter sees the answer text, while the executor reports the token positions generated by the model. Request parameters can make those two counts diverge even for an honest executor. logit_bias and bad_words can force a different token spelling; a byte-fragment token forced repeatedly can produce positions without visible text. vLLM"
       ],
-      "checksum": "bd8d1b64bd887b6dedd2f8e2286cf04add9b7346cf8ce05d7da8e68aaaf8c243"
+      "checksum": "3b18aed95924d2853876a22f231cf2149950fe913944a4e83e171e44af05ff72"
     },
     "02011-bug-wrong-report-for-long-running-poc-status.md": {
       "title": "#2011 — [BUG] Wrong report for long running POC status",
@@ -4507,15 +4509,17 @@
     "02180-devshard-mlnode-capacity-is-released-before-streaming-respon.md": {
       "title": "#2180 — devshard: MLNode capacity is released before streaming response consumption",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
-      "comment_checksum": "c73610fdaf048b627fbf3fb29b617394f3c9676d6a0d0751410bb0e353822517",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
+      "comment_checksum": "364b55e303a2c378c30cbf087f1acc8a300c82257ce769569fab692c3869c6be",
       "comment_bodies": [
         "This still reproduces on devshard/v7 (860cd69d5): the test from #2183 fails there with releases=1, and engine.go is the same as on v6. Planned fix: -doWithLockedNode keeps the slot after a 2xx/4xx response and wraps resp.Body. The wrapper releases the slot once, when the body -is closed. Both callers already close it after reading the stream. -Transport errors and 5xx still release right away. -A ",
         "Is any unclaimed, separately rewarded work still available on #2180 now that #2213 includes the lifecycle fix and the follow-up from Ryanchen911/gonka#5? If maintainers need independent integration/regression validation, I can take a bounded task covering delayed streams, capacity-one concurrent admission, completion/read-error/cancellation cleanup, and known/unknown passive fallback against the c",
         "Data from Community DevNet on what the early release does to the node choice inside one participant. Setup: participant API 0.2.15-post3, DevShard v6.0.0, node2 with two ML nodes (its own and node13), Qwen/Qwen3-4B-Thinking-2507, ML node 4.0.0-sigma3. The release point is unchanged in tag devshard/v6.1.0 (engine.go L232–L257), and so is the node choice in release/v0.2.17 (broker.go L630–L640). The",
-        "Thanks @yaUrich for the DevNet measurements. The 0.1–0.2 s lock time versus 15–50 s of generation makes the impact clear. 2213 keeps the MLNode slot until the response stream ends, errors, is cancelled, or is closed. This covers both the dAPI lock and the local fallback slot. It leaves tie-breaking between equally loaded nodes unchanged. Could a maintainer merge #2213 so @yaUrich can rerun the sam"
+        "Thanks @yaUrich for the DevNet measurements. The 0.1–0.2 s lock time versus 15–50 s of generation makes the impact clear. 2213 keeps the MLNode slot until the response stream ends, errors, is cancelled, or is closed. This covers both the dAPI lock and the local fallback slot. It leaves tie-breaking between equally loaded nodes unchanged. Could a maintainer merge #2213 so @yaUrich can rerun the sam",
+        "Yes, I can rerun it on DevNet. Once a DevShard build includes #2213, I'll repeat the same load through node2 and post the split next to 77/23. 2213 targets devshard-0.2.x-v6. Is it also planned for devshard/v7?",
+        "I ran the engine_test.go tests from #2213 against unmodified devshard/v7 at dd8c2f3c. Three of the four fail, so v7 still releases the slot when the response headers arrive: TestDoWithLockedNodeKeepsSlotUntilStreamingBodyCompletes TestDoWithLockedNodeReleasesABrokenStreamAsTransportErrorOnce TestFallback_HoldsLocalSlotUntilBodyClosed The #2213 diff applies to devshard/v7 without conflicts. @Ryanch"
       ],
-      "checksum": "0179cd906907813e5b792f2919c04e590860a3a951dac397b26ffbcb7503f128"
+      "checksum": "2b5bf122290d9320048fcc822138610f3c9ec9348ff0c98365eea6fdaa58eef5"
     },
     "02182-openbroker-registration-fails-post-apiauthsend-code-500-fail.md": {
       "title": "#2182 — OpenBroker registration fails: POST /api/auth/send-code → 500 failed to send email",
@@ -5332,10 +5336,10 @@
     "02550-bug-the-v0218-upgrade-test-package-does-not-compile-on-upgra.md": {
       "title": "#2550 — [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18\n    <span class=\"issues-number\">#2550</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18\n    <span class=\"issues-number\">#2550</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-",
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
-      "checksum": "e1f1e037e0b3aa0a82ef364b163684a804d88182254c6ecaeb491d1d447ab011"
+      "checksum": "6384ac483ad6e44dcf23e17916334dbed9a7540077b0feb6fa880d196bfbbff8"
     },
     "02551-bug-dapi-exits-at-start-when-loading-the-config-takes-more-t.md": {
       "title": "#2551 — [BUG] dapi exits at start when loading the config takes more than 5 seconds",
@@ -5371,6 +5375,72 @@
       "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "comment_bodies": [],
       "checksum": "e84da19b90bc113091545ac80a972f9778582d0c44d4f88bf678bbab393a9fcc"
+    },
+    "02565-devshardctl-escrow-cannot-be-settled-on-v0218-host-stats-slo.md": {
+      "title": "#2565 — devshardctl: escrow cannot be settled on v0.2.18, host_stats slots are not sorted",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    devshardctl: escrow cannot be settled on v0.2.18, host_stats slots are not sorted\n    <span class=\"issues-number\">#2565</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-23 11:35 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <d",
+      "comment_checksum": "e48260153979a9289c6f12074772d928465c0bcb2180ed304ada6562dff2342a",
+      "comment_bodies": [
+        "We removed devshardctl in devshard/v7",
+        "@qdanik Right, in devshard/v7 it is gone. But it is still in upgrade-v0.2.18 and in the released v6.1.0. After the upgrade the escrows of that devshardctl will not settle. So only option 1 is needed, the check in the chain. devshardctl can stay as it is",
+        "@qdanik Right, in devshard/v7 it is gone. But it is still in upgrade-v0.2.18 and in the released v6.1.0. After the upgrade the escrows of that devshardctl will not settle. So only option 1 is needed, the check in the chain. devshardctl can stay as it is We don't built this module since v6",
+        "@qdanik Got it, then it does not block the release and the chain needs no fix. In upgrade-v0.2.18 only the Integration tests still run through devshardctl, that is why 7 of them are red",
+        "I took the tests: #2573, one line in devshardctl, the chain is not touched. @zxc0zxc0zxc nothing else is needed here",
+        "Fixed in #2573, devshardctl now writes the slots in order. The chain stays as it is"
+      ],
+      "checksum": "11f5d0c8df601bfa9c72c13b7cae3caa0586dc41b710f3f8e1868fed31ccddbf"
+    },
+    "02568-bug-proof-of-compute-challenges-apply-the-participant-blockl.md": {
+      "title": "#2568 — [BUG] Proof of Compute challenges apply the participant blocklist inconsistently",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Proof of Compute challenges apply the participant blocklist inconsistently\n    <span class=\"issues-number\">#2568</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margi",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "4dd49d223047a85573c3eded73c03f389e2fcf47d2f93ce52a29d013a8d7c765"
+    },
+    "02569-bug-pruning-tests-pass-with-the-shared-per-block-budget-rota.md": {
+      "title": "#2569 — [BUG] Pruning tests pass with the shared per-block budget, rotation or error isolation broken",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Pruning tests pass with the shared per-block budget, rotation or error isolation broken\n    <span class=\"issues-number\">#2569</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\"",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "69e121b9f4f7121211c1e13a271cec35b19025caee6d7a549c1537b6502b5c03"
+    },
+    "02570-bug-dapi-database-exports-include-private-bls-shares-and-epo.md": {
+      "title": "#2570 — [BUG] DAPI database exports include private BLS shares and epoch seeds",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] DAPI database exports include private BLS shares and epoch seeds\n    <span class=\"issues-number\">#2570</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "ac023fbab58f4450a7729cd61695c45f4a0cb6d3f001aef25b9e4d7bcb3fbaee"
+    },
+    "02571-bug-gonka-can-refund-a-bridge-transfer-that-ethereum-may-sti.md": {
+      "title": "#2571 — [BUG] Gonka can refund a bridge transfer that Ethereum may still accept",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Gonka can refund a bridge transfer that Ethereum may still accept\n    <span class=\"issues-number\">#2571</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "d43a4de96fc44a1076d710262e4dd13a0e251b659a7b2cc7d271513559c2eac9"
+    },
+    "02572-bug-dapi-can-save-the-keyring-password-in-plain-text-and-pri.md": {
+      "title": "#2572 — [BUG] DAPI can save the keyring password in plain text and print it on restart",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] DAPI can save the keyring password in plain text and print it on restart\n    <span class=\"issues-number\">#2572</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "a7bdcad396383dc10f9120ecf0dc6fc96712ea980a9852c3a0884c4dc82637e9"
+    },
+    "02574-feature-devshard-v62-accept-images-and-video-as-input-for-vi.md": {
+      "title": "#2574 — [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)\n    <span class=\"issues-number\">#2574</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vbgd0\">@vbgd0</a> opened 2026-12-23 16:21 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-",
+      "comment_checksum": "491e0abeff1cfd4b4441bdff079bb1b8830e7ed032925dda33032327611e06c0",
+      "comment_bodies": [
+        "I'm keep working on it, lets discuss details in DM.",
+        "Thank you so much, please share the PRs here for review after completion on your side"
+      ],
+      "checksum": "4671d63ff2e15fcb21024e6704be0a8be6f8a3f4132bdb3bec9600a650929fd5"
     }
   }
 }

@@ -2,7 +2,7 @@
 title: "#1542 — devshardctl: ParseProtocolVersion rejects route v4 (noisy rotation fallback log)"
 source: https://github.com/gonka-ai/gonka/issues/1542
 issue_number: 1542
-synced_at: 2026-12-23T10:27:44Z
+synced_at: 2026-12-23T18:01:01Z
 template: issues-main.html
 ---
 

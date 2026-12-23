@@ -2,7 +2,7 @@
 title: "#2517 — [BUG] Devshard docs misstate when validation credits reset and when they are spent"
 source: https://github.com/gonka-ai/gonka/issues/2517
 issue_number: 2517
-synced_at: 2026-12-23T10:26:08Z
+synced_at: 2026-12-23T17:58:19Z
 template: issues-main.html
 ---
 

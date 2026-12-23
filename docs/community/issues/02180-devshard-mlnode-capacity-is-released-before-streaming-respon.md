@@ -2,7 +2,7 @@
 title: "#2180 — devshard: MLNode capacity is released before streaming response consumption"
 source: https://github.com/gonka-ai/gonka/issues/2180
 issue_number: 2180
-synced_at: 2026-12-23T10:26:05Z
+synced_at: 2026-12-23T17:58:01Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ilyar">@ilyar</a> opened 2026-10-30 07:01 UTC</span>
-    <span class="issues-meta-item">4 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-21 00:14 UTC</span>
+    <span class="issues-meta-item">6 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-23 13:39 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -62,7 +62,7 @@ The finding is separate from [gateway quarantine recovery](https://github.com/go
 
 ---
 
-## 💬 Comments (4)
+## 💬 Comments (6)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -118,6 +118,32 @@ Planned fix:
     <p>Thanks @yaUrich for the DevNet measurements. The 0.1–0.2 s lock time versus 15–50 s of generation makes the impact clear.</p>
 <h1>2213 keeps the MLNode slot until the response stream ends, errors, is cancelled, or is closed. This covers both the dAPI lock and the local fallback slot. It leaves tie-breaking between equally loaded nodes unchanged.</h1>
 <p>Could a maintainer merge #2213 so @yaUrich can rerun the same workload on node2 and compare the results with the 77/23 request split?</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/yaUrich">@yaUrich</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 11:25 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Yes, I can rerun it on DevNet. Once a DevShard build includes #2213, I'll repeat the same load through node2 and post the split next to 77/23.</p>
+<h1>2213 targets <code>devshard-0.2.x-v6</code>. Is it also planned for <code>devshard/v7</code>?</h1>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Code7unner">@Code7unner</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 13:39 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I ran the <code>engine_test.go</code> tests from #2213 against unmodified <code>devshard/v7</code> at <code>dd8c2f3c</code>. Three of the four fail, so v7 still releases the slot when the response headers arrive:</p>
+<ul>
+<li><code>TestDoWithLockedNodeKeepsSlotUntilStreamingBodyCompletes</code></li>
+<li><code>TestDoWithLockedNodeReleasesABrokenStreamAsTransportErrorOnce</code></li>
+<li><code>TestFallback_HoldsLocalSlotUntilBodyClosed</code></li>
+</ul>
+<p>The #2213 diff applies to <code>devshard/v7</code> without conflicts.</p>
+<p>@Ryanchen911 are you planning a v7 version? If not, I can open one with the original commits and authorship kept, and run the full module tests on it.</p>
   </div>
 </div>
 

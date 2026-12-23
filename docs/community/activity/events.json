@@ -1,5 +1,181 @@
 [
   {
+    "id": "evt_20261223180509_62b877b1",
+    "timestamp": "2026-12-23T18:05:09.340359+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2565 — devshardctl: escrow cannot be settled on v0.2.18, host_stats slots are not sorted",
+      "url": "/community/issues/02565-devshardctl-escrow-cannot-be-settled-on-v0218-host-stats-slo/",
+      "file": "02565-devshardctl-escrow-cannot-be-settled-on-v0218-host-stats-slo.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    devshardctl: escrow cannot be settled on v0.2.18, host_stats slots are not sorted\n    <span class=\"issues-number\">#2565</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-23 11:35 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <d"
+    },
+    "ai_description": "A new issue (#2565) has been filed reporting that devshardctl on v0.2.18 cannot settle escrow and that host_stats slots are not sorted. The ticket is already closed, so the team has likely acknowledged or resolved the problem — worth checking the linked discussion for details on the fix."
+  },
+  {
+    "id": "evt_20261223180509_cb4d32e2",
+    "timestamp": "2026-12-23T18:05:09.340386+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2568 — [BUG] Proof of Compute challenges apply the participant blocklist inconsistently",
+      "url": "/community/issues/02568-bug-proof-of-compute-challenges-apply-the-participant-blockl/",
+      "file": "02568-bug-proof-of-compute-challenges-apply-the-participant-blockl.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Proof of Compute challenges apply the participant blocklist inconsistently\n    <span class=\"issues-number\">#2568</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margi"
+    },
+    "ai_description": "New issue #2568 is open, reporting that Proof of Compute challenges apply the participant blocklist inconsistently. This could undermine fairness in challenge selection, so the community should review and clarify the blocklist logic. Thanks to @vitaly-andr for flagging this potential bug."
+  },
+  {
+    "id": "evt_20261223180509_bb30e8f8",
+    "timestamp": "2026-12-23T18:05:09.340401+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2569 — [BUG] Pruning tests pass with the shared per-block budget, rotation or error isolation broken",
+      "url": "/community/issues/02569-bug-pruning-tests-pass-with-the-shared-per-block-budget-rota/",
+      "file": "02569-bug-pruning-tests-pass-with-the-shared-per-block-budget-rota.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Pruning tests pass with the shared per-block budget, rotation or error isolation broken\n    <span class=\"issues-number\">#2569</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\""
+    },
+    "ai_description": "A new bug report from @vitaly-andr flags a critical flaw in the pruning logic: tests pass only when a shared per-block budget is used, meaning rotation and error isolation are likely broken. This matters because the current test coverage may give false confidence in system resilience. The issue is open for discussion, so community input on reproducing or fixing the underlying logic is welcome."
+  },
+  {
+    "id": "evt_20261223180509_c0983389",
+    "timestamp": "2026-12-23T18:05:09.340415+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2570 — [BUG] DAPI database exports include private BLS shares and epoch seeds",
+      "url": "/community/issues/02570-bug-dapi-database-exports-include-private-bls-shares-and-epo/",
+      "file": "02570-bug-dapi-database-exports-include-private-bls-shares-and-epo.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] DAPI database exports include private BLS shares and epoch seeds\n    <span class=\"issues-number\">#2570</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px"
+    },
+    "ai_description": "A new bug report has just been filed for issue #2570, flagging that DAPI database exports are leaking private BLS shares and epoch seeds. This is a serious security concern for node operators, as these sensitive materials could compromise network integrity if exposed. The issue is currently open and awaiting review, so keep an eye on it for updates."
+  },
+  {
+    "id": "evt_20261223180509_ea210689",
+    "timestamp": "2026-12-23T18:05:09.340428+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2571 — [BUG] Gonka can refund a bridge transfer that Ethereum may still accept",
+      "url": "/community/issues/02571-bug-gonka-can-refund-a-bridge-transfer-that-ethereum-may-sti/",
+      "file": "02571-bug-gonka-can-refund-a-bridge-transfer-that-ethereum-may-sti.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Gonka can refund a bridge transfer that Ethereum may still accept\n    <span class=\"issues-number\">#2571</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p"
+    },
+    "ai_description": "New issue #2571 has been opened by @vitaly-andr, flagging a potential bug where Gonka might refund a bridge transfer that Ethereum could still process. This is an important edge case for the community to review, as it touches on the reliability of cross-chain settlement logic. Head over to the issue to weigh in on the severity and possible fixes."
+  },
+  {
+    "id": "evt_20261223180509_27e8cc27",
+    "timestamp": "2026-12-23T18:05:09.340441+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2572 — [BUG] DAPI can save the keyring password in plain text and print it on restart",
+      "url": "/community/issues/02572-bug-dapi-can-save-the-keyring-password-in-plain-text-and-pri/",
+      "file": "02572-bug-dapi-can-save-the-keyring-password-in-plain-text-and-pri.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] DAPI can save the keyring password in plain text and print it on restart\n    <span class=\"issues-number\">#2572</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-"
+    },
+    "ai_description": "A new bug report (#2572) has been opened by @vitaly-andr, flagging a serious security concern where DAPI may store the keyring password in plain text and expose it during restart. This is a critical issue for anyone relying on DAPI's key management, so please review the details and share any insights to help address it quickly."
+  },
+  {
+    "id": "evt_20261223180509_ed9ec108",
+    "timestamp": "2026-12-23T18:05:09.340452+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2574 — [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)",
+      "url": "/community/issues/02574-feature-devshard-v62-accept-images-and-video-as-input-for-vi/",
+      "file": "02574-feature-devshard-v62-accept-images-and-video-as-input-for-vi.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)\n    <span class=\"issues-number\">#2574</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vbgd0\">@vbgd0</a> opened 2026-12-23 16:21 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-"
+    },
+    "ai_description": "New feature request #2574 is now open, proposing devshard v6.2 to support images and video as inputs for vision language models. This would expand the network's inference capabilities beyond text, opening up multimodal workloads for the community. Head over to the issue to share your thoughts on this direction."
+  },
+  {
+    "id": "evt_20261223180509_ea2c9ade",
+    "timestamp": "2026-12-23T18:05:09.340643+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1026 — VLM inference and validation in Gonka",
+      "url": "/community/issues/01026-vlm-inference-and-validation-in-gonka/",
+      "file": "01026-vlm-inference-and-validation-in-gonka.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    VLM inference and validation in Gonka\n    <span class=\"issues-number\">#1026</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/fedor-konovalenko\">@fedor-konovalenko</a> opened 2026-04-07 12:47 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issue",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    VLM inference and validation in Gonka\n    <span class=\"issues-number\">#1026</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/fedor-konovalenko\">@fedor-konovalenko</a> opened 2026-04-07 12:47 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"marg"
+    },
+    "ai_description": "Issue #1026 on VLM inference and validation in Gonka has been closed after receiving a fourth comment. This signals that the discussion reached a resolution, so the community can now move forward with a finalized direction on vision-language model support."
+  },
+  {
+    "id": "evt_20261223180509_b2a8a5ef",
+    "timestamp": "2026-12-23T18:05:09.340670+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1198 — Re-validate VLM inference and validation results from #1026",
+      "url": "/community/issues/01198-re-validate-vlm-inference-and-validation-results-from-1026/",
+      "file": "01198-re-validate-vlm-inference-and-validation-results-from-1026.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Re-validate VLM inference and validation results from #1026\n    <span class=\"issues-number\">#1198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:03 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span clas",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Re-validate VLM inference and validation results from #1026\n    <span class=\"issues-number\">#1198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-05-19 23:03 UTC</span>\n    <span class=\"issues-meta-item\">8 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" sty"
+    },
+    "ai_description": "Issue #1198 on re-validating VLM inference and validation results from #1026 has been closed after receiving an additional comment, bringing the total to 8. The closure indicates the community has resolved the concerns raised and the re-validation process is complete. This matters because it ensures the accuracy of the earlier VLM results, keeping our inference network reliable."
+  },
+  {
+    "id": "evt_20261223180509_b5e24608",
+    "timestamp": "2026-12-23T18:05:09.340730+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2180 — devshard: MLNode capacity is released before streaming response consumption",
+      "url": "/community/issues/02180-devshard-mlnode-capacity-is-released-before-streaming-respon/",
+      "file": "02180-devshard-mlnode-capacity-is-released-before-streaming-respon.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa"
+    },
+    "ai_description": "Issue #2180 on devshard just gained two new comments, now at six total. The discussion around MLNode capacity being released too early during streaming responses is heating up, so check it out if you're tracking this bug."
+  },
+  {
+    "id": "evt_20261223180509_c4471aa6",
+    "timestamp": "2026-12-23T18:05:09.340762+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2550 — [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18",
+      "url": "/community/issues/02550-bug-the-v0218-upgrade-test-package-does-not-compile-on-upgra/",
+      "file": "02550-bug-the-v0218-upgrade-test-package-does-not-compile-on-upgra.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18\n    <span class=\"issues-number\">#2550</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18\n    <span class=\"issues-number\">#2550</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-"
+    },
+    "ai_description": "Issue #2550 has been closed. The bug report about the v0.2.18 upgrade test package failing to compile on the upgrade-v0.2.18 branch has been resolved, so the community can now proceed with confidence in that upgrade path."
+  },
+  {
     "id": "evt_20261223103013_515e24e9",
     "timestamp": "2026-12-23T10:30:13.508450+00:00",
     "section": "issues",
@@ -8180,181 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Change default mlnode state to `INFERENCE`\n    <span class=\"issues-number\">#601</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-16 00:11 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p"
     },
     "ai_description": "New issue #601 proposes changing the default state of mlnodes from standby to INFERENCE, which would make them immediately ready to serve inference tasks out of the box. This is a meaningful quality-of-life improvement for operators, reducing manual configuration steps when spinning up new nodes. The issue has been closed with no comments, so the community should check the linked implementation for details on how this affects existing deployments."
-  },
-  {
-    "id": "evt_20261022192049_57fd5728",
-    "timestamp": "2026-10-22T19:20:49.446013+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#602 — Fix genesis transfer",
-      "url": "/community/issues/00602-fix-genesis-transfer/",
-      "file": "00602-fix-genesis-transfer.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix genesis transfer\n    <span class=\"issues-number\">#602</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-16 00:29 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<di"
-    },
-    "ai_description": "A new issue #602 has been opened by @tcharchian to fix the genesis transfer logic. The issue is already closed, which means a solution was identified and addressed quickly. This is important for ensuring the network starts correctly with accurate initial token distribution. Keep an eye on the repo for the related fix to land."
-  },
-  {
-    "id": "evt_20261022192049_1c009337",
-    "timestamp": "2026-10-22T19:20:49.446028+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#603 — Random PoC",
-      "url": "/community/issues/00603-random-poc/",
-      "file": "00603-random-poc.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Random PoC\n    <span class=\"issues-number\">#603</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-16 00:30 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"i"
-    },
-    "ai_description": "Issue #603 \"Random PoC\" has been closed by @tcharchian without any comments, meaning the proposed proof of concept was either withdrawn or deemed unnecessary. This matters to the community as it keeps the issue tracker focused on actionable items rather than lingering proposals. No funding was involved, so the impact is purely organizational."
-  },
-  {
-    "id": "evt_20261022192049_f1822e47",
-    "timestamp": "2026-10-22T19:20:49.446041+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#604 — Fix not releasing a lock in SetNodeAdminStateCommand",
-      "url": "/community/issues/00604-fix-not-releasing-a-lock-in-setnodeadminstatecommand/",
-      "file": "00604-fix-not-releasing-a-lock-in-setnodeadminstatecommand.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix not releasing a lock in SetNodeAdminStateCommand\n    <span class=\"issues-number\">#604</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-16 00:32 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"marg"
-    },
-    "ai_description": "Issue #604 is now closed: it fixes a lock not being released in SetNodeAdminStateCommand, which could cause hangs or contention in node management. Keeping locks properly scoped is a small but critical reliability fix for the network. Thanks to @tcharchian for catching it. No comments or funding were attached, but the cleanup matters for stable operations."
-  },
-  {
-    "id": "evt_20261022192049_a1d7555d",
-    "timestamp": "2026-10-22T19:20:49.446054+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#608 — [0/4] `StartInference` and `FinishInference`: optimiziation",
-      "url": "/community/issues/00608-04-startinference-and-finishinference-optimiziation/",
-      "file": "00608-04-startinference-and-finishinference-optimiziation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [0/4] `StartInference` and `FinishInference`: optimiziation\n    <span class=\"issues-number\">#608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/libermans\">@libermans</a> opened 2026-01-19 01:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\""
-    },
-    "ai_description": "New issue #608 from @libermans proposes optimizing the StartInference and FinishInference calls, with a checklist of four tasks to tackle. The issue is already closed, signaling the community has wrapped up this efficiency work. Keep an eye on the repo for the follow-up pull requests. 🚀\nNew issue #608 from @libermans proposes optimizing the StartInference and FinishInference calls, with a checklist of four tasks to tackle. The issue is already closed, signaling the community has wrapped up this efficiency work. Keep an eye on the repo for the follow-up pull requests. 🚀"
-  },
-  {
-    "id": "evt_20261022192049_52b02e25",
-    "timestamp": "2026-10-22T19:20:49.446067+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#611 — [zpoken] Define and validate scalable off-chain PoC communication beyond Merkle-based commits",
-      "url": "/community/issues/00611-zpoken-define-and-validate-scalable-off-chain-poc-communicat/",
-      "file": "00611-zpoken-define-and-validate-scalable-off-chain-poc-communicat.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [zpoken] Define and validate scalable off-chain PoC communication beyond Merkle-based commits\n    <span class=\"issues-number\">#611</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-20 21:32 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" sty"
-    },
-    "ai_description": "A new issue has been opened by @tcharchian proposing a proof-of-concept to explore scalable off-chain communication beyond current Merkle-based commit methods. This is an important step toward improving throughput and reducing on-chain overhead for the network. The issue is now open for community input and technical discussion. Check it out and share your thoughts."
-  },
-  {
-    "id": "evt_20261022192049_e3d73b18",
-    "timestamp": "2026-10-22T19:20:49.446080+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#612 — `/chat/completion` flow development",
-      "url": "/community/issues/00612-chatcompletion-flow-development/",
-      "file": "00612-chatcompletion-flow-development.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    `/chat/completion` flow development\n    <span class=\"issues-number\">#612</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-20 21:37 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></d"
-    },
-    "ai_description": "Issue #612 for the /chat/completion flow has been closed by @tcharchian, wrapping up the work on this endpoint with three comments logged along the way. This marks the completion of a key piece of the chat pipeline, so the community can now build on a settled and finalized implementation. Check the issue thread for the final discussion details."
-  },
-  {
-    "id": "evt_20261022192049_7f4bba88",
-    "timestamp": "2026-10-22T19:20:49.446093+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#613 — Creation of a mathematical model, estimating limits, specifying benchmarks and investigating how to improve scalability.",
-      "url": "/community/issues/00613-creation-of-a-mathematical-model-estimating-limits-specifyin/",
-      "file": "00613-creation-of-a-mathematical-model-estimating-limits-specifyin.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Creation of a mathematical model, estimating limits, specifying benchmarks and investigating how to improve scalability.\n    <span class=\"issues-number\">#613</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-20 21:48 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-"
-    },
-    "ai_description": "A new issue #613 has been added to the Gonka tracker, outlining a comprehensive effort to build a mathematical model, define performance limits, set benchmarks, and explore scalability improvements. This signals a push toward more rigorous, data-driven planning for network growth. Keep an eye on this one, as it could shape the roadmap for how we scale the infrastructure."
-  },
-  {
-    "id": "evt_20261022192049_5a89d52a",
-    "timestamp": "2026-10-22T19:20:49.446107+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#615 — IBC support, IBC pool",
-      "url": "/community/issues/00615-ibc-support-ibc-pool/",
-      "file": "00615-ibc-support-ibc-pool.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    IBC support, IBC pool\n    <span class=\"issues-number\">#615</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-22 00:47 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<d"
-    },
-    "ai_description": "A new issue has been filed requesting IBC (Inter-Blockchain Communication) support and an IBC pool for the network. The proposal was closed without any comments or discussion, so it has not moved forward. This is a signal that cross-chain interoperability remains an open topic worth community attention.A new issue has been filed requesting IBC (Inter-Blockchain Communication) support and an IBC pool for the network. The proposal was closed without any comments or discussion, so it has not moved forward. This is a signal that cross-chain interoperability remains an open topic worth community attention."
-  },
-  {
-    "id": "evt_20261022192049_3c3fccad",
-    "timestamp": "2026-10-22T19:20:49.446119+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#617 — Ledger wallet integration",
-      "url": "/community/issues/00617-ledger-wallet-integration/",
-      "file": "00617-ledger-wallet-integration.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Ledger wallet integration\n    <span class=\"issues-number\">#617</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n"
-    },
-    "ai_description": "Issue #617 for Ledger wallet integration has been closed. The proposal, opened by @tcharchian, is now resolved with one comment on record. This marks a step toward hardware wallet support in the Gonka ecosystem. Stay tuned for updates on the actual implementation.Issue #617 for Ledger wallet integration is now closed, marking the completion of this proposal. The community can look forward to hardware wallet support in the Gonka ecosystem. Stay tuned for the actual rollout."
-  },
-  {
-    "id": "evt_20261022192049_48e2833d",
-    "timestamp": "2026-10-22T19:20:49.446132+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#619 — Inference invalidation by pseudo random sub-group of participant (to decrease amount of `MsgValidation`)",
-      "url": "/community/issues/00619-inference-invalidation-by-pseudo-random-sub-group-of-partici/",
-      "file": "00619-inference-invalidation-by-pseudo-random-sub-group-of-partici.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Inference invalidation by pseudo random sub-group of participant (to decrease amount of `MsgValidation`)\n    <span class=\"issues-number\">#619</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 00:24 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues"
-    },
-    "ai_description": "New issue #619 proposes reducing the number of MsgValidation messages by having only a pseudo-random sub-group of participants validate each inference, rather than the full set. This is a scalability optimization that could cut network overhead significantly while maintaining security through randomness. Worth a look for anyone concerned about throughput as the network grows. Open for discussion with 4 comments so far."
-  },
-  {
-    "id": "evt_20261022192049_62c68933",
-    "timestamp": "2026-10-22T19:20:49.446146+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#620 — Speed up PoC validation by sample validators",
-      "url": "/community/issues/00620-speed-up-poc-validation-by-sample-validators/",
-      "file": "00620-speed-up-poc-validation-by-sample-validators.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Speed up PoC validation by sample validators\n    <span class=\"issues-number\">#620</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 00:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8"
-    },
-    "ai_description": "The Gonka team has closed issue #620, which proposed using sample validators to speed up proof-of-concept validation. This approach reduces verification overhead while keeping integrity checks intact, so the network can move faster without sacrificing security. A win for throughput and a step toward more scalable inference. Props to @tcharchian for putting it forward."
   }
 ]

@@ -2,7 +2,7 @@
 title: "#1178 — No available public Kimi-K2.6 inference gateways"
 source: https://github.com/gonka-ai/gonka/issues/1178
 issue_number: 1178
-synced_at: 2026-12-23T10:28:24Z
+synced_at: 2026-12-23T18:02:05Z
 template: issues-main.html
 ---
 

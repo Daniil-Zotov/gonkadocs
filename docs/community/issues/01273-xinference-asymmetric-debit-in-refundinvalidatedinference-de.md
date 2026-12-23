@@ -2,7 +2,7 @@
 title: "#1273 — x/inference: asymmetric debit in refundInvalidatedInference — design clarification"
 source: https://github.com/gonka-ai/gonka/issues/1273
 issue_number: 1273
-synced_at: 2026-12-23T10:27:40Z
+synced_at: 2026-12-23T18:00:55Z
 template: issues-main.html
 ---
 

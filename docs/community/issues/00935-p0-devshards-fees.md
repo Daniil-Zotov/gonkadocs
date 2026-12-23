@@ -2,7 +2,7 @@
 title: "#935 — [P0] `devshards` fees"
 source: https://github.com/gonka-ai/gonka/issues/935
 issue_number: 935
-synced_at: 2026-12-23T10:28:27Z
+synced_at: 2026-12-23T18:02:10Z
 template: issues-main.html
 ---
 
