@@ -2,7 +2,7 @@
 title: "#2502 — proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write"
 source: https://github.com/gonka-ai/gonka/issues/2502
 issue_number: 2502
-synced_at: 2026-12-23T02:35:14Z
+synced_at: 2026-12-23T10:26:00Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ppdevart-a11y">@ppdevart-a11y</a> opened 2026-12-18 16:53 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-18 19:09 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-23 02:52 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span> <span class="issues-label" style="background-color: #4cbc0f; color: #24292f; border-color: #4cbc0f;">up-for-grabs</span> <span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -71,7 +71,7 @@ Regression test: an https case in the proxy-router test job with a root-owned 06
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -80,6 +80,15 @@ Regression test: an https case in the proxy-router test job with a root-owned 06
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian severity low, put on v0.2.19. Small change in the proxy-router entrypoint or in <code>proxy/setup-ssl.sh</code>, fits up-for-grabs.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tonielivegood">@tonielivegood</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 02:52 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I'd like to work on #2502, preserving least privilege and adding regression tests. Could you confirm the intended approach and whether this issue qualifies for a contributor reward?</p>
   </div>
 </div>
 

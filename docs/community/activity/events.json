@@ -1,5 +1,101 @@
 [
   {
+    "id": "evt_20261223103013_515e24e9",
+    "timestamp": "2026-12-23T10:30:13.508450+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2146 — devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders",
+      "url": "/community/issues/02146-devshard-requests-in-flight-or-queued-when-a-poc-cpoc-starts/",
+      "file": "02146-devshard-requests-in-flight-or-queued-when-a-poc-cpoc-starts.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders\n    <span class=\"issues-number\">#2146</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-10-26 21:00 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders\n    <span class=\"issues-number\">#2146</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-10-26 21:00 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-"
+    },
+    "ai_description": "Issue #2146 on devshard now has a new comment from the community. The discussion centers on a critical bug where in-flight or queued requests get invalidated when a proof of computation starts on a non-preserved host, causing the protocol to miss its pause orders. This is important for operators to track, as it directly impacts request reliability during host transitions."
+  },
+  {
+    "id": "evt_20261223103013_43524db4",
+    "timestamp": "2026-12-23T10:30:13.508513+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain",
+      "url": "/community/issues/02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-/",
+      "file": "02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
+    },
+    "ai_description": "Issue #2422 about the Confirmation PoC potentially removing all epoch group members and halting chain formation got a new comment, bringing it to 4 total. The discussion is still open, so check it out if you are tracking this consensus-critical bug."
+  },
+  {
+    "id": "evt_20261223103013_0881f328",
+    "timestamp": "2026-12-23T10:30:13.508540+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2502 — proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write",
+      "url": "/community/issues/02502-proxy-router-exits-1-in-nginx-modehttpsboth-when-privatekey-/",
+      "file": "02502-proxy-router-exits-1-in-nginx-modehttpsboth-when-privatekey-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write\n    <span class=\"issues-number\">#2502</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-18 16:53 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-ite",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write\n    <span class=\"issues-number\">#2502</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-18 16:53 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-it"
+    },
+    "ai_description": "Issue #2502 on the proxy-router now has a second comment. The discussion continues around the crash when NGINX_MODE is set to https or both and the private key file has restrictive root-only permissions, a setup that the project's own SSL scripts and documentation recommend."
+  },
+  {
+    "id": "evt_20261223103013_4648b874",
+    "timestamp": "2026-12-23T10:30:13.508561+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2523 — v0.2.18 upgrade fails on IBC state that any account can create",
+      "url": "/community/issues/02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create/",
+      "file": "02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</d",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" sty"
+    },
+    "ai_description": "Issue #2523 on the v0.2.18 upgrade failure has been closed. The problem, which involved IBC state being creatable by any account and causing upgrade issues, is now resolved. Thanks to the community for flagging and addressing this critical bug."
+  },
+  {
+    "id": "evt_20261223103013_dd03138a",
+    "timestamp": "2026-12-23T10:30:13.508579+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected",
+      "url": "/community/issues/02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i/",
+      "file": "02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px"
+    },
+    "ai_description": "Issue #2528 on the gateway now has a second comment, adding more insight into the bug where a host that stalls mid-answer and then resumes is never ejected. The discussion is growing, which is a good sign for getting this reliability problem properly diagnosed and fixed."
+  },
+  {
+    "id": "evt_20261223103013_c7332bcf",
+    "timestamp": "2026-12-23T10:30:13.508597+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2551 — [BUG] dapi exits at start when loading the config takes more than 5 seconds",
+      "url": "/community/issues/02551-bug-dapi-exits-at-start-when-loading-the-config-takes-more-t/",
+      "file": "02551-bug-dapi-exits-at-start-when-loading-the-config-takes-more-t.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi exits at start when loading the config takes more than 5 seconds\n    <span class=\"issues-number\">#2551</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi exits at start when loading the config takes more than 5 seconds\n    <span class=\"issues-number\">#2551</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;"
+    },
+    "ai_description": "Issue #2551 about dapi crashing during startup when config loading exceeds 5 seconds now has 2 comments. The discussion is picking up, so check it out if you've hit this timeout bug or have insights on a fix."
+  },
+  {
     "id": "evt_20261223024019_e61e5a12",
     "timestamp": "2026-12-23T02:40:19.109278+00:00",
     "section": "issues",
@@ -8260,101 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Speed up PoC validation by sample validators\n    <span class=\"issues-number\">#620</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 00:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8"
     },
     "ai_description": "The Gonka team has closed issue #620, which proposed using sample validators to speed up proof-of-concept validation. This approach reduces verification overhead while keeping integrity checks intact, so the network can move faster without sacrificing security. A win for throughput and a step toward more scalable inference. Props to @tcharchian for putting it forward."
-  },
-  {
-    "id": "evt_20261022192049_54c6911a",
-    "timestamp": "2026-10-22T19:20:49.446160+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#626 — How to add new models",
-      "url": "/community/issues/00626-how-to-add-new-models/",
-      "file": "00626-how-to-add-new-models.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    How to add new models\n    <span class=\"issues-number\">#626</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 19:24 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<di"
-    },
-    "ai_description": "New issue #626 \"How to add new models\" has been opened by @tcharchian and already closed. This serves as a quick reference for the community on the model integration process, helping streamline future contributions to the network. Check it out if you are looking to onboard new inference models.New issue #626 \"How to add new models\" was opened by @tcharchian and has already been closed. This serves as a quick reference guide for the community on the model integration process, helping streamline future contributions to the network. Check it out if you are looking to onboard new inference models."
-  },
-  {
-    "id": "evt_20261022192049_b03a1721",
-    "timestamp": "2026-10-22T19:20:49.446172+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#627 — vLLM 0.11.0 — Inference validation",
-      "url": "/community/issues/00627-vllm-0110-inference-validation/",
-      "file": "00627-vllm-0110-inference-validation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    vLLM 0.11.0 — Inference validation\n    <span class=\"issues-number\">#627</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 19:25 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
-    },
-    "ai_description": "Issue #627 on vLLM 0.11.0 inference validation has been closed, marking the completion of that verification work. This signals to the community that the validation cycle for this release is wrapped up, so you can proceed with more confidence in that version. Thanks to @tcharchian for driving the issue and to everyone who contributed to the discussion."
-  },
-  {
-    "id": "evt_20261022192049_3cbaef97",
-    "timestamp": "2026-10-22T19:20:49.446184+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#628 — vLLM 0.11.0 — PoC at vLLM 0.11.1",
-      "url": "/community/issues/00628-vllm-0110-poc-at-vllm-0111/",
-      "file": "00628-vllm-0110-poc-at-vllm-0111.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    vLLM 0.11.0 — PoC at vLLM 0.11.1\n    <span class=\"issues-number\">#628</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 19:26 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>"
-    },
-    "ai_description": "A new issue #628 has been opened by @tcharchian proposing a proof-of-concept for vLLM 0.11.0, with the actual implementation targeted at version 0.11.1. The issue is now closed, which signals the proposal has been resolved or superseded, so check the discussion if you want to weigh in on the next steps."
-  },
-  {
-    "id": "evt_20261022192049_b0a368ef",
-    "timestamp": "2026-10-22T19:20:49.446197+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#629 — [P0] Possible cause of missed inferences",
-      "url": "/community/issues/00629-p0-possible-cause-of-missed-inferences/",
-      "file": "00629-p0-possible-cause-of-missed-inferences.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P0] Possible cause of missed inferences\n    <span class=\"issues-number\">#629</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 19:47 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;"
-    },
-    "ai_description": "A new P0 issue has been filed and closed, investigating a possible cause of missed inferences on the network. This matters because it directly targets reliability gaps that could affect inference delivery, and the community will want to review the findings to prevent recurrence. Keep an eye on the issue thread for the resolution details.A new P0 issue has been filed investigating a possible cause of missed inferences on the network. The issue was quickly closed, signaling that the team identified a concrete fix or workaround. This matters because reliability is core to our inference platform, so addressing potential failure points is critical for maintaining trust with all participants."
-  },
-  {
-    "id": "evt_20261022192049_dc13d2e1",
-    "timestamp": "2026-10-22T19:20:49.446219+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#630 — Research: Ephemeral port exhaustion",
-      "url": "/community/issues/00630-research-ephemeral-port-exhaustion/",
-      "file": "00630-research-ephemeral-port-exhaustion.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Research: Ephemeral port exhaustion\n    <span class=\"issues-number\">#630</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 20:09 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class=\"issues-c"
-    },
-    "ai_description": "New research issue #630 has been opened by @tcharchian to investigate ephemeral port exhaustion, a potential bottleneck that could affect network stability under heavy inference loads. This matters because identifying and mitigating port exhaustion helps keep the Gonka network reliable as traffic scales. The issue is open for community input, so check it out and share your findings."
-  },
-  {
-    "id": "evt_20261022192049_20920dff",
-    "timestamp": "2026-10-22T19:20:49.446233+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#631 — Add message to transfer amount with vesting",
-      "url": "/community/issues/00631-add-message-to-transfer-amount-with-vesting/",
-      "file": "00631-add-message-to-transfer-amount-with-vesting.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Add message to transfer amount with vesting\n    <span class=\"issues-number\">#631</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-23 23:58 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8"
-    },
-    "ai_description": "A new issue #631 has been opened by @tcharchian proposing to add a message to transfer amounts that include vesting, which would clarify how vested tokens are handled during transfers. The issue is already closed after four comments, indicating the community quickly reached a conclusion on this feature request. This matters because transparent vesting details are key to keeping token movements clear and trustworthy on the network."
   }
 ]

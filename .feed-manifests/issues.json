@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-23T02:40:34.761897+00:00",
+  "snapshot_time": "2026-12-23T10:30:34.975754+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4432,10 +4432,12 @@
     "02146-devshard-requests-in-flight-or-queued-when-a-poc-cpoc-starts.md": {
       "title": "#2146 — devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders\n    <span class=\"issues-number\">#2146</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-10-26 21:00 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues",
-      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "comment_bodies": [],
-      "checksum": "9c9bd94a200c605a922f144f27a4c398051a3c9d8ffad2809cf2f5ecd31fc551"
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders\n    <span class=\"issues-number\">#2146</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-10-26 21:00 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-",
+      "comment_checksum": "77adc6dd7d4199995d63e9ad1872eff2b0c103df03bf507197d3d189556fec0f",
+      "comment_bodies": [
+        "The start PoC does the same. I measured two starts on DevNet (mlnode:4.0.0-sigma5, DevShard v6.1.0-rc3, constant load): PoC start, UTC Answers cut short All cut within Later marked invalid 2026-12-22 17:19 61 0.6 s 5 in the first 7 min, not tracked after that 2026-12-23 07:17 59 0.3 s 5 In the 3 min before the second start, 9 of 1353 answers were marked invalid. One ML node logged at that second: "
+      ],
+      "checksum": "e46ce747930e4fad016241afe817d1eb07acdc8cfa9dd769cc9c2acb1a6a7dc5"
     },
     "02152-decode-poc-verdict-collapses-each-nonces-257-steps-into-one-.md": {
       "title": "#2152 — Decode PoC verdict collapses each nonce's 257 steps into one bit, letting MiniMax hosts commit 8-20% zero-work nonces",
@@ -5074,14 +5076,15 @@
     "02422-confirmation-poc-can-remove-every-member-of-the-epoch-group-.md": {
       "title": "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c",
-      "comment_checksum": "5f39c198cb4e1999f2a030cf43867d6775be394412b3213a357c0169c2852240",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain\n    <span class=\"issues-number\">#2422</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pavel-millcreek\">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c",
+      "comment_checksum": "86b38b84d115e0e65ad6b7d763fc89b357249f5a898f9151a350ce137a8187dd",
       "comment_bodies": [
         "@tcharchian fyi",
         "Opened #2546 against upgrade-v0.2.18 with a fix for this. It voids an event that no member of the group passes — when members had weight to measure and none got accepted weight, or when at least one remaining member fails alpha_threshold and none passes — and leaves confirmation weights, ratios and membership unchanged, the way the regular PoC fallback carries the current validators over. Members ",
-        "@gafrustam thanks for preparing the fix and providing the regression tests. This is a longstanding issue, and the conditions required to trigger it are unlikely under the current mainnet configuration. We can include #2546 in v0.2.18 if the remaining review and testing are completed in time. Otherwise, we'll keep it scheduled for v0.2.19. This is not a release blocker for v0.2.18. cc @pavel-millcr"
+        "@gafrustam thanks for preparing the fix and providing the regression tests. This is a longstanding issue, and the conditions required to trigger it are unlikely under the current mainnet configuration. We can include #2546 in v0.2.18 if the remaining review and testing are completed in time. Otherwise, we'll keep it scheduled for v0.2.19. This is not a release blocker for v0.2.18. cc @pavel-millcr",
+        "Thanks. I've updated #2546 to the current upgrade-v0.2.18 head. Two things are needed from your side: a maintainer has to approve the CI runs, which have been waiting since the PR was opened, and the PR needs a review from someone with write access. kaileido has already approved it. I'll answer review comments the same day."
       ],
-      "checksum": "9b7a7cbaa1828f21d54613ef587ae3d45b0556be99b38f903aa30ad2c6c4100a"
+      "checksum": "597709b26d2af04376ff3bf53d15c15c5a19940bbf395912eda9c2fefc9d30a6"
     },
     "02423-devshard-settlement-fails-with-group-must-not-be-empty-when-.md": {
       "title": "#2423 — Devshard settlement fails with \"group must not be empty\" when it invalidates the last weighted member of the epoch group",
@@ -5207,12 +5210,13 @@
     "02502-proxy-router-exits-1-in-nginx-modehttpsboth-when-privatekey-.md": {
       "title": "#2502 — proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write\n    <span class=\"issues-number\">#2502</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-18 16:53 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-ite",
-      "comment_checksum": "f8a23439cb47f916346688477c147e4e2eadf3bd75b78f0afc5e29c8c7fccb95",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    proxy-router: exits 1 in NGINX_MODE=https|both when private.key is root:root 0600, the mode setup-ssl.sh and the README certbot hook write\n    <span class=\"issues-number\">#2502</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-18 16:53 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-it",
+      "comment_checksum": "7d008d5509aa206433522518685289a2db934f9b5b79cf588173a60234def474",
       "comment_bodies": [
-        "@tcharchian severity low, put on v0.2.19. Small change in the proxy-router entrypoint or in proxy/setup-ssl.sh, fits up-for-grabs."
+        "@tcharchian severity low, put on v0.2.19. Small change in the proxy-router entrypoint or in proxy/setup-ssl.sh, fits up-for-grabs.",
+        "I'd like to work on #2502, preserving least privilege and adding regression tests. Could you confirm the intended approach and whether this issue qualifies for a contributor reward?"
       ],
-      "checksum": "95585ea137633132583bb84daa1fc094e9028e536d0acb9a23e5abf1d7ccd9f3"
+      "checksum": "10acd032a751630cfcd174a62fcb5047bdd8fa8fbabba464b5bc7030a0be117c"
     },
     "02507-admin-epoch-fee-budget-storecommit-period-base-taken-from-a-.md": {
       "title": "#2507 — admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges",
@@ -5291,22 +5295,23 @@
     "02523-v0218-upgrade-fails-on-ibc-state-that-any-account-can-create.md": {
       "title": "#2523 — v0.2.18 upgrade fails on IBC state that any account can create",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</d",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    v0.2.18 upgrade fails on IBC state that any account can create\n    <span class=\"issues-number\">#2523</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gafrustam\">@gafrustam</a> opened 2026-12-20 04:46 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" sty",
       "comment_checksum": "c9f1546eec5f0844ad8345f8e8d28cb40857f79f4586c3864ac2c2991278cd38",
       "comment_bodies": [
         "A fourth way to halt this upgrade, in the same handler and the same spirit: state any account can create on v0.2.17. It is not an ibc-go migration. sweepFeeIBCBalance sends GetAllBalances of the feeibc module account to the community pool, but a bank transfer moves only unlocked coins. On v0.2.17 the feeibc address has no account and is not in blockAccAddrs, so any account can create a permanently"
       ],
-      "checksum": "b8ac744b8f7fe5d002ab724ffc1216b10ad777091432ff00c91f7e52e5eb0e90"
+      "checksum": "d486bf6d298b2b7b7fdc1dbe1aed43be39cffb0875b726c2767cc0ca664153e7"
     },
     "02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i.md": {
       "title": "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
-      "comment_checksum": "5386cea4630e1577c2be1d33476f9c9db901cec46120d852ddeb2dc5b6f2ce1f",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "comment_checksum": "1c0225c198a39414b4e92168478c3fb9705d06200fa35ce0d431a636bd4b2142",
       "comment_bodies": [
-        "I'd like to take this. I have a fix with a regression test against devshard/v7 and will open a PR now."
+        "I'd like to take this. I have a fix with a regression test against devshard/v7 and will open a PR now.",
+        "@yaUrich I believe this issue will be fixed by @akup in upcoming devshard/v7"
       ],
-      "checksum": "c7ce6e5acf837bbc5accf1d840cf9eda0c56ce6da315223fa9174cc5c167cf95"
+      "checksum": "9de528a629ec2766a8b7f8d6e51d5ddb551bab65f208c43d80ef6bdab77ed7d7"
     },
     "02533-testruntimeconfig-testadaptive-bootunimplemented-startschain.md": {
       "title": "#2533 — test(runtimeconfig): TestAdaptive_BootUnimplemented_StartsChain is flaky",
@@ -5335,10 +5340,13 @@
     "02551-bug-dapi-exits-at-start-when-loading-the-config-takes-more-t.md": {
       "title": "#2551 — [BUG] dapi exits at start when loading the config takes more than 5 seconds",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi exits at start when loading the config takes more than 5 seconds\n    <span class=\"issues-number\">#2551</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
-      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "comment_bodies": [],
-      "checksum": "9ae71ee7bdb22aeacf9aa98e4fdf959a6488533eb690ede0e3089086ccb7a470"
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi exits at start when loading the config takes more than 5 seconds\n    <span class=\"issues-number\">#2551</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-22 17:28 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
+      "comment_checksum": "1636ddd827d6745a819a9a2895d4d35456b099117497b8445fef6078e82042ae",
+      "comment_bodies": [
+        "I'd like to take #2551. Would you accept independent bounded stage deadlines and a deterministic local regression test? Please confirm the preferred timeout/branch and contributor-reward eligibility.",
+        "@tonielivegood fixed in https://github.com/gonka-ai/gonka/pull/2553"
+      ],
+      "checksum": "d5e3098e8b679459720d31d1959a11890293d0e761f6cd3da315f11f98dfdb35"
     },
     "02554-bug-dapi-writes-secrets-and-epoch-seeds-to-its-log.md": {
       "title": "#2554 — [BUG] dapi writes secrets and epoch seeds to its log",

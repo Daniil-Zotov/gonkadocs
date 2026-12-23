@@ -2,7 +2,7 @@
 title: "#2146 — devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders"
 source: https://github.com/gonka-ai/gonka/issues/2146
 issue_number: 2146
-synced_at: 2026-12-23T02:36:17Z
+synced_at: 2026-12-23T10:25:57Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/redstartechno">@redstartechno</a> opened 2026-10-26 21:00 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-10-26 21:00 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-23 09:09 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -51,6 +51,52 @@ Related: #2107 / #2108 (the preserved host's side of the same event), #1805 (pro
 
 A drain window before cPoC generation would also help, but it weakens the short-notice property cPoC relies on; 2 + 3 keep the notice short and still do not charge the host. If #1805 is the place for 2-4, happy to move them there.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/yaUrich">@yaUrich</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 09:09 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>The start PoC does the same. I measured two starts on DevNet (<code>mlnode:4.0.0-sigma5</code>, DevShard <code>v6.1.0-rc3</code>, constant load):</p>
+<table>
+<thead>
+<tr>
+<th>PoC start, UTC</th>
+<th>Answers cut short</th>
+<th>All cut within</th>
+<th>Later marked invalid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12-22 17:19</td>
+<td>61</td>
+<td>0.6 s</td>
+<td>5 in the first 7 min, not tracked after that</td>
+</tr>
+<tr>
+<td>2026-12-23 07:17</td>
+<td>59</td>
+<td>0.3 s</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<p>In the 3 min before the second start, 9 of 1353 answers were marked invalid.</p>
+<ul>
+<li>One ML node logged at that second: <code>PoC init: aborted 9 in-flight requests before generation</code>.</li>
+<li>A client stream I recorded at the first start ended with HTTP 200, 1967 of 2048 tokens, <code>finish_reason: "abort"</code> and <code>[DONE]</code>.</li>
+<li>The gateway recorded the cut requests as <code>served</code>.</li>
+</ul>
+<p>When an ML node image includes https://github.com/gonka-ai/gonka-vllm-plugins/pull/34, I can repeat this on DevNet.</p>
+<p>Found while testing client drops at a PoC start: https://github.com/paranjko/external-test-lab/issues/403</p>
+  </div>
 </div>
 
 ---

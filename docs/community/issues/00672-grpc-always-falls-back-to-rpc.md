@@ -2,7 +2,7 @@
 title: "#672 — gRPC always falls back to RPC"
 source: https://github.com/gonka-ai/gonka/issues/672
 issue_number: 672
-synced_at: 2026-12-23T02:39:03Z
+synced_at: 2026-12-23T10:29:13Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#412 — [P2] MLNode Token-Based Authentication and FQDN Support"
 source: https://github.com/gonka-ai/gonka/issues/412
 issue_number: 412
-synced_at: 2026-12-23T02:35:55Z
+synced_at: 2026-12-23T10:26:44Z
 template: issues-main.html
 ---
 

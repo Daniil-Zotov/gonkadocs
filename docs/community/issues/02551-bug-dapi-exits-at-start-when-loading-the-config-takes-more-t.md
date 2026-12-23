@@ -2,7 +2,7 @@
 title: "#2551 — [BUG] dapi exits at start when loading the config takes more than 5 seconds"
 source: https://github.com/gonka-ai/gonka/issues/2551
 issue_number: 2551
-synced_at: 2026-12-23T02:35:03Z
+synced_at: 2026-12-23T10:25:59Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 2026-12-22 17:28 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-22 17:28 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-23 04:28 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -43,6 +43,29 @@ They failed about 6, 12 and 17 seconds after the start of the config load. A slo
 
 To reproduce, delay `BootstrapLocal` in `decentralized-api/apiconfig` by more than 5 seconds and load the config: `LoadConfigManagerWithPaths` returns `context deadline exceeded`.
 
+</div>
+
+---
+
+## 💬 Comments (2)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/tonielivegood">@tonielivegood</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 03:54 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I'd like to take #2551. Would you accept independent bounded stage deadlines and a deterministic local regression test? Please confirm the preferred timeout/branch and contributor-reward eligibility.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/qdanik">@qdanik</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 04:28 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@tonielivegood fixed in https://github.com/gonka-ai/gonka/pull/2553</p>
+  </div>
 </div>
 
 ---

@@ -2,7 +2,7 @@
 title: "#2422 — Confirmation PoC can remove every member of the epoch group, and the next epoch formation halts the chain"
 source: https://github.com/gonka-ai/gonka/issues/2422
 issue_number: 2422
-synced_at: 2026-12-23T02:34:59Z
+synced_at: 2026-12-23T10:25:58Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/pavel-millcreek">@pavel-millcreek</a> opened 2026-12-09 17:12 UTC</span>
-    <span class="issues-meta-item">3 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 01:26 UTC</span>
+    <span class="issues-meta-item">4 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-23 06:01 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -331,7 +331,7 @@ func (qaE2ENoopBank) LogSubAccountTransaction(context.Context, string, string, s
 
 ---
 
-## 💬 Comments (3)
+## 💬 Comments (4)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -364,6 +364,15 @@ func (qaE2ENoopBank) LogSubAccountTransaction(context.Context, string, string, s
 This is a longstanding issue, and the conditions required to trigger it are unlikely under the current mainnet configuration.
 We can include #2546 in v0.2.18 if the remaining review and testing are completed in time. Otherwise, we'll keep it scheduled for v0.2.19. This is not a release blocker for v0.2.18.
 cc @pavel-millcreek @ppdevart-a11y </p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/gafrustam">@gafrustam</a></span>
+    <span class="issues-meta-item">commented 2026-12-23 06:01 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Thanks. I've updated #2546 to the current <code>upgrade-v0.2.18</code> head. Two things are needed from your side: a maintainer has to approve the CI runs, which have been waiting since the PR was opened, and the PR needs a review from someone with write access. kaileido has already approved it. I'll answer review comments the same day.</p>
   </div>
 </div>
 

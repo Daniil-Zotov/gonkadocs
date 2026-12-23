@@ -2,7 +2,7 @@
 title: "#1659 — Proposal: Repair loop for `escrow_state_root_diverged`"
 source: https://github.com/gonka-ai/gonka/issues/1659
 issue_number: 1659
-synced_at: 2026-12-23T02:36:56Z
+synced_at: 2026-12-23T10:27:32Z
 template: issues-main.html
 ---
 
