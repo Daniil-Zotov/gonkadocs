@@ -3,7 +3,7 @@ title: "#1582 — Proposal #82: External Test Lab & Community DevNet — M1 Rep
 source: https://github.com/gonka-ai/gonka/discussions/1582
 discussion_number: 1582
 category: governance-proposal-reports
-synced_at: 2026-12-22T19:11:25Z
+synced_at: 2026-12-23T00:22:23Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1582](https://github.com/gonka-ai/gonka/discussions/1582) every hour. 

@@ -3,7 +3,7 @@ title: "#2062 — External Test Lab & Community DevNet — M3 Report"
 source: https://github.com/gonka-ai/gonka/discussions/2062
 discussion_number: 2062
 category: governance-proposal-reports
-synced_at: 2026-12-22T19:11:13Z
+synced_at: 2026-12-23T00:22:12Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2062](https://github.com/gonka-ai/gonka/discussions/2062) every hour. 
