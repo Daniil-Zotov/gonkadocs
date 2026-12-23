@@ -3,7 +3,7 @@ title: "#2515 — Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal
 source: https://github.com/gonka-ai/gonka/discussions/2515
 discussion_number: 2515
 category: governance-proposal-reports
-synced_at: 2026-12-23T07:06:11Z
+synced_at: 2026-12-23T15:42:00Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2515](https://github.com/gonka-ai/gonka/discussions/2515) every hour. 

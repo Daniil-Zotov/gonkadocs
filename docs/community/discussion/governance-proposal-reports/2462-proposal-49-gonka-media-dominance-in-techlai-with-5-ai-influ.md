@@ -3,7 +3,7 @@ title: "#2462 — Proposal #49: Gonka Media Dominance in TechL/AI with 5 AI Infl
 source: https://github.com/gonka-ai/gonka/discussions/2462
 discussion_number: 2462
 category: governance-proposal-reports
-synced_at: 2026-12-23T07:06:12Z
+synced_at: 2026-12-23T15:42:01Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2462](https://github.com/gonka-ai/gonka/discussions/2462) every hour. 
