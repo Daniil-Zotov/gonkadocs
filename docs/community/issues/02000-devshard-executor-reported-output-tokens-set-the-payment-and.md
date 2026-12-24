@@ -2,7 +2,7 @@
 title: "#2000 — devshard: executor-reported output tokens set the payment and are checked only on sampled replays"
 source: https://github.com/gonka-ai/gonka/issues/2000
 issue_number: 2000
-synced_at: 2026-12-24T03:27:27Z
+synced_at: 2026-12-24T11:41:27Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 2026-10-14 09:11 UTC</span>
-    <span class="issues-meta-item">5 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 14:38 UTC</span>
+    <span class="issues-meta-item">6 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-24 11:00 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -142,7 +142,7 @@ Every host must pick the same inferences for replay, so besides a shared seed an
 
 ---
 
-## 💬 Comments (5)
+## 💬 Comments (6)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -248,6 +248,15 @@ Every host must pick the same inferences for replay, so besides a shared seed an
 </ul>
 <p>The normal gateway on the <code>devshard/v7</code> base already rejects the last two fields as unsupported. That does not protect the executor from a gateway that signs a request without applying those filters. For <code>logit_bias</code>, <code>bad_words</code>, and <code>allowed_token_ids</code>, the current local PR 2 changes reject the client control at the gateway and remove it when preparing execution, replay and the voter's request. For <code>truncate_prompt_tokens</code>, the handling on the executor and voter paths still needs a decision.</p>
 <p>These are CPU reproductions with synthesized token sequences, not GPU generation or a full signed-network run. They show the render and voter behavior for the constructed outputs; they do not establish an observed false vote or payment loss in the live network.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/vitaly-andr">@vitaly-andr</a></span>
+    <span class="issues-meta-item">commented 2026-12-24 11:00 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@akup @Ryanchen911 @qdanik Parts 1 (#2088) and 2 (#2199) are ready. #2583 adds load scenarios that check they do what they promise. In a 15-minute run where one of six ML nodes inflates its token counts or returns empty answers, all 1,640 spoiled answers were refunded and no honest answer was. With all nodes honest, nothing was refunded.</p>
   </div>
 </div>
 

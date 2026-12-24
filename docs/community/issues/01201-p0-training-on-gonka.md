@@ -2,7 +2,7 @@
 title: "#1201 — [P0] Training on Gonka"
 source: https://github.com/gonka-ai/gonka/issues/1201
 issue_number: 1201
-synced_at: 2026-12-24T03:28:07Z
+synced_at: 2026-12-24T11:42:09Z
 template: issues-main.html
 ---
 

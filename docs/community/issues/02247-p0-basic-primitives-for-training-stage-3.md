@@ -2,7 +2,7 @@
 title: "#2247 — [P0] Basic primitives for training: stage 3"
 source: https://github.com/gonka-ai/gonka/issues/2247
 issue_number: 2247
-synced_at: 2026-12-24T03:28:06Z
+synced_at: 2026-12-24T11:42:08Z
 template: issues-main.html
 ---
 

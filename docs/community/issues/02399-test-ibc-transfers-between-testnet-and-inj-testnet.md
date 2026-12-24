@@ -2,7 +2,7 @@
 title: "#2399 — Test IBC transfers between testnet and INJ testnet"
 source: https://github.com/gonka-ai/gonka/issues/2399
 issue_number: 2399
-synced_at: 2026-12-24T03:28:04Z
+synced_at: 2026-12-24T11:42:06Z
 template: issues-main.html
 ---
 

@@ -1,5 +1,101 @@
 [
   {
+    "id": "evt_20261224114638_6acdd317",
+    "timestamp": "2026-12-24T11:46:38.198681+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2576 — [BUG] proxy: a certificate renewed after setup-ssl.sh stopped waiting is never installed",
+      "url": "/community/issues/02576-bug-proxy-a-certificate-renewed-after-setup-sslsh-stopped-wa/",
+      "file": "02576-bug-proxy-a-certificate-renewed-after-setup-sslsh-stopped-wa.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] proxy: a certificate renewed after setup-ssl.sh stopped waiting is never installed\n    <span class=\"issues-number\">#2576</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/chenyiheng162-byte\">@chenyiheng162-byte</a> opened 2026-12-24 06:54 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issue"
+    },
+    "ai_description": "New issue #2576 has been opened by @chenyiheng162-byte, reporting a bug where certificates renewed after setup-ssl.sh has stopped waiting are never installed by the proxy. This is a real reliability concern for anyone relying on automatic SSL renewal, so the community should keep an eye on it for a fix."
+  },
+  {
+    "id": "evt_20261224114638_d7053942",
+    "timestamp": "2026-12-24T11:46:38.198722+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2578 — [BUG] proxy-ssl: after one failed renewal an order can never be renewed again",
+      "url": "/community/issues/02578-bug-proxy-ssl-after-one-failed-renewal-an-order-can-never-be/",
+      "file": "02578-bug-proxy-ssl-after-one-failed-renewal-an-order-can-never-be.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] proxy-ssl: after one failed renewal an order can never be renewed again\n    <span class=\"issues-number\">#2578</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/chenyiheng162-byte\">@chenyiheng162-byte</a> opened 2026-12-24 06:54 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" s"
+    },
+    "ai_description": "A new bug report (#2578) has been filed by @chenyiheng162-byte, highlighting a critical issue in proxy-ssl where a single failed certificate renewal permanently blocks all future renewal attempts for that order. This is a serious blocker for anyone relying on automated SSL management, as it could leave services with expired certificates indefinitely. Please review the report and consider contributing a fix or workaround."
+  },
+  {
+    "id": "evt_20261224114638_58176f11",
+    "timestamp": "2026-12-24T11:46:38.198752+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2581 — [BUG] Devshard skips the vote threshold when the first invalid vote opens a challenge",
+      "url": "/community/issues/02581-bug-devshard-skips-the-vote-threshold-when-the-first-invalid/",
+      "file": "02581-bug-devshard-skips-the-vote-threshold-when-the-first-invalid.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Devshard skips the vote threshold when the first invalid vote opens a challenge\n    <span class=\"issues-number\">#2581</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-24 09:49 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\""
+    },
+    "ai_description": "New bug report #2581 from @vitaly-andr highlights a flaw where a devshard can bypass the required vote threshold if the first vote in a challenge is invalid. This could let a bad actor slip through without proper community consensus, so it's worth a look from the maintainers to keep the voting system fair."
+  },
+  {
+    "id": "evt_20261224114638_2861e641",
+    "timestamp": "2026-12-24T11:46:38.198773+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2584 — [TASK] Load scenario: a host is not punished for faults it did not cause",
+      "url": "/community/issues/02584-task-load-scenario-a-host-is-not-punished-for-faults-it-did-/",
+      "file": "02584-task-load-scenario-a-host-is-not-punished-for-faults-it-did-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [TASK] Load scenario: a host is not punished for faults it did not cause\n    <span class=\"issues-number\">#2584</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-24 10:53 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8"
+    },
+    "ai_description": "New issue #2584 has been opened by @vitaly-andr, proposing a load testing scenario to ensure hosts aren't penalized for faults outside their control. This is an important step for validating fairness in our inference network under real-world conditions. Check it out and share your thoughts on the scenario design."
+  },
+  {
+    "id": "evt_20261224114638_ee9e6d4d",
+    "timestamp": "2026-12-24T11:46:38.199001+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2000 — devshard: executor-reported output tokens set the payment and are checked only on sampled replays",
+      "url": "/community/issues/02000-devshard-executor-reported-output-tokens-set-the-payment-and/",
+      "file": "02000-devshard-executor-reported-output-tokens-set-the-payment-and.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: executor-reported output tokens set the payment and are checked only on sampled replays\n    <span class=\"issues-number\">#2000</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-10-14 09:11 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-lab",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: executor-reported output tokens set the payment and are checked only on sampled replays\n    <span class=\"issues-number\">#2000</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-10-14 09:11 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-lab"
+    },
+    "ai_description": "Issue #2000 on devshard just got a new comment, bringing the discussion to 6. The core concern remains that executor-reported output tokens determine payment and are only verified through sampled replays, leaving a potential trust gap in how rewards are calculated. Worth a read if you care about fair compensation on the network."
+  },
+  {
+    "id": "evt_20261224114638_69e262c5",
+    "timestamp": "2026-12-24T11:46:38.199032+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2180 — devshard: MLNode capacity is released before streaming response consumption",
+      "url": "/community/issues/02180-devshard-mlnode-capacity-is-released-before-streaming-respon/",
+      "file": "02180-devshard-mlnode-capacity-is-released-before-streaming-respon.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: MLNode capacity is released before streaming response consumption\n    <span class=\"issues-number\">#2180</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ilyar\">@ilyar</a> opened 2026-10-30 07:01 UTC</span>\n    <span class=\"issues-meta-item\">9 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><spa"
+    },
+    "ai_description": "Issue #2180 on devshard has gained three new comments, now totaling nine. The discussion around MLNode capacity being released before streaming responses are fully consumed is heating up, so check it out if you're running inference workloads."
+  },
+  {
     "id": "evt_20261224033309_545f0cfd",
     "timestamp": "2026-12-24T03:33:09.322068+00:00",
     "section": "issues",
@@ -8260,101 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix gov tests\n    <span class=\"issues-number\">#592</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:38 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div class"
     },
     "ai_description": "Issue #592 \"Fix gov tests\" has been closed after being opened by @tcharchian. This is a housekeeping task to address failing governance test cases, which is essential for keeping the network's validation logic reliable. With it resolved, the community can trust that governance updates are properly verified before reaching production."
-  },
-  {
-    "id": "evt_20261022192049_b43920cf",
-    "timestamp": "2026-10-22T19:20:49.445889+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#593 — Fix tally voting",
-      "url": "/community/issues/00593-fix-tally-voting/",
-      "file": "00593-fix-tally-voting.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix tally voting\n    <span class=\"issues-number\">#593</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:44 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div cl"
-    },
-    "ai_description": "Issue #593 \"Fix tally voting\" has been closed by @tcharchian, marking the completion of important work on the voting system. This fix ensures that tally results are accurately counted, which is critical for maintaining trust in community decisions. Thanks to everyone involved in getting this resolved. Stay tuned for more updates on the network."
-  },
-  {
-    "id": "evt_20261022192049_125663a4",
-    "timestamp": "2026-10-22T19:20:49.445903+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#594 — Make sure batch finish/start inferences don't fail",
-      "url": "/community/issues/00594-make-sure-batch-finishstart-inferences-dont-fail/",
-      "file": "00594-make-sure-batch-finishstart-inferences-dont-fail.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Make sure batch finish/start inferences don't fail\n    <span class=\"issues-number\">#594</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:46 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin"
-    },
-    "ai_description": "Issue #594 has been closed: \"Make sure batch finish/start inferences don't fail.\" This addresses a reliability concern in the inference pipeline, ensuring that batch transitions between inference sessions are handled without errors. The closure signals that the fix has been implemented, which should reduce downtime and improve stability for all network participants. Thanks to @tcharchian for flagging this."
-  },
-  {
-    "id": "evt_20261022192049_da8a94e8",
-    "timestamp": "2026-10-22T19:20:49.445916+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#595 — Enable BLS DealerShared recovery if container restarted",
-      "url": "/community/issues/00595-enable-bls-dealershared-recovery-if-container-restarted/",
-      "file": "00595-enable-bls-dealershared-recovery-if-container-restarted.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Enable BLS DealerShared recovery if container restarted\n    <span class=\"issues-number\">#595</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:53 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m"
-    },
-    "ai_description": "Issue #595 has been closed: it proposed enabling BLS DealerShared recovery when a container restarts. This matters because it addresses a resilience gap, ensuring key recovery can proceed automatically after unexpected restarts. Thanks to @tcharchian for flagging this improvement. The issue is now resolved with no open comments."
-  },
-  {
-    "id": "evt_20261022192049_39462042",
-    "timestamp": "2026-10-22T19:20:49.445929+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#596 — Batching for StartInference / FinishInference",
-      "url": "/community/issues/00596-batching-for-startinference-finishinference/",
-      "file": "00596-batching-for-startinference-finishinference.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Batching for StartInference / FinishInference\n    <span class=\"issues-number\">#596</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:55 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
-    },
-    "ai_description": "New issue #596 has been opened by @tcharchian proposing batching for StartInference and FinishInference calls, and it's already been closed. This suggests the community quickly recognized the value in reducing per-request overhead, which should improve throughput for high-volume inference workloads. Keep an eye on the repo for the implementation details."
-  },
-  {
-    "id": "evt_20261022192049_68f23233",
-    "timestamp": "2026-10-22T19:20:49.445942+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#597 — PoC params on-chain",
-      "url": "/community/issues/00597-poc-params-on-chain/",
-      "file": "00597-poc-params-on-chain.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    PoC params on-chain\n    <span class=\"issues-number\">#597</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:57 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div"
-    },
-    "ai_description": "The Gonka community has a new issue, #597, proposing that proof-of-contribution parameters be stored on-chain. The suggestion was opened by @tcharchian and is already closed, signaling the team is moving fast on this front. Keep an eye out for how this could shape the network's future. 🚀"
-  },
-  {
-    "id": "evt_20261022192049_44b02b78",
-    "timestamp": "2026-10-22T19:20:49.445955+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#598 — Epoch performance additional query",
-      "url": "/community/issues/00598-epoch-performance-additional-query/",
-      "file": "00598-epoch-performance-additional-query.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Epoch performance additional query\n    <span class=\"issues-number\">#598</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-16 00:02 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
-    },
-    "ai_description": "Issue #598 has been closed without any comments. It was opened by @tcharchian to add an epoch performance query, but the lack of discussion suggests it may have been resolved internally or deemed unnecessary. Keep an eye on the issue tracker for related updates.Issue #598, opened by @tcharchian to add an epoch performance query, has been closed without comments, signaling the request was likely resolved internally or deemed unnecessary. This keeps our issue tracker clean and focused on actionable items for the community."
   }
 ]

@@ -2,7 +2,7 @@
 title: "#2180 — devshard: MLNode capacity is released before streaming response consumption"
 source: https://github.com/gonka-ai/gonka/issues/2180
 issue_number: 2180
-synced_at: 2026-12-24T03:27:31Z
+synced_at: 2026-12-24T11:41:30Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ilyar">@ilyar</a> opened 2026-10-30 07:01 UTC</span>
-    <span class="issues-meta-item">6 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 13:39 UTC</span>
+    <span class="issues-meta-item">9 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-24 04:43 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -62,7 +62,7 @@ The finding is separate from [gateway quarantine recovery](https://github.com/go
 
 ---
 
-## 💬 Comments (6)
+## 💬 Comments (9)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -144,6 +144,42 @@ Planned fix:
 </ul>
 <p>The #2213 diff applies to <code>devshard/v7</code> without conflicts.</p>
 <p>@Ryanchen911 are you planning a v7 version? If not, I can open one with the original commits and authorship kept, and run the full module tests on it.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Ryanchen911">@Ryanchen911</a></span>
+    <span class="issues-meta-item">commented 2026-12-24 03:53 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@Code7unner Thanks for verifying this on v7! I'm planning to port #2213 to v7 myself to keep both versions in sync. I'd appreciate your independent testing and feedback once the PR is up.</p>
+<p>@yaUrich Yes, the fix is planned for v7 as well.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Code7unner">@Code7unner</a></span>
+    <span class="issues-meta-item">commented 2026-12-24 04:14 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@Ryanchen911 Sounds good, I'll test your PR once it's up.</p>
+<p>I already tried the port locally, so here is what I found:</p>
+<ul>
+<li>The four commits from #2213 cherry-pick cleanly onto <code>devshard/v7</code> at <code>c528e216</code>, and <code>go test -race ./cmd/devshardd/inference/</code> passes there.</li>
+<li>golangci-lint 2.6.2 reports one new errcheck issue: the ignored <code>b.closeBody()</code> in <code>slotBody.finish</code> (<code>slot_body.go</code>). <code>_ = b.closeBody()</code> fixes it.</li>
+<li>
+<h1>2516 changes the same functions and conflicts with this fix in <code>engine.go</code>. It also adds an argument to <code>doWithLockedNode</code>, so whichever merges second has to update the tests.</h1>
+</li>
+</ul>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Ryanchen911">@Ryanchen911</a></span>
+    <span class="issues-meta-item">commented 2026-12-24 04:32 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I’ve ported the fix from #2213 to <code>devshard/v7</code> and opened <a href="https://github.com/gonka-ai/gonka/pull/2575">#2575</a> for review. Thank you.</p>
   </div>
 </div>
 

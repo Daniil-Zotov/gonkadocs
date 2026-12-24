@@ -2,7 +2,7 @@
 title: "#2556 — [BUG] ML node: the watcher blocks its event loop for 35 s on a vLLM failure, and a stopped load can end the next one"
 source: https://github.com/gonka-ai/gonka/issues/2556
 issue_number: 2556
-synced_at: 2026-12-24T03:27:36Z
+synced_at: 2026-12-24T11:41:42Z
 template: issues-main.html
 ---
 

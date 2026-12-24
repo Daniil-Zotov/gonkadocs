@@ -2,7 +2,7 @@
 title: "#2481 — devshard v7 gateway: deploy compose doesn't set DEVSHARD_NODE_MANAGER_ADDR"
 source: https://github.com/gonka-ai/gonka/issues/2481
 issue_number: 2481
-synced_at: 2026-12-24T03:27:52Z
+synced_at: 2026-12-24T11:41:56Z
 template: issues-main.html
 ---
 
