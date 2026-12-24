@@ -2,7 +2,7 @@
 title: "#590 — Improve TXManager reliability, add block-based deadlines, don't send invalid TXs"
 source: https://github.com/gonka-ai/gonka/issues/590
 issue_number: 590
-synced_at: 2026-12-23T23:17:40Z
+synced_at: 2026-12-24T03:32:37Z
 template: issues-main.html
 ---
 

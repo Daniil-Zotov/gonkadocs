@@ -2,7 +2,7 @@
 title: "#2569 — [BUG] Pruning tests pass with the shared per-block budget, rotation or error isolation broken"
 source: https://github.com/gonka-ai/gonka/issues/2569
 issue_number: 2569
-synced_at: 2026-12-23T23:13:58Z
+synced_at: 2026-12-24T03:27:30Z
 template: issues-main.html
 ---
 

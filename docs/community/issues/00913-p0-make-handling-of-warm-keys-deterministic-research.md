@@ -2,7 +2,7 @@
 title: "#913 — [P0] Make handling of warm keys deterministic (research)"
 source: https://github.com/gonka-ai/gonka/issues/913
 issue_number: 913
-synced_at: 2026-12-23T23:16:05Z
+synced_at: 2026-12-24T03:30:25Z
 template: issues-main.html
 ---
 

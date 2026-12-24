@@ -2,7 +2,7 @@
 title: "#586 — connect grpc port to proxy"
 source: https://github.com/gonka-ai/gonka/issues/586
 issue_number: 586
-synced_at: 2026-12-23T23:17:29Z
+synced_at: 2026-12-24T03:32:23Z
 template: issues-main.html
 ---
 

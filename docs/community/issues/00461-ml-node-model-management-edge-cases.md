@@ -2,7 +2,7 @@
 title: "#461 — ML node model management edge cases"
 source: https://github.com/gonka-ai/gonka/issues/461
 issue_number: 461
-synced_at: 2026-12-23T23:17:25Z
+synced_at: 2026-12-24T03:32:17Z
 template: issues-main.html
 ---
 
