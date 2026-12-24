@@ -2,7 +2,7 @@
 title: "#2354 — # Settlement skip for revoked warm keys — review follow-up"
 source: https://github.com/gonka-ai/gonka/issues/2354
 issue_number: 2354
-synced_at: 2026-12-24T18:57:12Z
+synced_at: 2026-12-24T23:36:03Z
 template: issues-main.html
 ---
 

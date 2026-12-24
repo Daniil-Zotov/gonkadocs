@@ -2,7 +2,7 @@
 title: "#2574 — [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)"
 source: https://github.com/gonka-ai/gonka/issues/2574
 issue_number: 2574
-synced_at: 2026-12-24T18:56:29Z
+synced_at: 2026-12-24T23:35:23Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/vbgd0">@vbgd0</a> opened 2026-12-23 16:21 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 16:28 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-24 20:07 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #a2eeef; color: #24292f; border-color: #a2eeef;">enhancement</span></div>
 </div>
@@ -132,7 +132,7 @@ devshard host, devshard gateway, mlnode, testermint, deploy or release, docs
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -150,6 +150,15 @@ devshard host, devshard gateway, mlnode, testermint, deploy or release, docs
   </div>
   <div class="issues-comment-body issues-content">
     <p>Thank you so much, please share the PRs here for review after completion on your side</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/qdanik">@qdanik</a></span>
+    <span class="issues-meta-item">commented 2026-12-24 20:07 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@vbgd0 https://github.com/gonka-ai/gonka/pull/2590 - draft is ready for review </p>
   </div>
 </div>
 

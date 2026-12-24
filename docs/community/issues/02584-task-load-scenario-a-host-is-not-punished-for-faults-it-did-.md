@@ -2,7 +2,7 @@
 title: "#2584 — [TASK] Load scenario: a host is not punished for faults it did not cause"
 source: https://github.com/gonka-ai/gonka/issues/2584
 issue_number: 2584
-synced_at: 2026-12-24T18:56:23Z
+synced_at: 2026-12-24T23:35:26Z
 template: issues-main.html
 ---
 

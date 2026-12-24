@@ -2,7 +2,7 @@
 title: "#772 — Slashed coins should not be burned"
 source: https://github.com/gonka-ai/gonka/issues/772
 issue_number: 772
-synced_at: 2026-12-24T19:00:38Z
+synced_at: 2026-12-24T23:38:35Z
 template: issues-main.html
 ---
 

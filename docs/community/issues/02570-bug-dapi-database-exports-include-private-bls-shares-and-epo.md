@@ -2,7 +2,7 @@
 title: "#2570 — [BUG] DAPI database exports include private BLS shares and epoch seeds"
 source: https://github.com/gonka-ai/gonka/issues/2570
 issue_number: 2570
-synced_at: 2026-12-24T18:56:31Z
+synced_at: 2026-12-24T23:35:24Z
 template: issues-main.html
 ---
 
@@ -16,7 +16,7 @@ template: issues-main.html
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 2026-12-23 13:57 UTC</span>
     <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 13:57 UTC</span>
+    <span class="issues-meta-item">Updated 2026-12-24 18:57 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>

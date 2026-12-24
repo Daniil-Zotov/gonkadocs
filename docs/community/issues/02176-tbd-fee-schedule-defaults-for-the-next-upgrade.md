@@ -2,7 +2,7 @@
 title: "#2176 — TBD: Fee schedule defaults for the next upgrade"
 source: https://github.com/gonka-ai/gonka/issues/2176
 issue_number: 2176
-synced_at: 2026-12-24T18:57:54Z
+synced_at: 2026-12-24T23:36:30Z
 template: issues-main.html
 ---
 

@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261224233943_54bea0c1",
+    "timestamp": "2026-12-24T23:39:43.343732+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2458 — [BUG] dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0",
+      "url": "/community/issues/02458-bug-dapi-retry-gas-escalation-never-runs-re-queued-txs-are-a/",
+      "file": "02458-bug-dapi-retry-gas-escalation-never-runs-re-queued-txs-are-a.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2458</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/TheNetherWatcher\">@TheNetherWatcher</a> opened 2026-12-15 21:50 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [BUG] dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0\n    <span class=\"issues-number\">#2458</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/TheNetherWatcher\">@TheNetherWatcher</a> opened 2026-12-15 21:50 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></spa"
+    },
+    "ai_description": "Issue #2458 is now closed. The bug report about dapi retry gas escalation never running and re-queued transactions always broadcasting as attempt 0 has been resolved, which should fix the underlying inefficiency in transaction retry logic. Thanks to everyone who helped investigate this one."
+  },
+  {
+    "id": "evt_20261224233943_0d6a8de3",
+    "timestamp": "2026-12-24T23:39:43.343784+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2574 — [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)",
+      "url": "/community/issues/02574-feature-devshard-v62-accept-images-and-video-as-input-for-vi/",
+      "file": "02574-feature-devshard-v62-accept-images-and-video-as-input-for-vi.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)\n    <span class=\"issues-number\">#2574</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vbgd0\">@vbgd0</a> opened 2026-12-23 16:21 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)\n    <span class=\"issues-number\">#2574</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vbgd0\">@vbgd0</a> opened 2026-12-23 16:21 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-"
+    },
+    "ai_description": "Issue #2574 on devshard v6.2 has received a new comment, bringing the total to three. The proposal to accept images and video as input for vision language models remains open, so the discussion is clearly gaining traction. Jump in if you have thoughts on multimodal support."
+  },
+  {
     "id": "evt_20261224190212_01ece33e",
     "timestamp": "2026-12-24T19:02:12.104939+00:00",
     "section": "issues",
@@ -8324,37 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Broken payload shouldn't lead to missed inferences\n    <span class=\"issues-number\">#588</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:31 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin"
     },
     "ai_description": "Issue #588 is now closed, marking the resolution of a problem where malformed payloads could cause valid inference tasks to be silently skipped. This fix ensures the network stays reliable by preventing data formatting errors from costing the community valuable compute work. Thanks to @tcharchian for flagging this important edge case. This fix means a malformed payload no longer counts against your task quota, so a single bad request won't waste your allocation. It's a quality-of-life improvement that keeps the network honest and your inference credits intact."
-  },
-  {
-    "id": "evt_20261022192049_2572d89e",
-    "timestamp": "2026-10-22T19:20:49.445832+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#589 — Don't send TX if node is behind",
-      "url": "/community/issues/00589-dont-send-tx-if-node-is-behind/",
-      "file": "00589-dont-send-tx-if-node-is-behind.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Don't send TX if node is behind\n    <span class=\"issues-number\">#589</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:33 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n"
-    },
-    "ai_description": "New issue #589 from @tcharchian proposes preventing transaction submission when a node is behind the network. This is a sensible safeguard to avoid wasted TX fees and potential state conflicts during sync. Check it out and weigh in if you have thoughts on the approach.New issue #589 from @tcharchian proposes preventing transaction submission when a node is behind the network. This is a sensible safeguard to avoid wasted TX fees and potential state conflicts during sync. Check it out and weigh in if you have thoughts on the approach."
-  },
-  {
-    "id": "evt_20261022192049_97b4e6ce",
-    "timestamp": "2026-10-22T19:20:49.445846+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#590 — Improve TXManager reliability, add block-based deadlines, don't send invalid TXs",
-      "url": "/community/issues/00590-improve-txmanager-reliability-add-block-based-deadlines-dont/",
-      "file": "00590-improve-txmanager-reliability-add-block-based-deadlines-dont.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Improve TXManager reliability, add block-based deadlines, don't send invalid TXs\n    <span class=\"issues-number\">#590</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:35 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class"
-    },
-    "ai_description": "New issue #590 from @tcharchian is now closed: improving TXManager reliability with block-based deadlines and preventing invalid transaction sends. This matters because flaky transaction handling directly impacts network efficiency and user experience on Gonka. Great to see the team addressing core infrastructure stability. Keep the improvements coming! 🚀"
   }
 ]

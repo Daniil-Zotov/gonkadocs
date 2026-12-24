@@ -2,7 +2,7 @@
 title: "#2198 — DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes"
 source: https://github.com/gonka-ai/gonka/issues/2198
 issue_number: 2198
-synced_at: 2026-12-24T18:57:45Z
+synced_at: 2026-12-24T23:36:24Z
 template: issues-main.html
 ---
 

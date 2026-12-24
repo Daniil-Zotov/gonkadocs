@@ -2,7 +2,7 @@
 title: "#1466 — Better devshardd inference handling"
 source: https://github.com/gonka-ai/gonka/issues/1466
 issue_number: 1466
-synced_at: 2026-12-24T18:58:22Z
+synced_at: 2026-12-24T23:36:49Z
 template: issues-main.html
 ---
 

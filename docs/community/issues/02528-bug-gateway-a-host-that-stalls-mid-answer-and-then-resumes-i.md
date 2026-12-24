@@ -2,7 +2,7 @@
 title: "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected"
 source: https://github.com/gonka-ai/gonka/issues/2528
 issue_number: 2528
-synced_at: 2026-12-24T18:56:35Z
+synced_at: 2026-12-24T23:35:35Z
 template: issues-main.html
 ---
 

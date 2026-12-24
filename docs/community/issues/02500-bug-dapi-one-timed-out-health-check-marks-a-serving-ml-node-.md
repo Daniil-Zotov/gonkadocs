@@ -2,7 +2,7 @@
 title: "#2500 — [BUG] dapi: one timed-out health check marks a serving ML node FAILED and restarts it"
 source: https://github.com/gonka-ai/gonka/issues/2500
 issue_number: 2500
-synced_at: 2026-12-24T18:56:39Z
+synced_at: 2026-12-24T23:35:38Z
 template: issues-main.html
 ---
 
