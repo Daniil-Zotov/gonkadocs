@@ -3,7 +3,7 @@ title: "#2307 — Proposal from Ancapex: Alternative Tokenomics"
 source: https://github.com/gonka-ai/gonka/discussions/2307
 discussion_number: 2307
 category: protocol-improvements
-synced_at: 2026-12-24T02:26:12Z
+synced_at: 2026-12-24T10:06:31Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2307](https://github.com/gonka-ai/gonka/discussions/2307) every hour. 
