@@ -2,7 +2,7 @@
 title: "#2458 — [BUG] dapi retry gas escalation never runs, re-queued txs are always broadcast as attempt 0"
 source: https://github.com/gonka-ai/gonka/issues/2458
 issue_number: 2458
-synced_at: 2026-12-24T11:42:01Z
+synced_at: 2026-12-24T18:56:58Z
 template: issues-main.html
 ---
 
