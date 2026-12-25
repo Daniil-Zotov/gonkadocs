@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261225204516_ac180d78",
+    "timestamp": "2026-12-25T20:45:16.497874+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected",
+      "url": "/community/issues/02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i/",
+      "file": "02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px"
+    },
+    "ai_description": "Issue #2528 on the gateway bug has a new comment, bringing the total to four. The discussion continues around the problem where a host that stalls mid-answer and then resumes is never ejected, which is key to keeping our inference network reliable. Check it out if you're tracking this one."
+  },
+  {
     "id": "evt_20261225145736_cc58cf9b",
     "timestamp": "2026-12-25T14:57:36.793497+00:00",
     "section": "issues",
@@ -8340,21 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    connect grpc port to proxy\n    <span class=\"issues-number\">#586</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:26 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div"
     },
     "ai_description": "Issue #586 \"connect grpc port to proxy\" has been closed by @tcharchian with no comments. This change addresses routing gRPC traffic through the proxy, which is important for ensuring secure and reliable communication in our decentralized network. Thanks to the contributor for getting this resolved. 🎉 Wait, no emojis — thanks for the fix, community!"
-  },
-  {
-    "id": "evt_20261022192049_3f8c2d04",
-    "timestamp": "2026-10-22T19:20:49.445805+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#587 — Rewards: Epoch 117 + Bounty",
-      "url": "/community/issues/00587-rewards-epoch-117-bounty/",
-      "file": "00587-rewards-epoch-117-bounty.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Rewards: Epoch 117 + Bounty\n    <span class=\"issues-number\">#587</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:29 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</di"
-    },
-    "ai_description": "Rewards for Epoch 117 are now posted, including a special bounty for contributors. Check the details to see what was distributed and claim what you're owed. 💰🚀\n\nWait, that was too short. Let me redo it properly.\n\nRewards for Epoch 117 are now posted, including a special bounty payout. Head over to the issue to see the breakdown and confirm your share of the rewards. 🚀"
   }
 ]

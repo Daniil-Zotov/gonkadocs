@@ -2,7 +2,7 @@
 title: "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected"
 source: https://github.com/gonka-ai/gonka/issues/2528
 issue_number: 2528
-synced_at: 2026-12-25T14:53:18Z
+synced_at: 2026-12-25T20:39:02Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>
-    <span class="issues-meta-item">3 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-25 11:43 UTC</span>
+    <span class="issues-meta-item">4 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-25 19:57 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -73,7 +73,7 @@ Related: #1798 covers the older `devshardctl` gateway and asks to cancel a stall
 
 ---
 
-## 💬 Comments (3)
+## 💬 Comments (4)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -101,6 +101,15 @@ Related: #1798 covers the older `devshardctl` gateway and asks to cancel a stall
   <div class="issues-comment-body issues-content">
     <p>@qdanik Thanks for the pointer. I don't see this fix in <code>devshard/v7</code> yet (checked at <code>ee92de8c8</code>).</p>
 <p>@akup Are you already working on it? If not, #2548 is ready for review. It records a finished answer as unresponsive if it paused for <code>engine_inter_chunk_stall_ms</code> or longer after its first content, so the outlier detector can act on that host. It has a regression test and merges cleanly into the current <code>devshard/v7</code>. Its workflows are waiting for a maintainer to approve the run.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/kaileido">@kaileido</a></span>
+    <span class="issues-meta-item">commented 2026-12-25 19:57 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I opened #2593 for this. It follows progress (content or new logprobs) instead of the gap between chunks, so empty chunks do not hide a stall, a host that never resumes is judged at the threshold while the answer is still running, and pauses during proof-of-compute generation are excused. It ships with charging off (<code>engine_mid_answer_stall_ms</code> = 0) and counts stalls per host, so the threshold can be chosen from data.</p>
   </div>
 </div>
 

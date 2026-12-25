@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-25T14:57:39.560847+00:00",
+  "snapshot_time": "2026-12-25T20:45:22.440064+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -5314,14 +5314,15 @@
     "02528-bug-gateway-a-host-that-stalls-mid-answer-and-then-resumes-i.md": {
       "title": "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
-      "comment_checksum": "c71099a4b0b3462415b7d93c948e0ccce4b6b0a7eadf836bb717c55145d56f4b",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected\n    <span class=\"issues-number\">#2528</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yaUrich\">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "comment_checksum": "f102580746f318fe10f78f8ff90febd0c96318b774d637ec43795141495a674f",
       "comment_bodies": [
         "I'd like to take this. I have a fix with a regression test against devshard/v7 and will open a PR now.",
         "@yaUrich I believe this issue will be fixed by @akup in upcoming devshard/v7",
-        "@qdanik Thanks for the pointer. I don't see this fix in devshard/v7 yet (checked at ee92de8c8). @akup Are you already working on it? If not, #2548 is ready for review. It records a finished answer as unresponsive if it paused for engine_inter_chunk_stall_ms or longer after its first content, so the outlier detector can act on that host. It has a regression test and merges cleanly into the current "
+        "@qdanik Thanks for the pointer. I don't see this fix in devshard/v7 yet (checked at ee92de8c8). @akup Are you already working on it? If not, #2548 is ready for review. It records a finished answer as unresponsive if it paused for engine_inter_chunk_stall_ms or longer after its first content, so the outlier detector can act on that host. It has a regression test and merges cleanly into the current ",
+        "I opened #2593 for this. It follows progress (content or new logprobs) instead of the gap between chunks, so empty chunks do not hide a stall, a host that never resumes is judged at the threshold while the answer is still running, and pauses during proof-of-compute generation are excused. It ships with charging off (engine_mid_answer_stall_ms = 0) and counts stalls per host, so the threshold can b"
       ],
-      "checksum": "078c825c7ae4bea168b8f9ecc113c48a105e630629ba708d2b7aff30df223d5b"
+      "checksum": "7f9595e8b3512ca6887c6859299373330ecfdfdc162dfd31dcd22aa79b00183f"
     },
     "02533-testruntimeconfig-testadaptive-bootunimplemented-startschain.md": {
       "title": "#2533 — test(runtimeconfig): TestAdaptive_BootUnimplemented_StartsChain is flaky",
