@@ -2,7 +2,7 @@
 title: "#315 — [P0] Move config to DB (like seed, etc)"
 source: https://github.com/gonka-ai/gonka/issues/315
 issue_number: 315
-synced_at: 2026-12-25T06:31:41Z
+synced_at: 2026-12-25T14:57:21Z
 template: issues-main.html
 ---
 

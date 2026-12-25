@@ -2,7 +2,7 @@
 title: "#2468 — chore: move commit timing notes to spec, add comment guidelines: QA"
 source: https://github.com/gonka-ai/gonka/issues/2468
 issue_number: 2468
-synced_at: 2026-12-25T06:26:53Z
+synced_at: 2026-12-25T14:53:45Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2242 — Long-running PoC v2: improvements and future direction"
 source: https://github.com/gonka-ai/gonka/issues/2242
 issue_number: 2242
-synced_at: 2026-12-25T06:27:29Z
+synced_at: 2026-12-25T14:54:13Z
 template: issues-main.html
 ---
 

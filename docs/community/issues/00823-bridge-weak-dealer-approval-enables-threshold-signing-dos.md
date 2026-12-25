@@ -2,7 +2,7 @@
 title: "#823 — Bridge: Weak Dealer Approval Enables Threshold Signing DoS"
 source: https://github.com/gonka-ai/gonka/issues/823
 issue_number: 823
-synced_at: 2026-12-25T06:30:08Z
+synced_at: 2026-12-25T14:56:12Z
 template: issues-main.html
 ---
 

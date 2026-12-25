@@ -2,7 +2,7 @@
 title: "#2528 — [BUG] gateway: a host that stalls mid-answer and then resumes is never ejected"
 source: https://github.com/gonka-ai/gonka/issues/2528
 issue_number: 2528
-synced_at: 2026-12-25T06:26:34Z
+synced_at: 2026-12-25T14:53:18Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-20 08:06 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 04:29 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-25 11:43 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -73,7 +73,7 @@ Related: #1798 covers the older `devshardctl` gateway and asks to cancel a stall
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -91,6 +91,16 @@ Related: #1798 covers the older `devshardctl` gateway and asks to cancel a stall
   </div>
   <div class="issues-comment-body issues-content">
     <p>@yaUrich I believe this issue will be fixed by @akup in upcoming devshard/v7</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a></span>
+    <span class="issues-meta-item">commented 2026-12-25 11:43 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@qdanik Thanks for the pointer. I don't see this fix in <code>devshard/v7</code> yet (checked at <code>ee92de8c8</code>).</p>
+<p>@akup Are you already working on it? If not, #2548 is ready for review. It records a finished answer as unresponsive if it paused for <code>engine_inter_chunk_stall_ms</code> or longer after its first content, so the outlier detector can act on that host. It has a regression test and merges cleanly into the current <code>devshard/v7</code>. Its workflows are waiting for a maintainer to approve the run.</p>
   </div>
 </div>
 
