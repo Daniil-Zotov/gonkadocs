@@ -2,7 +2,7 @@
 title: "#2581 — [BUG] Devshard skips the vote threshold when the first invalid vote opens a challenge"
 source: https://github.com/gonka-ai/gonka/issues/2581
 issue_number: 2581
-synced_at: 2026-12-24T23:35:27Z
+synced_at: 2026-12-25T06:26:24Z
 template: issues-main.html
 ---
 

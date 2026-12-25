@@ -2,7 +2,7 @@
 title: "#2014 — [BUG] fully_reserved_by_training abort is unreachable on a short segment"
 source: https://github.com/gonka-ai/gonka/issues/2014
 issue_number: 2014
-synced_at: 2026-12-24T23:36:39Z
+synced_at: 2026-12-25T06:27:56Z
 template: issues-main.html
 ---
 

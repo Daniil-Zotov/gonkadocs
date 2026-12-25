@@ -2,7 +2,7 @@
 title: "#2574 — [FEATURE] devshard v6.2: accept images and video as input for vision language models (VLM)"
 source: https://github.com/gonka-ai/gonka/issues/2574
 issue_number: 2574
-synced_at: 2026-12-24T23:35:23Z
+synced_at: 2026-12-25T06:26:19Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#584 — Change RTarget and scale all weight by 2.5"
 source: https://github.com/gonka-ai/gonka/issues/584
 issue_number: 584
-synced_at: 2026-12-24T23:39:21Z
+synced_at: 2026-12-25T06:31:32Z
 template: issues-main.html
 ---
 
