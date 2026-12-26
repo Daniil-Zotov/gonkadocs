@@ -2,7 +2,7 @@
 title: "#730 — [P0] vLLM 0.15.1 Compatibility Experiments"
 source: https://github.com/gonka-ai/gonka/issues/730
 issue_number: 730
-synced_at: 2026-12-26T01:23:37Z
+synced_at: 2026-12-26T07:26:28Z
 template: issues-main.html
 ---
 

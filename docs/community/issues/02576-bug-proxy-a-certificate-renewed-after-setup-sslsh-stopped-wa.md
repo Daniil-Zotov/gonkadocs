@@ -2,7 +2,7 @@
 title: "#2576 — [BUG] proxy: a certificate renewed after setup-ssl.sh stopped waiting is never installed"
 source: https://github.com/gonka-ai/gonka/issues/2576
 issue_number: 2576
-synced_at: 2026-12-26T01:20:09Z
+synced_at: 2026-12-26T07:23:02Z
 template: issues-main.html
 ---
 

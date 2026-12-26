@@ -2,7 +2,7 @@
 title: "#2586 — [TASK] Seeded ECIES must not depend on `godebug cryptocustomrand=1`"
 source: https://github.com/gonka-ai/gonka/issues/2586
 issue_number: 2586
-synced_at: 2026-12-26T01:20:06Z
+synced_at: 2026-12-26T07:22:59Z
 template: issues-main.html
 ---
 
