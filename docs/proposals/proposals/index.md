@@ -1779,7 +1779,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>125 proposals across 6 quarters. Last updated: 2026-12-26 06:41 UTC</em>
+<em>125 proposals across 6 quarters. Last updated: 2026-12-26 07:41 UTC</em>
 </div>
 
 <script>
