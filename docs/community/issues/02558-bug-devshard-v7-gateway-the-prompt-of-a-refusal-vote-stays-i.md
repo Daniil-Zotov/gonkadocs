@@ -2,7 +2,7 @@
 title: "#2558 — [BUG] devshard v7 gateway: the prompt of a refusal vote stays in the database after the vote is over"
 source: https://github.com/gonka-ai/gonka/issues/2558
 issue_number: 2558
-synced_at: 2026-12-26T07:23:11Z
+synced_at: 2026-12-26T14:18:17Z
 template: issues-main.html
 ---
 

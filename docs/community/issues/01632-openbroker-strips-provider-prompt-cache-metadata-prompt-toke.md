@@ -2,7 +2,7 @@
 title: "#1632 — OpenBroker strips provider prompt-cache metadata (prompt_tokens_details is always null)"
 source: https://github.com/gonka-ai/gonka/issues/1632
 issue_number: 1632
-synced_at: 2026-12-26T07:24:50Z
+synced_at: 2026-12-26T14:19:51Z
 template: issues-main.html
 ---
 

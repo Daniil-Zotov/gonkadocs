@@ -2,7 +2,7 @@
 title: "#2507 — admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges"
 source: https://github.com/gonka-ai/gonka/issues/2507
 issue_number: 2507
-synced_at: 2026-12-26T07:23:19Z
+synced_at: 2026-12-26T14:18:25Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1824 — Gateway allowlist request"
 source: https://github.com/gonka-ai/gonka/issues/1824
 issue_number: 1824
-synced_at: 2026-12-26T07:24:58Z
+synced_at: 2026-12-26T14:19:59Z
 template: issues-main.html
 ---
 

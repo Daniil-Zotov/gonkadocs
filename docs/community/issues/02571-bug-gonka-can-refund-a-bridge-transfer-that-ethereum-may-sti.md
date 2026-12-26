@@ -2,7 +2,7 @@
 title: "#2571 — [BUG] Gonka can refund a bridge transfer that Ethereum may still accept"
 source: https://github.com/gonka-ai/gonka/issues/2571
 issue_number: 2571
-synced_at: 2026-12-26T07:23:07Z
+synced_at: 2026-12-26T14:18:13Z
 template: issues-main.html
 ---
 

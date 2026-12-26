@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261226142257_7c66eb32",
+    "timestamp": "2026-12-26T14:22:57.567415+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2588 — [BUG] Request JSON keys are re-sorted alphabetically: tool parameters and response_format schemas reach the model in the wrong order",
+      "url": "/community/issues/02588-bug-request-json-keys-are-re-sorted-alphabetically-tool-para/",
+      "file": "02588-bug-request-json-keys-are-re-sorted-alphabetically-tool-para.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Request JSON keys are re-sorted alphabetically: tool parameters and response_format schemas reach the model in the wrong order\n    <span class=\"issues-number\">#2588</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/rdp4by\">@rdp4by</a> opened 2026-12-24 12:32 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] Request JSON keys are re-sorted alphabetically: tool parameters and response_format schemas reach the model in the wrong order\n    <span class=\"issues-number\">#2588</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/rdp4by\">@rdp4by</a> opened 2026-12-24 12:32 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>"
+    },
+    "ai_description": "Issue #2588 on the JSON key re-sorting bug has a new comment, bringing the total to three. The discussion is ongoing, so check the thread to see the latest input on this ordering problem affecting tool parameters and response schemas."
+  },
+  {
     "id": "evt_20261225204516_ac180d78",
     "timestamp": "2026-12-25T20:45:16.497874+00:00",
     "section": "issues",
@@ -8340,21 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Add gates for PoC participation and adding participants\n    <span class=\"issues-number\">#585</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:23 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m"
     },
     "ai_description": "A new issue has been opened proposing gates to control who can join the proof-of-concept phase and how new participants are added. This is a key step toward keeping the early network secure and manageable as it grows. The issue is now closed, signaling a decision was made on the proposed approach. Watch the repo for implementation details."
-  },
-  {
-    "id": "evt_20261022192049_fee6616a",
-    "timestamp": "2026-10-22T19:20:49.445791+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#586 — connect grpc port to proxy",
-      "url": "/community/issues/00586-connect-grpc-port-to-proxy/",
-      "file": "00586-connect-grpc-port-to-proxy.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    connect grpc port to proxy\n    <span class=\"issues-number\">#586</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:26 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div"
-    },
-    "ai_description": "Issue #586 \"connect grpc port to proxy\" has been closed by @tcharchian with no comments. This change addresses routing gRPC traffic through the proxy, which is important for ensuring secure and reliable communication in our decentralized network. Thanks to the contributor for getting this resolved. 🎉 Wait, no emojis — thanks for the fix, community!"
   }
 ]

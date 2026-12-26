@@ -2,7 +2,7 @@
 title: "#2588 — [BUG] Request JSON keys are re-sorted alphabetically: tool parameters and response_format schemas reach the model in the wrong order"
 source: https://github.com/gonka-ai/gonka/issues/2588
 issue_number: 2588
-synced_at: 2026-12-26T07:22:59Z
+synced_at: 2026-12-26T14:18:01Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/rdp4by">@rdp4by</a> opened 2026-12-24 12:32 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-24 13:45 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-26 08:10 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -70,7 +70,7 @@ Expected: `{"reasoning": ..., "answer": 391}`. Actual: `{"answer": 391, "reasoni
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -94,6 +94,15 @@ Expected: `{"reasoning": ..., "answer": 391}`. Actual: `{"answer": 391, "reasoni
   </div>
   <div class="issues-comment-body issues-content">
     <p>@rdp4by, are you planning to submit a PR for this issue? I would also consider changing the prompt commitment itself, rather than retaining the order-insensitive canonical hash. This would require a coordinated protocol upgrade and changes to the CPU-based token verification introduced in #2199.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/rdp4by">@rdp4by</a></span>
+    <span class="issues-meta-item">commented 2026-12-26 08:10 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@vitaly-andr The fix touches the gateway, the host and the validators, and it needs a coordinated upgrade, so it is better done by the core team. I agree that changing the prompt commitment itself is cleaner than keeping the order-insensitive hash.</p>
   </div>
 </div>
 
