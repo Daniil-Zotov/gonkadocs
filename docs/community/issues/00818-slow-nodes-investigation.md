@@ -2,7 +2,7 @@
 title: "#818 — Slow nodes investigation"
 source: https://github.com/gonka-ai/gonka/issues/818
 issue_number: 818
-synced_at: 2026-12-25T20:43:29Z
+synced_at: 2026-12-26T01:23:43Z
 template: issues-main.html
 ---
 

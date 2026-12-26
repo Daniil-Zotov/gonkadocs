@@ -2,7 +2,7 @@
 title: "#2545 — [BUG] devshardd: a host that lost its network stays cut off from its peers for hours"
 source: https://github.com/gonka-ai/gonka/issues/2545
 issue_number: 2545
-synced_at: 2026-12-25T20:39:18Z
+synced_at: 2026-12-26T01:20:15Z
 template: issues-main.html
 ---
 

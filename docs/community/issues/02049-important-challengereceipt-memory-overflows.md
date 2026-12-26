@@ -2,7 +2,7 @@
 title: "#2049 — Important! ChallengeReceipt memory overflows"
 source: https://github.com/gonka-ai/gonka/issues/2049
 issue_number: 2049
-synced_at: 2026-12-25T20:40:48Z
+synced_at: 2026-12-26T01:21:34Z
 template: issues-main.html
 ---
 
