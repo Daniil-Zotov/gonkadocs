@@ -2,7 +2,7 @@
 title: "#2484 — Gateway: one slow timeout vote holds up every other vote of its escrow"
 source: https://github.com/gonka-ai/gonka/issues/2484
 issue_number: 2484
-synced_at: 2026-12-26T14:18:28Z
+synced_at: 2026-12-26T18:57:15Z
 template: issues-main.html
 ---
 

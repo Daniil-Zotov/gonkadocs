@@ -2,7 +2,7 @@
 title: "#729 — Off-chain inference transaction primitives (experimental)"
 source: https://github.com/gonka-ai/gonka/issues/729
 issue_number: 729
-synced_at: 2026-12-26T14:21:33Z
+synced_at: 2026-12-26T19:00:14Z
 template: issues-main.html
 ---
 
