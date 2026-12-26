@@ -2,7 +2,7 @@
 title: "#361 — [P0] Threshold + Params for big model. Part 2."
 source: https://github.com/gonka-ai/gonka/issues/361
 issue_number: 361
-synced_at: 2026-12-26T19:01:28Z
+synced_at: 2026-12-26T22:56:28Z
 template: issues-main.html
 ---
 

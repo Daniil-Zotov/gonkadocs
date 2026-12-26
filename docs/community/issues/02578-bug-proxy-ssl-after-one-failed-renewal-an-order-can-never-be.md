@@ -2,7 +2,7 @@
 title: "#2578 — [BUG] proxy-ssl: after one failed renewal an order can never be renewed again"
 source: https://github.com/gonka-ai/gonka/issues/2578
 issue_number: 2578
-synced_at: 2026-12-26T18:56:55Z
+synced_at: 2026-12-26T22:51:29Z
 template: issues-main.html
 ---
 
