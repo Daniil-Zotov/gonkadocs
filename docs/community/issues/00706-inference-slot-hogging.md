@@ -2,7 +2,7 @@
 title: "#706 — Inference Slot Hogging"
 source: https://github.com/gonka-ai/gonka/issues/706
 issue_number: 706
-synced_at: 2026-12-26T22:54:43Z
+synced_at: 2026-12-27T02:44:34Z
 template: issues-main.html
 ---
 

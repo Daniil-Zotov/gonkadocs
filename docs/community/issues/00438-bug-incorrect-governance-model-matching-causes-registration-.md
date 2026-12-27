@@ -2,7 +2,7 @@
 title: "#438 — 🐛 Bug: Incorrect Governance Model Matching Causes Registration Failures"
 source: https://github.com/gonka-ai/gonka/issues/438
 issue_number: 438
-synced_at: 2026-12-26T22:54:02Z
+synced_at: 2026-12-27T02:43:49Z
 template: issues-main.html
 ---
 

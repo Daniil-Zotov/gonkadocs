@@ -2,7 +2,7 @@
 title: "#2382 — v0.2.17: group key validation signature runs out of gas, DKG never reaches SIGNED (bridge signing blocked)"
 source: https://github.com/gonka-ai/gonka/issues/2382
 issue_number: 2382
-synced_at: 2026-12-26T22:52:02Z
+synced_at: 2026-12-27T02:41:19Z
 template: issues-main.html
 ---
 
