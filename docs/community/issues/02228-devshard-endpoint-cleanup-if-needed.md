@@ -2,7 +2,7 @@
 title: "#2228 — `devshard`: endpoint cleanup, if needed"
 source: https://github.com/gonka-ai/gonka/issues/2228
 issue_number: 2228
-synced_at: 2026-12-27T10:31:32Z
+synced_at: 2026-12-27T17:27:36Z
 template: issues-main.html
 ---
 

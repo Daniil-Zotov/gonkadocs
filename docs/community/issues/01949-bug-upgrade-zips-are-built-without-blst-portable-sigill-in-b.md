@@ -2,7 +2,7 @@
 title: "#1949 — [BUG] Upgrade zips are built without BLST_PORTABLE: SIGILL in blst_cgo_init on x86-64 CPUs without ADX"
 source: https://github.com/gonka-ai/gonka/issues/1949
 issue_number: 1949
-synced_at: 2026-12-27T10:32:15Z
+synced_at: 2026-12-27T17:28:19Z
 template: issues-main.html
 ---
 

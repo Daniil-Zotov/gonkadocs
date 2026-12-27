@@ -2,7 +2,7 @@
 title: "#923 — Consensus key mismatch: staking still expects old key after TMKMS key loss"
 source: https://github.com/gonka-ai/gonka/issues/923
 issue_number: 923
-synced_at: 2026-12-27T10:33:27Z
+synced_at: 2026-12-27T17:29:32Z
 template: issues-main.html
 ---
 
