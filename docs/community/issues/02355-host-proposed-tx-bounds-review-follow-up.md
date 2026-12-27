@@ -2,7 +2,7 @@
 title: "#2355 — # Host-proposed tx bounds — review follow-up"
 source: https://github.com/gonka-ai/gonka/issues/2355
 issue_number: 2355
-synced_at: 2026-12-27T17:27:13Z
+synced_at: 2026-12-27T22:29:07Z
 template: issues-main.html
 ---
 

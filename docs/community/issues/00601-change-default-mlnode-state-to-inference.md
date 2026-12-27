@@ -2,7 +2,7 @@
 title: "#601 — Change default mlnode state to `INFERENCE`"
 source: https://github.com/gonka-ai/gonka/issues/601
 issue_number: 601
-synced_at: 2026-12-27T17:31:01Z
+synced_at: 2026-12-27T22:33:09Z
 template: issues-main.html
 ---
 

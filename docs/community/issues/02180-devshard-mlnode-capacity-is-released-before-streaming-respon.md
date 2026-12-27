@@ -2,7 +2,7 @@
 title: "#2180 — devshard: MLNode capacity is released before streaming response consumption"
 source: https://github.com/gonka-ai/gonka/issues/2180
 issue_number: 2180
-synced_at: 2026-12-27T17:26:34Z
+synced_at: 2026-12-27T22:28:26Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2239 — Optimize token ID handling in vLLM responses"
 source: https://github.com/gonka-ai/gonka/issues/2239
 issue_number: 2239
-synced_at: 2026-12-27T17:27:29Z
+synced_at: 2026-12-27T22:29:23Z
 template: issues-main.html
 ---
 

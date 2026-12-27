@@ -2,7 +2,7 @@
 title: "#2198 — DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes"
 source: https://github.com/gonka-ai/gonka/issues/2198
 issue_number: 2198
-synced_at: 2026-12-27T17:26:26Z
+synced_at: 2026-12-27T22:28:17Z
 template: issues-main.html
 ---
 
@@ -16,7 +16,7 @@ template: issues-main.html
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/redstartechno">@redstartechno</a> opened 2026-11-02 05:22 UTC</span>
     <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-27 07:19 UTC</span>
+    <span class="issues-meta-item">Updated 2026-12-27 18:25 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -182,6 +182,7 @@ Over about 22 hours of that epoch: no OOM, EngineDead, traceback or restart, and
 <li><strong>Decode PoC on V2 + DSpark works on our test node</strong> with a local port of the hooks: 0 and 3 mismatches of 200 in the golden decode check (offline, 2x RTX PRO 6000, not on mainnet).</li>
 <li><strong>Batch-shape dependence on V2 (question 2 in my comment above):</strong> the likely cause is the token a nonce row emits. V1 always feeds token 0. DeepSeek-V4's hash-routed layers choose experts by input token id, so another token changes the next step. With token 0, the checks pass. I did not run a control with a different token.</li>
 <li><strong>DSpark now costs weight.</strong> Under prefill it was neutral. Under decode, the draft's memory is missing for nonces: 28% fewer per stage on our cards. The discussion proposes that the engine lends this memory to PoC while the node mines.</li>
+<li><strong>Correction, 2026-12-27:</strong> the 28% is not a fixed cost of DSpark. In a later offline build on the same cards, the nodes with and without DSpark mine about the same number of nonces per stage. It has not run on mainnet yet. Details are at the top of the discussion.</li>
 </ul>
   </div>
 </div>

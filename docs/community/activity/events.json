@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261227223345_eaffa55a",
+    "timestamp": "2026-12-27T22:33:45.672145+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2611 — [BUG] dapi: one failed chain read at the start of PoC validation costs a host every vote of the stage",
+      "url": "/community/issues/02611-bug-dapi-one-failed-chain-read-at-the-start-of-poc-validatio/",
+      "file": "02611-bug-dapi-one-failed-chain-read-at-the-start-of-poc-validatio.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi: one failed chain read at the start of PoC validation costs a host every vote of the stage\n    <span class=\"issues-number\">#2611</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/erkancamli\">@erkancamli</a> opened 2026-12-27 19:32 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-l"
+    },
+    "ai_description": "New issue #2611 is open, flagging a bug where a single failed chain read during PoC validation can cost a host every vote for the entire stage. This is a critical fairness issue for hosts, as one early error could wipe out their rewards. Worth a look to ensure validation is resilient against transient failures."
+  },
+  {
+    "id": "evt_20261227223345_89943360",
+    "timestamp": "2026-12-27T22:33:45.672163+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2613 — [FEATURE] devshard gateway: report the time to first content of finished answers in the accounting API",
+      "url": "/community/issues/02613-feature-devshard-gateway-report-the-time-to-first-content-of/",
+      "file": "02613-feature-devshard-gateway-report-the-time-to-first-content-of.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [FEATURE] devshard gateway: report the time to first content of finished answers in the accounting API\n    <span class=\"issues-number\">#2613</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-27 21:00 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labe"
+    },
+    "ai_description": "A new feature request has been opened for the devshard gateway to report the time to first content of finished answers in the accounting API. This would give users better visibility into response latency, which is key for optimizing network performance. Head over to issue #2613 if you have insights to share on this proposal."
+  },
+  {
     "id": "evt_20261227193814_7a13ae01",
     "timestamp": "2026-12-27T19:38:14.458061+00:00",
     "section": "discussions",
@@ -8324,37 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Unified Permission handling\n    <span class=\"issues-number\">#577</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:45 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</di"
     },
     "ai_description": "A new issue, #577, has been added to the tracker proposing a unified permission handling system. The issue is already marked as closed, which suggests a solution was quickly identified or the proposal was merged into another effort. Keep an eye on this one — unified permissions could simplify how the network manages access controls. (Note: The issue currently shows 0 comments, so no community discussion has taken place yet.)"
-  },
-  {
-    "id": "evt_20261022192049_e4d654ea",
-    "timestamp": "2026-10-22T19:20:49.445657+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#578 — Remove work based rewards and top miner logic",
-      "url": "/community/issues/00578-remove-work-based-rewards-and-top-miner-logic/",
-      "file": "00578-remove-work-based-rewards-and-top-miner-logic.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Remove work based rewards and top miner logic\n    <span class=\"issues-number\">#578</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:46 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top:"
-    },
-    "ai_description": "New issue #578 by @tcharchian proposes removing work-based rewards and the top miner logic from the network. This is a significant shift in incentive design that could affect how miners are rewarded and ranked. The community should weigh in on whether this aligns with our decentralization goals. The issue is currently closed, so check the discussion history for context."
-  },
-  {
-    "id": "evt_20261022192049_4e7b146b",
-    "timestamp": "2026-10-22T19:20:49.445672+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#579 — Schedule for MLNodes to serve inference during PoC",
-      "url": "/community/issues/00579-schedule-for-mlnodes-to-serve-inference-during-poc/",
-      "file": "00579-schedule-for-mlnodes-to-serve-inference-during-poc.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Schedule for MLNodes to serve inference during PoC\n    <span class=\"issues-number\">#579</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:50 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin"
-    },
-    "ai_description": "Issue #579 has been added and closed, proposing a schedule for MLNodes to serve inference during the proof-of-concept phase. This matters because it defines when and how compute nodes will handle real inference tasks, a key step toward validating the network's practical capabilities. The closure signals the proposal was accepted as a baseline for PoC operations."
   }
 ]
