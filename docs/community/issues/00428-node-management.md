@@ -2,7 +2,7 @@
 title: "#428 — Node management"
 source: https://github.com/gonka-ai/gonka/issues/428
 issue_number: 428
-synced_at: 2026-12-27T02:44:23Z
+synced_at: 2026-12-27T10:34:04Z
 template: issues-main.html
 ---
 

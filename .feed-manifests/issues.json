@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-27T02:45:44.342779+00:00",
+  "snapshot_time": "2026-12-27T10:35:40.283813+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -4579,12 +4579,13 @@
     "02198-dspark-on-deepseek-v4-flash-0731-what-a-host-needs-for-valid.md": {
       "title": "#2198 — DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes\n    <span class=\"issues-number\">#2198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-11-02 05:22 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"mar",
-      "comment_checksum": "77f52084222d1801fbf980bd447e8cba6dea8332ebf1cc20d0dca84e0ed5868f",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes\n    <span class=\"issues-number\">#2198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-11-02 05:22 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma",
+      "comment_checksum": "4afd060f2dcc042f91c928e56dcc458a5b50c0588168d43cd57e225090fb2bf2",
       "comment_bodies": [
-        "An update to this issue: a correction, a plan, and three questions. @vbgd0, it touches decode PoC and #2215, so you may be the right person to answer. Correction. \"What this does not solve\" says a DSpark host is usable while the prefill scheme is live. That is incomplete. From v0.2.17 the first confirmation PoC of each epoch runs decode as a trial (#2036; ConfirmationRecipe in inference-chain/x/in"
+        "An update to this issue: a correction, a plan, and three questions. @vbgd0, it touches decode PoC and #2215, so you may be the right person to answer. Correction. \"What this does not solve\" says a DSpark host is usable while the prefill scheme is live. That is incomplete. From v0.2.17 the first confirmation PoC of each epoch runs decode as a trial (#2036; ConfirmationRecipe in inference-chain/x/in",
+        "Follow-up on decode PoC, with a proposal: https://github.com/gonka-ai/gonka/discussions/2606 Decode PoC on V2 + DSpark works on our test node with a local port of the hooks: 0 and 3 mismatches of 200 in the golden decode check (offline, 2x RTX PRO 6000, not on mainnet). Batch-shape dependence on V2 (question 2 in my comment above): the likely cause is the token a nonce row emits. V1 always feeds t"
       ],
-      "checksum": "efd37a365f980860f7eb5050647bb9e4d973d00f080f76fdc2cfe3773d7692bb"
+      "checksum": "f3fc7548ae98b942432dc5645196dc004723a153723d540d2365087c13c8aa06"
     },
     "02201-dapi-final-window-storecommit-can-land-in-the-same-block-as-.md": {
       "title": "#2201 — dapi: final-window StoreCommit can land in the same block as the previous one and is rejected (only one commit per block allowed)",
@@ -5501,6 +5502,22 @@
         "@vitaly-andr The fix touches the gateway, the host and the validators, and it needs a coordinated upgrade, so it is better done by the core team. I agree that changing the prompt commitment itself is cleaner than keeping the order-insensitive hash."
       ],
       "checksum": "8ae20b9fecbe88cbecb0d203ef1f56ca5993e254d3c69907f89ab37cbb88c7c2"
+    },
+    "02607-funded-pool-weight-uses-signed-cost-even-when-the-slot-assig.md": {
+      "title": "#2607 — Funded-pool weight uses signed Cost even when the slot assigned no work",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Funded-pool weight uses signed Cost even when the slot assigned no work\n    <span class=\"issues-number\">#2607</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><s",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "a75d53d5737946c4e4e22699cc23983e3a43739988960fcd4d887a2ee8301115"
+    },
+    "02608-a-gateway-that-also-runs-a-host-can-take-a-funded-pool-with-.md": {
+      "title": "#2608 — A gateway that also runs a host can take a funded pool with its own spending",
+      "status": null,
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A gateway that also runs a host can take a funded pool with its own spending\n    <span class=\"issues-number\">#2608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comment_bodies": [],
+      "checksum": "b286895e9d7ff3bce438cecf08dcc851c2766de1d6e77d09bf4844f2215e7ef0"
     }
   }
 }

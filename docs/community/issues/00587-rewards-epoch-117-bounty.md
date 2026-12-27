@@ -2,7 +2,7 @@
 title: "#587 — Rewards: Epoch 117 + Bounty"
 source: https://github.com/gonka-ai/gonka/issues/587
 issue_number: 587
-synced_at: 2026-12-27T02:45:15Z
+synced_at: 2026-12-27T10:35:03Z
 template: issues-main.html
 ---
 

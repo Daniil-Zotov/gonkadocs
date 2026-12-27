@@ -2,7 +2,7 @@
 title: "#2520 — [BUG] A participant without a seed can stay active but miss the new epoch group"
 source: https://github.com/gonka-ai/gonka/issues/2520
 issue_number: 2520
-synced_at: 2026-12-27T02:40:54Z
+synced_at: 2026-12-27T10:30:42Z
 template: issues-main.html
 ---
 

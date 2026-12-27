@@ -2,7 +2,7 @@
 title: "#2198 — DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes"
 source: https://github.com/gonka-ai/gonka/issues/2198
 issue_number: 2198
-synced_at: 2026-12-27T02:41:48Z
+synced_at: 2026-12-27T10:30:20Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/redstartechno">@redstartechno</a> opened 2026-11-02 05:22 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-11-05 19:27 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-27 07:19 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -117,7 +117,7 @@ Over about 22 hours of that epoch: no OOM, EngineDead, traceback or restart, and
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -169,6 +169,20 @@ Over about 22 hours of that epoch: no OOM, EngineDead, traceback or restart, and
 <li>Is the cause of the V2 batch-shape dependence in gonka-ai/vllm#115 known?</li>
 <li>For #2215: would you accept V2 matching V1's seeded noise, plus the exact-match mode above, as the way a host running speculative decoding passes the echo check?</li>
 </ol>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/redstartechno">@redstartechno</a></span>
+    <span class="issues-meta-item">commented 2026-12-27 07:19 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Follow-up on decode PoC, with a proposal: https://github.com/gonka-ai/gonka/discussions/2606</p>
+<ul>
+<li><strong>Decode PoC on V2 + DSpark works on our test node</strong> with a local port of the hooks: 0 and 3 mismatches of 200 in the golden decode check (offline, 2x RTX PRO 6000, not on mainnet).</li>
+<li><strong>Batch-shape dependence on V2 (question 2 in my comment above):</strong> the likely cause is the token a nonce row emits. V1 always feeds token 0. DeepSeek-V4's hash-routed layers choose experts by input token id, so another token changes the next step. With token 0, the checks pass. I did not run a control with a different token.</li>
+<li><strong>DSpark now costs weight.</strong> Under prefill it was neutral. Under decode, the draft's memory is missing for nonces: 28% fewer per stage on our cards. The discussion proposes that the engine lends this memory to PoC while the node mines.</li>
+</ul>
   </div>
 </div>
 

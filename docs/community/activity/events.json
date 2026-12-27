@@ -1,5 +1,53 @@
 [
   {
+    "id": "evt_20261227103530_fe6f9341",
+    "timestamp": "2026-12-27T10:35:30.563841+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2607 — Funded-pool weight uses signed Cost even when the slot assigned no work",
+      "url": "/community/issues/02607-funded-pool-weight-uses-signed-cost-even-when-the-slot-assig/",
+      "file": "02607-funded-pool-weight-uses-signed-cost-even-when-the-slot-assig.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Funded-pool weight uses signed Cost even when the slot assigned no work\n    <span class=\"issues-number\">#2607</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><s"
+    },
+    "ai_description": "New issue #2607 opened by @a-kuprin flags a bug where funded-pool weight calculations still use a signed Cost value even when a slot was assigned no work. This could skew reward distribution and pool metrics in edge cases, so the community should weigh in on the correct handling. Check the issue to follow the discussion or share your input."
+  },
+  {
+    "id": "evt_20261227103530_c6f4c240",
+    "timestamp": "2026-12-27T10:35:30.563872+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2608 — A gateway that also runs a host can take a funded pool with its own spending",
+      "url": "/community/issues/02608-a-gateway-that-also-runs-a-host-can-take-a-funded-pool-with-/",
+      "file": "02608-a-gateway-that-also-runs-a-host-can-take-a-funded-pool-with-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A gateway that also runs a host can take a funded pool with its own spending\n    <span class=\"issues-number\">#2608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px"
+    },
+    "ai_description": "A new issue (#2608) has been opened by @a-kuprin highlighting a security concern: a gateway that also runs a host could potentially misuse a funded pool for its own spending. This is an important vulnerability to watch, as it touches on trust and resource integrity within the network. The issue is currently open for community discussion and review."
+  },
+  {
+    "id": "evt_20261227103530_b5170940",
+    "timestamp": "2026-12-27T10:35:30.564123+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2198 — DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes",
+      "url": "/community/issues/02198-dspark-on-deepseek-v4-flash-0731-what-a-host-needs-for-valid/",
+      "file": "02198-dspark-on-deepseek-v4-flash-0731-what-a-host-needs-for-valid.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes\n    <span class=\"issues-number\">#2198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-11-02 05:22 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"mar",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    DSpark on DeepSeek-V4-Flash-0731: what a host needs for valid answers and votes\n    <span class=\"issues-number\">#2198</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/redstartechno\">@redstartechno</a> opened 2026-11-02 05:22 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma"
+    },
+    "ai_description": "Issue #2198 on running DSpark with DeepSeek-V4-Flash-0731 just got a new comment, bringing the discussion to two so far. The thread covers what hosts need to know to produce valid answers and votes for this model, so if you're running it, it's worth a look."
+  },
+  {
     "id": "evt_20261226142257_7c66eb32",
     "timestamp": "2026-12-26T14:22:57.567415+00:00",
     "section": "issues",
@@ -8308,53 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix tx timeout\n    <span class=\"issues-number\">#582</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 22:02 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div clas"
     },
     "ai_description": "Issue #582 \"Fix tx timeout\" has been closed by @tcharchian, addressing a transaction timeout problem that could impact network reliability. This fix matters because it helps ensure transactions process smoothly, reducing delays for users on the Gonka network. Thanks to the contributor for resolving this. No comments were left on the issue."
-  },
-  {
-    "id": "evt_20261022192049_e8b42b21",
-    "timestamp": "2026-10-22T19:20:49.445725+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#583 — Ante Handler to filter PoC transactions",
-      "url": "/community/issues/00583-ante-handler-to-filter-poc-transactions/",
-      "file": "00583-ante-handler-to-filter-poc-transactions.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Ante Handler to filter PoC transactions\n    <span class=\"issues-number\">#583</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:12 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\""
-    },
-    "ai_description": "New issue #583 from @tcharchian proposes an Ante Handler to filter proof-of-concept transactions on the network. This would help keep the chain clean by rejecting test or non-production traffic before it gets processed. Worth a look if you care about maintaining network integrity. The issue is now closed with no comments."
-  },
-  {
-    "id": "evt_20261022192049_afe27abc",
-    "timestamp": "2026-10-22T19:20:49.445763+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#584 — Change RTarget and scale all weight by 2.5",
-      "url": "/community/issues/00584-change-rtarget-and-scale-all-weight-by-25/",
-      "file": "00584-change-rtarget-and-scale-all-weight-by-25.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Change RTarget and scale all weight by 2.5\n    <span class=\"issues-number\">#584</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:15 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8p"
-    },
-    "ai_description": "Issue #584 has been closed, proposing to adjust the RTarget parameter and scale all weights by 2.5. This change matters because it could recalibrate the network's inference logic, potentially affecting reward distribution and model performance across the community. Keep an eye out for how this parameter shift plays out in practice."
-  },
-  {
-    "id": "evt_20261022192049_72a05e8d",
-    "timestamp": "2026-10-22T19:20:49.445778+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#585 — Add gates for PoC participation and adding participants",
-      "url": "/community/issues/00585-add-gates-for-poc-participation-and-adding-participants/",
-      "file": "00585-add-gates-for-poc-participation-and-adding-participants.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Add gates for PoC participation and adding participants\n    <span class=\"issues-number\">#585</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 23:23 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"m"
-    },
-    "ai_description": "A new issue has been opened proposing gates to control who can join the proof-of-concept phase and how new participants are added. This is a key step toward keeping the early network secure and manageable as it grows. The issue is now closed, signaling a decision was made on the proposed approach. Watch the repo for implementation details."
   }
 ]
