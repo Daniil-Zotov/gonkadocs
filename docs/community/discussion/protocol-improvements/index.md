@@ -4,12 +4,13 @@ title: ":gear: Protocol Improvements"
 
 # :gear: Protocol Improvements
 
-Дискуссии в категории **:gear: Protocol Improvements**. Всего: **56**. Обновлено: `2026-12-27 07:03 UTC`.
+Дискуссии в категории **:gear: Protocol Improvements**. Всего: **57**. Обновлено: `2026-12-27 14:28 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
+| [2606](2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | [Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight](2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | [@redstartechno](https://github.com/redstartechno) | 2026-12-27 |
 | [2489](2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](2489-post-quantum-cryptography-in-gonka.md) | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
 | [2387](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |
 | [2322](2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [Proposal #120 (Quorint): Independent Security Review for the Bridge Relaunch, plus Attack Registry, Economic Attack Simulator and Upgrade Audits](2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [@quorint](https://github.com/quorint) | 2026-11-24 |

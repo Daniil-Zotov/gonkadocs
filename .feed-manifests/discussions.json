@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-27T07:03:25.381804+00:00",
+  "snapshot_time": "2026-12-27T14:28:19.280025+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -601,6 +601,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2489](https://github.com/gonka-ai/gonka/discussions/2489) every hour. \n\n# Post-Quantum Cryptography in Gonka\n\n**Автор:** [@heitor-lassarote](https://github.com/heitor-lassarote) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-17 21:38 UTC · \n\n---\n\n## 📝 Описание\n\n## Why does Gonka need post-quantum cryptography?\n\nOn December 2, 2026, the USA's Office of the National Cyber Director, NSA, and CISA released [a joint statement](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities), which, to summarize, asks organizations to upgrade to post-quantum cryptography (PQC) sooner rather than later. The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, a",
       "checksum": "f9c457400986a848ad2f1c0b82946ea738240548d5d18efe4848f48fd91ff26c"
+    },
+    "protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md": {
+      "title": "#2606 — Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n## Summary\n\nDecode PoC is meant to make the node that is best at PoC also the node that is best at inference. For DeepSeek-V4-Flash with DSpark it does the opposite. DSpark makes chat faster, but its draft weights take GPU memory that PoC could use for nonces, so a host earns more weight by switching DSpark off. On our cards the difference is 28 % of the weight.\n\nThe draft model is not used at all while a node mines. We ",
+      "checksum": "6ec7df2d797d2cc94968c24b9aaee5722cd1d540833286010288c1f377746999"
     },
     "q-a/0796-are-there-plans-to-add-prompt-level-confidentiality-for-host.md": {
       "title": "#796 — Are there plans to add prompt-level confidentiality for hosts?",

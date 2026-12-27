@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261227142813_e91c1028",
+    "timestamp": "2026-12-27T14:28:13.276341+00:00",
+    "section": "discussions",
+    "action": "new",
+    "item": {
+      "title": "#2606 — Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight",
+      "url": "/community/discussion/protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-/",
+      "file": "protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n## Summary\n\nDecode PoC is meant to make the node that is best at PoC also the node that is best at inference. For DeepSeek-V4-Flash with DSpark it does the opposite. DSpark makes chat faster, but its draft weights take GPU memory that PoC could use for nonces, so a host earns more weight by switching DSpark off. On our cards the difference is 28 % of the weight.\n\nThe draft model is not used at all while a node mines. We "
+    },
+    "ai_description": "A new proposal from @redstartechno suggests lending the DSpark draft model's GPU memory to decode Proof of Computation while mining, since the draft sits idle during that time. This would stop faster chat from costing nodes up to 28% of their weight, keeping inference performance and PoC rewards aligned. A solid fix for a real efficiency gap — worth a read."
+  },
+  {
     "id": "evt_20261227103530_fe6f9341",
     "timestamp": "2026-12-27T10:35:30.563841+00:00",
     "section": "issues",
@@ -8340,21 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Support testnet on small GPUs\n    <span class=\"issues-number\">#581</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:59 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</"
     },
     "ai_description": "New issue #581 has been opened by @tcharchian to explore running the testnet on smaller GPUs. The issue is already closed, which suggests a solution was identified quickly. This matters for broader community participation since lower hardware requirements could let more people join testing. Keep an eye on the repo for the resolution details."
-  },
-  {
-    "id": "evt_20261022192049_76003537",
-    "timestamp": "2026-10-22T19:20:49.445712+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#582 — Fix tx timeout",
-      "url": "/community/issues/00582-fix-tx-timeout/",
-      "file": "00582-fix-tx-timeout.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix tx timeout\n    <span class=\"issues-number\">#582</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 22:02 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<div clas"
-    },
-    "ai_description": "Issue #582 \"Fix tx timeout\" has been closed by @tcharchian, addressing a transaction timeout problem that could impact network reliability. This fix matters because it helps ensure transactions process smoothly, reducing delays for users on the Gonka network. Thanks to the contributor for resolving this. No comments were left on the issue."
   }
 ]

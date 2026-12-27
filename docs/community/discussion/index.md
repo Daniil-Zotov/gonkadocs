@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **131**. Обновлено: `2026-12-27 07:03 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **132**. Обновлено: `2026-12-27 14:28 UTC`.
 
 ## 📂 Категории
 
@@ -14,7 +14,7 @@ title: "GitHub Discussions"
 | [:jigsaw: Ecosystem](ecosystem/index.md) | 15 |
 | [:speech_balloon: General](general/index.md) | 8 |
 | [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 20 |
-| [:gear: Protocol Improvements](protocol-improvements/index.md) | 56 |
+| [:gear: Protocol Improvements](protocol-improvements/index.md) | 57 |
 | [:interrobang: Q&A](q-a/index.md) | 5 |
 | [:raised_hands: Show and Tell](show-and-tell/index.md) | 26 |
 
@@ -22,6 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2606](protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | [Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight](protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | :gear: Protocol Improvements | [@redstartechno](https://github.com/redstartechno) | 2026-12-27 |
 | [2515](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | [Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | :bookmark_tabs: Governance Proposal Reports | [@gonkalabs](https://github.com/gonkalabs) | 2026-12-21 |
 | [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-18 |
 | [2489](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | :gear: Protocol Improvements | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
@@ -41,4 +42,3 @@ title: "GitHub Discussions"
 | [2260](general/2260-proposal-118-dev-team-funding.md) | [Proposal #118: Dev Team Funding](general/2260-proposal-118-dev-team-funding.md) | :speech_balloon: General | [@gmorgachev](https://github.com/gmorgachev) | 2026-11-12 |
 | [2248](protocol-improvements/2248-research-milestones-for-split-delegation-2240-and-optional-l.md) | [Research milestones for split delegation (#2240) and optional launch-time intents (#2243)](protocol-improvements/2248-research-milestones-for-split-delegation-2240-and-optional-l.md) | :gear: Protocol Improvements | [@startupcompliancekit](https://github.com/startupcompliancekit) | 2026-11-08 |
 | [2216](governance-proposal-reports/2216-proposal-77-input-global-monthly-report-october.md) | [Proposal #77: INPUT Global - Monthly Report \|\| October](governance-proposal-reports/2216-proposal-77-input-global-monthly-report-october.md) | :bookmark_tabs: Governance Proposal Reports | [@apakhtina](https://github.com/apakhtina) | 2026-11-04 |
-| [2195](show-and-tell/2195-qun-gonka-exploring-collaboration-on-accessible-distributed-.md) | [**QUN × Gonka — exploring collaboration on accessible distributed compute**](show-and-tell/2195-qun-gonka-exploring-collaboration-on-accessible-distributed-.md) | :raised_hands: Show and Tell | [@PavelNovikovU](https://github.com/PavelNovikovU) | 2026-10-31 |
