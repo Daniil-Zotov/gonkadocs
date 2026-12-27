@@ -3,18 +3,23 @@ title: "#2606 — Proposal: lend the DSpark draft's GPU memory to decode PoC, so
 source: https://github.com/gonka-ai/gonka/discussions/2606
 discussion_number: 2606
 category: protocol-improvements
-synced_at: 2026-12-27T14:27:26Z
+synced_at: 2026-12-27T19:37:41Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. 
 
 # Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight
 
-**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · **Обновлено:** 2026-12-27 07:18 UTC
+**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · **Обновлено:** 2026-12-27 18:17 UTC
 
 ---
 
 ## 📝 Описание
+
+> **Correction, 2026-12-27** (the text below is unchanged)
+>
+> 1. **The 28 % is not a fixed cost of DSpark.** In a later offline build on the same cards, the nodes with and without DSpark mine about the same number of nonces per stage. So DSpark does not have to cost decode weight, and lending the draft's memory is only one possible way to get there. That build has not run on mainnet. We will wait for a real epoch before we claim more.
+> 2. **189 s is too long for a stage.** In 24 real confirmation rounds the last commit had to be on chain after 176-184.5 s (https://github.com/gonka-ai/gonka/discussions/2610). With these times, the runs in the table give about 2,420 nonces on average without DSpark (between 2,090 and 2,440) and 1,770 with it. The gap for those two setups is then about 27 % on average.
 
 ## Summary
 

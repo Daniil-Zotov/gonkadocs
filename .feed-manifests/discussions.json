@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-27T14:28:19.280025+00:00",
+  "snapshot_time": "2026-12-27T19:38:27.201895+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -605,8 +605,8 @@
     "protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md": {
       "title": "#2606 — Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight",
       "status": null,
-      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n## Summary\n\nDecode PoC is meant to make the node that is best at PoC also the node that is best at inference. For DeepSeek-V4-Flash with DSpark it does the opposite. DSpark makes chat faster, but its draft weights take GPU memory that PoC could use for nonces, so a host earns more weight by switching DSpark off. On our cards the difference is 28 % of the weight.\n\nThe draft model is not used at all while a node mines. We ",
-      "checksum": "6ec7df2d797d2cc94968c24b9aaee5722cd1d540833286010288c1f377746999"
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n> **Correction, 2026-12-27** (the text below is unchanged)\n>\n> 1. **The 28 % is not a fixed cost of DSpark.** In a later offline build on the same cards, the nodes with and without DSpark mine about the same number of nonces per stage. So DSpark does not have to cost decode weight, and lending the draft's memory is only one possible way to get there. That build has not run on mainnet. We will wait for a real epoch before",
+      "checksum": "36c7224ca47db604e2136d829afa0b5d71a651cf7e5e38a71be1a010e54d3cce"
     },
     "q-a/0796-are-there-plans-to-add-prompt-level-confidentiality-for-host.md": {
       "title": "#796 — Are there plans to add prompt-level confidentiality for hosts?",
@@ -793,6 +793,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2195](https://github.com/gonka-ai/gonka/discussions/2195) every hour. \n\n# **QUN × Gonka — exploring collaboration on accessible distributed compute**\n\n**Автор:** [@PavelNovikovU](https://github.com/PavelNovikovU) · **Категория:** :raised_hands: Show and Tell · **Создано:** 2026-10-31 17:08 UTC · \n\n---\n\n## 📝 Описание\n\n**QUN × Gonka — exploring collaboration on accessible distributed compute**\n\nHello Gonka community!\n\nI'm developing QUN, an ecosystem of open creative and collaborative tools. One of our main priorities is building a distributed compute network that makes useful computation more accessible.\n\nWe are exploring browser-based compute participation, verifiable task execution, safe workload scheduling, and a Telegram Mini App where users can volu",
       "checksum": "3ab4e585ff239f18b0af68d4af190038bf825e3dd59f239b314eafbf326972b7"
+    },
+    "show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e.md": {
+      "title": "#2610 — How long a PoC stage really is: last commit after 176-189 s, early check at block 12",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2610](https://github.com/gonka-ai/gonka/discussions/2610) every hour. \n\n# How long a PoC stage really is: last commit after 176-189 s, early check at block 12\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :raised_hands: Show and Tell · **Создано:** 2026-12-27 18:17 UTC · \n\n---\n\n## 📝 Описание\n\nWhen we tuned a node for decode PoC, we first assumed that a stage gives 35 blocks x 5.4 s = 189 s of mining. That is too long, and it misses a second check early in the stage. Here is what we found in the code and on chain, in case it helps other hosts.\n\n## Two moments decide\n\n**1. The last commit.** `poc_exchange_duration` is 0, so there is no extra time after mining. A commit counts only if it is inside one of these blocks:\n\n| S",
+      "checksum": "6c23b3e5c82623ee7561e91c6bcd0036e78b723ba1a05cdff14460de8a04ff5e"
     }
   }
 }

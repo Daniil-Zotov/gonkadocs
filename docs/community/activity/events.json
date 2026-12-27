@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261227193814_7a13ae01",
+    "timestamp": "2026-12-27T19:38:14.458061+00:00",
+    "section": "discussions",
+    "action": "new",
+    "item": {
+      "title": "#2610 — How long a PoC stage really is: last commit after 176-189 s, early check at block 12",
+      "url": "/community/discussion/show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e/",
+      "file": "show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e.md"
+    },
+    "details": {
+      "status": null,
+      "content": "> 🔄 **Auto-sync:** from [Discussion #2610](https://github.com/gonka-ai/gonka/discussions/2610) every hour. \n\n# How long a PoC stage really is: last commit after 176-189 s, early check at block 12\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :raised_hands: Show and Tell · **Создано:** 2026-12-27 18:17 UTC · \n\n---\n\n## 📝 Описание\n\nWhen we tuned a node for decode PoC, we first assumed that a stage gives 35 blocks x 5.4 s = 189 s of mining. That is too long, and it misses a second check early in the stage. Here is what we found in the code and on chain, in case it helps other hosts.\n\n## Two moments decide\n\n**1. The last commit.** `poc_exchange_duration` is 0, so there is no extra time after mining. A commit counts only if it is inside one of these blocks:\n\n| S"
+    },
+    "ai_description": "New discussion from redstartechno breaks down the real timing of PoC stages, showing that the last commit lands after 176-189 seconds and that an early check happens at block 12. This corrects the common assumption that a stage gives a full 189 seconds of mining, which misses that crucial second validation point. A must-read for hosts tuning their nodes to avoid wasted effort."
+  },
+  {
+    "id": "evt_20261227193814_584bbcf6",
+    "timestamp": "2026-12-27T19:38:14.458160+00:00",
+    "section": "discussions",
+    "action": "updated",
+    "item": {
+      "title": "#2606 — Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight",
+      "url": "/community/discussion/protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-/",
+      "file": "protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md"
+    },
+    "details": {
+      "content_before": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n## Summary\n\nDecode PoC is meant to make the node that is best at PoC also the node that is best at inference. For DeepSeek-V4-Flash with DSpark it does the opposite. DSpark makes chat faster, but its draft weights take GPU memory that PoC could use for nonces, so a host earns more weight by switching DSpark off. On our cards the difference is 28 % of the weight.\n\nThe draft model is not used at all while a node mines. We ",
+      "content_after": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n> **Correction, 2026-12-27** (the text below is unchanged)\n>\n> 1. **The 28 % is not a fixed cost of DSpark.** In a later offline build on the same cards, the nodes with and without DSpark mine about the same number of nonces per stage. So DSpark does not have to cost decode weight, and lending the draft's memory is only one possible way to get there. That build has not run on mainnet. We will wait for a real epoch before"
+    },
+    "ai_description": "The draft model does not hurt mining performance in a newer offline build, so the 28% weight hit is not a fixed cost of DSpark. The proposal to lend its GPU memory to PoC decoding is now just one option, pending confirmation on mainnet."
+  },
+  {
     "id": "evt_20261227142813_e91c1028",
     "timestamp": "2026-12-27T14:28:13.276341+00:00",
     "section": "discussions",
@@ -8324,37 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Schedule for MLNodes to serve inference during PoC\n    <span class=\"issues-number\">#579</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:50 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin"
     },
     "ai_description": "Issue #579 has been added and closed, proposing a schedule for MLNodes to serve inference during the proof-of-concept phase. This matters because it defines when and how compute nodes will handle real inference tasks, a key step toward validating the network's practical capabilities. The closure signals the proposal was accepted as a baseline for PoC operations."
-  },
-  {
-    "id": "evt_20261022192049_fa9c30bf",
-    "timestamp": "2026-10-22T19:20:49.445686+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#580 — Liquidity Pool & Wrapped Token Update",
-      "url": "/community/issues/00580-liquidity-pool-wrapped-token-update/",
-      "file": "00580-liquidity-pool-wrapped-token-update.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Liquidity Pool & Wrapped Token Update\n    <span class=\"issues-number\">#580</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:55 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><"
-    },
-    "ai_description": "Issue #580 on the Liquidity Pool & Wrapped Token Update has been closed by @tcharchian, with no comments left for discussion. This marks the resolution of the proposed update, so the community can now move forward with implementing the finalized changes. Stay tuned for the next steps on this front.Issue #580 on the Liquidity Pool & Wrapped Token Update has been closed by @tcharchian with no comments, signaling the proposal is now resolved. This clears the way for the community to proceed with the finalized adjustments to the pool and token mechanics. Keep an eye out for the implementation details next."
-  },
-  {
-    "id": "evt_20261022192049_40be1e1d",
-    "timestamp": "2026-10-22T19:20:49.445699+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#581 — Support testnet on small GPUs",
-      "url": "/community/issues/00581-support-testnet-on-small-gpus/",
-      "file": "00581-support-testnet-on-small-gpus.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Support testnet on small GPUs\n    <span class=\"issues-number\">#581</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:59 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</"
-    },
-    "ai_description": "New issue #581 has been opened by @tcharchian to explore running the testnet on smaller GPUs. The issue is already closed, which suggests a solution was identified quickly. This matters for broader community participation since lower hardware requirements could let more people join testing. Keep an eye on the repo for the resolution details."
   }
 ]
