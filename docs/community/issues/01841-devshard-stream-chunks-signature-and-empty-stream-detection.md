@@ -2,7 +2,7 @@
 title: "#1841 — `devshard`: stream chunks signature and empty stream detection"
 source: https://github.com/gonka-ai/gonka/issues/1841
 issue_number: 1841
-synced_at: 2026-12-27T22:30:05Z
+synced_at: 2026-12-28T02:57:48Z
 template: issues-main.html
 ---
 

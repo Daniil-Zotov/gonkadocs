@@ -2,7 +2,7 @@
 title: "#2146 — devshard: requests in flight or queued when a PoC / cPoC starts on a non-preserved host become invalids and misses for a pause the protocol orders"
 source: https://github.com/gonka-ai/gonka/issues/2146
 issue_number: 2146
-synced_at: 2026-12-27T22:28:33Z
+synced_at: 2026-12-28T02:56:37Z
 template: issues-main.html
 ---
 

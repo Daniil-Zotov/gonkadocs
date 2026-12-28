@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261228030034_13f48246",
+    "timestamp": "2026-12-28T03:00:34.906602+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2615 — [BUG] devshard: a host dials a moved peer at the URL cached when the escrow was warmed",
+      "url": "/community/issues/02615-bug-devshard-a-host-dials-a-moved-peer-at-the-url-cached-whe/",
+      "file": "02615-bug-devshard-a-host-dials-a-moved-peer-at-the-url-cached-whe.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] devshard: a host dials a moved peer at the URL cached when the escrow was warmed\n    <span class=\"issues-number\">#2615</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/qdanik\">@qdanik</a> opened 2026-12-27 23:04 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
+    },
+    "ai_description": "A new bug report (#2615) has been opened by @qdanik describing an issue in devshard where a host attempts to dial a peer that has moved, using a stale URL cached from when the escrow was warmed. This highlights a potential connectivity problem that could affect network reliability, so it's worth keeping an eye on as the community investigates a fix."
+  },
+  {
     "id": "evt_20261227223345_eaffa55a",
     "timestamp": "2026-12-27T22:33:45.672145+00:00",
     "section": "issues",
@@ -8340,21 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Standardize floating point math\n    <span class=\"issues-number\">#576</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:38 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n"
     },
     "ai_description": "A new issue has been added proposing standardization of floating point math across the network. This addresses consistency in numerical computation, which is critical for reliable and reproducible inference results. Keep an eye on this one, as it could impact how models handle precision across different nodes. Stay tuned for updates. #576 is now closed with no comments, so the discussion has wrapped up quickly."
-  },
-  {
-    "id": "evt_20261022192049_cf085460",
-    "timestamp": "2026-10-22T19:20:49.445644+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#577 — Unified Permission handling",
-      "url": "/community/issues/00577-unified-permission-handling/",
-      "file": "00577-unified-permission-handling.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Unified Permission handling\n    <span class=\"issues-number\">#577</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:45 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</di"
-    },
-    "ai_description": "A new issue, #577, has been added to the tracker proposing a unified permission handling system. The issue is already marked as closed, which suggests a solution was quickly identified or the proposal was merged into another effort. Keep an eye on this one — unified permissions could simplify how the network manages access controls. (Note: The issue currently shows 0 comments, so no community discussion has taken place yet.)"
   }
 ]

@@ -2,7 +2,7 @@
 title: "#1809 — `devshard`: Miss rate: timeout / request-class weights / propagate misses"
 source: https://github.com/gonka-ai/gonka/issues/1809
 issue_number: 1809
-synced_at: 2026-12-27T22:30:03Z
+synced_at: 2026-12-28T02:57:46Z
 template: issues-main.html
 ---
 

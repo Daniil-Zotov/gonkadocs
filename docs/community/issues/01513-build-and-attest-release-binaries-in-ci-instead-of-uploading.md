@@ -2,7 +2,7 @@
 title: "#1513 — Build and attest release binaries in CI instead of uploading them manually"
 source: https://github.com/gonka-ai/gonka/issues/1513
 issue_number: 1513
-synced_at: 2026-12-27T22:30:15Z
+synced_at: 2026-12-28T02:57:55Z
 template: issues-main.html
 ---
 
