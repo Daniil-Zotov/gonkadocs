@@ -44,18 +44,18 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:13.0%"></div>
+    <div class="prop-tally-yes" style="width:20.4%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
   </div>
   <div class="prop-tally-stats">
-    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (441,230)</span>
+    <span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (691,287)</span>
     <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
-    <span class="prop-tally-total-text">Total 441,230 votes</span>
-    <span class="prop-tally-veto-text">✗ Turnout <strong>13.0%</strong> (441,230 / 3,391,538) · Quorum <strong>25%</strong> (847,884)</span>
+    <span class="prop-tally-total-text">Total 691,287 votes</span>
+    <span class="prop-tally-veto-text">✗ Turnout <strong>20.4%</strong> (691,287 / 3,391,538) · Quorum <strong>25%</strong> (847,884)</span>
   </div>
 </div>
 
@@ -70,6 +70,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
 <tr><td><a href="https://gonka.gg/address/gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p" target="_blank" class="prop-voter-addr">gonka1ym3np7…0e4a2p</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst" target="_blank" class="prop-voter-addr">gonka1nurzpp…9rggst</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka147qfckm9hpdzd9dgfvfj2r5rsv0eeunj4gpvz8" target="_blank" class="prop-voter-addr">gonka147qfck…4gpvz8</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
+<tr><td><a href="https://gonka.gg/address/gonka1h4dwny80l64ckjuum6lwqnyutnakk4q83v7pfs" target="_blank" class="prop-voter-addr">gonka1h4dwny…3v7pfs</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 </tbody>
 </table>
 </div>

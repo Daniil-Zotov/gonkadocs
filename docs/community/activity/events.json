@@ -17,7 +17,7 @@
       "event_type": "proposal_vote_end",
       "url": "/proposals/proposals/2026-q4/127/"
     },
-    "ai_description": null
+    "ai_description": "Voting for proposal #127 to activate Decode PoC is now open, with the community deciding whether to enable it for both regular and Confirmation PoC while setting a 1.2 weight multiplier across all models. This follows the v0.2.17 upgrade that laid the groundwork for the feature, so your vote will determine if we move forward with this efficiency boost. Make sure to cast your vote before the deadline to shape the network's next step."
   },
   {
     "id": "evt_20261228115833_4797d1b0",
