@@ -44,7 +44,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:43.7%"></div>
+    <div class="prop-tally-yes" style="width:39.4%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
@@ -55,7 +55,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 1,305,886 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>43.7%</strong> (1,305,886 / 2,988,606) · Quorum <strong>25%</strong> (747,151)</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>39.4%</strong> (1,305,886 / 3,311,529) · Quorum <strong>25%</strong> (827,882)</span>
   </div>
 </div>
 
