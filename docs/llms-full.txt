@@ -23578,8 +23578,8 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
     Voting ends 2026-12-30
   
   This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…
-  Yes 100.0% (441,230) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✗ Turnout 13.0% (441,230 / 3,391,538) · Quorum 25% (847,884)
+  Yes 100.0% (1,305,886) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 43.7% (1,305,886 / 2,988,606) · Quorum 25% (747,151)
 
   
     #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network
@@ -25038,7 +25038,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-126 proposals across 6 quarters. Last updated: 2026-12-28 11:42 UTC
+126 proposals across 6 quarters. Last updated: 2026-12-28 15:42 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74645,8 +74645,8 @@ GRC / Restitution1
     Voting ends 2026-12-30
   
   This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…
-  Yes 100.0% (441,230) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✗ Turnout 13.0% (441,230 / 3,391,538) · Quorum 25% (847,884)
+  Yes 100.0% (1,305,886) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 43.7% (1,305,886 / 2,988,606) · Quorum 25% (747,151)
 
   
     #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network
@@ -78079,21 +78079,28 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
     
   
   
-    Yes 100.0% (441,230)
+    Yes 100.0% (1,305,886)
     No 0.0% (0)
     Veto 0.0% (0)
     Abstain 0.0% (0)
-    Total 441,230 votes
-    ✗ Turnout 13.0% (441,230 / 3,391,538) · Quorum 25% (847,884)
+    Total 1,305,886 votes
+    ✓ Turnout 43.7% (1,305,886 / 2,988,606) · Quorum 25% (747,151)
   
 
 Voters
 
 VoterVote
 
+gonka1rqm2u7…mgd53tYes 100.0%
 gonka1ym3np7…0e4a2pYes 100.0%
+gonka1g9gs3k…zdl2kvYes 100.0%
+gonka1vdmxnx…4904vlYes 100.0%
+gonka10wmyl2…j48768Yes 100.0%
 gonka1nurzpp…9rggstYes 100.0%
 gonka147qfck…4gpvz8Yes 100.0%
+gonka1h4dwny…3v7pfsYes 100.0%
+gonka1ewlw9w…vh7v62Yes 100.0%
+gonka1m7z7z6…t4pa87Yes 100.0%
 
 ---
 ## Messages
