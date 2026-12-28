@@ -1,5 +1,68 @@
 [
   {
+    "id": "evt_20261228224652_65985f3d",
+    "timestamp": "2026-12-28T22:46:52.373842+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2507 — [BUG] admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges",
+      "url": "/community/issues/02507-bug-admin-epoch-fee-budget-storecommit-period-base-taken-fro/",
+      "file": "02507-bug-admin-epoch-fee-budget-storecommit-period-base-taken-fro.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges\n    <span class=\"issues-number\">#2507</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-18 20:08 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-la"
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261228224652_897039e9",
+    "timestamp": "2026-12-28T22:46:52.373859+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2625 — Speed up the ServedHash check during validation: from 8–14 ms to under 1 ms per answer",
+      "url": "/community/issues/02625-speed-up-the-servedhash-check-during-validation-from-814-ms-/",
+      "file": "02625-speed-up-the-servedhash-check-during-validation-from-814-ms-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Speed up the ServedHash check during validation: from 8–14 ms to under 1 ms per answer\n    <span class=\"issues-number\">#2625</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/vitaly-andr\">@vitaly-andr</a> opened 2026-12-28 15:09 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style="
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261228224652_0960cc86",
+    "timestamp": "2026-12-28T22:46:52.373869+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2627 — [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32",
+      "url": "/community/issues/02627-bug-dapi-evicts-ml-node-locks-after-20-minutes-while-a-strea/",
+      "file": "02627-bug-dapi-evicts-ml-node-locks-after-20-minutes-while-a-strea.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32\n    <span class=\"issues-number\">#2627</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Code7unner\">@Code7unner</a> opened 2026-12-28 18:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20261228224652_85a2d368",
+    "timestamp": "2026-12-28T22:46:52.373887+00:00",
+    "section": "issues",
+    "action": "deleted",
+    "item": {
+      "title": "#2507 — admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges",
+      "url": null,
+      "file": "02507-admin-epoch-fee-budget-storecommit-period-base-taken-from-a-.md"
+    },
+    "details": {
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    admin epoch-fee-budget: StoreCommit period base taken from a different rule than the chain charges\n    <span class=\"issues-number\">#2507</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-18 20:08 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" "
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261228121341_dd015794",
     "timestamp": "2026-12-28T12:13:41.905853+00:00",
     "section": "calendar",
@@ -8296,69 +8359,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Missed validations recovery system\n    <span class=\"issues-number\">#567</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 20:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
     },
     "ai_description": "Issue #567 on missed validations recovery has been closed by @tcharchian. The proposal outlined a system to recover from missed validation rounds, which is key to keeping the network reliable and fair for all participants. Closing it signals the community has settled on the approach. Stay tuned for any implementation updates.Issue #567 on a missed validations recovery system has been closed by @tcharchian. This proposal aimed to handle gaps in validation rounds, which is key to keeping the network reliable and fair for all participants. Closing it signals the community has settled on the approach, so keep an eye out for implementation updates."
-  },
-  {
-    "id": "evt_20261022192049_522a4a5e",
-    "timestamp": "2026-10-22T19:20:49.445523+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#568 — DB handling improvements",
-      "url": "/community/issues/00568-db-handling-improvements/",
-      "file": "00568-db-handling-improvements.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    DB handling improvements\n    <span class=\"issues-number\">#568</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n"
-    },
-    "ai_description": "Issue #568 on DB handling improvements has been closed. The proposal, opened by @tcharchian, is now resolved with no remaining discussion, signaling the community is ready to move forward on cleaner database operations. Keep an eye out for the implementation details landing soon.Issue #568 on DB handling improvements has been closed by @tcharchian, wrapping up with no open comments. This marks the proposal as resolved, clearing the path for cleaner and more efficient database operations in the network. Stay tuned for the implementation to roll out."
-  },
-  {
-    "id": "evt_20261022192049_7d8b7e67",
-    "timestamp": "2026-10-22T19:20:49.445537+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#569 — Switch to bytes for storage",
-      "url": "/community/issues/00569-switch-to-bytes-for-storage/",
-      "file": "00569-switch-to-bytes-for-storage.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Switch to bytes for storage\n    <span class=\"issues-number\">#569</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:08 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</di"
-    },
-    "ai_description": "A new issue has been opened by @tcharchian proposing a switch to bytes for storage in the network. The proposal has already been closed, signaling the team has made a decision on this technical direction. This change could impact how data is handled and stored across the Gonka network, so keep an eye out for related updates."
-  },
-  {
-    "id": "evt_20261022192049_824594b6",
-    "timestamp": "2026-10-22T19:20:49.445550+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#570 — Production-grade proxy, SSL, and wallet-compatible endpoints",
-      "url": "/community/issues/00570-production-grade-proxy-ssl-and-wallet-compatible-endpoints/",
-      "file": "00570-production-grade-proxy-ssl-and-wallet-compatible-endpoints.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Production-grade proxy, SSL, and wallet-compatible endpoints\n    <span class=\"issues-number\">#570</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:09 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" sty"
-    },
-    "ai_description": "Issue #570 has been closed, proposing production-grade proxy, SSL, and wallet-compatible endpoints. This matters for real-world adoption, as it directly addresses the infrastructure gaps that keep wallets and dApps from reliably connecting to the network. Expect more robust and secure endpoints as this gets integrated. No further details were provided in the issue thread."
-  },
-  {
-    "id": "evt_20261022192049_b50883b4",
-    "timestamp": "2026-10-22T19:20:49.445563+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#571 — Improve performance of MLNode, support Blackwell",
-      "url": "/community/issues/00571-improve-performance-of-mlnode-support-blackwell/",
-      "file": "00571-improve-performance-of-mlnode-support-blackwell.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Improve performance of MLNode, support Blackwell \n    <span class=\"issues-number\">#571</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:13 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-"
-    },
-    "ai_description": "A new issue, #571, has been opened by @tcharchian to improve MLNode performance and add support for Blackwell hardware. The issue is already closed, which suggests the proposed changes were accepted or resolved. This is a step toward keeping our inference network efficient on the latest GPU architectures. Keep an eye out for related updates in upcoming releases."
   }
 ]

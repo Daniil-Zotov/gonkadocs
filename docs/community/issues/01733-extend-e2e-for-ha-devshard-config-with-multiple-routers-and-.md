@@ -2,7 +2,7 @@
 title: "#1733 — Extend e2e for HA devshard config with multiple routers and multiple versiond"
 source: https://github.com/gonka-ai/gonka/issues/1733
 issue_number: 1733
-synced_at: 2026-12-28T11:54:34Z
+synced_at: 2026-12-28T22:44:06Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#419 — New Issue → Request Access to Inference Image"
 source: https://github.com/gonka-ai/gonka/issues/419
 issue_number: 419
-synced_at: 2026-12-28T11:58:23Z
+synced_at: 2026-12-28T22:46:44Z
 template: issues-main.html
 ---
 

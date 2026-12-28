@@ -2,7 +2,7 @@
 title: "#632 — State sync snapshots corrupted - all snapshots fail on last 2 chunks (826-827/827)"
 source: https://github.com/gonka-ai/gonka/issues/632
 issue_number: 632
-synced_at: 2026-12-28T11:56:04Z
+synced_at: 2026-12-28T22:45:09Z
 template: issues-main.html
 ---
 

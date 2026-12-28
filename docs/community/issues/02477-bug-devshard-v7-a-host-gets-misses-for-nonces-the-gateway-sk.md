@@ -2,7 +2,7 @@
 title: "#2477 — [BUG] devshard v7: a host gets misses for nonces the gateway skipped and never sent to it"
 source: https://github.com/gonka-ai/gonka/issues/2477
 issue_number: 2477
-synced_at: 2026-12-28T11:53:02Z
+synced_at: 2026-12-28T22:43:02Z
 template: issues-main.html
 ---
 

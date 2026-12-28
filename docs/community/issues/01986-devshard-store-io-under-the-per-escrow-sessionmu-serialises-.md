@@ -2,7 +2,7 @@
 title: "#1986 — devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load"
 source: https://github.com/gonka-ai/gonka/issues/1986
 issue_number: 1986
-synced_at: 2026-12-28T11:54:23Z
+synced_at: 2026-12-28T22:43:58Z
 template: issues-main.html
 ---
 

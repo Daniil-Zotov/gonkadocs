@@ -2,7 +2,7 @@
 title: "#2611 — [BUG] dapi: one failed chain read at the start of PoC validation costs a host every vote of the stage"
 source: https://github.com/gonka-ai/gonka/issues/2611
 issue_number: 2611
-synced_at: 2026-12-28T11:52:27Z
+synced_at: 2026-12-28T22:42:38Z
 template: issues-main.html
 ---
 
