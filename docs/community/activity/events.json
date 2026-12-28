@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261228090841_fced5b3f",
+    "timestamp": "2026-12-28T09:08:41.797530+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Announcements",
+      "url": "/gonka/docs/network-updates/",
+      "file": "network-updates.md"
+    },
+    "details": {
+      "content_before": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 17, 2026\n\n**UPGRADE EXECUTED: v0.2.17 is now live on mainnet**\n\nThe on-chain governance vote for [Upgrade Proposal v0.2.17](https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/proposals/governance-artifacts/update-v0.",
+      "content_after": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 28, 2026\n\n**Decode PoC: voting is open**\n\n[Proposal 127, Activate Decode PoC](https://node3.gonka.ai/dashboard/gonka/gov/127)\n\nProposal 127 makes Decode PoC the main scheme for both regular PoC and Confirmation PoC. It also sets the weight multi"
+    },
+    "ai_description": "The protocol docs have been updated with a new announcement: Proposal 127, which activates Decode PoC as the main scheme for both regular and Confirmation PoC, is now open for voting. This change could reshape how the network validates work, so head over and cast your vote before it closes."
+  },
+  {
     "id": "evt_20261228030034_13f48246",
     "timestamp": "2026-12-28T03:00:34.906602+00:00",
     "section": "issues",
@@ -8340,21 +8356,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Updated script snippets and MacOS Tahoe 26.1 Docker settings\n    <span class=\"issues-number\">#575</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:33 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" styl"
     },
     "ai_description": "Issue #575 has been closed after @tcharchian updated script snippets and MacOS Tahoe 26.1 Docker settings. This keeps our setup guides accurate for the latest OS release, so node runners on Mac can spin up containers without friction. Thanks for the maintenance! 🚀🐧🍎💻\n\n(Note: The issue is closed, meaning the proposed changes are accepted and merged, not just discussed. The MacOS Tahoe 26.1 reference hints at a new OS version, so the update is timely.)"
-  },
-  {
-    "id": "evt_20261022192049_932e4a4c",
-    "timestamp": "2026-10-22T19:20:49.445631+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#576 — Standardize floating point math",
-      "url": "/community/issues/00576-standardize-floating-point-math/",
-      "file": "00576-standardize-floating-point-math.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Standardize floating point math\n    <span class=\"issues-number\">#576</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 21:38 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n"
-    },
-    "ai_description": "A new issue has been added proposing standardization of floating point math across the network. This addresses consistency in numerical computation, which is critical for reliable and reproducible inference results. Keep an eye on this one, as it could impact how models handle precision across different nodes. Stay tuned for updates. #576 is now closed with no comments, so the discussion has wrapped up quickly."
   }
 ]

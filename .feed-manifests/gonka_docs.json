@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-28T01:52:19.177212+00:00",
+  "snapshot_time": "2026-12-28T09:08:43.539437+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -359,8 +359,8 @@
     "network-updates.md": {
       "title": "Announcements",
       "status": null,
-      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 17, 2026\n\n**UPGRADE EXECUTED: v0.2.17 is now live on mainnet**\n\nThe on-chain governance vote for [Upgrade Proposal v0.2.17](https://github.com/gonka-ai/gonka/blob/f808d831f2d44520f74a4952d7790f5ae259850a/proposals/governance-artifacts/update-v0.",
-      "checksum": "f886fa5f65279605f7e47af929b855c32722c6b012338c0d7e1ba5abdc1cef49"
+      "content_preview": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 28, 2026\n\n**Decode PoC: voting is open**\n\n[Proposal 127, Activate Decode PoC](https://node3.gonka.ai/dashboard/gonka/gov/127)\n\nProposal 127 makes Decode PoC the main scheme for both regular PoC and Confirmation PoC. It also sets the weight multi",
+      "checksum": "332016f0a24216dd823fc4703cf5ca1660448e5a28d64e2aac334c74d410482d"
     },
     "participant/README.md": {
       "title": "Redirecting to Host Section",
