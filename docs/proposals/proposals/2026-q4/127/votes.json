@@ -12,6 +12,39 @@
   },
   {
     "proposal_id": "127",
+    "voter": "gonka1g9gs3k6e3kstnu487wsycpyrd23typnnzdl2kv",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "127",
+    "voter": "gonka1vdmxnx8efq55un7tsqegjnmc6rh7rt7u4904vl",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "127",
+    "voter": "gonka10wmyl283w6yqaqdqmq8fws04sjrjs72rj48768",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "127",
     "voter": "gonka1nurzpppvn0lxg20v2c3gf8zfltpdpz599rggst",
     "options": [
       {
@@ -35,6 +68,28 @@
   {
     "proposal_id": "127",
     "voter": "gonka1h4dwny80l64ckjuum6lwqnyutnakk4q83v7pfs",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "127",
+    "voter": "gonka1ewlw9wtf0fzpct7hzdmgxc7qkvvv2tj4vh7v62",
+    "options": [
+      {
+        "option": "VOTE_OPTION_YES",
+        "weight": "1.000000000000000000"
+      }
+    ],
+    "metadata": ""
+  },
+  {
+    "proposal_id": "127",
+    "voter": "gonka1m7z7z6n4dg0rd8h60p3gmx56nv75l5y4t4pa87",
     "options": [
       {
         "option": "VOTE_OPTION_YES",

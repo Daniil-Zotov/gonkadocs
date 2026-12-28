@@ -71,8 +71,8 @@ hide:
     <span>Voting ends 2026-12-30</span>
   </div>
   <div class="prop-card-desc">This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…</div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (691,287)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>23.2%</strong> (691,287 / 2,984,170) · Quorum <strong>25%</strong> (746,042)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (1,305,886)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>46.3%</strong> (1,305,886 / 2,817,494) · Quorum <strong>25%</strong> (704,373)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-rejected">
@@ -1794,7 +1794,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>126 proposals across 6 quarters. Last updated: 2026-12-28 14:02 UTC</em>
+<em>126 proposals across 6 quarters. Last updated: 2026-12-28 14:22 UTC</em>
 </div>
 
 <script>
