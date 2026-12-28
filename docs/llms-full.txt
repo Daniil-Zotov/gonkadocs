@@ -23579,7 +23579,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   
   This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…
   Yes 100.0% (1,305,886) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 43.7% (1,305,886 / 2,988,606) · Quorum 25% (747,151)
+  ✓ Turnout 39.4% (1,305,886 / 3,311,529) · Quorum 25% (827,882)
 
   
     #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network
@@ -25038,7 +25038,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-126 proposals across 6 quarters. Last updated: 2026-12-28 15:42 UTC
+126 proposals across 6 quarters. Last updated: 2026-12-28 20:22 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74646,7 +74646,7 @@ GRC / Restitution1
   
   This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…
   Yes 100.0% (1,305,886) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 43.7% (1,305,886 / 2,988,606) · Quorum 25% (747,151)
+  ✓ Turnout 39.4% (1,305,886 / 3,311,529) · Quorum 25% (827,882)
 
   
     #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network
@@ -78084,7 +78084,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
     Veto 0.0% (0)
     Abstain 0.0% (0)
     Total 1,305,886 votes
-    ✓ Turnout 43.7% (1,305,886 / 2,988,606) · Quorum 25% (747,151)
+    ✓ Turnout 39.4% (1,305,886 / 3,311,529) · Quorum 25% (827,882)
   
 
 Voters
