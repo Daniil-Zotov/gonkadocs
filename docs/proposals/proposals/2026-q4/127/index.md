@@ -44,7 +44,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
 
 <div class="prop-tally">
   <div class="prop-tally-bar">
-    <div class="prop-tally-yes" style="width:46.3%"></div>
+    <div class="prop-tally-yes" style="width:43.7%"></div>
     <div class="prop-tally-no" style="width:0.0%"></div>
     <div class="prop-tally-veto" style="width:0.0%"></div>
     <div class="prop-tally-abstain" style="width:0.0%"></div>
@@ -55,7 +55,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
     <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span>
     <span class="prop-tally-total-text">Total 1,305,886 votes</span>
-    <span class="prop-tally-yes-text">✓ Turnout <strong>46.3%</strong> (1,305,886 / 2,817,494) · Quorum <strong>25%</strong> (704,373)</span>
+    <span class="prop-tally-yes-text">✓ Turnout <strong>43.7%</strong> (1,305,886 / 2,988,606) · Quorum <strong>25%</strong> (747,151)</span>
   </div>
 </div>
 
@@ -67,6 +67,7 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
 <table class="prop-voters">
 <thead><tr><th>Voter</th><th>Vote</th></tr></thead>
 <tbody>
+<tr><td><a href="https://gonka.gg/address/gonka1rqm2u7lxzn7r68y0drcyhag6xnckpsnfmgd53t" target="_blank" class="prop-voter-addr">gonka1rqm2u7…mgd53t</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka1ym3np7guxart483yfdxnlztuazx22cjt0e4a2p" target="_blank" class="prop-voter-addr">gonka1ym3np7…0e4a2p</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka1g9gs3k6e3kstnu487wsycpyrd23typnnzdl2kv" target="_blank" class="prop-voter-addr">gonka1g9gs3k…zdl2kv</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
 <tr><td><a href="https://gonka.gg/address/gonka1vdmxnx8efq55un7tsqegjnmc6rh7rt7u4904vl" target="_blank" class="prop-voter-addr">gonka1vdmxnx…4904vl</a></td><td><span class="prop-voter-option prop-vote-yes">Yes 100.0%</span></td></tr>
