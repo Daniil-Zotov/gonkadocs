@@ -2,7 +2,7 @@
 title: "#819 — `application.db` growth / pruning"
 source: https://github.com/gonka-ai/gonka/issues/819
 issue_number: 819
-synced_at: 2026-12-28T02:59:27Z
+synced_at: 2026-12-28T11:56:53Z
 template: issues-main.html
 ---
 

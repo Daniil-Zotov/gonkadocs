@@ -2,7 +2,7 @@
 title: "#334 — [P1] Key Rotation & Validator info update (warm key, node-id / key,  public url)"
 source: https://github.com/gonka-ai/gonka/issues/334
 issue_number: 334
-synced_at: 2026-12-28T02:59:49Z
+synced_at: 2026-12-28T11:57:28Z
 template: issues-main.html
 ---
 

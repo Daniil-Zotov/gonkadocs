@@ -2,7 +2,7 @@
 title: "#1053 — Security Audit: Systematic review across inference chain, bridge, subnet, and API layers"
 source: https://github.com/gonka-ai/gonka/issues/1053
 issue_number: 1053
-synced_at: 2026-12-28T02:58:31Z
+synced_at: 2026-12-28T11:55:32Z
 template: issues-main.html
 ---
 

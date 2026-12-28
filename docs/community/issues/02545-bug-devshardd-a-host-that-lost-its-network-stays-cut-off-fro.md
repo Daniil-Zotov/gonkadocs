@@ -2,7 +2,7 @@
 title: "#2545 — [BUG] devshardd: a host that lost its network stays cut off from its peers for hours"
 source: https://github.com/gonka-ai/gonka/issues/2545
 issue_number: 2545
-synced_at: 2026-12-28T02:56:37Z
+synced_at: 2026-12-28T11:52:23Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/yaUrich">@yaUrich</a> opened 2026-12-22 08:30 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-23 12:01 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-28 11:25 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -81,6 +81,68 @@ Related:
 - #2349 and #2386 cover escrows the host still finds but whose epoch is closed. By the diff of #2386, an escrow that is gone from the chain still counts as a miss.
 - qdanik/gonka#119 changes the retry pause and the logging after this `429`.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/yaUrich">@yaUrich</a></span>
+    <span class="issues-meta-item">commented 2026-12-28 11:25 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>This also happens without a network loss: a restart of the proxy in front of the host is enough. On 28.12.2026 I replaced the Caddy container on two DevNet hosts. Their peers lost their sessions, and <code>v6.0.0</code> began to try old escrows.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Host D</th>
+<th>Host E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proxy restarted, UTC</td>
+<td>10:11:16</td>
+<td>10:15:10</td>
+</tr>
+<tr>
+<td>Old escrows tried by the slowest peer</td>
+<td>83</td>
+<td>42</td>
+</tr>
+<tr>
+<td>Time that peer got <code>429</code></td>
+<td>42 min</td>
+<td>21 min</td>
+</tr>
+<tr>
+<td><code>429</code> answers to its peers, <code>v6.0.0</code></td>
+<td>946</td>
+<td>529</td>
+</tr>
+<tr>
+<td><code>429</code> answers to its peers, <code>v6.1.0-rc3</code></td>
+<td>272</td>
+<td>130</td>
+</tr>
+<tr>
+<td>Votes of these peers against it, <code>payload_fetch_err</code></td>
+<td>52</td>
+<td>16</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The rate is the same as before, about 2 old escrows per minute.</li>
+<li><code>v6.1.0-rc3</code> tried no old escrows itself. It got <code>429</code> because the limit is per IP and <code>v6.0.0</code> had used it up. All the votes came from <code>v6.1.0-rc3</code>. I left out one validator that has no network path to host D and voted against it before the restart too.</li>
+<li>The chain counted 5 invalid answers for host D in that epoch, and 0 or 1 in each of the four epochs before. For host E it was 2, which is usual.</li>
+<li>A third host went through the same restart without this delay.</li>
+</ul>
+<p>So any host that updates or restarts its proxy can be hit, not only one that lost its network.</p>
+  </div>
 </div>
 
 ---

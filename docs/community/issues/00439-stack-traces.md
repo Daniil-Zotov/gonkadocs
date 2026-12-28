@@ -2,7 +2,7 @@
 title: "#439 — Stack traces"
 source: https://github.com/gonka-ai/gonka/issues/439
 issue_number: 439
-synced_at: 2026-12-28T02:59:53Z
+synced_at: 2026-12-28T11:57:34Z
 template: issues-main.html
 ---
 
