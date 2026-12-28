@@ -7,6 +7,20 @@
     <language>en</language>
     <atom:link href="https://gonkadocs.com/proposals/proposals/proposals.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>#127 – Activate Decode PoC</title>
+      <link>https://gonkadocs.com/proposals/proposals/2026-q4/127/</link>
+      <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/127/</guid>
+      <pubDate>Mon, 28 Dec 2026 05:06:04 +0000</pubDate>
+      <category>Voting</category>
+      <description>This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.
+
+The v0.2.17 upgrade introduced Decode PoC. It currently runs during the first Confirmation PoC of each epoch without affecting host weights.
+
+If the proposal passes, hosts must switch to an MLNode image that supports Decode PoC before the first regular PoC following approval. Hosts can switch now to verify their setup during Confirmation PoC.
+
+- NVIDIA driver 5</description>
+    </item>
+    <item>
       <title>#126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network</title>
       <link>https://gonkadocs.com/proposals/proposals/2026-q4/126/</link>
       <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/126/</guid>

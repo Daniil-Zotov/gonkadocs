@@ -34,18 +34,18 @@ hide:
 ## 2026-Q4 Summary
 
 <div class="qs-stats">
-<div class="qs-stat total"><span class="qs-num">17</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (65%)</span></div>
-<div class="qs-stat rejected"><span class="qs-num">6</span><span class="qs-desc">Rejected (35%)</span></div>
+<div class="qs-stat total"><span class="qs-num">18</span><span class="qs-desc">Total Proposals</span></div>
+<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (61%)</span></div>
+<div class="qs-stat rejected"><span class="qs-num">6</span><span class="qs-desc">Rejected (33%)</span></div>
 
 </div>
 
 <div class="qs-categories">
-<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:59%"></span></span><span class="qs-value">10</span></div>
-<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:18%"></span></span><span class="qs-value">3</span></div>
-<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:12%"></span></span><span class="qs-value">2</span></div>
+<div class="qs-row"><span class="qs-label">Funding / Grants</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:56%"></span></span><span class="qs-value">10</span></div>
+<div class="qs-row"><span class="qs-label">Other</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:17%"></span></span><span class="qs-value">3</span></div>
+<div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:11%"></span></span><span class="qs-value">2</span></div>
+<div class="qs-row"><span class="qs-label">Software Upgrade</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:11%"></span></span><span class="qs-value">2</span></div>
 <div class="qs-row"><span class="qs-label">GRC / Restitution</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:6%"></span></span><span class="qs-value">1</span></div>
-<div class="qs-row"><span class="qs-label">Governance Parameters</span><span class="qs-bar-wrap"><span class="qs-bar" style="width:6%"></span></span><span class="qs-value">1</span></div>
 </div>
 
 <div class="qs-funding-line">+$1,750,000 · Community Sale (inflow) · 85,000 GNK · $10,000 · Community Pool · $1,638,925 · Community Sale · 217,896 GNK · Gov Module</div>
@@ -55,7 +55,22 @@ hide:
 
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
-<p>17 proposals</p>
+<p>18 proposals</p>
+<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-30T05:06:04.851030737Z">
+  <div class="prop-card-header">
+    <a href="127/" class="prop-card-title">#127 – Activate Decode PoC</a>
+    <span class="prop-vote-countdown" data-deadline="2026-12-30T05:06:04.851030737Z"></span>
+    <span class="prop-badge prop-voting">Voting</span>
+  </div>
+  <div class="prop-card-meta">
+    <span>Submitted 2026-12-28</span>
+    <span>Voting ends 2026-12-30</span>
+  </div>
+  <div class="prop-card-desc">This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…</div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (1,170)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>0.0%</strong> (1,170 / 3,391,538) · Quorum <strong>25%</strong> (847,884)</span></div>
+</div>
+
 <div class="prop-card" data-status="prop-rejected">
   <div class="prop-card-header">
     <a href="126/" class="prop-card-title">#126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network</a>
