@@ -72,7 +72,7 @@ hide:
   </div>
   <div class="prop-card-desc">This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…</div>
   <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (691,287)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>20.4%</strong> (691,287 / 3,391,538) · Quorum <strong>25%</strong> (847,884)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-veto-text">✗ Turnout <strong>20.8%</strong> (691,287 / 3,319,924) · Quorum <strong>25%</strong> (829,981)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-rejected">
@@ -1794,7 +1794,7 @@ hide:
 
 </div>
 <div class="prop-oview-stats">
-<em>126 proposals across 6 quarters. Last updated: 2026-12-28 12:42 UTC</em>
+<em>126 proposals across 6 quarters. Last updated: 2026-12-28 13:02 UTC</em>
 </div>
 
 <script>
