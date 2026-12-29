@@ -1,6 +1,6 @@
 {
   "section": "gonka_docs",
-  "snapshot_time": "2026-12-29T11:54:27.642771+00:00",
+  "snapshot_time": "2026-12-29T19:29:13.435825+00:00",
   "files": {
     "Errors.md": {
       "title": "Errors",
@@ -120,7 +120,7 @@
       "title": "H100 equivalent for Gonka dashboards",
       "status": null,
       "content_preview": "# H100 equivalent for Gonka dashboards\n\nThe H100 equivalent should answer a practical question. How many H100 GPUs would it take to match the computing power of the Gonka network?\n\n## Why change the current calculation?\n\nThe [dashboard maintainer memo for v0.2.16](dashboard-maintainer-memo-v0.2.16-h100.md) describes a method that divides the network’s total reward weight by the median reward weight per H100. For each qualifying node, it multiplies the node’s PoC weight by the model’s coefficient and divides by the number of H100s the node reports.\n\nUnusually high or low reward weights per H100 can move the median. With similar total network reward weight, a higher median makes the network look smaller in H100 terms, and a lower median makes it look larger.\n\nFor example, between epochs 467 ",
-      "checksum": "44535ab6ac4f3a6809a82c2943cbdd6cd93bad5cc5ae19e87d9c91cb198ad738"
+      "checksum": "e2fe3769840870b8ccf8df7e00a024f6e243324b43fde4f3bf9f466f1b1b7f7f"
     },
     "dashboard-maintainer-memo-v0.2.13.md": {
       "title": "Dashboard Maintainer Memo For v0.2.13",
