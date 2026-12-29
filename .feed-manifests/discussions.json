@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2026-12-29T08:10:27.716641+00:00",
+  "snapshot_time": "2026-12-29T17:08:41.659695+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -84,7 +84,7 @@
       "title": "#2306 — [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data",
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. \n\n# [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data\n\n**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · \n\n---\n\n## 📝 Описание\n\n> [!NOTE]\n> **Update, 18 Dec 2026 — version 0.4 is published:** [fingerprints and what changed](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20503577) · [release v0.4-draft](https://github.com/Konyakoff/gonka-wgnk-bridge-compensation/releases/tag/v0.4-draft). Version 0.3: [comment](https://github.com/gonka-ai/gonka/discussions/2306#discussioncomment-20316709) · [release v0.3-draft](https://github.com/Konyakoff",
-      "checksum": "80da6030cad13f458a04748b700d8f29767df3dd75dfeaf64d9907b36802e0fa"
+      "checksum": "30a5ef797d21201b2414580c19662c2165df698e9f35bd8a531f4005093d5975"
     },
     "ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md": {
       "title": "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka",
@@ -97,6 +97,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2466](https://github.com/gonka-ai/gonka/discussions/2466) every hour. \n\n# Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)\n\n**Автор:** [@ICGAgency](https://github.com/ICGAgency) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-12-16 19:17 UTC · \n\n---\n\n## 📝 Описание\n\nHi Gonka community! In Phase 1 we grew 5 AI influencers in AI and tech. Now they are ready to bring developers and vibe coders into the network on a steady basis.\n\n## ✅ Where we are now\n\n- **69.8k followers** and **24.3M views**, 5M of them in the last 30 days\n- **3,899 publications**, 181% of plan\n- First 18 days of integrations: **9.5k visits** to brokers, **1,677 new users** and **5,000+ comments**\n- GonkaRouter over two months: **2,380 sign-ups** and al",
       "checksum": "632b7aa67d221a451ed848d1ae86c2843eada9b87c8ccadbbede0f166bd2f82b"
+    },
+    "ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi.md": {
+      "title": "#2636 — Compare two DevShard load tests by elapsed time, including missing windows",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2636](https://github.com/gonka-ai/gonka/discussions/2636) every hour. \n\n# Compare two DevShard load tests by elapsed time, including missing windows\n\n**Автор:** [@phantom755](https://github.com/phantom755) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-12-29 15:57 UTC · \n\n---\n\n## 📝 Описание\n\nWould a small offline tool for comparing two saved `summary.json` files help with DevShard performance reviews? I’d like to propose **$150 equivalent for the tested change and documentation**, subject to community approval and the [contributor reward process](https://gonka.ai/docs/bounty-program/#contributor-rewards). I’d wait for scope and funding confirmation before starting.\n\n### Why elapsed time matters\n\nI ran the [summary and window functions](https://",
+      "checksum": "d09a670e462132cad34a057fa39f2e6b16f3a5266f02ded0330bc88853c42a51"
     },
     "general/0670-kimi-k25.md": {
       "title": "#670 — Kimi K2.5",

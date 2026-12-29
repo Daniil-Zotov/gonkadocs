@@ -3,14 +3,14 @@ title: "#2306 — [Draft for discussion] WGNK bridge hack: three compensation op
 source: https://github.com/gonka-ai/gonka/discussions/2306
 discussion_number: 2306
 category: ecosystem
-synced_at: 2026-12-29T08:09:40Z
+synced_at: 2026-12-29T17:07:30Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2306](https://github.com/gonka-ai/gonka/discussions/2306) every hour. 
 
 # [Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data
 
-**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-18 03:55 UTC
+**Автор:** [@Konyakoff](https://github.com/Konyakoff) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-11-23 08:16 UTC · **Обновлено:** 2026-12-29 12:04 UTC
 
 ---
 
@@ -114,7 +114,7 @@ Published content will not be rewritten; any correction will be a new tagged ver
 
 ---
 
-## 💬 Комментарии (5)
+## 💬 Комментарии (6)
 
 ### Комментарий 1 — [@Konyakoff](https://github.com/Konyakoff)
 
@@ -452,3 +452,25 @@ Please keep checking the logic, the addresses and the amounts.
 
 Being thanked does not mean endorsing the proposal; the work and every remaining error are mine. · Благодарность не означает согласия с предложением; работа и все оставшиеся ошибки — мои.
 
+
+### Комментарий 6 — [@gsemyong](https://github.com/gsemyong)
+
+*2026-12-29 12:04 UTC*
+
+As a significantly affected pre-exploit WGNK holder, I would appreciate clarification from the Core Team and governance participants regarding the compensation process.
+
+Specifically:
+
+* Who will determine the final compensation options submitted for governance voting?
+* Will affected WGNK holders have an opportunity to review and influence the final proposal before voting begins?
+* Why was native GNK compensation removed after v0.1?
+* Can compensation be approved and distributed independently of the replacement bridge?
+* Can holders voluntarily choose native GNK rather than waiting for WGNK v2?
+
+The absence of a confirmed bridge relaunch date means that affected holders remain involuntarily exposed to GNK price movements and have no clear timeline for recovering access to their assets.
+
+I support the development of a secure replacement bridge, but I believe compensation and bridge development should be treated as separate matters.
+
+An optional native GNK settlement mechanism could restore access to affected holders’ assets without requiring additional token-denominated compensation.
+
+I would appreciate a concrete response from the Core Team and hosts on whether this alternative can be included in the formal governance proposal.

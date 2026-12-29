@@ -4,14 +4,14 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **133**. Обновлено: `2026-12-29 08:10 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **134**. Обновлено: `2026-12-29 17:08 UTC`.
 
 ## 📂 Категории
 
 | Категория | Дискуссий |
 |---|---:|
 | [:mega: Announcements](announcements/index.md) | 1 |
-| [:jigsaw: Ecosystem](ecosystem/index.md) | 15 |
+| [:jigsaw: Ecosystem](ecosystem/index.md) | 16 |
 | [:speech_balloon: General](general/index.md) | 8 |
 | [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 20 |
 | [:gear: Protocol Improvements](protocol-improvements/index.md) | 57 |
@@ -22,10 +22,11 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2636](ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi.md) | [Compare two DevShard load tests by elapsed time, including missing windows](ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi.md) | :jigsaw: Ecosystem | [@phantom755](https://github.com/phantom755) | 2026-12-29 |
+| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-29 |
 | [2610](show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e.md) | [How long a PoC stage really is: last commit after 176-189 s, early check at block 12](show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e.md) | :raised_hands: Show and Tell | [@redstartechno](https://github.com/redstartechno) | 2026-12-27 |
 | [2606](protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | [Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight](protocol-improvements/2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | :gear: Protocol Improvements | [@redstartechno](https://github.com/redstartechno) | 2026-12-27 |
 | [2515](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | [Proposal #74: Gonka Labs - Monthly Report No.6 + Full Proposal Report](governance-proposal-reports/2515-proposal-74-gonka-labs-monthly-report-no6-full-proposal-repo.md) | :bookmark_tabs: Governance Proposal Reports | [@gonkalabs](https://github.com/gonkalabs) | 2026-12-21 |
-| [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-18 |
 | [2489](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](protocol-improvements/2489-post-quantum-cryptography-in-gonka.md) | :gear: Protocol Improvements | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
 | [2466](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | [Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of Proposal #49)](ecosystem/2466-proposal-5-ai-influencers-for-gonka-phase-2-continuation-of-.md) | :jigsaw: Ecosystem | [@ICGAgency](https://github.com/ICGAgency) | 2026-12-16 |
 | [2455](ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | [[Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka](ecosystem/2455-proposal-gonka-code-rust-terminal-coding-agent-for-gonka.md) | :jigsaw: Ecosystem | [@mustafa8907-png](https://github.com/mustafa8907-png) | 2026-12-16 |
@@ -41,4 +42,3 @@ title: "GitHub Discussions"
 | [2304](governance-proposal-reports/2304-proposal-74-gonka-labs-monthly-report-no5.md) | [Proposal #74: Gonka Labs - Monthly Report No.5](governance-proposal-reports/2304-proposal-74-gonka-labs-monthly-report-no5.md) | :bookmark_tabs: Governance Proposal Reports | [@gonkalabs](https://github.com/gonkalabs) | 2026-11-21 |
 | [2267](protocol-improvements/2267-proposal-lightweight-typescript-cli-for-automated-ethereum-b.md) | [[Proposal] Lightweight TypeScript CLI for Automated Ethereum Bridge Epoch Synchronization](protocol-improvements/2267-proposal-lightweight-typescript-cli-for-automated-ethereum-b.md) | :gear: Protocol Improvements | [@kakavaanen](https://github.com/kakavaanen) | 2026-11-14 |
 | [2260](general/2260-proposal-118-dev-team-funding.md) | [Proposal #118: Dev Team Funding](general/2260-proposal-118-dev-team-funding.md) | :speech_balloon: General | [@gmorgachev](https://github.com/gmorgachev) | 2026-11-12 |
-| [2248](protocol-improvements/2248-research-milestones-for-split-delegation-2240-and-optional-l.md) | [Research milestones for split delegation (#2240) and optional launch-time intents (#2243)](protocol-improvements/2248-research-milestones-for-split-delegation-2240-and-optional-l.md) | :gear: Protocol Improvements | [@startupcompliancekit](https://github.com/startupcompliancekit) | 2026-11-08 |

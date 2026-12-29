@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261229170809_3c5e530d",
+    "timestamp": "2026-12-29T17:08:09.961984+00:00",
+    "section": "discussions",
+    "action": "new",
+    "item": {
+      "title": "#2636 — Compare two DevShard load tests by elapsed time, including missing windows",
+      "url": "/community/discussion/ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi/",
+      "file": "ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi.md"
+    },
+    "details": {
+      "status": null,
+      "content": "> 🔄 **Auto-sync:** from [Discussion #2636](https://github.com/gonka-ai/gonka/discussions/2636) every hour. \n\n# Compare two DevShard load tests by elapsed time, including missing windows\n\n**Автор:** [@phantom755](https://github.com/phantom755) · **Категория:** :jigsaw: Ecosystem · **Создано:** 2026-12-29 15:57 UTC · \n\n---\n\n## 📝 Описание\n\nWould a small offline tool for comparing two saved `summary.json` files help with DevShard performance reviews? I’d like to propose **$150 equivalent for the tested change and documentation**, subject to community approval and the [contributor reward process](https://gonka.ai/docs/bounty-program/#contributor-rewards). I’d wait for scope and funding confirmation before starting.\n\n### Why elapsed time matters\n\nI ran the [summary and window functions](https://"
+    },
+    "ai_description": "New discussion #2636 proposes a small offline tool to compare two DevShard load tests by elapsed time, including missing windows. Author @phantom755 suggests a $150 reward for the change and documentation, pending community approval. This would make performance reviews more precise by surfacing gaps that simple summaries miss."
+  },
+  {
     "id": "evt_20261229134709_870a2c9e",
     "timestamp": "2026-12-29T13:47:09.543817+00:00",
     "section": "issues",
@@ -8343,21 +8359,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P2] URLs with `/chat/completions` and `/completions` for Open Router\n    <span class=\"issues-number\">#558</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-14 20:40 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-la"
     },
     "ai_description": "Open Router support is being tightened up with issue #558, now closed, which adds proper handling for both /chat/completions and /completions endpoints. This ensures smoother integration for users relying on those paths, so keep an eye out for the fix in upcoming releases. Thanks to @tcharchian for flagging it!"
-  },
-  {
-    "id": "evt_20261022192049_d03ff197",
-    "timestamp": "2026-10-22T19:20:49.445430+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#560 — [P2] Finalizing the WebSocket (merge with `call_Back`, new vLLM will require python side implementation)",
-      "url": "/community/issues/00560-p2-finalizing-the-websocket-merge-with-call-back-new-vllm-wi/",
-      "file": "00560-p2-finalizing-the-websocket-merge-with-call-back-new-vllm-wi.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P2] Finalizing the WebSocket (merge with `call_Back`, new vLLM will require python side implementation)\n    <span class=\"issues-number\">#560</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 00:34 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues"
-    },
-    "ai_description": "New issue #560 opened by @tcharchian to finalize the WebSocket implementation by merging it with the call_Back functionality, noting that the upcoming vLLM release will require a Python-side integration. This is marked as P2 priority, so the team is aware it needs attention but it's not urgent. Keep an eye on this one if you're working on the inference pipeline."
   }
 ]
