@@ -2,7 +2,7 @@
 title: "#1821 — Cosmos SDK / fork security v0.2.18"
 source: https://github.com/gonka-ai/gonka/issues/1821
 issue_number: 1821
-synced_at: 2026-12-29T04:43:09Z
+synced_at: 2026-12-29T13:42:34Z
 template: issues-main.html
 ---
 

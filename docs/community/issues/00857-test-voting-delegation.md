@@ -2,7 +2,7 @@
 title: "#857 — Test voting delegation"
 source: https://github.com/gonka-ai/gonka/issues/857
 issue_number: 857
-synced_at: 2026-12-29T04:46:38Z
+synced_at: 2026-12-29T13:45:54Z
 template: issues-main.html
 ---
 

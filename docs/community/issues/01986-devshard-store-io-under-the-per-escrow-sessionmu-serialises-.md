@@ -2,7 +2,7 @@
 title: "#1986 — devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load"
 source: https://github.com/gonka-ai/gonka/issues/1986
 issue_number: 1986
-synced_at: 2026-12-29T04:44:22Z
+synced_at: 2026-12-29T13:42:00Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 2026-10-12 22:21 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-10-12 22:22 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-29 08:05 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -34,6 +34,63 @@ Proposal: keep `AppendDiff` under the lock, since it guards against a diff fork.
 
 To verify: compare gateway mutex profiles from `devshard/testenv/loadtest` `long-escrow-32rps-8m` before and after.
 
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/kaileido">@kaileido</a></span>
+    <span class="issues-meta-item">commented 2026-12-29 08:05 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>We measured the wait on this lock on <code>devshard/v7</code> at eca316c49. It is still there under load, although the first bullet is already fixed on that branch: <code>persistSignatureLocked</code> (<code>devshard/user/session.go:1127</code>) hands signatures to a background writer. On <code>main</code> and <code>upgrade-v0.2.18</code> <code>ProcessResponse</code> still calls <code>store.AddSignature</code> under the lock (<code>session.go:1162</code>).</p>
+<p>Time from the start of scheduling to a prepared nonce in the gateway, which includes the wait for the lock:</p>
+<table>
+<thead>
+<tr>
+<th>prompt</th>
+<th>concurrent requests</th>
+<th>p50 / p99</th>
+<th>requests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1k tokens</td>
+<td>1</td>
+<td>3.7 / 6.6 ms</td>
+<td>30</td>
+</tr>
+<tr>
+<td>1k tokens</td>
+<td>64</td>
+<td>8.8 / 160 ms</td>
+<td>384</td>
+</tr>
+<tr>
+<td>100k tokens</td>
+<td>64</td>
+<td>134 / 1207 ms</td>
+<td>128</td>
+</tr>
+<tr>
+<td>1k tokens</td>
+<td>512</td>
+<td>332 / 3661 ms</td>
+<td>1534</td>
+</tr>
+</tbody>
+</table>
+<p>Two repeats of the second row gave 7.6 / 175 ms and 27 / 199 ms.</p>
+<p>Who holds the lock: in the gateway's mutex profile taken with 1k prompts, <code>Session.ProcessResponse</code> accounts for 56% of the delay and <code>Session.PrepareInferenceFn</code> for 21%. So on v7 most of the wait is now behind <code>ProcessResponse</code>, even without the signature write. We did not break down what takes the time inside it; checking the state root and recovering the signature both run there under the lock (<code>session.go:1344</code> and <code>:1357</code>).</p>
+<p>One more thing under the same lock: <code>PrepareInferenceFn</code> parses and hashes the whole prompt after it takes the lock (<code>InspectPromptCommitment</code> at <code>session.go:2122</code>, lock at <code>:2094</code>). With one request at a time this stage takes 15.5 ms at 100k tokens and 3.7 ms at 1k. We assume the hashing is most of the difference; it was not timed on its own. If the hash were computed before the lock, a large prompt would no longer hold up the other requests of the escrow.</p>
+<p>Setup: the <code>local-test-net</code> compose stack on one GPU server with 12 vCPU, two participants, one gateway, one escrow at a time, Qwen2.5-7B-Instruct-AWQ on vLLM 0.25.1. Load limits in the stack were opened for these runs, so that they measure the lock and not admission.</p>
+<p>Not measured: any fix, more than one escrow at a time (which should spread the load), and the <code>long-escrow-32rps-8m</code> scenario from the description. A fix for the gateway that runs v7 should go to <code>devshard/v7</code>. #2184 is open there and covers the store read for lagging hosts.</p>
+<p>I am working on the prompt hash part for the v7 gateway (tracked in #2633) and will open a pull request with before and after measurements. If you already have this in progress, tell me and I will leave it to you.</p>
+  </div>
 </div>
 
 ---

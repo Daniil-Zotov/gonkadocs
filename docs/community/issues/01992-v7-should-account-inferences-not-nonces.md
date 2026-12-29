@@ -2,7 +2,7 @@
 title: "#1992 — v7 should account inferences, not nonces"
 source: https://github.com/gonka-ai/gonka/issues/1992
 issue_number: 1992
-synced_at: 2026-12-29T04:44:20Z
+synced_at: 2026-12-29T13:43:42Z
 template: issues-main.html
 ---
 

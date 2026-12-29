@@ -1,5 +1,101 @@
 [
   {
+    "id": "evt_20261229134709_870a2c9e",
+    "timestamp": "2026-12-29T13:47:09.543817+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2629 — versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)",
+      "url": "/community/issues/02629-versiond-router-adds-about-013-to-021-s-to-streamed-tokens-h/",
+      "file": "02629-versiond-router-adds-about-013-to-021-s-to-streamed-tokens-h.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)\n    <span class=\"issues-number\">#2629</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style="
+    },
+    "ai_description": "New issue #2629 reports that versiond-router adds roughly 0.13 to 0.21 seconds to streamed tokens because HAProxy waits for full packets before forwarding. This latency directly impacts real-time inference responses, so it's worth watching for a fix or workaround. If you've noticed similar delays in your streams, jump into the discussion and share your experience."
+  },
+  {
+    "id": "evt_20261229134709_0523acae",
+    "timestamp": "2026-12-29T13:47:09.543846+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2630 — ML node nginx holds streamed tokens in 4 KB buffers, so the first token is about 0.1 s late and text arrives in bursts",
+      "url": "/community/issues/02630-ml-node-nginx-holds-streamed-tokens-in-4-kb-buffers-so-the-f/",
+      "file": "02630-ml-node-nginx-holds-streamed-tokens-in-4-kb-buffers-so-the-f.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    ML node nginx holds streamed tokens in 4 KB buffers, so the first token is about 0.1 s late and text arrives in bursts\n    <span class=\"issues-number\">#2630</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cla"
+    },
+    "ai_description": "A new issue has been opened by @kaileido highlighting that the ML node nginx configuration buffers streamed tokens in 4 KB chunks, causing a noticeable delay of about 0.1 seconds for the first token and making text arrive in bursts. This directly impacts user experience on the Gonka network by making streaming responses feel sluggish and less natural. The community should weigh in on this to help optimize token delivery and keep our inference outputs snappy."
+  },
+  {
+    "id": "evt_20261229134709_31424859",
+    "timestamp": "2026-12-29T13:47:09.543864+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2631 — Large prompts take extra network round trips from gateway to host because TCP slow start restarts on idle connections",
+      "url": "/community/issues/02631-large-prompts-take-extra-network-round-trips-from-gateway-to/",
+      "file": "02631-large-prompts-take-extra-network-round-trips-from-gateway-to.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Large prompts take extra network round trips from gateway to host because TCP slow start restarts on idle connections\n    <span class=\"issues-number\">#2631</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div clas"
+    },
+    "ai_description": "New issue #2631 highlights a performance bottleneck where large prompts incur extra network round trips between gateway and host due to TCP slow start restarting on idle connections. This matters because it adds latency to inference requests, potentially slowing down response times for bigger workloads. Worth tracking as the community looks to optimize network efficiency."
+  },
+  {
+    "id": "evt_20261229134709_7c13247e",
+    "timestamp": "2026-12-29T13:47:09.543878+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2632 — Signed chat stream holds each token group until the next token arrives, so streamed text runs about three tokens behind",
+      "url": "/community/issues/02632-signed-chat-stream-holds-each-token-group-until-the-next-tok/",
+      "file": "02632-signed-chat-stream-holds-each-token-group-until-the-next-tok.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Signed chat stream holds each token group until the next token arrives, so streamed text runs about three tokens behind\n    <span class=\"issues-number\">#2632</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div cl"
+    },
+    "ai_description": "New issue #2632 has been opened by @kaileido highlighting a latency bug where the signed chat stream delays each token group until the next one arrives, putting streamed text roughly three tokens behind. This is an important find for anyone relying on real-time output, as it affects responsiveness and user experience. Head over to the issue to weigh in on the fix."
+  },
+  {
+    "id": "evt_20261229134709_283e6b47",
+    "timestamp": "2026-12-29T13:47:09.543890+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2633 — A 100k-token prompt spends about 0.1 s in the gateway and host before it reaches the model",
+      "url": "/community/issues/02633-a-100k-token-prompt-spends-about-01-s-in-the-gateway-and-hos/",
+      "file": "02633-a-100k-token-prompt-spends-about-01-s-in-the-gateway-and-hos.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A 100k-token prompt spends about 0.1 s in the gateway and host before it reaches the model\n    <span class=\"issues-number\">#2633</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma"
+    },
+    "ai_description": "New issue #2633 has been opened by @kaileido, highlighting that a 100k-token prompt takes roughly 0.1 seconds just to pass through the gateway and host before reaching the model. This points to a potential optimization opportunity in our preprocessing pipeline, which could meaningfully reduce latency for large context requests. Worth a look for anyone focused on throughput and response times."
+  },
+  {
+    "id": "evt_20261229134709_98b8a408",
+    "timestamp": "2026-12-29T13:47:09.544109+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1986 — devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load",
+      "url": "/community/issues/01986-devshard-store-io-under-the-per-escrow-sessionmu-serialises-/",
+      "file": "01986-devshard-store-io-under-the-per-escrow-sessionmu-serialises-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load\n    <span class=\"issues-number\">#1986</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-10-12 22:21 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\"",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load\n    <span class=\"issues-number\">#1986</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-10-12 22:21 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" "
+    },
+    "ai_description": "Issue #1986 on devshard has received its first comment. The discussion is now open around how per-escrow Session.mu serialization could bottleneck I/O requests under heavy load, so community input on the proposed fix is welcome."
+  },
+  {
     "id": "evt_20261228224652_65985f3d",
     "timestamp": "2026-12-28T22:46:52.373842+00:00",
     "section": "issues",
@@ -8263,101 +8359,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [P2] Finalizing the WebSocket (merge with `call_Back`, new vLLM will require python side implementation)\n    <span class=\"issues-number\">#560</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 00:34 UTC</span>\n    <span class=\"issues-meta-item\">5 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues"
     },
     "ai_description": "New issue #560 opened by @tcharchian to finalize the WebSocket implementation by merging it with the call_Back functionality, noting that the upcoming vLLM release will require a Python-side integration. This is marked as P2 priority, so the team is aware it needs attention but it's not urgent. Keep an eye on this one if you're working on the inference pipeline."
-  },
-  {
-    "id": "evt_20261022192049_040785d9",
-    "timestamp": "2026-10-22T19:20:49.445444+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#561 — Implementing punishment statistics based on on-chain data",
-      "url": "/community/issues/00561-implementing-punishment-statistics-based-on-on-chain-data/",
-      "file": "00561-implementing-punishment-statistics-based-on-on-chain-data.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Implementing punishment statistics based on on-chain data\n    <span class=\"issues-number\">#561</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 00:36 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\""
-    },
-    "ai_description": "A new issue has been opened proposing to build punishment statistics from on-chain data, giving the community a transparent way to track enforcement actions on the network. The proposal was already closed after receiving one comment, so it's worth reviewing the discussion to understand the outcome and whether it will be revisited. This matters because clearer oversight of penalties directly supports network health and accountability."
-  },
-  {
-    "id": "evt_20261022192049_bebc8780",
-    "timestamp": "2026-10-22T19:20:49.445457+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#562 — GetEpochModel in validation should use inference epoch",
-      "url": "/community/issues/00562-getepochmodel-in-validation-should-use-inference-epoch/",
-      "file": "00562-getepochmodel-in-validation-should-use-inference-epoch.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    GetEpochModel in validation should use inference epoch\n    <span class=\"issues-number\">#562</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/x0152\">@x0152</a> opened 2026-01-15 10:00 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8"
-    },
-    "ai_description": "Issue #562 has been closed: GetEpochModel in validation should use inference epoch, opened by @x0152. The fix ensures validation pulls the correct epoch model from inference, preventing mismatches in the validation pipeline. This matters for accurate model checks across epochs. Thanks to the contributor for the streamlined resolution.Issue #562 is now closed after addressing that validation should use the inference epoch for GetEpochModel. This fix keeps validation aligned with actual inference states, preventing subtle mismatches in model checks. A clean resolution for more reliable validation across the network."
-  },
-  {
-    "id": "evt_20261022192049_a01daddd",
-    "timestamp": "2026-10-22T19:20:49.445470+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#564 — Eliminate chain panics and hard-fail paths in consensus and accounting",
-      "url": "/community/issues/00564-eliminate-chain-panics-and-hard-fail-paths-in-consensus-and-/",
-      "file": "00564-eliminate-chain-panics-and-hard-fail-paths-in-consensus-and-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Eliminate chain panics and hard-fail paths in consensus and accounting\n    <span class=\"issues-number\">#564</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 19:47 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-l"
-    },
-    "ai_description": "A new issue #564 has been opened by @tcharchian to eliminate chain panics and hard-fail paths in consensus and accounting. This is a critical reliability improvement that will make the network more robust against unexpected state corruption. The issue is already closed, suggesting a clear plan or fix is in place, so keep an eye out for the upcoming changes."
-  },
-  {
-    "id": "evt_20261022192049_49636742",
-    "timestamp": "2026-10-22T19:20:49.445483+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#565 — Reward settlement correctness; negative balance prevention",
-      "url": "/community/issues/00565-reward-settlement-correctness-negative-balance-prevention/",
-      "file": "00565-reward-settlement-correctness-negative-balance-prevention.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Reward settlement correctness; negative balance prevention\n    <span class=\"issues-number\">#565</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 19:51 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style"
-    },
-    "ai_description": "A new issue has been closed addressing reward settlement correctness and preventing negative balances in our inference network. This matters because it ensures fair and accurate payouts to contributors, protecting the integrity of our reward system. Thanks to @tcharchian for flagging this important safeguard for the community. #565 is now resolved, keeping our operations transparent and reliable."
-  },
-  {
-    "id": "evt_20261022192049_8ca81375",
-    "timestamp": "2026-10-22T19:20:49.445496+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#566 — Epoch and timestamp consistency across inference, validation, and claims",
-      "url": "/community/issues/00566-epoch-and-timestamp-consistency-across-inference-validation-/",
-      "file": "00566-epoch-and-timestamp-consistency-across-inference-validation-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Epoch and timestamp consistency across inference, validation, and claims\n    <span class=\"issues-number\">#566</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 20:00 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-"
-    },
-    "ai_description": "Issue #566 has been closed after addressing epoch and timestamp consistency across inference, validation, and claims. This fix ensures all stages of the network operate on the same time reference, which is key for reliable reward distribution and dispute resolution. Thanks to @tcharchian for raising this important alignment concern. The community can now trust that timing data stays accurate end to end."
-  },
-  {
-    "id": "evt_20261022192049_359a986d",
-    "timestamp": "2026-10-22T19:20:49.445508+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#567 — Missed validations recovery system",
-      "url": "/community/issues/00567-missed-validations-recovery-system/",
-      "file": "00567-missed-validations-recovery-system.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Missed validations recovery system\n    <span class=\"issues-number\">#567</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-15 20:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></di"
-    },
-    "ai_description": "Issue #567 on missed validations recovery has been closed by @tcharchian. The proposal outlined a system to recover from missed validation rounds, which is key to keeping the network reliable and fair for all participants. Closing it signals the community has settled on the approach. Stay tuned for any implementation updates.Issue #567 on a missed validations recovery system has been closed by @tcharchian. This proposal aimed to handle gaps in validation rounds, which is key to keeping the network reliable and fair for all participants. Closing it signals the community has settled on the approach, so keep an eye out for implementation updates."
   }
 ]
