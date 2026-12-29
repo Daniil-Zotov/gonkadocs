@@ -2,7 +2,7 @@
 title: "#2522 — [BUG] Devshard tests have data races and can time out between connection attempts"
 source: https://github.com/gonka-ai/gonka/issues/2522
 issue_number: 2522
-synced_at: 2026-12-28T22:42:55Z
+synced_at: 2026-12-29T04:43:03Z
 template: issues-main.html
 ---
 

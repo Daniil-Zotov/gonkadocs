@@ -2,7 +2,7 @@
 title: "#1914 — Applying a diff copies the whole escrow state, and the copy grows for the life of the escrow"
 source: https://github.com/gonka-ai/gonka/issues/1914
 issue_number: 1914
-synced_at: 2026-12-28T22:44:11Z
+synced_at: 2026-12-29T04:44:37Z
 template: issues-main.html
 ---
 

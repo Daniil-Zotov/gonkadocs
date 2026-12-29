@@ -2,7 +2,7 @@
 title: "#1269 — x/inference: revalidation vote fails when voter absent from epoch x/group"
 source: https://github.com/gonka-ai/gonka/issues/1269
 issue_number: 1269
-synced_at: 2026-12-28T22:44:26Z
+synced_at: 2026-12-29T04:44:53Z
 template: issues-main.html
 ---
 

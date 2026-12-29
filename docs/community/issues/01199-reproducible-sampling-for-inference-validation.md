@@ -2,7 +2,7 @@
 title: "#1199 — Reproducible sampling for inference validation"
 source: https://github.com/gonka-ai/gonka/issues/1199
 issue_number: 1199
-synced_at: 2026-12-28T22:44:45Z
+synced_at: 2026-12-29T04:45:19Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#933 — AdjustWeightsByCollateral missing baseWeightRatio range validation — weight inflation for uncollateralized participants"
 source: https://github.com/gonka-ai/gonka/issues/933
 issue_number: 933
-synced_at: 2026-12-28T22:45:14Z
+synced_at: 2026-12-29T04:45:55Z
 template: issues-main.html
 ---
 

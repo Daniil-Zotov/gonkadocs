@@ -2,7 +2,7 @@
 title: "#322 — [P0] Dashboard (reward fix + vesting; poc stages; total power; gpu’s; participants with logos and contacts)"
 source: https://github.com/gonka-ai/gonka/issues/322
 issue_number: 322
-synced_at: 2026-12-28T22:45:58Z
+synced_at: 2026-12-29T04:46:50Z
 template: issues-main.html
 ---
 

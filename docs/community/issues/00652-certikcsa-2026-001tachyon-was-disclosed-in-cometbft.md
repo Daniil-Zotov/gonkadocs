@@ -2,7 +2,7 @@
 title: "#652 — Certik(CSA-2026-001:Tachyon, was disclosed in CometBFT)"
 source: https://github.com/gonka-ai/gonka/issues/652
 issue_number: 652
-synced_at: 2026-12-28T22:45:44Z
+synced_at: 2026-12-29T04:46:33Z
 template: issues-main.html
 ---
 

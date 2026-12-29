@@ -2,7 +2,7 @@
 title: "#629 — [P0] Possible cause of missed inferences"
 source: https://github.com/gonka-ai/gonka/issues/629
 issue_number: 629
-synced_at: 2026-12-28T22:45:11Z
+synced_at: 2026-12-29T04:45:52Z
 template: issues-main.html
 ---
 

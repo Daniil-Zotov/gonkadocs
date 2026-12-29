@@ -2,7 +2,7 @@
 title: "#820 — Investigate missed inference on some nodes (root causes + mitigation)"
 source: https://github.com/gonka-ai/gonka/issues/820
 issue_number: 820
-synced_at: 2026-12-28T22:43:52Z
+synced_at: 2026-12-29T04:44:14Z
 template: issues-main.html
 ---
 

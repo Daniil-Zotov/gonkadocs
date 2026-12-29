@@ -2,7 +2,7 @@
 title: "#2323 — PoC validation: four large DeepSeek hosts have cast no votes since moving to MLNode 4.0.0 pre-release images"
 source: https://github.com/gonka-ai/gonka/issues/2323
 issue_number: 2323
-synced_at: 2026-12-28T22:42:33Z
+synced_at: 2026-12-29T04:42:36Z
 template: issues-main.html
 ---
 
