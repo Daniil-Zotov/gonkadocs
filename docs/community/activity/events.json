@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20261229212711_848231b7",
+    "timestamp": "2026-12-29T21:27:11.704769+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2637 — [BUG] ML node: starting a model download pauses every inference stream and /health until Hugging Face answers",
+      "url": "/community/issues/02637-bug-ml-node-starting-a-model-download-pauses-every-inference/",
+      "file": "02637-bug-ml-node-starting-a-model-download-pauses-every-inference.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node: starting a model download pauses every inference stream and /health until Hugging Face answers\n    <span class=\"issues-number\">#2637</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gulldan\">@gulldan</a> opened 2026-12-29 16:03 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues"
+    },
+    "ai_description": "A new bug report (#2637) has been filed highlighting a critical issue where starting a model download on ML nodes blocks all inference streams and /health checks until Hugging Face responds. This is a serious availability concern for the community, as it can cause widespread service disruptions during routine model updates. The team should prioritize this to ensure node resilience and uninterrupted inference for all users."
+  },
+  {
+    "id": "evt_20261229212711_9302d9a5",
+    "timestamp": "2026-12-29T21:27:11.705045+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2629 — versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)",
+      "url": "/community/issues/02629-versiond-router-adds-about-013-to-021-s-to-streamed-tokens-h/",
+      "file": "02629-versiond-router-adds-about-013-to-021-s-to-streamed-tokens-h.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)\n    <span class=\"issues-number\">#2629</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)\n    <span class=\"issues-number\">#2629</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-12-29 08:05 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  "
+    },
+    "ai_description": "Issue #2629 has been closed after a second comment was added. The report highlighted that versiond-router adds 0.13 to 0.21 seconds to streamed tokens because HAProxy waits for full packets, which is a meaningful performance concern for real-time inference. Closing it signals the community has addressed or resolved the discussion around this streaming latency issue."
+  },
+  {
     "id": "evt_20261229170809_3c5e530d",
     "timestamp": "2026-12-29T17:08:09.961984+00:00",
     "section": "discussions",
@@ -8327,37 +8359,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P2] Free inference exploit\n    <span class=\"issues-number\">#554</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-01-14 12:30 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-lab"
     },
     "ai_description": "Issue #554 has been closed after @akup reported a P2 free inference exploit. The fix addresses a loophole that allowed users to run inference without proper payment, protecting the network's economic integrity. Thanks to the community for the quick response on this one. 4 comments helped drive the resolution. 4 comments helped drive the resolution."
-  },
-  {
-    "id": "evt_20261022192049_9960f04a",
-    "timestamp": "2026-10-22T19:20:49.445397+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#557 — Remove extraneous community account",
-      "url": "/community/issues/00557-remove-extraneous-community-account/",
-      "file": "00557-remove-extraneous-community-account.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Remove extraneous community account\n    <span class=\"issues-number\">#557</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/patimen\">@patimen</a> opened 2026-01-14 20:18 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</"
-    },
-    "ai_description": "Issue #557 has been opened and closed by @patimen to remove an extraneous community account from the network. Keeping the account list clean helps ensure accurate governance and avoids confusion in community operations. Thanks to @patimen for flagging this cleanup. No further action is needed on this item.Issue #557 has been opened and closed by @patimen to remove an extraneous community account, a quick cleanup to keep our network's account list accurate and avoid governance confusion. This matters because a streamlined account structure supports clearer decision-making for the community. No further discussion is needed on this one."
-  },
-  {
-    "id": "evt_20261022192049_20d003c8",
-    "timestamp": "2026-10-22T19:20:49.445414+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#558 — [P2] URLs with `/chat/completions` and `/completions` for Open Router",
-      "url": "/community/issues/00558-p2-urls-with-chatcompletions-and-completions-for-open-router/",
-      "file": "00558-p2-urls-with-chatcompletions-and-completions-for-open-router.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P2] URLs with `/chat/completions` and `/completions` for Open Router\n    <span class=\"issues-number\">#558</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-14 20:40 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-la"
-    },
-    "ai_description": "Open Router support is being tightened up with issue #558, now closed, which adds proper handling for both /chat/completions and /completions endpoints. This ensures smoother integration for users relying on those paths, so keep an eye out for the fix in upcoming releases. Thanks to @tcharchian for flagging it!"
   }
 ]

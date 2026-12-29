@@ -2,7 +2,7 @@
 title: "#2613 — [FEATURE] devshard gateway: report the time to first content of finished answers in the accounting API"
 source: https://github.com/gonka-ai/gonka/issues/2613
 issue_number: 2613
-synced_at: 2026-12-29T13:41:59Z
+synced_at: 2026-12-29T21:19:52Z
 template: issues-main.html
 ---
 

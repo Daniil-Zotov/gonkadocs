@@ -2,7 +2,7 @@
 title: "#2632 — Signed chat stream holds each token group until the next token arrives, so streamed text runs about three tokens behind"
 source: https://github.com/gonka-ai/gonka/issues/2632
 issue_number: 2632
-synced_at: 2026-12-29T13:42:01Z
+synced_at: 2026-12-29T21:19:55Z
 template: issues-main.html
 ---
 
