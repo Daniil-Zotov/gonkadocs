@@ -3,7 +3,7 @@ title: "#2260 — Proposal #118: Dev Team Funding"
 source: https://github.com/gonka-ai/gonka/discussions/2260
 discussion_number: 2260
 category: general
-synced_at: 2026-12-29T17:07:34Z
+synced_at: 2026-12-29T23:26:50Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2260](https://github.com/gonka-ai/gonka/discussions/2260) every hour. 
