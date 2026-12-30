@@ -3,7 +3,7 @@ title: "#1996 — Current funded performance work after #1914 journal changes"
 source: https://github.com/gonka-ai/gonka/discussions/1996
 discussion_number: 1996
 category: q-a
-synced_at: 2026-12-29T23:26:54Z
+synced_at: 2026-12-30T06:00:22Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1996](https://github.com/gonka-ai/gonka/discussions/1996) every hour. 

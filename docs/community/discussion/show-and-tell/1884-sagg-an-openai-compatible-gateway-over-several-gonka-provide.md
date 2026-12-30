@@ -3,7 +3,7 @@ title: "#1884 — SAGG — an OpenAI-compatible gateway over several Gonka provi
 source: https://github.com/gonka-ai/gonka/discussions/1884
 discussion_number: 1884
 category: show-and-tell
-synced_at: 2026-12-29T23:26:52Z
+synced_at: 2026-12-30T06:00:20Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1884](https://github.com/gonka-ai/gonka/discussions/1884) every hour. 

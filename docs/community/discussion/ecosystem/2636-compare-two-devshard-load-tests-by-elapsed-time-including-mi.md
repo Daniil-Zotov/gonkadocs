@@ -3,7 +3,7 @@ title: "#2636 — Compare two DevShard load tests by elapsed time, including mis
 source: https://github.com/gonka-ai/gonka/discussions/2636
 discussion_number: 2636
 category: ecosystem
-synced_at: 2026-12-29T23:26:46Z
+synced_at: 2026-12-30T06:00:14Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2636](https://github.com/gonka-ai/gonka/discussions/2636) every hour. 
