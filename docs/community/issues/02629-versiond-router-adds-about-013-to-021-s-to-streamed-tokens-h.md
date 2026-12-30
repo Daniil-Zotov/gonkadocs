@@ -2,7 +2,7 @@
 title: "#2629 — versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)"
 source: https://github.com/gonka-ai/gonka/issues/2629
 issue_number: 2629
-synced_at: 2026-12-30T09:32:42Z
+synced_at: 2026-12-30T17:46:37Z
 template: issues-main.html
 ---
 

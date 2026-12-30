@@ -2,7 +2,7 @@
 title: "#1800 — devshard gateway: request-specific insufficient balance deactivates and remints a usable escrow"
 source: https://github.com/gonka-ai/gonka/issues/1800
 issue_number: 1800
-synced_at: 2026-12-30T09:35:02Z
+synced_at: 2026-12-30T17:48:41Z
 template: issues-main.html
 ---
 

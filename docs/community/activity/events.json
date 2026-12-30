@@ -1,5 +1,53 @@
 [
   {
+    "id": "evt_20261230175131_706b5b03",
+    "timestamp": "2026-12-30T17:51:31.013829+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2640 — [TASK] Make mlnode setup-envs preserve existing developer settings on reruns",
+      "url": "/community/issues/02640-task-make-mlnode-setup-envs-preserve-existing-developer-sett/",
+      "file": "02640-task-make-mlnode-setup-envs-preserve-existing-developer-sett.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [TASK] Make mlnode setup-envs preserve existing developer settings on reruns\n    <span class=\"issues-number\">#2640</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/yingxiong55889-hub\">@yingxiong55889-hub</a> opened 2026-12-30 12:23 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" st"
+    },
+    "ai_description": "New issue #2640 is open, proposing that the mlnode setup-envs command should keep existing developer settings intact when rerun. This matters because it prevents accidental overwrites during repeated setup, making local development workflows more stable and predictable. Check it out if you have hit this friction before."
+  },
+  {
+    "id": "evt_20261230175131_b02acde7",
+    "timestamp": "2026-12-30T17:51:31.013858+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2641 — [BUG] ML node unit test `test_download_model_cancelled` terminates the real process with pid 12345",
+      "url": "/community/issues/02641-bug-ml-node-unit-test-test-download-model-cancelled-terminat/",
+      "file": "02641-bug-ml-node-unit-test-test-download-model-cancelled-terminat.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node unit test `test_download_model_cancelled` terminates the real process with pid 12345\n    <span class=\"issues-number\">#2641</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gulldan\">@gulldan</a> opened 2026-12-30 14:16 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" st"
+    },
+    "ai_description": "New issue #2641 has been opened by @gulldan flagging a critical bug in the ML node unit test test_download_model_cancelled, which is accidentally killing the real process with pid 12345 instead of a test mock. This is a serious safety concern for our inference network, as it could disrupt live operations during testing. Please review and fix this urgently to keep our testing isolated from production processes."
+  },
+  {
+    "id": "evt_20261230175131_d17c0112",
+    "timestamp": "2026-12-30T17:51:31.013872+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2643 — [BUG] ML node: the download stall monitor restarts a healthy slow download, then stops watching",
+      "url": "/community/issues/02643-bug-ml-node-the-download-stall-monitor-restarts-a-healthy-sl/",
+      "file": "02643-bug-ml-node-the-download-stall-monitor-restarts-a-healthy-sl.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node: the download stall monitor restarts a healthy slow download, then stops watching\n    <span class=\"issues-number\">#2643</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gulldan\">@gulldan</a> opened 2026-12-30 14:27 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style"
+    },
+    "ai_description": "New issue #2643 reports a bug in the ML node where the download stall monitor incorrectly restarts a healthy but slow download, then stops monitoring it entirely. This is important because it could disrupt legitimate model transfers and leave future stalls undetected. Check it out and weigh in if you've hit similar download behavior."
+  },
+  {
     "id": "evt_20261230164425_385d406b",
     "timestamp": "2026-12-30T16:44:25.308041+00:00",
     "section": "gonka_docs",
@@ -8323,53 +8371,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bug in claim recovery\n    <span class=\"issues-number\">#511</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2025-12-26 21:55 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<d"
     },
     "ai_description": "Issue #511 \"Bug in claim recovery\" has been closed by @tcharchian. This matters because claim recovery is critical for users to access their rewards, and any bug there could block legitimate claims. The fix ensures smoother operations on the Gonka network, keeping your earned compute credits safe. Stay tuned for more updates."
-  },
-  {
-    "id": "evt_20261022192049_9cd70f76",
-    "timestamp": "2026-10-22T19:20:49.445308+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#518 — \"Request timestamp is in the future\" leads to missed inferences for hosts",
-      "url": "/community/issues/00518-request-timestamp-is-in-the-future-leads-to-missed-inference/",
-      "file": "00518-request-timestamp-is-in-the-future-leads-to-missed-inference.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    \"Request timestamp is in the future\" leads to missed inferences for hosts\n    <span class=\"issues-number\">#518</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-01-02 06:22 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" st"
-    },
-    "ai_description": "Issue #518 has been closed, addressing a bug where hosts were missing inferences due to the \"Request timestamp is in the future\" error. This fix ensures valid requests aren't incorrectly rejected, which should help hosts capture more inference opportunities. Thanks to @akup for reporting and driving this important improvement for the network. Closed with 3 comments, so the community engaged on the resolution."
-  },
-  {
-    "id": "evt_20261022192049_e4107460",
-    "timestamp": "2026-10-22T19:20:49.445321+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#520 — Fix gRPC Endpoint for Cosmostation wallet and Mintscan explorer dashboard",
-      "url": "/community/issues/00520-fix-grpc-endpoint-for-cosmostation-wallet-and-mintscan-explo/",
-      "file": "00520-fix-grpc-endpoint-for-cosmostation-wallet-and-mintscan-explo.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Fix gRPC Endpoint for Cosmostation wallet and Mintscan explorer dashboard\n    <span class=\"issues-number\">#520</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-06 00:34 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues"
-    },
-    "ai_description": "Issue #520 has been closed after fixing the gRPC endpoint that powers the Cosmostation wallet and Mintscan explorer dashboard. This ensures reliable connectivity for users relying on those tools to track the network. Thanks to @tcharchian for filing and resolving this. 🛠️📊 #gonka #infrastructure"
-  },
-  {
-    "id": "evt_20261022192049_4b2099a3",
-    "timestamp": "2026-10-22T19:20:49.445334+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#521 — Create a proxy endpoint that aggregates multiple internal RPC nodes behind a single public-facing address (for crypto wallets)",
-      "url": "/community/issues/00521-create-a-proxy-endpoint-that-aggregates-multiple-internal-rp/",
-      "file": "00521-create-a-proxy-endpoint-that-aggregates-multiple-internal-rp.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Create a proxy endpoint that aggregates multiple internal RPC nodes behind a single public-facing address (for crypto wallets)\n    <span class=\"issues-number\">#521</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-06 00:34 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"i"
-    },
-    "ai_description": "New issue #521 has been opened by @tcharchian proposing a proxy endpoint that consolidates multiple internal RPC nodes behind one public address for crypto wallets. This closed issue has already gathered 7 comments, signaling strong community interest in simplifying wallet connectivity and improving network reliability. Worth reviewing if you care about smoother integration for end users."
   }
 ]

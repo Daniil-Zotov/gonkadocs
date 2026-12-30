@@ -2,7 +2,7 @@
 title: "#2037 — [BUG, LOW] A failed inline catch-up read leaves a committed Start with funds reserved"
 source: https://github.com/gonka-ai/gonka/issues/2037
 issue_number: 2037
-synced_at: 2026-12-30T09:32:49Z
+synced_at: 2026-12-30T17:46:43Z
 template: issues-main.html
 ---
 
