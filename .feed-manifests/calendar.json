@@ -1,6 +1,6 @@
 {
   "section": "calendar",
-  "snapshot_time": "2026-12-30T04:19:48.842280+00:00",
+  "snapshot_time": "2026-12-30T09:44:48.782866+00:00",
   "files": {
     "1b608f38bcf9c2f73348e483c535a7b3f0d6bda283a50d79dbdc278ec8e7bdbe": {
       "title": "AMA: Работа маркетинг-комитета",
@@ -2837,14 +2837,14 @@
       "content_preview": "We're ICG - AI Influencer Lab. Under proposal #49 we grew 5 AI influencers in AI and tech for Gonka. Now they are ready to bring developers and vibe coders into the network on a steady basis.\n\nPhase 1…",
       "checksum": "36c3fc5c69310c7dc62e7c83e69d78012d1c5d8d6873660b2c6c35b091dbf0a1"
     },
-    "543a898bcbc8d91b076b60321d225c75478bb3a4d20fe85f5129b690333b522d": {
-      "title": "Voting ends: #127 – Activate Decode PoC",
+    "98b228f95fee8beb3b471e7feebe55bb1feee827e757c4e4eddd1e8fcb64ac15": {
+      "title": "Passed: #127 – Activate Decode PoC",
       "date": "2026-12-30",
       "time": "05:06 UTC",
-      "event_type": "proposal_vote_end",
+      "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/127/",
       "content_preview": "This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.\n\nThe v0.2.17 upgrade introduced Decode PoC. It currently runs du…",
-      "checksum": "6a51d82d8f2cfdf5800eb1f0108b48f193edb487c167c53cca96b17a446cf958"
+      "checksum": "887dc1ae31d45f4caf97fbcc10c750f3939cb8e1238ae2d1e73d22a6e516b605"
     }
   }
 }
