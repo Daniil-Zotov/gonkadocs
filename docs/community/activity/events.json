@@ -1,5 +1,29 @@
 [
   {
+    "id": "evt_20261230020746_6fe857c3",
+    "timestamp": "2026-12-30T02:07:46.673456+00:00",
+    "section": "calendar",
+    "action": "daily_reminder",
+    "item": {
+      "title": "Today: 1 events — Voting ends: #127 – Activate Decode PoC",
+      "url": "/community/calendar/",
+      "file": null
+    },
+    "details": {
+      "today": [
+        {
+          "title": "Voting ends: #127 – Activate Decode PoC",
+          "date": "2026-12-30",
+          "time": "05:06 UTC",
+          "event_type": "proposal_vote_end",
+          "url": "/proposals/proposals/2026-q4/127/"
+        }
+      ],
+      "count": 1
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261229212711_848231b7",
     "timestamp": "2026-12-29T21:27:11.704769+00:00",
     "section": "issues",
@@ -8343,21 +8367,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Node crash: Decimal precision panic in reputation calculation (v0.2.7-post1)\n    <span class=\"issues-number\">#546</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Olena\">@Olena</a> opened 2026-01-12 10:29 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-label"
     },
     "ai_description": "Issue #546 has been closed: a node crash caused by a decimal precision panic in the reputation calculation for v0.2.7-post1 has been resolved. This fix is important for network stability, as it removes a failure point that could halt nodes during scoring. Thanks to @Olena for reporting and the team for addressing it quickly."
-  },
-  {
-    "id": "evt_20261022192049_dec008a7",
-    "timestamp": "2026-10-22T19:20:49.445385+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#554 — [P2] Free inference exploit",
-      "url": "/community/issues/00554-p2-free-inference-exploit/",
-      "file": "00554-p2-free-inference-exploit.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P2] Free inference exploit\n    <span class=\"issues-number\">#554</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/akup\">@akup</a> opened 2026-01-14 12:30 UTC</span>\n    <span class=\"issues-meta-item\">4 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"><span class=\"issues-lab"
-    },
-    "ai_description": "Issue #554 has been closed after @akup reported a P2 free inference exploit. The fix addresses a loophole that allowed users to run inference without proper payment, protecting the network's economic integrity. Thanks to the community for the quick response on this one. 4 comments helped drive the resolution. 4 comments helped drive the resolution."
   }
 ]
