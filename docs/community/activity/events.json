@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261230164425_385d406b",
+    "timestamp": "2026-12-30T16:44:25.308041+00:00",
+    "section": "gonka_docs",
+    "action": "updated",
+    "item": {
+      "title": "Announcements",
+      "url": "/gonka/docs/network-updates/",
+      "file": "network-updates.md"
+    },
+    "details": {
+      "content_before": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 28, 2026\n\n**Decode PoC: voting is open**\n\n[Proposal 127, Activate Decode PoC](https://node3.gonka.ai/dashboard/gonka/gov/127)\n\nProposal 127 makes Decode PoC the main scheme for both regular PoC and Confirmation PoC. It also sets the weight multi",
+      "content_after": "# Announcements\n\n!!! note \"About this page\"\n\n    This page is maintained and updated by community members.\n   \n    To publish an announcement, for example, about a governance vote you started, please open a pull request in the gonka-docs repository: [https://github.com/gonka-ai/gonka-docs](https://github.com/gonka-ai/gonka-docs)\n   \n    This page is not guaranteed to be exhaustive. For the latest information, including governance vote launches and their current status, refer to on-chain data or check available explorers and dashboards.\n\n## December 30, 2026\n\n**PROPOSAL PASSED: Activate Decode PoC**\n\n[Proposal 127](https://node3.gonka.ai/dashboard/gonka/gov/127) has passed, and decode PoC is now active on the network.\n\nThe next PoC will already run on decode, so everyone needs to switch. Pl"
+    },
+    "ai_description": "The Announcements page has been updated to reflect that Proposal 127, Activate Decode PoC, has officially passed and is now live on the network. This means the next Proof of Contribution will run on the decode scheme, so all participants need to switch over to the new system. Congratulations to the community on this successful vote."
+  },
+  {
     "id": "evt_20261230094448_91e9a7c8",
     "timestamp": "2026-12-30T09:44:48.750096+00:00",
     "section": "calendar",
@@ -8355,21 +8371,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Create a proxy endpoint that aggregates multiple internal RPC nodes behind a single public-facing address (for crypto wallets)\n    <span class=\"issues-number\">#521</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-06 00:34 UTC</span>\n    <span class=\"issues-meta-item\">7 comments</span>\n    <span class=\"i"
     },
     "ai_description": "New issue #521 has been opened by @tcharchian proposing a proxy endpoint that consolidates multiple internal RPC nodes behind one public address for crypto wallets. This closed issue has already gathered 7 comments, signaling strong community interest in simplifying wallet connectivity and improving network reliability. Worth reviewing if you care about smoother integration for end users."
-  },
-  {
-    "id": "evt_20261022192049_cf4103b8",
-    "timestamp": "2026-10-22T19:20:49.445347+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#522 — Add support for text-to-video models and inference to the network",
-      "url": "/community/issues/00522-add-support-for-text-to-video-models-and-inference-to-the-ne/",
-      "file": "00522-add-support-for-text-to-video-models-and-inference-to-the-ne.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Add support for text-to-video models and inference to the network\n    <span class=\"issues-number\">#522</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2026-01-06 00:34 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div"
-    },
-    "ai_description": "New issue #522 has been opened by @tcharchian proposing support for text-to-video models and inference on the Gonka network. This is a significant step toward expanding the platform's capabilities beyond text and image generation, opening up new possibilities for creators and developers. Head over to the issue to share your thoughts on this exciting direction."
   }
 ]
