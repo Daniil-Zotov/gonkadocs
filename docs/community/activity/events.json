@@ -1,5 +1,21 @@
 [
   {
+    "id": "evt_20261230093810_e571169a",
+    "timestamp": "2026-12-30T09:38:10.282081+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2627 — [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32",
+      "url": "/community/issues/02627-bug-dapi-evicts-ml-node-locks-after-20-minutes-while-a-strea/",
+      "file": "02627-bug-dapi-evicts-ml-node-locks-after-20-minutes-while-a-strea.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32\n    <span class=\"issues-number\">#2627</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Code7unner\">@Code7unner</a> opened 2026-12-28 18:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32\n    <span class=\"issues-number\">#2627</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Code7unner\">@Code7unner</a> opened 2026-12-28 18:05 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to"
+    },
+    "ai_description": null
+  },
+  {
     "id": "evt_20261230020746_6fe857c3",
     "timestamp": "2026-12-30T02:07:46.673456+00:00",
     "section": "calendar",
@@ -8351,21 +8367,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Node resync from snapshot caused missed inference tasks due to large application.db\n    <span class=\"issues-number\">#527</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/bingcongokk\">@bingcongokk</a> opened 2026-01-06 16:35 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div c"
     },
     "ai_description": "Issue #527 has been closed after reporting that node resyncs from snapshots caused missed inference tasks due to a large application.db. This highlights the importance of optimizing snapshot data for node reliability. Thanks to @bingcongokk for flagging this operational concern. The community should watch for related fixes to prevent task delays."
-  },
-  {
-    "id": "evt_20261022192049_1fd2292f",
-    "timestamp": "2026-10-22T19:20:49.445372+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#546 — Node crash: Decimal precision panic in reputation calculation (v0.2.7-post1)",
-      "url": "/community/issues/00546-node-crash-decimal-precision-panic-in-reputation-calculation/",
-      "file": "00546-node-crash-decimal-precision-panic-in-reputation-calculation.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Node crash: Decimal precision panic in reputation calculation (v0.2.7-post1)\n    <span class=\"issues-number\">#546</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Olena\">@Olena</a> opened 2026-01-12 10:29 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-label"
-    },
-    "ai_description": "Issue #546 has been closed: a node crash caused by a decimal precision panic in the reputation calculation for v0.2.7-post1 has been resolved. This fix is important for network stability, as it removes a failure point that could halt nodes during scoring. Thanks to @Olena for reporting and the team for addressing it quickly."
   }
 ]

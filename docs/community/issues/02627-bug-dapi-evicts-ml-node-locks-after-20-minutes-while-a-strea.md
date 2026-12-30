@@ -2,7 +2,7 @@
 title: "#2627 — [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32"
 source: https://github.com/gonka-ai/gonka/issues/2627
 issue_number: 2627
-synced_at: 2026-12-30T01:56:48Z
+synced_at: 2026-12-30T09:32:41Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/Code7unner">@Code7unner</a> opened 2026-12-28 18:05 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-28 18:05 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-30 08:53 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -137,6 +137,29 @@ Workaround until then: set `NODE_MANAGER_LOCK_TTL_SECONDS` above the execution t
 
 I can open a PR against `upgrade-v0.2.18`, where other dapi fixes go, if the approach is fine.
 
+</div>
+
+---
+
+## 💬 Comments (2)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Ryanchen911">@Ryanchen911</a></span>
+    <span class="issues-meta-item">commented 2026-12-30 07:28 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>@Code7unner I’m in favor of keeping this separate from #2575 and #2213. The floor in #2628 also covers existing installs that still pass 1200 explicitly. The broker TTL and eviction tests passed 10 runs locally. One small suggestion: log the effective TTL when it overrides the configured value, so operators know how long a stale lock will stick around after a crash.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/Code7unner">@Code7unner</a></span>
+    <span class="issues-meta-item">commented 2026-12-30 08:53 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Thanks for running the tests. Good idea, I added it to #2628: when dapi raises the TTL above the configured value, it logs both. It does this once, and again only if the effective value changes, because eviction runs every 30 s and many hosts still pass 1200.</p>
+  </div>
 </div>
 
 ---

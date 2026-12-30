@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2026-12-30T02:02:34.929797+00:00",
+  "snapshot_time": "2026-12-30T09:39:12.321559+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -5574,10 +5574,13 @@
     "02627-bug-dapi-evicts-ml-node-locks-after-20-minutes-while-a-strea.md": {
       "title": "#2627 — [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32\n    <span class=\"issues-number\">#2627</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Code7unner\">@Code7unner</a> opened 2026-12-28 18:05 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to",
-      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "comment_bodies": [],
-      "checksum": "1131ec98ef531be35681064063ad6ec715cbd89f66aac347b8624ee720a4d739"
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32\n    <span class=\"issues-number\">#2627</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Code7unner\">@Code7unner</a> opened 2026-12-28 18:05 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-to",
+      "comment_checksum": "53a2a766824f411256d41c073848fe36f780559a8e1d5438396190eab24ec16e",
+      "comment_bodies": [
+        "@Code7unner I’m in favor of keeping this separate from #2575 and #2213. The floor in #2628 also covers existing installs that still pass 1200 explicitly. The broker TTL and eviction tests passed 10 runs locally. One small suggestion: log the effective TTL when it overrides the configured value, so operators know how long a stale lock will stick around after a crash.",
+        "Thanks for running the tests. Good idea, I added it to #2628: when dapi raises the TTL above the configured value, it logs both. It does this once, and again only if the effective value changes, because eviction runs every 30 s and many hosts still pass 1200."
+      ],
+      "checksum": "a97c4b28791804d426e6c8489ef8eca4e03480394ef7d818227e0b0e1be44983"
     },
     "02629-versiond-router-adds-about-013-to-021-s-to-streamed-tokens-h.md": {
       "title": "#2629 — versiond-router adds about 0.13 to 0.21 s to streamed tokens (HAProxy waits for full packets)",
