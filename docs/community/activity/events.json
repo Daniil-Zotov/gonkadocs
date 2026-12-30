@@ -17,7 +17,7 @@
       "event_type": "proposal_report",
       "url": "/proposals/proposals/2026-q4/127/"
     },
-    "ai_description": "Added: Passed: #127 – Activate Decode PoC. This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models. The v0.2.17 upgrade introduced Decode PoC. It currently runs du…"
+    "ai_description": "Decode PoC is now officially live for both regular and confirmation tasks, with a 1.2 weight multiplier applied across all models. This brings the experimental feature from v0.2.17 into full operation, boosting reward potential for participants. Expect more efficient verification and a fairer incentive structure as the network rolls this out."
   },
   {
     "id": "evt_20261230093810_e571169a",
