@@ -3,7 +3,7 @@ title: "#1990 — BioFi / DeSci Core: A Universal Protocol for Exchanging Tokens
 source: https://github.com/gonka-ai/gonka/discussions/1990
 discussion_number: 1990
 category: protocol-improvements
-synced_at: 2026-12-30T06:00:22Z
+synced_at: 2026-12-30T14:04:43Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #1990](https://github.com/gonka-ai/gonka/discussions/1990) every hour. 
