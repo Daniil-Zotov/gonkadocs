@@ -23560,7 +23560,7 @@ Once your proposal is written, promote it on Discord and other platforms to gath
 ## Overview
 
 126Total Proposals
-83Passed (66%)
+84Passed (67%)
 41Rejected (33%)
 1Failed (1%)
 
@@ -23580,16 +23580,15 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
 
   
     #127 – Activate Decode PoC
-    
-    Voting
+    Passed
   
   
     Submitted 2026-12-28
     Voting ends 2026-12-30
   
   This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…
-  Yes 100.0% (842,844) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 39.8% (842,844 / 2,119,654) · Quorum 25% (529,913)
+  Yes 100.0% (982,880) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 42.2% (982,880 / 2,326,443) · Quorum 25% (581,610)
 
   
     #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network
@@ -25048,7 +25047,7 @@ $144,150 USDT · 203,750 GNK · Bounty Reward
   Proposal updates epoch_length and restrictions length according to real block length in seconds.
   Yes 100.0% (74,474) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
 
-126 proposals across 6 quarters. Last updated: 2026-12-30 00:22 UTC
+126 proposals across 6 quarters. Last updated: 2026-12-30 06:59 UTC
 
 function _ovInit() {
   document.querySelectorAll('.prop-vote-countdown').forEach(function(el) {
@@ -74631,7 +74630,7 @@ Contract Details
 ## 2026-Q4 Summary
 
 18Total Proposals
-11Passed (61%)
+12Passed (67%)
 6Rejected (33%)
 
 Funding / Grants10
@@ -74647,16 +74646,15 @@ GRC / Restitution1
 
   
     #127 – Activate Decode PoC
-    
-    Voting
+    Passed
   
   
     Submitted 2026-12-28
     Voting ends 2026-12-30
   
   This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…
-  Yes 100.0% (842,844) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
-  ✓ Turnout 39.8% (842,844 / 2,119,654) · Quorum 25% (529,913)
+  Yes 100.0% (982,880) · No 0.0% (0) · Veto 0.0% (0) · Abstain 0.0% (0)
+  ✓ Turnout 42.2% (982,880 / 2,326,443) · Quorum 25% (581,610)
 
   
     #126 – Gonka AI Ambassadors Phase 2: a steady flow of developers into the network
@@ -78055,7 +78053,7 @@ Contract Details
 
 # #127 – Activate Decode PoC
 
-Voting
+Passed
 
 **Proposal ID:** `127`
 
@@ -78089,12 +78087,12 @@ If the proposal passes, hosts must switch to an MLNode image that supports Decod
     
   
   
-    Yes 100.0% (842,844)
+    Yes 100.0% (982,880)
     No 0.0% (0)
     Veto 0.0% (0)
     Abstain 0.0% (0)
-    Total 842,844 votes
-    ✓ Turnout 39.8% (842,844 / 2,119,654) · Quorum 25% (529,913)
+    Total 982,880 votes
+    ✓ Turnout 42.2% (982,880 / 2,326,443) · Quorum 25% (581,610)
   
 
 Voters
