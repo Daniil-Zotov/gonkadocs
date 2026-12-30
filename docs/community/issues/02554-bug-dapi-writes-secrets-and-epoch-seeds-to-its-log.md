@@ -2,7 +2,7 @@
 title: "#2554 — [BUG] dapi writes secrets and epoch seeds to its log"
 source: https://github.com/gonka-ai/gonka/issues/2554
 issue_number: 2554
-synced_at: 2026-12-29T21:20:29Z
+synced_at: 2026-12-30T01:57:11Z
 template: issues-main.html
 ---
 

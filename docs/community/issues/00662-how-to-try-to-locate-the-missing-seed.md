@@ -2,7 +2,7 @@
 title: "#662 — How to try to locate the missing seed"
 source: https://github.com/gonka-ai/gonka/issues/662
 issue_number: 662
-synced_at: 2026-12-29T21:25:54Z
+synced_at: 2026-12-30T02:01:34Z
 template: issues-main.html
 ---
 

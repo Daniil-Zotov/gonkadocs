@@ -2,7 +2,7 @@
 title: "#429 — Cleaning nats"
 source: https://github.com/gonka-ai/gonka/issues/429
 issue_number: 429
-synced_at: 2026-12-29T21:26:40Z
+synced_at: 2026-12-30T02:02:09Z
 template: issues-main.html
 ---
 
