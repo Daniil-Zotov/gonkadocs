@@ -3,7 +3,7 @@ title: "#2610 — How long a PoC stage really is: last commit after 176-189 s, e
 source: https://github.com/gonka-ai/gonka/discussions/2610
 discussion_number: 2610
 category: show-and-tell
-synced_at: 2026-12-30T14:04:32Z
+synced_at: 2026-12-30T20:44:04Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2610](https://github.com/gonka-ai/gonka/discussions/2610) every hour. 
