@@ -11,7 +11,7 @@
       <link>https://gonkadocs.com/proposals/proposals/2026-q4/127/</link>
       <guid isPermaLink="true">https://gonkadocs.com/proposals/proposals/2026-q4/127/</guid>
       <pubDate>Mon, 28 Dec 2026 05:06:04 +0000</pubDate>
-      <category>Voting</category>
+      <category>Passed</category>
       <description>This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.
 
 The v0.2.17 upgrade introduced Decode PoC. It currently runs during the first Confirmation PoC of each epoch without affecting host weights.

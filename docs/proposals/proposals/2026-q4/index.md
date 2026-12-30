@@ -35,7 +35,7 @@ hide:
 
 <div class="qs-stats">
 <div class="qs-stat total"><span class="qs-num">18</span><span class="qs-desc">Total Proposals</span></div>
-<div class="qs-stat passed"><span class="qs-num">11</span><span class="qs-desc">Passed (61%)</span></div>
+<div class="qs-stat passed"><span class="qs-num">12</span><span class="qs-desc">Passed (67%)</span></div>
 <div class="qs-stat rejected"><span class="qs-num">6</span><span class="qs-desc">Rejected (33%)</span></div>
 
 </div>
@@ -56,19 +56,18 @@ hide:
 <div class="prop-quarter">
 <h2>2026-Q4</h2>
 <p>18 proposals</p>
-<div class="prop-card" data-status="prop-voting" data-voting-end="2026-12-30T05:06:04.851030737Z">
+<div class="prop-card" data-status="prop-passed">
   <div class="prop-card-header">
     <a href="127/" class="prop-card-title">#127 – Activate Decode PoC</a>
-    <span class="prop-vote-countdown" data-deadline="2026-12-30T05:06:04.851030737Z"></span>
-    <span class="prop-badge prop-voting">Voting</span>
+    <span class="prop-badge prop-passed">Passed</span>
   </div>
   <div class="prop-card-meta">
     <span>Submitted 2026-12-28</span>
     <span>Voting ends 2026-12-30</span>
   </div>
   <div class="prop-card-desc">This proposal activates Decode PoC for both regular PoC and Confirmation PoC. It also sets the weight multiplier to 1.2 for all models.  The v0.2.17 upgrade introduced Decode PoC. It currently runs du…</div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (842,844)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
-  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>39.8%</strong> (842,844 / 2,119,654) · Quorum <strong>25%</strong> (529,913)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">Yes <strong>100.0%</strong> (982,880)</span> · <span class="prop-tally-no-text">No <strong>0.0%</strong> (0)</span> · <span class="prop-tally-veto-text">Veto <strong>0.0%</strong> (0)</span> · <span class="prop-tally-abstain-text">Abstain <strong>0.0%</strong> (0)</span></div>
+  <div class="prop-card-tally"><span class="prop-tally-yes-text">✓ Turnout <strong>42.2%</strong> (982,880 / 2,326,443) · Quorum <strong>25%</strong> (581,610)</span></div>
 </div>
 
 <div class="prop-card" data-status="prop-rejected">
