@@ -2,7 +2,7 @@
 title: "#2568 — [BUG] Proof of Compute challenges apply the participant blocklist inconsistently"
 source: https://github.com/gonka-ai/gonka/issues/2568
 issue_number: 2568
-synced_at: 2026-12-30T17:46:59Z
+synced_at: 2026-12-30T23:46:34Z
 template: issues-main.html
 ---
 

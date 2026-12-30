@@ -2,7 +2,7 @@
 title: "#2565 — devshardctl: escrow cannot be settled on v0.2.18, host_stats slots are not sorted"
 source: https://github.com/gonka-ai/gonka/issues/2565
 issue_number: 2565
-synced_at: 2026-12-30T17:46:56Z
+synced_at: 2026-12-30T23:46:31Z
 template: issues-main.html
 ---
 

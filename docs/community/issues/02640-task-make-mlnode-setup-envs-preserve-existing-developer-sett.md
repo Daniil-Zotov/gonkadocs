@@ -2,7 +2,7 @@
 title: "#2640 — [TASK] Make mlnode setup-envs preserve existing developer settings on reruns"
 source: https://github.com/gonka-ai/gonka/issues/2640
 issue_number: 2640
-synced_at: 2026-12-30T17:46:36Z
+synced_at: 2026-12-30T23:46:12Z
 template: issues-main.html
 ---
 

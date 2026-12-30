@@ -2,7 +2,7 @@
 title: "#865 — Hard‑coded dummy TLS key/certs used for Gloo transport in training manager Body"
 source: https://github.com/gonka-ai/gonka/issues/865
 issue_number: 865
-synced_at: 2026-12-30T17:50:17Z
+synced_at: 2026-12-30T23:49:25Z
 template: issues-main.html
 ---
 

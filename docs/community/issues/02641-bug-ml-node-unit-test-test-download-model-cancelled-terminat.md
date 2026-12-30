@@ -2,7 +2,7 @@
 title: "#2641 — [BUG] ML node unit test `test_download_model_cancelled` terminates the real process with pid 12345"
 source: https://github.com/gonka-ai/gonka/issues/2641
 issue_number: 2641
-synced_at: 2026-12-30T17:46:35Z
+synced_at: 2026-12-30T23:46:12Z
 template: issues-main.html
 ---
 

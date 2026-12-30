@@ -2,7 +2,7 @@
 title: "#574 — Membership for correct epoch for Validation requests"
 source: https://github.com/gonka-ai/gonka/issues/574
 issue_number: 574
-synced_at: 2026-12-30T17:50:51Z
+synced_at: 2026-12-30T23:49:55Z
 template: issues-main.html
 ---
 
