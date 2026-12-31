@@ -5,12 +5,87 @@ template: issues-main.html
 
 # Issues: no-label
 
-Issues with label **no-label**. Total: **397**.
-Updated: `2026-12-30 23:50 UTC`.
+Issues with label **no-label**. Total: **401**.
+Updated: `2026-12-31 06:55 UTC`.
 
 [← All Issues](../../index.md)
 
 <ul class="issues-list">
+<li class="issues-list-item">
+  <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+  <div class="issues-body">
+    <div class="issues-title">
+      <a href="../../01986-devshard-store-io-under-the-per-escrow-sessionmu-serialises-/">devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load</a>
+      <span class="issues-number">#1986</span>
+    </div>
+    
+    <div class="issues-labels"></div>
+    <div class="issues-meta">
+      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 27 minutes ago</span>
+      
+    </div>
+  </div>
+</li>
+<li class="issues-list-item">
+  <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+  <div class="issues-body">
+    <div class="issues-title">
+      <a href="../../02651-bug-ml-node-a-vllm-backend-that-recovers-during-a-poc-stage-/">[BUG] ML node: a vLLM backend that recovers during a PoC stage gets nonces assigned to the running backends</a>
+      <span class="issues-number">#2651</span>
+    </div>
+    
+    <div class="issues-labels"></div>
+    <div class="issues-meta">
+      <span class="issues-meta-item"><a href="https://github.com/gulldan">@gulldan</a> opened 2 hours ago</span>
+      
+    </div>
+  </div>
+</li>
+<li class="issues-list-item">
+  <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+  <div class="issues-body">
+    <div class="issues-title">
+      <a href="../../02649-bug-ml-node-the-download-subprocess-keeps-running-after-the-/">[BUG] ML node: the download subprocess keeps running after the 24-hour download timeout</a>
+      <span class="issues-number">#2649</span>
+    </div>
+    
+    <div class="issues-labels"></div>
+    <div class="issues-meta">
+      <span class="issues-meta-item"><a href="https://github.com/gulldan">@gulldan</a> opened 4 hours ago</span>
+      
+    </div>
+  </div>
+</li>
+<li class="issues-list-item">
+  <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+  <div class="issues-body">
+    <div class="issues-title">
+      <a href="../../02647-bug-gateway-requests-held-back-by-a-starving-queue-head-stay/">[BUG] gateway: requests held back by a starving queue head stay queued after the head leaves</a>
+      <span class="issues-number">#2647</span>
+    </div>
+    
+    <div class="issues-labels"></div>
+    <div class="issues-meta">
+      <span class="issues-meta-item"><a href="https://github.com/hotandcold109-glitch">@hotandcold109-glitch</a> opened 5 hours ago</span>
+      
+    </div>
+  </div>
+</li>
+<li class="issues-list-item">
+  <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+  <div class="issues-body">
+    <div class="issues-title">
+      <a href="../../02645-bug-ml-node-stop-answers-ok-while-some-vllm-instances-are-st/">[BUG] ML node: /stop answers OK while some vLLM instances are still running</a>
+      <span class="issues-number">#2645</span>
+    </div>
+    
+    <div class="issues-labels"></div>
+    <div class="issues-meta">
+      <span class="issues-meta-item"><a href="https://github.com/hotandcold109-glitch">@hotandcold109-glitch</a> opened 6 hours ago</span>
+      
+    </div>
+  </div>
+</li>
 <li class="issues-list-item">
   <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
   <div class="issues-body">
@@ -21,7 +96,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/gulldan">@gulldan</a> opened 9 hours ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/gulldan">@gulldan</a> opened 16 hours ago</span>
       
     </div>
   </div>
@@ -36,7 +111,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/gulldan">@gulldan</a> opened 9 hours ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/gulldan">@gulldan</a> opened 16 hours ago</span>
       
     </div>
   </div>
@@ -51,7 +126,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/yingxiong55889-hub">@yingxiong55889-hub</a> opened 11 hours ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/yingxiong55889-hub">@yingxiong55889-hub</a> opened 18 hours ago</span>
       
     </div>
   </div>
@@ -66,7 +141,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/Code7unner">@Code7unner</a> opened 14 hours ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/Code7unner">@Code7unner</a> opened 22 hours ago</span>
       
     </div>
   </div>
@@ -137,21 +212,6 @@ Updated: `2026-12-30 23:50 UTC`.
     <div class="issues-title">
       <a href="../../02613-feature-devshard-gateway-report-the-time-to-first-content-of/">[FEATURE] devshard gateway: report the time to first content of finished answers in the accounting API</a>
       <span class="issues-number">#2613</span>
-    </div>
-    
-    <div class="issues-labels"></div>
-    <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 1 day ago</span>
-      
-    </div>
-  </div>
-</li>
-<li class="issues-list-item">
-  <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
-  <div class="issues-body">
-    <div class="issues-title">
-      <a href="../../01986-devshard-store-io-under-the-per-escrow-sessionmu-serialises-/">devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load</a>
-      <span class="issues-number">#1986</span>
     </div>
     
     <div class="issues-labels"></div>
@@ -306,7 +366,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/erkancamli">@erkancamli</a> opened 2 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/erkancamli">@erkancamli</a> opened 3 days ago</span>
       
     </div>
   </div>
@@ -381,7 +441,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 5 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 6 days ago</span>
       
     </div>
   </div>
@@ -501,7 +561,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a> opened 6 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a> opened 7 days ago</span>
       
     </div>
   </div>
@@ -516,7 +576,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a> opened 6 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/chenyiheng162-byte">@chenyiheng162-byte</a> opened 7 days ago</span>
       
     </div>
   </div>
@@ -531,7 +591,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 6 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 7 days ago</span>
       
     </div>
   </div>
@@ -546,7 +606,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/gafrustam">@gafrustam</a> opened 6 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/gafrustam">@gafrustam</a> opened 7 days ago</span>
       
     </div>
   </div>
@@ -606,7 +666,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 7 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 8 days ago</span>
       
     </div>
   </div>
@@ -696,7 +756,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 10 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 11 days ago</span>
       
     </div>
   </div>
@@ -711,7 +771,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 10 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 11 days ago</span>
       
     </div>
   </div>
@@ -726,7 +786,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 10 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 11 days ago</span>
       
     </div>
   </div>
@@ -741,7 +801,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 10 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 11 days ago</span>
       
     </div>
   </div>
@@ -756,7 +816,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 10 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 11 days ago</span>
       
     </div>
   </div>
@@ -771,7 +831,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 10 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/vitaly-andr">@vitaly-andr</a> opened 11 days ago</span>
       
     </div>
   </div>
@@ -831,7 +891,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 12 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/maria-mitina">@maria-mitina</a> opened 13 days ago</span>
       
     </div>
   </div>
@@ -876,7 +936,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 13 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 14 days ago</span>
       
     </div>
   </div>
@@ -891,7 +951,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 13 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 14 days ago</span>
       
     </div>
   </div>
@@ -906,7 +966,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 13 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 14 days ago</span>
       
     </div>
   </div>
@@ -921,7 +981,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 13 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 14 days ago</span>
       
     </div>
   </div>
@@ -951,7 +1011,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/EazyHood">@EazyHood</a> opened 14 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/EazyHood">@EazyHood</a> opened 15 days ago</span>
       
     </div>
   </div>
@@ -966,7 +1026,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/Ryanchen911">@Ryanchen911</a> opened 18 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/Ryanchen911">@Ryanchen911</a> opened 19 days ago</span>
       
     </div>
   </div>
@@ -1026,7 +1086,7 @@ Updated: `2026-12-30 23:50 UTC`.
     
     <div class="issues-labels"></div>
     <div class="issues-meta">
-      <span class="issues-meta-item"><a href="https://github.com/a-kuprin">@a-kuprin</a> opened 26 days ago</span>
+      <span class="issues-meta-item"><a href="https://github.com/a-kuprin">@a-kuprin</a> opened 27 days ago</span>
       
     </div>
   </div>

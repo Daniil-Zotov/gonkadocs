@@ -2,7 +2,7 @@
 title: "#339 — [P1] Distributed vs truly decentralized and trustless and where we there"
 source: https://github.com/gonka-ai/gonka/issues/339
 issue_number: 339
-synced_at: 2026-12-30T23:49:30Z
+synced_at: 2026-12-31T06:53:54Z
 template: issues-main.html
 ---
 

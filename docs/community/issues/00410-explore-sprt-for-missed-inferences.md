@@ -2,7 +2,7 @@
 title: "#410 — Explore SPRT for missed inferences"
 source: https://github.com/gonka-ai/gonka/issues/410
 issue_number: 410
-synced_at: 2026-12-30T23:49:47Z
+synced_at: 2026-12-31T06:54:16Z
 template: issues-main.html
 ---
 

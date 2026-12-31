@@ -1,5 +1,85 @@
 [
   {
+    "id": "evt_20261231065513_05e5ffbb",
+    "timestamp": "2026-12-31T06:55:13.873027+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2645 — [BUG] ML node: /stop answers OK while some vLLM instances are still running",
+      "url": "/community/issues/02645-bug-ml-node-stop-answers-ok-while-some-vllm-instances-are-st/",
+      "file": "02645-bug-ml-node-stop-answers-ok-while-some-vllm-instances-are-st.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node: /stop answers OK while some vLLM instances are still running\n    <span class=\"issues-number\">#2645</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/hotandcold109-glitch\">@hotandcold109-glitch</a> opened 2026-12-31 00:00 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\""
+    },
+    "ai_description": "New issue #2645 has been opened by @hotandcold109-glitch reporting a bug where the ML node's /stop command returns OK even though some vLLM instances are still running. This is an important reliability concern for anyone managing inference workloads, as it could lead to incomplete shutdowns and resource leaks. Please join the discussion if you've experienced similar behavior."
+  },
+  {
+    "id": "evt_20261231065513_ce025753",
+    "timestamp": "2026-12-31T06:55:13.873047+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2647 — [BUG] gateway: requests held back by a starving queue head stay queued after the head leaves",
+      "url": "/community/issues/02647-bug-gateway-requests-held-back-by-a-starving-queue-head-stay/",
+      "file": "02647-bug-gateway-requests-held-back-by-a-starving-queue-head-stay.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] gateway: requests held back by a starving queue head stay queued after the head leaves\n    <span class=\"issues-number\">#2647</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/hotandcold109-glitch\">@hotandcold109-glitch</a> opened 2026-12-31 01:17 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div clas"
+    },
+    "ai_description": "New issue #2647 has been opened by @hotandcold109-glitch, reporting a gateway bug where requests stuck behind a slow or stalled queue head remain queued even after that head leaves. This is important for the community because it can cause unnecessary delays in inference processing, so we encourage maintainers to investigate and fix the queue handling logic."
+  },
+  {
+    "id": "evt_20261231065513_8d1c6cba",
+    "timestamp": "2026-12-31T06:55:13.873058+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2649 — [BUG] ML node: the download subprocess keeps running after the 24-hour download timeout",
+      "url": "/community/issues/02649-bug-ml-node-the-download-subprocess-keeps-running-after-the-/",
+      "file": "02649-bug-ml-node-the-download-subprocess-keeps-running-after-the-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node: the download subprocess keeps running after the 24-hour download timeout\n    <span class=\"issues-number\">#2649</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gulldan\">@gulldan</a> opened 2026-12-31 02:34 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin"
+    },
+    "ai_description": "New issue #2649 has been opened by @gulldan reporting a bug where the ML node's download subprocess continues running even after the 24-hour timeout expires. This is important because it means downloads can hang indefinitely, wasting resources and potentially blocking other tasks on the network."
+  },
+  {
+    "id": "evt_20261231065513_d0be74e2",
+    "timestamp": "2026-12-31T06:55:13.873068+00:00",
+    "section": "issues",
+    "action": "new",
+    "item": {
+      "title": "#2651 — [BUG] ML node: a vLLM backend that recovers during a PoC stage gets nonces assigned to the running backends",
+      "url": "/community/issues/02651-bug-ml-node-a-vllm-backend-that-recovers-during-a-poc-stage-/",
+      "file": "02651-bug-ml-node-a-vllm-backend-that-recovers-during-a-poc-stage-.md"
+    },
+    "details": {
+      "status": null,
+      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    [BUG] ML node: a vLLM backend that recovers during a PoC stage gets nonces assigned to the running backends\n    <span class=\"issues-number\">#2651</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/gulldan\">@gulldan</a> opened 2026-12-31 04:10 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-l"
+    },
+    "ai_description": "A new bug report has been opened by @guldan highlighting an issue where a vLLM backend recovering during a proof-of-concept stage can receive nonces already assigned to running backends. This could lead to duplicate or conflicting nonce assignments, potentially affecting inference integrity. Worth keeping an eye on for anyone running ML nodes."
+  },
+  {
+    "id": "evt_20261231065513_9fbfe8be",
+    "timestamp": "2026-12-31T06:55:13.873234+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#1986 — devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load",
+      "url": "/community/issues/01986-devshard-store-io-under-the-per-escrow-sessionmu-serialises-/",
+      "file": "01986-devshard-store-io-under-the-per-escrow-sessionmu-serialises-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load\n    <span class=\"issues-number\">#1986</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-10-12 22:21 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" ",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load\n    <span class=\"issues-number\">#1986</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/kaileido\">@kaileido</a> opened 2026-10-12 22:21 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\""
+    },
+    "ai_description": "Issue #1986 on devshard now has a second comment, though the core problem remains open. The discussion is growing around how storing I/O under the per-escrow Session.mu serializes all requests for an escrow under load — a scalability bottleneck worth watching. Check the thread to see the new perspective and weigh in if you've hit this in practice."
+  },
+  {
     "id": "evt_20261230175131_706b5b03",
     "timestamp": "2026-12-30T17:51:31.013829+00:00",
     "section": "issues",
@@ -8291,85 +8371,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    [P1] Certik (finalization)\n    <span class=\"issues-number\">#468</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2025-12-03 23:32 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div"
     },
     "ai_description": "Issue #468 on Certik finalization has been closed, wrapping up the audit-related work with no open comments. This marks the completion of a priority task that helps ensure the network's security posture is verified. Thanks to @tcharchian for driving this to closure.Issue #468 on Certik finalization has been closed, wrapping up the audit-related work with no open comments. This marks the completion of a priority task that helps ensure the network's security posture is verified. Thanks to @tcharchian for driving this to closure."
-  },
-  {
-    "id": "evt_20261022192049_cb3613f2",
-    "timestamp": "2026-10-22T19:20:49.445240+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#470 — Move payload off chain",
-      "url": "/community/issues/00470-move-payload-off-chain/",
-      "file": "00470-move-payload-off-chain.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Move payload off chain\n    <span class=\"issues-number\">#470</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2025-12-04 20:08 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<d"
-    },
-    "ai_description": "Issue #470 \"Move payload off chain\" has been closed. The proposal to shift payload data off the blockchain was resolved, which could reduce on-chain storage costs and improve network efficiency. Thanks to @tcharchian for opening this discussion and to the community for weighing in. Stay tuned for updates on how this change may be implemented."
-  },
-  {
-    "id": "evt_20261022192049_70159c4c",
-    "timestamp": "2026-10-22T19:20:49.445254+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#491 — Race Condition in Epoch Initialization Causes Random Node Exclusion",
-      "url": "/community/issues/00491-race-condition-in-epoch-initialization-causes-random-node-ex/",
-      "file": "00491-race-condition-in-epoch-initialization-causes-random-node-ex.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Race Condition in Epoch Initialization Causes Random Node Exclusion\n    <span class=\"issues-number\">#491</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/baychak\">@baychak</a> opened 2025-12-13 17:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" st"
-    },
-    "ai_description": "Issue #491 has been closed after addressing a race condition in epoch initialization that could randomly exclude nodes from the network. This fix ensures more reliable and fair node participation, strengthening the overall stability of the inference network for everyone. Thanks to @baychak for flagging this important bug. 🛠️⚡️"
-  },
-  {
-    "id": "evt_20261022192049_1f2a8de1",
-    "timestamp": "2026-10-22T19:20:49.445267+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#498 — Unable to start baecon node",
-      "url": "/community/issues/00498-unable-to-start-baecon-node/",
-      "file": "00498-unable-to-start-baecon-node.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Unable to start baecon node\n    <span class=\"issues-number\">#498</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Knoxpix\">@Knoxpix</a> opened 2025-12-19 08:41 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<di"
-    },
-    "ai_description": "A new issue #498 has been closed reporting that the baecon node fails to start. The reporter, @Knoxpix, submitted the problem on December 19th and it has already been resolved with one comment. Thanks to everyone involved in quickly addressing this startup blocker. If you hit a similar issue, check the closed thread for the fix."
-  },
-  {
-    "id": "evt_20261022192049_c8b5b2f9",
-    "timestamp": "2026-10-22T19:20:49.445281+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#499 — Chat Completions aren't working",
-      "url": "/community/issues/00499-chat-completions-arent-working/",
-      "file": "00499-chat-completions-arent-working.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Chat Completions aren't working\n    <span class=\"issues-number\">#499</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/pentoxine\">@pentoxine</a> opened 2025-12-20 02:05 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</d"
-    },
-    "ai_description": "Issue #499, reporting broken Chat Completions, has been closed after the fix was confirmed. Thanks to @pentoxine for flagging it and to everyone who helped troubleshoot. If you hit any similar issues, keep the reports coming. (Note: no funding was involved in this fix.) The community can now rely on stable Chat Completions again."
-  },
-  {
-    "id": "evt_20261022192049_7510f3af",
-    "timestamp": "2026-10-22T19:20:49.445293+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#511 — Bug in claim recovery",
-      "url": "/community/issues/00511-bug-in-claim-recovery/",
-      "file": "00511-bug-in-claim-recovery.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    Bug in claim recovery\n    <span class=\"issues-number\">#511</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/tcharchian\">@tcharchian</a> opened 2025-12-26 21:55 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;\"></div>\n</div>\n\n<d"
-    },
-    "ai_description": "Issue #511 \"Bug in claim recovery\" has been closed by @tcharchian. This matters because claim recovery is critical for users to access their rewards, and any bug there could block legitimate claims. The fix ensures smoother operations on the Gonka network, keeping your earned compute credits safe. Stay tuned for more updates."
   }
 ]

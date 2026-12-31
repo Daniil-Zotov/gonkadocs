@@ -2,7 +2,7 @@
 title: "#1986 — devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load"
 source: https://github.com/gonka-ai/gonka/issues/1986
 issue_number: 1986
-synced_at: 2026-12-30T23:46:16Z
+synced_at: 2026-12-31T06:49:36Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 2026-10-12 22:21 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-29 08:05 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-31 06:27 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -38,7 +38,7 @@ To verify: compare gateway mutex profiles from `devshard/testenv/loadtest` `long
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -90,6 +90,15 @@ To verify: compare gateway mutex profiles from `devshard/testenv/loadtest` `long
 <p>Setup: the <code>local-test-net</code> compose stack on one GPU server with 12 vCPU, two participants, one gateway, one escrow at a time, Qwen2.5-7B-Instruct-AWQ on vLLM 0.25.1. Load limits in the stack were opened for these runs, so that they measure the lock and not admission.</p>
 <p>Not measured: any fix, more than one escrow at a time (which should spread the load), and the <code>long-escrow-32rps-8m</code> scenario from the description. A fix for the gateway that runs v7 should go to <code>devshard/v7</code>. #2184 is open there and covers the store read for lagging hosts.</p>
 <p>I am working on the prompt hash part for the v7 gateway (tracked in #2633) and will open a pull request with before and after measurements. If you already have this in progress, tell me and I will leave it to you.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/a-kuprin">@a-kuprin</a></span>
+    <span class="issues-meta-item">commented 2026-12-31 06:27 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Related but separate from this issue: PR https://github.com/gonka-ai/gonka/pull/2653 is in progress on another contributor to the same <code>PrepareInferenceFn</code> session-lock hold — the deferred stamp-time scanner holding <code>sm.mu</code> (state-machine lock) while <code>PrepareInferenceFn</code> waits for it under <code>s.mu</code>. It does not touch the <code>Session.mu</code> store I/O, signature persistence, or prompt-hashing work described here; those remain in this issue's scope.</p>
   </div>
 </div>
 

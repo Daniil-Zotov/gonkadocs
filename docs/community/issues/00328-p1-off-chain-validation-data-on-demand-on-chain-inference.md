@@ -2,7 +2,7 @@
 title: "#328 — [P1] Off-chain validation data == on demand on-chain inference"
 source: https://github.com/gonka-ai/gonka/issues/328
 issue_number: 328
-synced_at: 2026-12-30T23:49:49Z
+synced_at: 2026-12-31T06:54:19Z
 template: issues-main.html
 ---
 
