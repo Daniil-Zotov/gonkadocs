@@ -87,10 +87,10 @@
     'July', 'August', 'September', 'October', 'November', 'December'
   ];
 
-  var QUARTERS = [
-    { label: 'Q3', months: [6, 7, 8] },
-    { label: 'Q4', months: [9, 10, 11] },
-  ];
+  // Timeline quarters. Each entry carries its own year so the grid can span a
+  // year boundary — the rest of the current year plus the first quarter of the
+  // next one. Years are resolved in render() from "today", which keeps the
+  // calendar designed ahead of time (e.g. Q1 2027) even before events land.
 
   function escHtml(s) {
     if (!s) return '';
@@ -239,11 +239,19 @@
 
     var html = '';
 
-    QUARTERS.forEach(function(q) {
-      var yr = today.year;
-      html += '<div class="cal-quarter" data-quarter="' + yr + '-' + q.label + '">';
+    var quarters = [
+      { label: 'Q3', months: [6, 7, 8],  year: today.year },
+      { label: 'Q4', months: [9, 10, 11], year: today.year },
+      { label: 'Q1', months: [0, 1, 2],  year: today.year + 1 }, // next year
+    ];
+
+    quarters.forEach(function(q) {
+      var yr = q.year;
+      var nextYear = yr > today.year;
+      html += '<div class="cal-quarter' + (nextYear ? ' cal-quarter--next' : '') + '" data-quarter="' + yr + '-' + q.label + '">';
 
       html += '<div class="cal-quarter-label">';
+      if (nextYear) html += '<span class="cal-quarter-tag">Next year</span>';
       html += escHtml(yr + '-' + q.label) + ' <span class="cal-quarter-arrow">&#9660;</span>';
       html += '</div>';
 
@@ -259,8 +267,10 @@
         html += '<div class="cal-month-content"></div>';
 
         // Days with events (today included at correct position)
+        var renderedDays = 0;
         allDayKeys.forEach(function(dateStr) {
           if (dateStr.indexOf(monthKey) !== 0) return;
+          renderedDays++;
           var isToday = (dateStr === today.iso && mi === today.month);
           var dayMonthName = MONTHS[parseInt(dateStr.split('-')[1], 10) - 1];
           var dayNum = parseInt(dateStr.split('-')[2], 10);
@@ -284,6 +294,13 @@
             html += '</div>';
           }
         });
+
+        // Empty upcoming month: a quiet placeholder keeps the next-year months
+        // visible in the design even before anything is scheduled.
+        if (renderedDays === 0 && monthKey >= today.iso.slice(0, 7)) {
+          html += '<div class="cal-day-marker"><div class="cal-day-dot"></div></div>';
+          html += '<div class="cal-day-content"><div class="cal-empty-month">No events announced yet &mdash; this month is open.</div></div>';
+        }
 
         html += '</div>'; // .cal-month
       });
