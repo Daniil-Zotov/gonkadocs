@@ -2,7 +2,7 @@
 title: "#324 — [P0] PoC nonce performance improvements (H100 vs 8xH100) — define reasons"
 source: https://github.com/gonka-ai/gonka/issues/324
 issue_number: 324
-synced_at: 2026-12-31T06:54:20Z
+synced_at: 2026-12-31T15:32:15Z
 template: issues-main.html
 ---
 

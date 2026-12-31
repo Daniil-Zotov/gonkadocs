@@ -2,7 +2,7 @@
 title: "#316 — [P0] Missing validation and inference request threshold adjustment / stattest"
 source: https://github.com/gonka-ai/gonka/issues/316
 issue_number: 316
-synced_at: 2026-12-31T06:54:56Z
+synced_at: 2026-12-31T15:32:48Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2243 — Discussion idea: automatically create an intent when launching a node"
 source: https://github.com/gonka-ai/gonka/issues/2243
 issue_number: 2243
-synced_at: 2026-12-31T06:50:58Z
+synced_at: 2026-12-31T15:27:46Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/tcharchian">@tcharchian</a> opened 2026-11-06 22:57 UTC</span>
-    <span class="issues-meta-item">0 comments</span>
-    <span class="issues-meta-item">Updated 2026-11-06 22:57 UTC</span>
+    <span class="issues-meta-item">1 comment</span>
+    <span class="issues-meta-item">Updated 2026-12-31 10:45 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #c2e0c6; color: #24292f; border-color: #c2e0c6;">Priority: Low</span></div>
 </div>
@@ -29,6 +29,21 @@ Alternatively, we could add a configuration flag that lets hosts enable or disab
 One thing to consider: Currently, hosts often create an intent before switching nodes to check whether enough participants are interested. They only bring the node online once the required number of participants is reached.
 
 Open question: Would automatic intent creation improve the hosting experience, or would it interfere with the existing workflow? Should we make this behavior optional?
+</div>
+
+---
+
+## 💬 Comments (1)
+
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/rsafarpour1991">@rsafarpour1991</a></span>
+    <span class="issues-meta-item">commented 2026-12-31 10:45 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Hi! I'd be interested in taking on this idea as a paid contribution if the team wants to pursue it. I'd first clarify whether an opt-in startup flag/config to automatically create an intent is appropriate, retaining the manual signaling path and default behavior. The implementation would check whether an intent already exists, handle repeated starts and recoverable errors safely, and include tests and operator documentation.</p>
+<p>Estimate: <strong>$450 (3–5 working days)</strong> after design agreement. Could you confirm whether this scope can be approved under the official Gonka bounty program, including the USDT reward/governance process and contributor eligibility? I use AI-assisted development with review and testing. I would wait for design and funding approval before writing the implementation.</p>
+  </div>
 </div>
 
 ---

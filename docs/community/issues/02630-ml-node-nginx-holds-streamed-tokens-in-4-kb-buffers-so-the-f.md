@@ -2,21 +2,21 @@
 title: "#2630 — ML node nginx holds streamed tokens in 4 KB buffers, so the first token is about 0.1 s late and text arrives in bursts"
 source: https://github.com/gonka-ai/gonka/issues/2630
 issue_number: 2630
-synced_at: 2026-12-31T06:49:46Z
+synced_at: 2026-12-31T15:27:45Z
 template: issues-main.html
 ---
 
 <div class="issues-detail-header">
   <h1 class="issues-detail-title">
-    <span class="issues-status issues-status-open"><svg viewBox="0 0 16 16"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></svg></span>
+    <span class="issues-status issues-status-closed"><svg viewBox="0 0 16 16"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg></span>
     ML node nginx holds streamed tokens in 4 KB buffers, so the first token is about 0.1 s late and text arrives in bursts
     <span class="issues-number">#2630</span>
   </h1>
   <div class="issues-detail-meta">
-    <span class="issues-meta-item">Open</span>
+    <span class="issues-meta-item">Closed</span>
     <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 2026-12-29 08:05 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-29 08:05 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2026-12-31 11:32 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -83,7 +83,7 @@ To reproduce:
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -92,6 +92,25 @@ To reproduce:
   </div>
   <div class="issues-comment-body issues-content">
     <p>I'm working on this and will open a pull request with before and after measurements on real containers.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/kaileido">@kaileido</a></span>
+    <span class="issues-meta-item">commented 2026-12-31 11:32 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Closing: <code>upgrade-v0.2.18</code> already pins nginx 1.30.7 (84b27e046), which removes the delay described here, and adding <code>proxy_buffering off</code> on top of it is not worth it for speed.</p>
+<p>Measured with a real model (Qwen2.5-7B-Instruct on one L40, <code>mlnode:4.0.0-sigma5-cu12</code>, client connected to nginx on port 5000, one run per cell, concurrency 1, 8 and 32):</p>
+<ul>
+<li>The median delay nginx adds is 0.05 to 0.19 ms with and without <code>proxy_buffering off</code>.</li>
+<li>With the shipped config at most 0.7% of tokens wait for the next one, and on short prompts the worst wait was about 26 ms. On long prompts under load the first token waited up to about 0.3 s in 4 of 96 requests (concurrency 8) and 2 of 160 (concurrency 32); with buffering off the worst was 6.7 ms.</li>
+<li>The nginx 1.28.0 control still shows the delay: 91 ms to the first token, then tokens in groups about 110 ms apart.</li>
+<li>The HTTP/1.1 lines proposed above are not needed on 1.30.7: every request already reached the ML node as HTTP/1.1.</li>
+</ul>
+<p>Buffering off also changes what happens when a client stops reading (32 streams of 8000 tokens). With the shipped config vLLM finishes every answer into nginx temporary files and nginx closes the connections about a minute after generation ends. With buffering off nginx closes them during generation (default <code>send_timeout</code> of 60 s) and vLLM stops at about 104k of about 265k tokens.</p>
+<p>The path through devshardd and a real network was not measured.</p>
+<p>A host gets nginx 1.30.7 only after updating <code>deploy/join</code> and recreating the <code>inference</code> container; one that keeps the old container stays on 1.28.0.</p>
   </div>
 </div>
 

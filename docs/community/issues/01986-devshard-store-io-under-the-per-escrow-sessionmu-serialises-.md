@@ -2,7 +2,7 @@
 title: "#1986 — devshard: store I/O under the per-escrow Session.mu serialises all requests of an escrow under load"
 source: https://github.com/gonka-ai/gonka/issues/1986
 issue_number: 1986
-synced_at: 2026-12-31T06:49:36Z
+synced_at: 2026-12-31T15:27:47Z
 template: issues-main.html
 ---
 
@@ -16,7 +16,7 @@ template: issues-main.html
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/kaileido">@kaileido</a> opened 2026-10-12 22:21 UTC</span>
     <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2026-12-31 06:27 UTC</span>
+    <span class="issues-meta-item">Updated 2026-12-31 06:59 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"></div>
 </div>
@@ -98,7 +98,7 @@ To verify: compare gateway mutex profiles from `devshard/testenv/loadtest` `long
     <span class="issues-meta-item">commented 2026-12-31 06:27 UTC</span>
   </div>
   <div class="issues-comment-body issues-content">
-    <p>Related but separate from this issue: PR https://github.com/gonka-ai/gonka/pull/2653 is in progress on another contributor to the same <code>PrepareInferenceFn</code> session-lock hold — the deferred stamp-time scanner holding <code>sm.mu</code> (state-machine lock) while <code>PrepareInferenceFn</code> waits for it under <code>s.mu</code>. It does not touch the <code>Session.mu</code> store I/O, signature persistence, or prompt-hashing work described here; those remain in this issue's scope.</p>
+    <p>Related but separate from this issue: PR https://github.com/gonka-ai/gonka/pull/2653 is in progress on me to the same <code>PrepareInferenceFn</code> session-lock hold — the deferred stamp-time scanner holding <code>sm.mu</code> (state-machine lock) while <code>PrepareInferenceFn</code> waits for it under <code>s.mu</code>. It does not touch the <code>Session.mu</code> store I/O, signature persistence, or prompt-hashing work described here; those remain in this issue's scope.</p>
   </div>
 </div>
 

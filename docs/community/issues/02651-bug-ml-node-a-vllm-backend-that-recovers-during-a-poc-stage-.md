@@ -2,7 +2,7 @@
 title: "#2651 — [BUG] ML node: a vLLM backend that recovers during a PoC stage gets nonces assigned to the running backends"
 source: https://github.com/gonka-ai/gonka/issues/2651
 issue_number: 2651
-synced_at: 2026-12-31T06:49:36Z
+synced_at: 2026-12-31T15:27:48Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#776 — HA infrastructure"
 source: https://github.com/gonka-ai/gonka/issues/776
 issue_number: 776
-synced_at: 2026-12-31T06:53:54Z
+synced_at: 2026-12-31T15:31:55Z
 template: issues-main.html
 ---
 

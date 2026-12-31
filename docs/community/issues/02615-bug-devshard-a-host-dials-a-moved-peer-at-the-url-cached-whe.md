@@ -2,7 +2,7 @@
 title: "#2615 — [BUG] devshard: a host dials a moved peer at the URL cached when the escrow was warmed"
 source: https://github.com/gonka-ai/gonka/issues/2615
 issue_number: 2615
-synced_at: 2026-12-31T06:49:43Z
+synced_at: 2026-12-31T15:27:55Z
 template: issues-main.html
 ---
 
