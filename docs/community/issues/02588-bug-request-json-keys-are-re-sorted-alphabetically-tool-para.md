@@ -2,7 +2,7 @@
 title: "#2588 — [BUG] Request JSON keys are re-sorted alphabetically: tool parameters and response_format schemas reach the model in the wrong order"
 source: https://github.com/gonka-ai/gonka/issues/2588
 issue_number: 2588
-synced_at: 2026-12-31T15:28:05Z
+synced_at: 2026-12-31T21:57:37Z
 template: issues-main.html
 ---
 

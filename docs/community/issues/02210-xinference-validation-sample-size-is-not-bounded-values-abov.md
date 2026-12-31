@@ -2,7 +2,7 @@
 title: "#2210 — x/inference: validation_sample_size is not bounded; values above 500 make honest PoC validation fail"
 source: https://github.com/gonka-ai/gonka/issues/2210
 issue_number: 2210
-synced_at: 2026-12-31T15:29:18Z
+synced_at: 2026-12-31T21:58:45Z
 template: issues-main.html
 ---
 

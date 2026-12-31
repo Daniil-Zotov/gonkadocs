@@ -2,7 +2,7 @@
 title: "#2012 — [BUG] Host in training rejects POC challenge but on-chain status of POC - generating"
 source: https://github.com/gonka-ai/gonka/issues/2012
 issue_number: 2012
-synced_at: 2026-12-31T15:29:34Z
+synced_at: 2026-12-31T21:59:00Z
 template: issues-main.html
 ---
 

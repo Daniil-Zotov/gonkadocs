@@ -2,7 +2,7 @@
 title: "#402 — [BUG]: API container doesn't start due to "nats: insufficient resources""
 source: https://github.com/gonka-ai/gonka/issues/402
 issue_number: 402
-synced_at: 2026-12-31T15:32:42Z
+synced_at: 2026-12-31T22:02:19Z
 template: issues-main.html
 ---
 

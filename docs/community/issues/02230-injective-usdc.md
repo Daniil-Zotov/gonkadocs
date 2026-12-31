@@ -2,7 +2,7 @@
 title: "#2230 — Injective USDC"
 source: https://github.com/gonka-ai/gonka/issues/2230
 issue_number: 2230
-synced_at: 2026-12-31T15:29:17Z
+synced_at: 2026-12-31T21:58:44Z
 template: issues-main.html
 ---
 

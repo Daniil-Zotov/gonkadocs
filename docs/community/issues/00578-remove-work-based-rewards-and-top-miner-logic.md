@@ -2,7 +2,7 @@
 title: "#578 — Remove work based rewards and top miner logic"
 source: https://github.com/gonka-ai/gonka/issues/578
 issue_number: 578
-synced_at: 2026-12-31T15:32:50Z
+synced_at: 2026-12-31T22:02:27Z
 template: issues-main.html
 ---
 
