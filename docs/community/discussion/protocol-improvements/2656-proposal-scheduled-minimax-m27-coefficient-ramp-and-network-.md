@@ -3,7 +3,7 @@ title: "#2656 — Proposal: scheduled MiniMax-M2.7 coefficient ramp and network 
 source: https://github.com/gonka-ai/gonka/discussions/2656
 discussion_number: 2656
 category: protocol-improvements
-synced_at: 2027-01-01T15:44:25Z
+synced_at: 2027-01-01T22:08:36Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2656](https://github.com/gonka-ai/gonka/discussions/2656) every hour. 
