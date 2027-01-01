@@ -2,7 +2,7 @@
 title: "#2655 — dapi: an ML node that is silent at the end of PoC generation stays FAILED in the validation although it answers again, the host casts no votes"
 source: https://github.com/gonka-ai/gonka/issues/2655
 issue_number: 2655
-synced_at: 2027-01-01T11:25:56Z
+synced_at: 2027-01-01T20:02:40Z
 template: issues-main.html
 ---
 

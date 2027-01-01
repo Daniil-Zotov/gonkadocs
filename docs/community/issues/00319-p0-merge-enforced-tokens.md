@@ -2,7 +2,7 @@
 title: "#319 — [P0] Merge enforced_tokens"
 source: https://github.com/gonka-ai/gonka/issues/319
 issue_number: 319
-synced_at: 2027-01-01T11:30:44Z
+synced_at: 2027-01-01T20:07:47Z
 template: issues-main.html
 ---
 

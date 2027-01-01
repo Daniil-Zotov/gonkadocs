@@ -2,7 +2,7 @@
 title: "#2647 — [BUG] gateway: requests held back by a starving queue head stay queued after the head leaves"
 source: https://github.com/gonka-ai/gonka/issues/2647
 issue_number: 2647
-synced_at: 2027-01-01T11:26:01Z
+synced_at: 2027-01-01T20:02:45Z
 template: issues-main.html
 ---
 

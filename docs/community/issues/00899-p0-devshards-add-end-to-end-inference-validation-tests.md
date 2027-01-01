@@ -2,7 +2,7 @@
 title: "#899 — [P0] `devshards`: Add end-to-end inference validation tests"
 source: https://github.com/gonka-ai/gonka/issues/899
 issue_number: 899
-synced_at: 2027-01-01T11:29:27Z
+synced_at: 2027-01-01T20:06:24Z
 template: issues-main.html
 ---
 

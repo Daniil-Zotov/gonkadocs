@@ -2,7 +2,7 @@
 title: "#834 — We could not send vesting to many users in one proposal"
 source: https://github.com/gonka-ai/gonka/issues/834
 issue_number: 834
-synced_at: 2027-01-01T11:29:47Z
+synced_at: 2027-01-01T20:06:45Z
 template: issues-main.html
 ---
 

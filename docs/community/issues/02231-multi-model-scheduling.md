@@ -2,7 +2,7 @@
 title: "#2231 — Multi-Model Scheduling"
 source: https://github.com/gonka-ai/gonka/issues/2231
 issue_number: 2231
-synced_at: 2027-01-01T11:27:16Z
+synced_at: 2027-01-01T20:04:07Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1026 — VLM inference and validation in Gonka"
 source: https://github.com/gonka-ai/gonka/issues/1026
 issue_number: 1026
-synced_at: 2027-01-01T11:26:25Z
+synced_at: 2027-01-01T20:03:12Z
 template: issues-main.html
 ---
 

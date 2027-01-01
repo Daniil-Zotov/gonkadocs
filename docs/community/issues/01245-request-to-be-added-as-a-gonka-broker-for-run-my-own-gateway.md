@@ -2,7 +2,7 @@
 title: "#1245 — Request to be added as a Gonka broker (for run my own gateway)"
 source: https://github.com/gonka-ai/gonka/issues/1245
 issue_number: 1245
-synced_at: 2027-01-01T11:28:50Z
+synced_at: 2027-01-01T20:05:50Z
 template: issues-main.html
 ---
 
