@@ -2,7 +2,7 @@
 title: "#349 — [P1]: Utilization in scheduling and PoC uptime and Reward for all Models Support"
 source: https://github.com/gonka-ai/gonka/issues/349
 issue_number: 349
-synced_at: 2026-12-31T22:01:52Z
+synced_at: 2027-01-01T02:57:46Z
 template: issues-main.html
 ---
 

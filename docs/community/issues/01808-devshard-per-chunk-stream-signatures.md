@@ -2,7 +2,7 @@
 title: "#1808 — `devshard`: Per-chunk stream signatures"
 source: https://github.com/gonka-ai/gonka/issues/1808
 issue_number: 1808
-synced_at: 2026-12-31T21:59:38Z
+synced_at: 2027-01-01T02:55:28Z
 template: issues-main.html
 ---
 

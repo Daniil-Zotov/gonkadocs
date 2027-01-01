@@ -2,7 +2,7 @@
 title: "#1431 — Operator name: Khidi — OpenAI-compatible API reseller service"
 source: https://github.com/gonka-ai/gonka/issues/1431
 issue_number: 1431
-synced_at: 2026-12-31T22:00:07Z
+synced_at: 2027-01-01T02:55:58Z
 template: issues-main.html
 ---
 

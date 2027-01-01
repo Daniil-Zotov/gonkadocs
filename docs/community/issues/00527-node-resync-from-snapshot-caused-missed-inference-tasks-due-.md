@@ -2,7 +2,7 @@
 title: "#527 — Node resync from snapshot caused missed inference tasks due to large application.db"
 source: https://github.com/gonka-ai/gonka/issues/527
 issue_number: 527
-synced_at: 2026-12-31T22:01:58Z
+synced_at: 2027-01-01T02:57:52Z
 template: issues-main.html
 ---
 

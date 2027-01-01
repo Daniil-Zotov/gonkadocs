@@ -2,7 +2,7 @@
 title: "#2654 — dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves"
 source: https://github.com/gonka-ai/gonka/issues/2654
 issue_number: 2654
-synced_at: 2026-12-31T21:57:18Z
+synced_at: 2027-01-01T02:53:00Z
 template: issues-main.html
 ---
 

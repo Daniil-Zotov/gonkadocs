@@ -2,7 +2,7 @@
 title: "#2192 — Bridge issue: 253 WGNK minted to BridgeContract instead of intended wallet"
 source: https://github.com/gonka-ai/gonka/issues/2192
 issue_number: 2192
-synced_at: 2026-12-31T21:58:45Z
+synced_at: 2027-01-01T02:54:32Z
 template: issues-main.html
 ---
 

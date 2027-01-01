@@ -2,7 +2,7 @@
 title: "#1689 — First full MNode image for Decode PoC (MiniMax): testing"
 source: https://github.com/gonka-ai/gonka/issues/1689
 issue_number: 1689
-synced_at: 2026-12-31T21:58:57Z
+synced_at: 2027-01-01T02:54:44Z
 template: issues-main.html
 ---
 

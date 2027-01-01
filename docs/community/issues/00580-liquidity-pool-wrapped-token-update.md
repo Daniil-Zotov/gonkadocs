@@ -2,7 +2,7 @@
 title: "#580 — Liquidity Pool & Wrapped Token Update"
 source: https://github.com/gonka-ai/gonka/issues/580
 issue_number: 580
-synced_at: 2026-12-31T22:02:26Z
+synced_at: 2027-01-01T02:58:21Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1769 — Fix warm-key verification across height-sync acknowledgement and repair paths"
 source: https://github.com/gonka-ai/gonka/issues/1769
 issue_number: 1769
-synced_at: 2026-12-31T21:59:15Z
+synced_at: 2027-01-01T02:55:03Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2550 — [BUG] The v0.2.18 upgrade test package does not compile on upgrade-v0.2.18"
 source: https://github.com/gonka-ai/gonka/issues/2550
 issue_number: 2550
-synced_at: 2026-12-31T21:57:45Z
+synced_at: 2027-01-01T02:53:28Z
 template: issues-main.html
 ---
 

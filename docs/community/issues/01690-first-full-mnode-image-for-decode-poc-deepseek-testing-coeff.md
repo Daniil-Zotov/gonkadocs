@@ -2,7 +2,7 @@
 title: "#1690 — First full MNode image for Decode PoC (DeepSeek): testing + coefficients"
 source: https://github.com/gonka-ai/gonka/issues/1690
 issue_number: 1690
-synced_at: 2026-12-31T21:58:57Z
+synced_at: 2027-01-01T02:54:43Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#781 — [2/4] `StartInference` and `FinishInference`"
 source: https://github.com/gonka-ai/gonka/issues/781
 issue_number: 781
-synced_at: 2026-12-31T22:01:23Z
+synced_at: 2027-01-01T02:57:16Z
 template: issues-main.html
 ---
 

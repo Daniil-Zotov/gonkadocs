@@ -2,7 +2,7 @@
 title: "#626 — How to add new models"
 source: https://github.com/gonka-ai/gonka/issues/626
 issue_number: 626
-synced_at: 2026-12-31T22:01:32Z
+synced_at: 2027-01-01T02:57:25Z
 template: issues-main.html
 ---
 

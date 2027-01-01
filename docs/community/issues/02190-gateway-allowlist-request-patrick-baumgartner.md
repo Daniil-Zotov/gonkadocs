@@ -2,7 +2,7 @@
 title: "#2190 — Gateway allowlist request: Patrick Baumgartner"
 source: https://github.com/gonka-ai/gonka/issues/2190
 issue_number: 2190
-synced_at: 2026-12-31T21:58:49Z
+synced_at: 2027-01-01T02:54:36Z
 template: issues-main.html
 ---
 

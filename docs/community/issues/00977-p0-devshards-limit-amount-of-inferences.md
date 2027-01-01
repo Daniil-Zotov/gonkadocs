@@ -2,7 +2,7 @@
 title: "#977 — [P0] `devshards`: Limit amount of inferences"
 source: https://github.com/gonka-ai/gonka/issues/977
 issue_number: 977
-synced_at: 2026-12-31T22:00:27Z
+synced_at: 2027-01-01T02:56:19Z
 template: issues-main.html
 ---
 

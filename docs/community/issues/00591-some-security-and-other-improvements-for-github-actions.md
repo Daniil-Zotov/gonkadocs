@@ -2,7 +2,7 @@
 title: "#591 — Some security and other improvements for github actions"
 source: https://github.com/gonka-ai/gonka/issues/591
 issue_number: 591
-synced_at: 2026-12-31T22:02:01Z
+synced_at: 2027-01-01T02:57:55Z
 template: issues-main.html
 ---
 

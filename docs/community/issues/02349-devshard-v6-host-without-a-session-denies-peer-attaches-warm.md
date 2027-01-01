@@ -2,7 +2,7 @@
 title: "#2349 — devshard v6: host without a session denies peer attaches (warm key checked against cold slot list); peers retry until session pruning (up to ~3 days on mainnet)"
 source: https://github.com/gonka-ai/gonka/issues/2349
 issue_number: 2349
-synced_at: 2026-12-31T21:58:22Z
+synced_at: 2027-01-01T02:54:08Z
 template: issues-main.html
 ---
 
