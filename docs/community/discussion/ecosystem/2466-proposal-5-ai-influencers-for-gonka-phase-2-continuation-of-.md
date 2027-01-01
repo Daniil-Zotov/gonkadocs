@@ -3,7 +3,7 @@ title: "#2466 — Proposal: 5 AI Influencers for Gonka, Phase 2 (continuation of
 source: https://github.com/gonka-ai/gonka/discussions/2466
 discussion_number: 2466
 category: ecosystem
-synced_at: 2026-12-31T23:26:41Z
+synced_at: 2027-01-01T06:35:24Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2466](https://github.com/gonka-ai/gonka/discussions/2466) every hour. 

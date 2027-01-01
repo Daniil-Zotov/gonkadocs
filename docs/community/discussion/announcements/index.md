@@ -4,7 +4,7 @@ title: ":mega: Announcements"
 
 # :mega: Announcements
 
-Дискуссии в категории **:mega: Announcements**. Всего: **1**. Обновлено: `2026-12-31 23:27 UTC`.
+Дискуссии в категории **:mega: Announcements**. Всего: **1**. Обновлено: `2027-01-01 06:35 UTC`.
 
 [← ко всем категориям](../index.md)
 
