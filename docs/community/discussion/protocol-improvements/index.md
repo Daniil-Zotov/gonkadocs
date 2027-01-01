@@ -4,12 +4,13 @@ title: ":gear: Protocol Improvements"
 
 # :gear: Protocol Improvements
 
-Дискуссии в категории **:gear: Protocol Improvements**. Всего: **57**. Обновлено: `2027-01-01 06:35 UTC`.
+Дискуссии в категории **:gear: Protocol Improvements**. Всего: **58**. Обновлено: `2027-01-01 15:45 UTC`.
 
 [← ко всем категориям](../index.md)
 
 | # | Заголовок | Автор | Обновлено |
 |---:|---|---|---|
+| [2656](2656-proposal-scheduled-minimax-m27-coefficient-ramp-and-network-.md) | [Proposal: scheduled MiniMax-M2.7 coefficient ramp and network exit](2656-proposal-scheduled-minimax-m27-coefficient-ramp-and-network-.md) | [@Aktum1](https://github.com/Aktum1) | 2027-01-01 |
 | [2606](2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | [Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight](2606-proposal-lend-the-dspark-drafts-gpu-memory-to-decode-poc-so-.md) | [@redstartechno](https://github.com/redstartechno) | 2026-12-27 |
 | [2489](2489-post-quantum-cryptography-in-gonka.md) | [Post-Quantum Cryptography in Gonka](2489-post-quantum-cryptography-in-gonka.md) | [@heitor-lassarote](https://github.com/heitor-lassarote) | 2026-12-17 |
 | [2387](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [Independent Protocol & Infrastructure Testing \| FinTech Association × Gonka](2387-independent-protocol-infrastructure-testing-fintech-associat.md) | [@Kwaskoff](https://github.com/Kwaskoff) | 2026-12-05 |

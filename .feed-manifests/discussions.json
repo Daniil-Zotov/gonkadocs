@@ -1,6 +1,6 @@
 {
   "section": "discussions",
-  "snapshot_time": "2027-01-01T06:35:56.030477+00:00",
+  "snapshot_time": "2027-01-01T15:46:10.338238+00:00",
   "files": {
     "announcements/0805-welcome-to-gonka-discussions.md": {
       "title": "#805 — Welcome to Gonka Discussions 👋",
@@ -613,6 +613,12 @@
       "status": null,
       "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. \n\n# Proposal: lend the DSpark draft's GPU memory to decode PoC, so faster chat does not cost weight\n\n**Автор:** [@redstartechno](https://github.com/redstartechno) · **Категория:** :gear: Protocol Improvements · **Создано:** 2026-12-27 07:18 UTC · \n\n---\n\n## 📝 Описание\n\n> **Correction, 2026-12-27** (the text below is unchanged)\n>\n> 1. **The 28 % is not a fixed cost of DSpark.** In a later offline build on the same cards, the nodes with and without DSpark mine about the same number of nonces per stage. So DSpark does not have to cost decode weight, and lending the draft's memory is only one possible way to get there. That build has not run on mainnet. We will wait for a real epoch before",
       "checksum": "36c7224ca47db604e2136d829afa0b5d71a651cf7e5e38a71be1a010e54d3cce"
+    },
+    "protocol-improvements/2656-proposal-scheduled-minimax-m27-coefficient-ramp-and-network-.md": {
+      "title": "#2656 — Proposal: scheduled MiniMax-M2.7 coefficient ramp and network exit",
+      "status": null,
+      "content_preview": "> 🔄 **Auto-sync:** from [Discussion #2656](https://github.com/gonka-ai/gonka/discussions/2656) every hour. \n\n# Proposal: scheduled MiniMax-M2.7 coefficient ramp and network exit\n\n**Автор:** [@Aktum1](https://github.com/Aktum1) · **Категория:** :gear: Protocol Improvements · **Создано:** 2027-01-01 09:58 UTC · \n\n---\n\n## 📝 Описание\n\n## Problem\n\nMiniMaxAI/MiniMax-M2.7 currently takes most of the epoch reward while serving a minority of inference. The adaptive coefficient controller cannot wind this model down: `coeff_min` and `coeff_max` are pinned at 0.3024, the controller can move a base by at most 5% per epoch, and a zero coefficient is rejected.\n\nThe ranking inference table does not count unique end users. It counts hosts, requests, tokens and rewards. Last complete cached epoch with a fu",
+      "checksum": "9b5382fa07bce4cc113f44799890cf431f2c52fdaa0440fe9382ac911aaba559"
     },
     "q-a/0796-are-there-plans-to-add-prompt-level-confidentiality-for-host.md": {
       "title": "#796 — Are there plans to add prompt-level confidentiality for hosts?",

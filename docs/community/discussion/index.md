@@ -4,7 +4,7 @@ title: "GitHub Discussions"
 
 # GitHub Discussions — `gonka-ai/gonka`
 
-Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **134**. Обновлено: `2027-01-01 06:35 UTC`.
+Срез всех обсуждений из репозитория [gonka-ai/gonka](https://github.com/gonka-ai/gonka/discussions). Всего: **135**. Обновлено: `2027-01-01 15:45 UTC`.
 
 ## 📂 Категории
 
@@ -14,7 +14,7 @@ title: "GitHub Discussions"
 | [:jigsaw: Ecosystem](ecosystem/index.md) | 16 |
 | [:speech_balloon: General](general/index.md) | 8 |
 | [:bookmark_tabs: Governance Proposal Reports](governance-proposal-reports/index.md) | 20 |
-| [:gear: Protocol Improvements](protocol-improvements/index.md) | 57 |
+| [:gear: Protocol Improvements](protocol-improvements/index.md) | 58 |
 | [:interrobang: Q&A](q-a/index.md) | 5 |
 | [:raised_hands: Show and Tell](show-and-tell/index.md) | 27 |
 
@@ -22,6 +22,7 @@ title: "GitHub Discussions"
 
 | # | Заголовок | Категория | Автор | Обновлено |
 |---:|---|---|---|---|
+| [2656](protocol-improvements/2656-proposal-scheduled-minimax-m27-coefficient-ramp-and-network-.md) | [Proposal: scheduled MiniMax-M2.7 coefficient ramp and network exit](protocol-improvements/2656-proposal-scheduled-minimax-m27-coefficient-ramp-and-network-.md) | :gear: Protocol Improvements | [@Aktum1](https://github.com/Aktum1) | 2027-01-01 |
 | [2636](ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi.md) | [Compare two DevShard load tests by elapsed time, including missing windows](ecosystem/2636-compare-two-devshard-load-tests-by-elapsed-time-including-mi.md) | :jigsaw: Ecosystem | [@phantom755](https://github.com/phantom755) | 2026-12-29 |
 | [2306](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | [[Draft for discussion] WGNK bridge hack: three compensation options, per-address register, open data](ecosystem/2306-draft-for-discussion-wgnk-bridge-hack-three-compensation-opt.md) | :jigsaw: Ecosystem | [@Konyakoff](https://github.com/Konyakoff) | 2026-12-29 |
 | [2610](show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e.md) | [How long a PoC stage really is: last commit after 176-189 s, early check at block 12](show-and-tell/2610-how-long-a-poc-stage-really-is-last-commit-after-176-189-s-e.md) | :raised_hands: Show and Tell | [@redstartechno](https://github.com/redstartechno) | 2026-12-27 |
@@ -41,4 +42,3 @@ title: "GitHub Discussions"
 | [2322](protocol-improvements/2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | [Proposal #120 (Quorint): Independent Security Review for the Bridge Relaunch, plus Attack Registry, Economic Attack Simulator and Upgrade Audits](protocol-improvements/2322-proposal-120-quorint-independent-security-review-for-the-bri.md) | :gear: Protocol Improvements | [@quorint](https://github.com/quorint) | 2026-11-24 |
 | [2304](governance-proposal-reports/2304-proposal-74-gonka-labs-monthly-report-no5.md) | [Proposal #74: Gonka Labs - Monthly Report No.5](governance-proposal-reports/2304-proposal-74-gonka-labs-monthly-report-no5.md) | :bookmark_tabs: Governance Proposal Reports | [@gonkalabs](https://github.com/gonkalabs) | 2026-11-21 |
 | [2267](protocol-improvements/2267-proposal-lightweight-typescript-cli-for-automated-ethereum-b.md) | [[Proposal] Lightweight TypeScript CLI for Automated Ethereum Bridge Epoch Synchronization](protocol-improvements/2267-proposal-lightweight-typescript-cli-for-automated-ethereum-b.md) | :gear: Protocol Improvements | [@kakavaanen](https://github.com/kakavaanen) | 2026-11-14 |
-| [2260](general/2260-proposal-118-dev-team-funding.md) | [Proposal #118: Dev Team Funding](general/2260-proposal-118-dev-team-funding.md) | :speech_balloon: General | [@gmorgachev](https://github.com/gmorgachev) | 2026-11-12 |
