@@ -10,7 +10,7 @@ hide:
 The Gonka network maintains three key addresses that collectively manage community funds. This page documents their current balances, how funds flow between them, and every passed governance proposal that has received funding.
 
 <small>Last updated: <!-- UPDATE_TIMESTAMP -->
-2027-01-01 01:08 UTC
+2027-01-01 09:12 UTC
 <!-- /UPDATE_TIMESTAMP --></small>
 
 ---
