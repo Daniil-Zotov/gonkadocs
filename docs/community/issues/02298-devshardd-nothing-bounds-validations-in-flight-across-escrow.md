@@ -2,7 +2,7 @@
 title: "#2298 — devshardd: nothing bounds validations in flight across escrows, so a PoC start makes hundreds of them parse replays at once"
 source: https://github.com/gonka-ai/gonka/issues/2298
 issue_number: 2298
-synced_at: 2027-01-01T02:54:14Z
+synced_at: 2027-01-01T11:27:06Z
 template: issues-main.html
 ---
 

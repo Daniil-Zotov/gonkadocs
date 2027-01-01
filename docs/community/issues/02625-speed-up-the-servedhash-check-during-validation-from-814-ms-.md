@@ -2,7 +2,7 @@
 title: "#2625 — Speed up the ServedHash check during validation: from 8–14 ms to under 1 ms per answer"
 source: https://github.com/gonka-ai/gonka/issues/2625
 issue_number: 2625
-synced_at: 2027-01-01T02:53:14Z
+synced_at: 2027-01-01T11:26:10Z
 template: issues-main.html
 ---
 

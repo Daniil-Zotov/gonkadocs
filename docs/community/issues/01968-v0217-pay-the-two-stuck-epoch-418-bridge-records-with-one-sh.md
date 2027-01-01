@@ -2,7 +2,7 @@
 title: "#1968 — v0.2.17: Pay the two stuck epoch-418 bridge records, with one shared active-weight check"
 source: https://github.com/gonka-ai/gonka/issues/1968
 issue_number: 1968
-synced_at: 2027-01-01T02:54:42Z
+synced_at: 2027-01-01T11:27:32Z
 template: issues-main.html
 ---
 

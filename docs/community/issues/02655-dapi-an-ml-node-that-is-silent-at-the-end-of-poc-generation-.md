@@ -2,7 +2,7 @@
 title: "#2655 — dapi: an ML node that is silent at the end of PoC generation stays FAILED in the validation although it answers again, the host casts no votes"
 source: https://github.com/gonka-ai/gonka/issues/2655
 issue_number: 2655
-synced_at: 2027-01-01T02:52:59Z
+synced_at: 2027-01-01T11:25:56Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ppdevart-a11y">@ppdevart-a11y</a> opened 2026-12-31 16:44 UTC</span>
-    <span class="issues-meta-item">1 comment</span>
-    <span class="issues-meta-item">Updated 2026-12-31 16:45 UTC</span>
+    <span class="issues-meta-item">2 comments</span>
+    <span class="issues-meta-item">Updated 2027-01-01 07:07 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -59,7 +59,7 @@ The host does not lose weight for the missing votes. But a silent host still cou
 
 ---
 
-## 💬 Comments (1)
+## 💬 Comments (2)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -68,6 +68,17 @@ The host does not lose weight for the missing votes. But a silent host still cou
   </div>
   <div class="issues-comment-body issues-content">
     <p>@tcharchian severity low, put on v0.3. Small change in the dapi broker, fits up-for-grabs.</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/rsafarpour1991">@rsafarpour1991</a></span>
+    <span class="issues-meta-item">commented 2027-01-01 07:07 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>Hi, I’d like to take #2655 for v0.3 if it’s unclaimed. I’d cover both parts of the reporter’s reproduction in Go: polling FAILED nodes during validation and preserving StatusTimestamp when a transition is refused. I’d add a two-node regression test with a delayed peer to verify that a recovered node’s valid response is applied while genuinely stale updates are still rejected.</p>
+<p>I propose a fixed reward of <strong>US$500 equivalent</strong> for this scope, estimated at <strong>2–3 working days</strong> after confirmation. Could you confirm whether this is available and eligible for contributor rewards, including whether the program permits participation and USDT payment for a developer based in Iran? I understand payout requires governance approval and will wait for scope and eligibility confirmation before starting.</p>
+<p>Thanks, Reza</p>
   </div>
 </div>
 

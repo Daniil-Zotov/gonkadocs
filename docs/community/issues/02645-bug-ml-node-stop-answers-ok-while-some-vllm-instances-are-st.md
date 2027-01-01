@@ -2,7 +2,7 @@
 title: "#2645 — [BUG] ML node: /stop answers OK while some vLLM instances are still running"
 source: https://github.com/gonka-ai/gonka/issues/2645
 issue_number: 2645
-synced_at: 2027-01-01T02:53:05Z
+synced_at: 2027-01-01T11:26:01Z
 template: issues-main.html
 ---
 

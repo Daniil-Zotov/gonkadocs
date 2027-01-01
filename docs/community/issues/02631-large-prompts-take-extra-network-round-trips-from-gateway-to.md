@@ -2,7 +2,7 @@
 title: "#2631 — Large prompts take extra network round trips from gateway to host because TCP slow start restarts on idle connections"
 source: https://github.com/gonka-ai/gonka/issues/2631
 issue_number: 2631
-synced_at: 2027-01-01T02:53:12Z
+synced_at: 2027-01-01T11:26:09Z
 template: issues-main.html
 ---
 

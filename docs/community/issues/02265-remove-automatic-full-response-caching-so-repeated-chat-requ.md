@@ -2,7 +2,7 @@
 title: "#2265 — Remove automatic full-response caching so repeated chat requests start a new inference"
 source: https://github.com/gonka-ai/gonka/issues/2265
 issue_number: 2265
-synced_at: 2027-01-01T02:53:01Z
+synced_at: 2027-01-01T11:25:58Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2173 — Gateway admin API silently ignores EOF failure threshold updates"
 source: https://github.com/gonka-ai/gonka/issues/2173
 issue_number: 2173
-synced_at: 2027-01-01T02:54:10Z
+synced_at: 2027-01-01T11:27:01Z
 template: issues-main.html
 ---
 

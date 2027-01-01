@@ -2,7 +2,7 @@
 title: "#2633 — A 100k-token prompt spends about 0.1 s in the gateway and host before it reaches the model"
 source: https://github.com/gonka-ai/gonka/issues/2633
 issue_number: 2633
-synced_at: 2027-01-01T02:53:11Z
+synced_at: 2027-01-01T11:26:07Z
 template: issues-main.html
 ---
 

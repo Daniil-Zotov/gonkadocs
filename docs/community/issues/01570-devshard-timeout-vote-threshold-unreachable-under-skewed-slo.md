@@ -2,7 +2,7 @@
 title: "#1570 — Devshard: timeout-vote threshold unreachable under skewed slot distribution — stranded nonce cannot be resolved (liveness)"
 source: https://github.com/gonka-ai/gonka/issues/1570
 issue_number: 1570
-synced_at: 2027-01-01T02:55:19Z
+synced_at: 2027-01-01T11:28:04Z
 template: issues-main.html
 ---
 

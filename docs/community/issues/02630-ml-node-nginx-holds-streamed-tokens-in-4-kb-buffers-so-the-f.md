@@ -2,7 +2,7 @@
 title: "#2630 — ML node nginx holds streamed tokens in 4 KB buffers, so the first token is about 0.1 s late and text arrives in bursts"
 source: https://github.com/gonka-ai/gonka/issues/2630
 issue_number: 2630
-synced_at: 2027-01-01T02:53:00Z
+synced_at: 2027-01-01T11:25:57Z
 template: issues-main.html
 ---
 

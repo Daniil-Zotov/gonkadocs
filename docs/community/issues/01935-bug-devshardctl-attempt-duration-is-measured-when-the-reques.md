@@ -2,7 +2,7 @@
 title: "#1935 — [BUG] devshardctl: attempt duration is measured when the request settles, not when the attempt ends"
 source: https://github.com/gonka-ai/gonka/issues/1935
 issue_number: 1935
-synced_at: 2027-01-01T02:54:50Z
+synced_at: 2027-01-01T11:27:39Z
 template: issues-main.html
 ---
 

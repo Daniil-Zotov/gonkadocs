@@ -2,7 +2,7 @@
 title: "#1906 — Preserve settlement decision across restart for pending escrows"
 source: https://github.com/gonka-ai/gonka/issues/1906
 issue_number: 1906
-synced_at: 2027-01-01T02:55:17Z
+synced_at: 2027-01-01T11:28:02Z
 template: issues-main.html
 ---
 

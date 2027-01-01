@@ -2,7 +2,7 @@
 title: "#2221 — [BUG] OpenBroker: request bodies above ~14 KiB are never read — no response, no error"
 source: https://github.com/gonka-ai/gonka/issues/2221
 issue_number: 2221
-synced_at: 2027-01-01T02:54:21Z
+synced_at: 2027-01-01T11:27:12Z
 template: issues-main.html
 ---
 
