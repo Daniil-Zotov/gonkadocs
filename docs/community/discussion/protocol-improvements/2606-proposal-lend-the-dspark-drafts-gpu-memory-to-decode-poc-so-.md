@@ -3,7 +3,7 @@ title: "#2606 — Proposal: lend the DSpark draft's GPU memory to decode PoC, so
 source: https://github.com/gonka-ai/gonka/discussions/2606
 discussion_number: 2606
 category: protocol-improvements
-synced_at: 2027-01-01T22:08:38Z
+synced_at: 2027-01-02T03:19:11Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2606](https://github.com/gonka-ai/gonka/discussions/2606) every hour. 
