@@ -4,7 +4,7 @@ title: ":raised_hands: Show and Tell"
 
 # :raised_hands: Show and Tell
 
-Дискуссии в категории **:raised_hands: Show and Tell**. Всего: **27**. Обновлено: `2027-01-02 11:19 UTC`.
+Дискуссии в категории **:raised_hands: Show and Tell**. Всего: **27**. Обновлено: `2027-01-02 18:13 UTC`.
 
 [← ко всем категориям](../index.md)
 
