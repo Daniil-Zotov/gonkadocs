@@ -2,7 +2,7 @@
 title: "#757 —  [P1] Certik, Ethereum Bridge, Preliminary Report (v1), Severity: Minor [Priority 5]"
 source: https://github.com/gonka-ai/gonka/issues/757
 issue_number: 757
-synced_at: 2027-01-01T20:06:21Z
+synced_at: 2027-01-02T01:21:56Z
 template: issues-main.html
 ---
 

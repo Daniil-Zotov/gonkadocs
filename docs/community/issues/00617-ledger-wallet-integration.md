@@ -2,7 +2,7 @@
 title: "#617 — Ledger wallet integration"
 source: https://github.com/gonka-ai/gonka/issues/617
 issue_number: 617
-synced_at: 2027-01-01T20:05:01Z
+synced_at: 2027-01-02T01:20:27Z
 template: issues-main.html
 ---
 

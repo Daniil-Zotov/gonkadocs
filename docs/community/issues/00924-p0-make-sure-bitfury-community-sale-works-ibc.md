@@ -2,7 +2,7 @@
 title: "#924 — [P0] Make sure Bitfury community sale works: IBC"
 source: https://github.com/gonka-ai/gonka/issues/924
 issue_number: 924
-synced_at: 2027-01-01T20:06:18Z
+synced_at: 2027-01-02T01:21:52Z
 template: issues-main.html
 ---
 

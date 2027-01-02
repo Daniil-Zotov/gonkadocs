@@ -2,7 +2,7 @@
 title: "#1370 — Bridge Scenario A: inbound USDT stuck BRIDGE_PENDING after coordinated node halt (4-validator testnet)"
 source: https://github.com/gonka-ai/gonka/issues/1370
 issue_number: 1370
-synced_at: 2027-01-01T20:05:46Z
+synced_at: 2027-01-02T01:21:20Z
 template: issues-main.html
 ---
 

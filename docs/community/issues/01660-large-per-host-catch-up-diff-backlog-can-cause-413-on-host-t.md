@@ -2,7 +2,7 @@
 title: "#1660 — Large per-host catch-up diff backlog can cause 413 on host transport"
 source: https://github.com/gonka-ai/gonka/issues/1660
 issue_number: 1660
-synced_at: 2027-01-01T20:04:37Z
+synced_at: 2027-01-02T01:19:58Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1470 — Security: Residual SSRF on InferenceUrl — DNS/rebind + validator redirect (incomplete fix after #505/#534)"
 source: https://github.com/gonka-ai/gonka/issues/1470
 issue_number: 1470
-synced_at: 2027-01-01T20:05:13Z
+synced_at: 2027-01-02T01:20:41Z
 template: issues-main.html
 ---
 

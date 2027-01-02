@@ -2,7 +2,7 @@
 title: "#647 — vLLM 0.11.0 — Migration Proposal"
 source: https://github.com/gonka-ai/gonka/issues/647
 issue_number: 647
-synced_at: 2027-01-01T20:07:23Z
+synced_at: 2027-01-02T01:23:07Z
 template: issues-main.html
 ---
 

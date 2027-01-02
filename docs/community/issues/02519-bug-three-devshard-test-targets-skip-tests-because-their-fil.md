@@ -2,7 +2,7 @@
 title: "#2519 — [BUG] Three devshard test targets skip tests because their filters use old names"
 source: https://github.com/gonka-ai/gonka/issues/2519
 issue_number: 2519
-synced_at: 2027-01-01T20:03:22Z
+synced_at: 2027-01-02T01:18:33Z
 template: issues-main.html
 ---
 

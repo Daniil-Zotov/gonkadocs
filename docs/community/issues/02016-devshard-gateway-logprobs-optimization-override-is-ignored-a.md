@@ -2,7 +2,7 @@
 title: "#2016 — devshard: GATEWAY_LOGPROBS_OPTIMIZATION_OVERRIDE is ignored after the gateway's first start"
 source: https://github.com/gonka-ai/gonka/issues/2016
 issue_number: 2016
-synced_at: 2027-01-01T20:03:46Z
+synced_at: 2027-01-02T01:19:01Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2608 — A gateway that also runs a host can take a funded pool with its own spending"
 source: https://github.com/gonka-ai/gonka/issues/2608
 issue_number: 2608
-synced_at: 2027-01-01T20:03:00Z
+synced_at: 2027-01-02T01:18:08Z
 template: issues-main.html
 ---
 

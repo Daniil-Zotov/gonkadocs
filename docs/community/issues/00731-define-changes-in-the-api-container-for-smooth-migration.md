@@ -2,7 +2,7 @@
 title: "#731 — Define changes in the API container for smooth migration"
 source: https://github.com/gonka-ai/gonka/issues/731
 issue_number: 731
-synced_at: 2027-01-01T20:06:52Z
+synced_at: 2027-01-02T01:22:32Z
 template: issues-main.html
 ---
 

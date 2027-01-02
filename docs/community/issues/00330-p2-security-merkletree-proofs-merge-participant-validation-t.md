@@ -2,7 +2,7 @@
 title: "#330 — [P2] Security MerkleTree Proofs; Merge participant validation till block0; Need to add signature check at recording"
 source: https://github.com/gonka-ai/gonka/issues/330
 issue_number: 330
-synced_at: 2027-01-01T20:05:18Z
+synced_at: 2027-01-02T01:20:48Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2617 — [BUG] mlnode: after a short network drop the PoC callback backlog no longer fits its timeout, and the node delivers nothing more"
 source: https://github.com/gonka-ai/gonka/issues/2617
 issue_number: 2617
-synced_at: 2027-01-01T20:02:58Z
+synced_at: 2027-01-02T01:18:06Z
 template: issues-main.html
 ---
 

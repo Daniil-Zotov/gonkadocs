@@ -2,7 +2,7 @@
 title: "#464 — Difficulty with PoC, defined by `RTarget`"
 source: https://github.com/gonka-ai/gonka/issues/464
 issue_number: 464
-synced_at: 2027-01-01T20:07:48Z
+synced_at: 2027-01-02T01:23:32Z
 template: issues-main.html
 ---
 

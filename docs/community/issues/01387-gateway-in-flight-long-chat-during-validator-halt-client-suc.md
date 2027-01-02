@@ -2,7 +2,7 @@
 title: "#1387 — Gateway in-flight long chat during validator halt: client success vs request outcome failed"
 source: https://github.com/gonka-ai/gonka/issues/1387
 issue_number: 1387
-synced_at: 2027-01-01T20:05:42Z
+synced_at: 2027-01-02T01:21:15Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2194 — Track LFM3 support in MLNode and Gonka PoC"
 source: https://github.com/gonka-ai/gonka/issues/2194
 issue_number: 2194
-synced_at: 2027-01-01T20:04:15Z
+synced_at: 2027-01-02T01:19:34Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2320 — [BUG] v6 gateway: liquidity-starved temp escrows satisfy bridge count and prevent automatic refill"
 source: https://github.com/gonka-ai/gonka/issues/2320
 issue_number: 2320
-synced_at: 2027-01-01T20:03:55Z
+synced_at: 2027-01-02T01:19:11Z
 template: issues-main.html
 ---
 

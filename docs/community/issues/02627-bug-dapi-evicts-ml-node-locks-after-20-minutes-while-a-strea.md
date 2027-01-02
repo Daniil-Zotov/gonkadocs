@@ -2,7 +2,7 @@
 title: "#2627 — [BUG] dapi evicts ML node locks after 20 minutes while a stream may run for 32"
 source: https://github.com/gonka-ai/gonka/issues/2627
 issue_number: 2627
-synced_at: 2027-01-01T20:02:48Z
+synced_at: 2027-01-02T01:17:55Z
 template: issues-main.html
 ---
 
