@@ -3,7 +3,7 @@ title: "#2394 — Proposal #77: INPUT Global - Monthly Report || November"
 source: https://github.com/gonka-ai/gonka/discussions/2394
 discussion_number: 2394
 category: governance-proposal-reports
-synced_at: 2027-01-02T03:19:13Z
+synced_at: 2027-01-02T11:18:24Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2394](https://github.com/gonka-ai/gonka/discussions/2394) every hour. 

@@ -3,7 +3,7 @@ title: "#2455 — [Proposal] Gonka Code - Rust Terminal Coding Agent for Gonka"
 source: https://github.com/gonka-ai/gonka/discussions/2455
 discussion_number: 2455
 category: ecosystem
-synced_at: 2027-01-02T03:19:12Z
+synced_at: 2027-01-02T11:18:23Z
 ---
 
 > 🔄 **Auto-sync:** from [Discussion #2455](https://github.com/gonka-ai/gonka/discussions/2455) every hour. 
