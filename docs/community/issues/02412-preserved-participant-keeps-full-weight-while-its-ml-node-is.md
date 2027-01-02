@@ -2,7 +2,7 @@
 title: "#2412 — Preserved participant keeps full weight while its ML node is down during PoC"
 source: https://github.com/gonka-ai/gonka/issues/2412
 issue_number: 2412
-synced_at: 2027-01-02T01:18:51Z
+synced_at: 2027-01-02T07:51:53Z
 template: issues-main.html
 ---
 

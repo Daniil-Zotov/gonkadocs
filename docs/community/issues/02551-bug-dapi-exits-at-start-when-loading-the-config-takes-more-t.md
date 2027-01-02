@@ -2,7 +2,7 @@
 title: "#2551 — [BUG] dapi exits at start when loading the config takes more than 5 seconds"
 source: https://github.com/gonka-ai/gonka/issues/2551
 issue_number: 2551
-synced_at: 2027-01-02T01:18:26Z
+synced_at: 2027-01-02T07:51:35Z
 template: issues-main.html
 ---
 

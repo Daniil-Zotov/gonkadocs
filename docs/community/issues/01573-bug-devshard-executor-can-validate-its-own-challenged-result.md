@@ -2,7 +2,7 @@
 title: "#1573 — [BUG] devshard executor can validate its own challenged result, letting a fraudulent executor push a bad settlement and steal escrowed funds"
 source: https://github.com/gonka-ai/gonka/issues/1573
 issue_number: 1573
-synced_at: 2027-01-02T01:20:54Z
+synced_at: 2027-01-02T07:53:21Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1807 — `devshard`: Max context length"
 source: https://github.com/gonka-ai/gonka/issues/1807
 issue_number: 1807
-synced_at: 2027-01-02T01:20:02Z
+synced_at: 2027-01-02T07:52:44Z
 template: issues-main.html
 ---
 

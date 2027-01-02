@@ -2,7 +2,7 @@
 title: "#1471 — Security: Admin DAPI unauthenticated — GET /admin/v1/config leaks worker_private key"
 source: https://github.com/gonka-ai/gonka/issues/1471
 issue_number: 1471
-synced_at: 2027-01-02T01:21:07Z
+synced_at: 2027-01-02T07:53:31Z
 template: issues-main.html
 ---
 

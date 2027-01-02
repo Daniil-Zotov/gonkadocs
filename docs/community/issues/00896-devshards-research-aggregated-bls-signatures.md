@@ -2,7 +2,7 @@
 title: "#896 — `devshards`: Research aggregated BLS signatures"
 source: https://github.com/gonka-ai/gonka/issues/896
 issue_number: 896
-synced_at: 2027-01-02T01:21:38Z
+synced_at: 2027-01-02T07:53:56Z
 template: issues-main.html
 ---
 

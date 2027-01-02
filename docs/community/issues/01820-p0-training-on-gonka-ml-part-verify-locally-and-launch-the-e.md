@@ -2,7 +2,7 @@
 title: "#1820 — [P0] Training on Gonka. ML part / verify locally and launch the experiment"
 source: https://github.com/gonka-ai/gonka/issues/1820
 issue_number: 1820
-synced_at: 2027-01-02T01:19:42Z
+synced_at: 2027-01-02T07:52:30Z
 template: issues-main.html
 ---
 

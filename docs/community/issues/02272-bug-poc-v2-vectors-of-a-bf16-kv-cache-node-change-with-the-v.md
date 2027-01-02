@@ -2,7 +2,7 @@
 title: "#2272 — [BUG] PoC v2 vectors of a bf16 KV cache node change with the validation batch, so honest nodes fail validation"
 source: https://github.com/gonka-ai/gonka/issues/2272
 issue_number: 2272
-synced_at: 2027-01-02T01:19:15Z
+synced_at: 2027-01-02T07:52:10Z
 template: issues-main.html
 ---
 

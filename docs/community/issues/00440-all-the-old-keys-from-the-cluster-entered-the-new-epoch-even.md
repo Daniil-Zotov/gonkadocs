@@ -2,7 +2,7 @@
 title: "#440 — All the old keys from the cluster entered the new epoch, even though that cluster was deleted"
 source: https://github.com/gonka-ai/gonka/issues/440
 issue_number: 440
-synced_at: 2027-01-02T01:22:59Z
+synced_at: 2027-01-02T07:54:57Z
 template: issues-main.html
 ---
 

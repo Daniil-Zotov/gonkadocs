@@ -2,7 +2,7 @@
 title: "#498 — Unable to start baecon node"
 source: https://github.com/gonka-ai/gonka/issues/498
 issue_number: 498
-synced_at: 2027-01-02T01:23:10Z
+synced_at: 2027-01-02T07:55:05Z
 template: issues-main.html
 ---
 

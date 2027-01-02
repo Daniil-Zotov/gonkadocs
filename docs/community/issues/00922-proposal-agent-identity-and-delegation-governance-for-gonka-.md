@@ -2,7 +2,7 @@
 title: "#922 — Proposal: Agent identity and delegation governance for Gonka compute"
 source: https://github.com/gonka-ai/gonka/issues/922
 issue_number: 922
-synced_at: 2027-01-02T01:22:15Z
+synced_at: 2027-01-02T07:54:25Z
 template: issues-main.html
 ---
 

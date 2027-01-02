@@ -2,7 +2,7 @@
 title: "#602 — Fix genesis transfer"
 source: https://github.com/gonka-ai/gonka/issues/602
 issue_number: 602
-synced_at: 2027-01-02T01:23:20Z
+synced_at: 2027-01-02T07:55:13Z
 template: issues-main.html
 ---
 

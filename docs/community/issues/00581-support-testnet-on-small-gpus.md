@@ -2,7 +2,7 @@
 title: "#581 — Support testnet on small GPUs"
 source: https://github.com/gonka-ai/gonka/issues/581
 issue_number: 581
-synced_at: 2027-01-02T01:23:37Z
+synced_at: 2027-01-02T07:55:28Z
 template: issues-main.html
 ---
 

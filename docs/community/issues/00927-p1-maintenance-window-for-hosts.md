@@ -2,7 +2,7 @@
 title: "#927 — [P1] Maintenance window for hosts"
 source: https://github.com/gonka-ai/gonka/issues/927
 issue_number: 927
-synced_at: 2027-01-02T01:21:26Z
+synced_at: 2027-01-02T07:53:45Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#409 — Switch participant invalidation to SPRT"
 source: https://github.com/gonka-ai/gonka/issues/409
 issue_number: 409
-synced_at: 2027-01-02T01:22:57Z
+synced_at: 2027-01-02T07:54:56Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2572 — [BUG] DAPI can save the keyring password in plain text and print it on restart"
 source: https://github.com/gonka-ai/gonka/issues/2572
 issue_number: 2572
-synced_at: 2027-01-02T01:18:14Z
+synced_at: 2027-01-02T07:51:26Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#470 — Move payload off chain"
 source: https://github.com/gonka-ai/gonka/issues/470
 issue_number: 470
-synced_at: 2027-01-02T01:23:23Z
+synced_at: 2027-01-02T07:55:16Z
 template: issues-main.html
 ---
 

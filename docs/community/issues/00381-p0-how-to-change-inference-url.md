@@ -2,7 +2,7 @@
 title: "#381 — [P0] How to change `inference_url`"
 source: https://github.com/gonka-ai/gonka/issues/381
 issue_number: 381
-synced_at: 2027-01-02T01:23:44Z
+synced_at: 2027-01-02T07:55:34Z
 template: issues-main.html
 ---
 

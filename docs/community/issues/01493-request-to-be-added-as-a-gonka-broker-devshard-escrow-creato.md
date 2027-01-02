@@ -2,7 +2,7 @@
 title: "#1493 — Request to be added as a Gonka broker (devshard escrow creator allowlist)"
 source: https://github.com/gonka-ai/gonka/issues/1493
 issue_number: 1493
-synced_at: 2027-01-02T01:21:00Z
+synced_at: 2027-01-02T07:53:26Z
 template: issues-main.html
 ---
 

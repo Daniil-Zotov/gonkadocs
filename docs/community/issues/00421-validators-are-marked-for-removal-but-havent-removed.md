@@ -2,7 +2,7 @@
 title: "#421 — Validators are marked for removal but haven't removed"
 source: https://github.com/gonka-ai/gonka/issues/421
 issue_number: 421
-synced_at: 2027-01-02T01:22:40Z
+synced_at: 2027-01-02T07:54:43Z
 template: issues-main.html
 ---
 

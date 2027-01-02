@@ -2,7 +2,7 @@
 title: "#589 — Don't send TX if node is behind"
 source: https://github.com/gonka-ai/gonka/issues/589
 issue_number: 589
-synced_at: 2027-01-02T01:23:14Z
+synced_at: 2027-01-02T07:55:08Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#936 — `devshards`: Implement aggregated BLS signatures"
 source: https://github.com/gonka-ai/gonka/issues/936
 issue_number: 936
-synced_at: 2027-01-02T01:21:39Z
+synced_at: 2027-01-02T07:53:57Z
 template: issues-main.html
 ---
 
