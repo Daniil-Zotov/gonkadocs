@@ -207,21 +207,6 @@
   color: var(--md-accent-fg-color);
 }
 
-.cal-quarter-tag {
-  display: inline-block;
-  vertical-align: middle;
-  margin-right: 0.5rem;
-  padding: 0.16rem 0.5rem;
-  font-size: 0.5rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  line-height: 1.1;
-  color: #0c0c0c;
-  background: var(--gk-warm-fill);
-  border-radius: 999px;
-}
-
 /* ── month ────────────────────────────────────────────── */
 
 .cal-month {

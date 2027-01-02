@@ -253,7 +253,6 @@
       html += '<div class="cal-quarter' + (nextYear ? ' cal-quarter--next' : '') + '" data-quarter="' + yr + '-' + q.label + '">';
 
       html += '<div class="cal-quarter-label">';
-      if (nextYear) html += '<span class="cal-quarter-tag">New year</span>';
       html += escHtml(yr + '-' + q.label) + ' <span class="cal-quarter-arrow">&#9660;</span>';
       html += '</div>';
 
