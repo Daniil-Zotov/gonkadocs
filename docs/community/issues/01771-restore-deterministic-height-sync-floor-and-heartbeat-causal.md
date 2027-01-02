@@ -2,7 +2,7 @@
 title: "#1771 — Restore deterministic height-sync floor and heartbeat causality state from snapshots"
 source: https://github.com/gonka-ai/gonka/issues/1771
 issue_number: 1771
-synced_at: 2027-01-02T07:52:48Z
+synced_at: 2027-01-02T15:32:27Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#2654 — dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves"
 source: https://github.com/gonka-ai/gonka/issues/2654
 issue_number: 2654
-synced_at: 2027-01-02T07:51:07Z
+synced_at: 2027-01-02T15:29:51Z
 template: issues-main.html
 ---
 
@@ -15,8 +15,8 @@ template: issues-main.html
   <div class="issues-detail-meta">
     <span class="issues-meta-item">Open</span>
     <span class="issues-meta-item"><a href="https://github.com/ppdevart-a11y">@ppdevart-a11y</a> opened 2026-12-31 16:41 UTC</span>
-    <span class="issues-meta-item">2 comments</span>
-    <span class="issues-meta-item">Updated 2027-01-01 07:06 UTC</span>
+    <span class="issues-meta-item">3 comments</span>
+    <span class="issues-meta-item">Updated 2027-01-02 13:10 UTC</span>
   </div>
   <div class="issues-labels" style="margin-top: 8px;"><span class="issues-label" style="background-color: #F9EDEA; color: #24292f; border-color: #F9EDEA;">Bug</span></div>
 </div>
@@ -68,7 +68,7 @@ One host, and only the node with that model. If it is the only node, the host ha
 
 ---
 
-## 💬 Comments (2)
+## 💬 Comments (3)
 
 <div class="issues-comment">
   <div class="issues-comment-header">
@@ -88,6 +88,15 @@ One host, and only the node with that model. If it is the only node, the host ha
     <p>Hi, I’d like to take #2654 for v0.3 if it’s still available. I’d build on the reporter’s findings by filtering models without mutating the saved config, keeping one entry per node ID on re-registration, and logging auto-flush errors. I’d add a regression test covering restart, re-registration and persistence after the first request.</p>
 <p>My proposed fixed reward is <strong>US$350 equivalent</strong>, with an estimate of <strong>1–2 working days</strong> after scope confirmation. Would the team support this under the contributor rewards program? I understand payouts require governance approval. Could you confirm availability and whether a developer based in Iran is eligible to participate and receive USDT under the program’s rules? I’ll wait for confirmation before starting.</p>
 <p>Thanks, Reza</p>
+  </div>
+</div>
+<div class="issues-comment">
+  <div class="issues-comment-header">
+    <span><a href="https://github.com/starikan123">@starikan123</a></span>
+    <span class="issues-meta-item">commented 2027-01-02 13:10 UTC</span>
+  </div>
+  <div class="issues-comment-body issues-content">
+    <p>I have a fix for this one with tests: #2665.</p>
   </div>
 </div>
 

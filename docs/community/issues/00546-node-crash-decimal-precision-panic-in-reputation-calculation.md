@@ -2,7 +2,7 @@
 title: "#546 — Node crash: Decimal precision panic in reputation calculation (v0.2.7-post1)"
 source: https://github.com/gonka-ai/gonka/issues/546
 issue_number: 546
-synced_at: 2027-01-02T07:55:06Z
+synced_at: 2027-01-02T15:35:59Z
 template: issues-main.html
 ---
 

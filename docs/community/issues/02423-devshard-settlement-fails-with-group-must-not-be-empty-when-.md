@@ -2,7 +2,7 @@
 title: "#2423 — Devshard settlement fails with "group must not be empty" when it invalidates the last weighted member of the epoch group"
 source: https://github.com/gonka-ai/gonka/issues/2423
 issue_number: 2423
-synced_at: 2027-01-02T07:51:46Z
+synced_at: 2027-01-02T15:30:53Z
 template: issues-main.html
 ---
 

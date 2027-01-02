@@ -2,7 +2,7 @@
 title: "#1341 — [BUG] devshard: data race on inflight receiptTime between send goroutine and escalation scheduler (go test -race fails on main)"
 source: https://github.com/gonka-ai/gonka/issues/1341
 issue_number: 1341
-synced_at: 2027-01-02T07:53:41Z
+synced_at: 2027-01-02T15:33:48Z
 template: issues-main.html
 ---
 

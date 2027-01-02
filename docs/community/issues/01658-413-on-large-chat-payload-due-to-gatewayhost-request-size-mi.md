@@ -2,7 +2,7 @@
 title: "#1658 — 413 on large chat payload due to gateway/host request size mismatch"
 source: https://github.com/gonka-ai/gonka/issues/1658
 issue_number: 1658
-synced_at: 2027-01-02T07:52:40Z
+synced_at: 2027-01-02T15:32:16Z
 template: issues-main.html
 ---
 

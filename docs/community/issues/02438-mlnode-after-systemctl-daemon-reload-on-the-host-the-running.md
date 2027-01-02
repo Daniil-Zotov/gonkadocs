@@ -2,7 +2,7 @@
 title: "#2438 — mlnode: after `systemctl daemon-reload` on the host the running container loses the GPU; the next vLLM start fails with HTTP 500 while /health stays healthy"
 source: https://github.com/gonka-ai/gonka/issues/2438
 issue_number: 2438
-synced_at: 2027-01-02T07:51:51Z
+synced_at: 2027-01-02T15:31:01Z
 template: issues-main.html
 ---
 

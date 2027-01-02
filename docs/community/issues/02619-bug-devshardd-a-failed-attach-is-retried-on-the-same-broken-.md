@@ -2,7 +2,7 @@
 title: "#2619 — [BUG] devshardd: a failed Attach is retried on the same broken connection for hours"
 source: https://github.com/gonka-ai/gonka/issues/2619
 issue_number: 2619
-synced_at: 2027-01-02T07:51:20Z
+synced_at: 2027-01-02T15:30:13Z
 template: issues-main.html
 ---
 

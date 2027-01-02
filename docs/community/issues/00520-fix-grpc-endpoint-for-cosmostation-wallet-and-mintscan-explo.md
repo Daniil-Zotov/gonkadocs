@@ -2,7 +2,7 @@
 title: "#520 — Fix gRPC Endpoint for Cosmostation wallet and Mintscan explorer dashboard"
 source: https://github.com/gonka-ai/gonka/issues/520
 issue_number: 520
-synced_at: 2027-01-02T07:54:55Z
+synced_at: 2027-01-02T15:35:42Z
 template: issues-main.html
 ---
 

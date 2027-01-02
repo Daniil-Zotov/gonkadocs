@@ -2,7 +2,7 @@
 title: "#2167 — Preserved-node sampler ignores the hardware inventory: nodes that a host removed (or that are FAILED) are still preserved and carry their weight into the next epoch"
 source: https://github.com/gonka-ai/gonka/issues/2167
 issue_number: 2167
-synced_at: 2027-01-02T07:52:26Z
+synced_at: 2027-01-02T15:31:53Z
 template: issues-main.html
 ---
 

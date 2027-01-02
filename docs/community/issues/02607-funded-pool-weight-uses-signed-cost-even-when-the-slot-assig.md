@@ -2,7 +2,7 @@
 title: "#2607 — Funded-pool weight uses signed Cost even when the slot assigned no work"
 source: https://github.com/gonka-ai/gonka/issues/2607
 issue_number: 2607
-synced_at: 2027-01-02T07:51:22Z
+synced_at: 2027-01-02T15:30:16Z
 template: issues-main.html
 ---
 

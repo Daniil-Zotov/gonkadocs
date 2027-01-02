@@ -1,6 +1,6 @@
 {
   "section": "issues",
-  "snapshot_time": "2027-01-02T07:55:43.981530+00:00",
+  "snapshot_time": "2027-01-02T15:38:08.314948+00:00",
   "files": {
     "00310-bug-1-preserved-node-disabling.md": {
       "title": "#310 — BUG-1: Preserved node disabling",
@@ -5522,10 +5522,12 @@
     "02608-a-gateway-that-also-runs-a-host-can-take-a-funded-pool-with-.md": {
       "title": "#2608 — A gateway that also runs a host can take a funded pool with its own spending",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A gateway that also runs a host can take a funded pool with its own spending\n    <span class=\"issues-number\">#2608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
-      "comment_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "comment_bodies": [],
-      "checksum": "b286895e9d7ff3bce438cecf08dcc851c2766de1d6e77d09bf4844f2215e7ef0"
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A gateway that also runs a host can take a funded pool with its own spending\n    <span class=\"issues-number\">#2608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;",
+      "comment_checksum": "7a05f09806dc03e93ecce5ddced1f26e9f8936cd8ebf623c6384a4d6537e7386",
+      "comment_bodies": [
+        "I compared the possible rules on the example from the issue: a 1,000 GNK pool, host H has 30 GNK of work and the others 50, then the owner of H spends 80 GNK on H as a creator. The first row is measured with the settlement and payout code on 28b38e4f6, no burn. The rest is computed by formula, H has 3/8 of the model's PoC weight. Rule H Others To governance With a second creator address today 687."
+      ],
+      "checksum": "feddd8326a0841d93e001a5299e51b315e6ea770d0516e02a0abd553a1033f39"
     },
     "02611-bug-dapi-one-failed-chain-read-at-the-start-of-poc-validatio.md": {
       "title": "#2611 — [BUG] dapi: one failed chain read at the start of PoC validation costs a host every vote of the stage",
@@ -5705,13 +5707,14 @@
     "02654-dapi-a-node-whose-model-was-not-registered-at-the-start-lose.md": {
       "title": "#2654 — dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves",
       "status": null,
-      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves\n    <span class=\"issues-number\">#2654</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-31 16:41 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"",
-      "comment_checksum": "2a90a2736977b635fbe418f9ad7d17bb5db9d7c4210aeeedd01201f24a2a39c7",
+      "content_preview": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves\n    <span class=\"issues-number\">#2654</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-31 16:41 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\"",
+      "comment_checksum": "0fd332ef112b0a3d3d031d7561fd21fa2b0d2c31005c86397f369ef2f67db17f",
       "comment_bodies": [
         "@tcharchian severity low, put on v0.3. Small change in the dapi node registration and config save, fits up-for-grabs.",
-        "Hi, I’d like to take #2654 for v0.3 if it’s still available. I’d build on the reporter’s findings by filtering models without mutating the saved config, keeping one entry per node ID on re-registration, and logging auto-flush errors. I’d add a regression test covering restart, re-registration and persistence after the first request. My proposed fixed reward is US$350 equivalent, with an estimate o"
+        "Hi, I’d like to take #2654 for v0.3 if it’s still available. I’d build on the reporter’s findings by filtering models without mutating the saved config, keeping one entry per node ID on re-registration, and logging auto-flush errors. I’d add a regression test covering restart, re-registration and persistence after the first request. My proposed fixed reward is US$350 equivalent, with an estimate o",
+        "I have a fix for this one with tests: #2665."
       ],
-      "checksum": "1dc17f6fde148b3d0cf3c2718d52a0c026e9f03a927597b5ef611d1edf68f68b"
+      "checksum": "2f72780f2c92ea0dbff7e571abe13af0642123bb071305227de1d5d212187faf"
     },
     "02655-dapi-an-ml-node-that-is-silent-at-the-end-of-poc-generation-.md": {
       "title": "#2655 — dapi: an ML node that is silent at the end of PoC generation stays FAILED in the validation although it answers again, the host casts no votes",

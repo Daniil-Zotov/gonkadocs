@@ -2,7 +2,7 @@
 title: "#2459 — [BUG] fees: `chargeExtraGas` and `ChargeStaticGas` read only a message's first fee rule"
 source: https://github.com/gonka-ai/gonka/issues/2459
 issue_number: 2459
-synced_at: 2027-01-02T07:51:51Z
+synced_at: 2027-01-02T15:31:00Z
 template: issues-main.html
 ---
 

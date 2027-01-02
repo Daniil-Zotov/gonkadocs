@@ -2,7 +2,7 @@
 title: "#2643 — [BUG] ML node: the download stall monitor restarts a healthy slow download, then stops watching"
 source: https://github.com/gonka-ai/gonka/issues/2643
 issue_number: 2643
-synced_at: 2027-01-02T07:51:11Z
+synced_at: 2027-01-02T15:30:00Z
 template: issues-main.html
 ---
 

@@ -2,7 +2,7 @@
 title: "#1241 — Request to be added as a Gonka broker"
 source: https://github.com/gonka-ai/gonka/issues/1241
 issue_number: 1241
-synced_at: 2027-01-02T07:53:51Z
+synced_at: 2027-01-02T15:34:04Z
 template: issues-main.html
 ---
 

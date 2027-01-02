@@ -2,7 +2,7 @@
 title: "#2649 — [BUG] ML node: the download subprocess keeps running after the 24-hour download timeout"
 source: https://github.com/gonka-ai/gonka/issues/2649
 issue_number: 2649
-synced_at: 2027-01-02T07:51:10Z
+synced_at: 2027-01-02T15:29:58Z
 template: issues-main.html
 ---
 

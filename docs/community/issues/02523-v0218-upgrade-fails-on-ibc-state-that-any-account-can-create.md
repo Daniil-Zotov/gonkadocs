@@ -2,7 +2,7 @@
 title: "#2523 — v0.2.18 upgrade fails on IBC state that any account can create"
 source: https://github.com/gonka-ai/gonka/issues/2523
 issue_number: 2523
-synced_at: 2027-01-02T07:51:31Z
+synced_at: 2027-01-02T15:30:29Z
 template: issues-main.html
 ---
 

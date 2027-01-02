@@ -2,7 +2,7 @@
 title: "#2637 — [BUG] ML node: starting a model download pauses every inference stream and /health until Hugging Face answers"
 source: https://github.com/gonka-ai/gonka/issues/2637
 issue_number: 2637
-synced_at: 2027-01-02T07:51:14Z
+synced_at: 2027-01-02T15:30:04Z
 template: issues-main.html
 ---
 

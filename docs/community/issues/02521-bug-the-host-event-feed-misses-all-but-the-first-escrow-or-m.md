@@ -2,7 +2,7 @@
 title: "#2521 — [BUG] The host event feed misses all but the first escrow or maintenance event of each kind"
 source: https://github.com/gonka-ai/gonka/issues/2521
 issue_number: 2521
-synced_at: 2027-01-02T07:51:39Z
+synced_at: 2027-01-02T15:30:41Z
 template: issues-main.html
 ---
 

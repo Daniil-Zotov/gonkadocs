@@ -2,7 +2,7 @@
 title: "#2657 — [FEATURE] Scheduled PoC model exit with coefficient ramp"
 source: https://github.com/gonka-ai/gonka/issues/2657
 issue_number: 2657
-synced_at: 2027-01-02T07:51:06Z
+synced_at: 2027-01-02T15:29:53Z
 template: issues-main.html
 ---
 

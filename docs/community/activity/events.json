@@ -1,5 +1,37 @@
 [
   {
+    "id": "evt_20270102153656_8a70764b",
+    "timestamp": "2027-01-02T15:36:56.648244+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2608 — A gateway that also runs a host can take a funded pool with its own spending",
+      "url": "/community/issues/02608-a-gateway-that-also-runs-a-host-can-take-a-funded-pool-with-/",
+      "file": "02608-a-gateway-that-also-runs-a-host-can-take-a-funded-pool-with-.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A gateway that also runs a host can take a funded pool with its own spending\n    <span class=\"issues-number\">#2608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">0 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    A gateway that also runs a host can take a funded pool with its own spending\n    <span class=\"issues-number\">#2608</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/a-kuprin\">@a-kuprin</a> opened 2026-12-27 09:25 UTC</span>\n    <span class=\"issues-meta-item\">1 comment</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"margin-top: 8px;"
+    },
+    "ai_description": null
+  },
+  {
+    "id": "evt_20270102153656_fe252b45",
+    "timestamp": "2027-01-02T15:36:56.648292+00:00",
+    "section": "issues",
+    "action": "updated",
+    "item": {
+      "title": "#2654 — dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves",
+      "url": "/community/issues/02654-dapi-a-node-whose-model-was-not-registered-at-the-start-lose/",
+      "file": "02654-dapi-a-node-whose-model-was-not-registered-at-the-start-lose.md"
+    },
+    "details": {
+      "content_before": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves\n    <span class=\"issues-number\">#2654</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-31 16:41 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"",
+      "content_after": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    dapi: a node whose model was not registered at the start loses its saved models, adding it again returns 500 and stops the config saves\n    <span class=\"issues-number\">#2654</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/ppdevart-a11y\">@ppdevart-a11y</a> opened 2026-12-31 16:41 UTC</span>\n    <span class=\"issues-meta-item\">3 comments</span>\n    <span class=\"issues-meta-item\""
+    },
+    "ai_description": "Issue #2654 on dapi has a new comment, bringing the discussion to three. The bug remains open: a node that misses initial model registration loses its saved models, and re-adding it triggers a 500 error that blocks config saves. Check the thread for the latest input on this persistence issue."
+  },
+  {
     "id": "evt_20270101154522_d3c5b41e",
     "timestamp": "2027-01-01T15:45:22.917036+00:00",
     "section": "discussions",
@@ -8343,37 +8375,5 @@
       "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    inferenced:0.2.4 contains outdated hard-coded genesis → AppHash mismatch prevents all nodes from syncing\n    <span class=\"issues-number\">#431</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Asplana92\">@Asplana92</a> opened 2025-11-13 20:39 UTC</span>\n    <span class=\"issues-meta-item\">6 comments</span>\n    <span class=\"issues-meta-item\"></span>"
     },
     "ai_description": "Issue #431 has been closed after confirming that inferenced:0.2.4's hard-coded genesis causes an AppHash mismatch, blocking all nodes from syncing. This was a critical blocker for the network, and the fix ensures nodes can now reach consensus properly. Thanks to @Asplana92 for flagging it early."
-  },
-  {
-    "id": "evt_20261022192049_30343212",
-    "timestamp": "2026-10-22T19:20:49.445065+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#435 — Bug Report: api container sends abci_query with height: 0 despite being synced",
-      "url": "/community/issues/00435-bug-report-api-container-sends-abci-query-with-height-0-desp/",
-      "file": "00435-bug-report-api-container-sends-abci-query-with-height-0-desp.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-open\"><svg viewBox=\"0 0 16 16\"><path d=\"M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z\"/><path d=\"M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z\"/></svg></span>\n    Bug Report: api container sends abci_query with height: 0 despite being synced\n    <span class=\"issues-number\">#435</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Open</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/VaniaHilkovets\">@VaniaHilkovets</a> opened 2025-11-14 12:45 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-labels\" style=\"ma"
-    },
-    "ai_description": "A new bug report has been filed by @VaniaHilkovets about the api container sending abci_query with height: 0 even after the node is fully synced. This could cause stale reads against the network, so it deserves attention from the team. Check out issue #435 and add your thoughts if you have context on this behavior."
-  },
-  {
-    "id": "evt_20261022192049_2bd766c1",
-    "timestamp": "2026-10-22T19:20:49.445078+00:00",
-    "section": "issues",
-    "action": "new",
-    "item": {
-      "title": "#438 — 🐛 Bug: Incorrect Governance Model Matching Causes Registration Failures",
-      "url": "/community/issues/00438-bug-incorrect-governance-model-matching-causes-registration-/",
-      "file": "00438-bug-incorrect-governance-model-matching-causes-registration-.md"
-    },
-    "details": {
-      "status": null,
-      "content": "<div class=\"issues-detail-header\">\n  <h1 class=\"issues-detail-title\">\n    <span class=\"issues-status issues-status-closed\"><svg viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"/></svg></span>\n    🐛 Bug: Incorrect Governance Model Matching Causes Registration Failures\n    <span class=\"issues-number\">#438</span>\n  </h1>\n  <div class=\"issues-detail-meta\">\n    <span class=\"issues-meta-item\">Closed</span>\n    <span class=\"issues-meta-item\"><a href=\"https://github.com/Asplana92\">@Asplana92</a> opened 2025-11-15 23:53 UTC</span>\n    <span class=\"issues-meta-item\">2 comments</span>\n    <span class=\"issues-meta-item\"></span>\n  </div>\n  <div class=\"issues-la"
-    },
-    "ai_description": "Issue #438 has been closed after reporting a bug where incorrect governance model matching caused registration failures on the network. The fix ensures nodes are properly matched to the right governance framework, which should eliminate those frustrating registration roadblocks. Thanks to @Asplana92 for flagging this and helping keep the network running smoothly. 🛠️"
   }
 ]

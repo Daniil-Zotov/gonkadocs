@@ -2,7 +2,7 @@
 title: "#891 — [P0] Proxy server for `devshards`: timeout handling"
 source: https://github.com/gonka-ai/gonka/issues/891
 issue_number: 891
-synced_at: 2027-01-02T07:54:19Z
+synced_at: 2027-01-02T15:34:47Z
 template: issues-main.html
 ---
 

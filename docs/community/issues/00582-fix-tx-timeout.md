@@ -2,7 +2,7 @@
 title: "#582 — Fix tx timeout"
 source: https://github.com/gonka-ai/gonka/issues/582
 issue_number: 582
-synced_at: 2027-01-02T07:55:27Z
+synced_at: 2027-01-02T15:36:31Z
 template: issues-main.html
 ---
 

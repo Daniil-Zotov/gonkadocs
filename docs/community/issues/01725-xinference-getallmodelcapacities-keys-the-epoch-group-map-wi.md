@@ -2,7 +2,7 @@
 title: "#1725 — x/inference: GetAllModelCapacities keys the epoch-group map with a block height, so the query always returns empty"
 source: https://github.com/gonka-ai/gonka/issues/1725
 issue_number: 1725
-synced_at: 2027-01-02T07:53:12Z
+synced_at: 2027-01-02T15:33:04Z
 template: issues-main.html
 ---
 
