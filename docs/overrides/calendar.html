@@ -87,12 +87,10 @@
     'July', 'August', 'September', 'October', 'November', 'December'
   ];
 
-  // Timeline window. The grid renders a rolling window of four quarters around
-  // "now": the previous quarter (recent history), the current quarter (which
-  // always carries today), and the two that follow. Each quarter carries its
-  // own year so the window crosses new-year boundaries cleanly — in January the
-  // new year's Q1 leads the timeline (e.g. 2027-Q1), and late in the year the
-  // next year's Q1 is already on the calendar.
+  // Timeline window. The calendar is anchored to a fixed design window that
+  // opens with 2026-Q3 and closes with 2027-Q1: the quarters the current
+  // events belong to, plus the first quarter of the new year. The window does
+  // not track the current date, so "start with Q3 2026" stays stable.
 
   function escHtml(s) {
     if (!s) return '';
@@ -241,30 +239,21 @@
 
     var html = '';
 
-    var QUARTER_TABLE = [
-      { label: 'Q1', months: [0, 1, 2] },
-      { label: 'Q2', months: [3, 4, 5] },
-      { label: 'Q3', months: [6, 7, 8] },
-      { label: 'Q4', months: [9, 10, 11] },
+    // Fixed window: Q3 2026 (July) through Q1 2027 (March).
+    var quarters = [
+      { label: 'Q3', months: [6, 7, 8],  year: 2026 },
+      { label: 'Q4', months: [9, 10, 11], year: 2026 },
+      { label: 'Q1', months: [0, 1, 2],  year: 2027 },
     ];
-    var currentQ = Math.floor(today.month / 3);
-    var quarters = [];
-    for (var offset = -1; offset <= 2; offset++) {
-      var idx = currentQ + offset;
-      quarters.push({
-        label: QUARTER_TABLE[((idx % 4) + 4) % 4].label,
-        months: QUARTER_TABLE[((idx % 4) + 4) % 4].months,
-        year: today.year + Math.floor(idx / 4),
-      });
-    }
+    var firstYear = quarters[0].year;
 
     quarters.forEach(function(q) {
       var yr = q.year;
-      var nextYear = yr > today.year;
+      var nextYear = yr > firstYear;
       html += '<div class="cal-quarter' + (nextYear ? ' cal-quarter--next' : '') + '" data-quarter="' + yr + '-' + q.label + '">';
 
       html += '<div class="cal-quarter-label">';
-      if (nextYear) html += '<span class="cal-quarter-tag">Next year</span>';
+      if (nextYear) html += '<span class="cal-quarter-tag">New year</span>';
       html += escHtml(yr + '-' + q.label) + ' <span class="cal-quarter-arrow">&#9660;</span>';
       html += '</div>';
 
