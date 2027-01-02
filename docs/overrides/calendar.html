@@ -87,10 +87,12 @@
     'July', 'August', 'September', 'October', 'November', 'December'
   ];
 
-  // Timeline quarters. Each entry carries its own year so the grid can span a
-  // year boundary — the rest of the current year plus the first quarter of the
-  // next one. Years are resolved in render() from "today", which keeps the
-  // calendar designed ahead of time (e.g. Q1 2027) even before events land.
+  // Timeline window. The grid renders a rolling window of four quarters around
+  // "now": the previous quarter (recent history), the current quarter (which
+  // always carries today), and the two that follow. Each quarter carries its
+  // own year so the window crosses new-year boundaries cleanly — in January the
+  // new year's Q1 leads the timeline (e.g. 2027-Q1), and late in the year the
+  // next year's Q1 is already on the calendar.
 
   function escHtml(s) {
     if (!s) return '';
@@ -239,11 +241,22 @@
 
     var html = '';
 
-    var quarters = [
-      { label: 'Q3', months: [6, 7, 8],  year: today.year },
-      { label: 'Q4', months: [9, 10, 11], year: today.year },
-      { label: 'Q1', months: [0, 1, 2],  year: today.year + 1 }, // next year
+    var QUARTER_TABLE = [
+      { label: 'Q1', months: [0, 1, 2] },
+      { label: 'Q2', months: [3, 4, 5] },
+      { label: 'Q3', months: [6, 7, 8] },
+      { label: 'Q4', months: [9, 10, 11] },
     ];
+    var currentQ = Math.floor(today.month / 3);
+    var quarters = [];
+    for (var offset = -1; offset <= 2; offset++) {
+      var idx = currentQ + offset;
+      quarters.push({
+        label: QUARTER_TABLE[((idx % 4) + 4) % 4].label,
+        months: QUARTER_TABLE[((idx % 4) + 4) % 4].months,
+        year: today.year + Math.floor(idx / 4),
+      });
+    }
 
     quarters.forEach(function(q) {
       var yr = q.year;
